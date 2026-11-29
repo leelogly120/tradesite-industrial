@@ -2291,6 +2291,61 @@ export const NOVEMBER_26_BUYER_ARTICLES = Object.freeze([
 ].map(article => Object.freeze(article)));
 export const NOVEMBER_26_BUYER_ARTICLE_SLUGS = Object.freeze(NOVEMBER_26_BUYER_ARTICLES.map(({ slug }) => slug));
 
+// Ten ordinary November27 quota guides created November27; all preceding cohorts and fulfilled overrides retained.
+export const NOVEMBER_27_BUYER_ARTICLES = Object.freeze([
+  {
+    "slug": "roof-panel-hydraulics-air-cooling-vs-water-cooling",
+    "title": "Roof-Panel Hydraulics: Air Cooling or Water Cooling?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-panel-coil-storage-conditioned-store-vs-smaller-releases",
+    "title": "Roof-Panel Coil Storage: Condition the Store or Buy Smaller Releases?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-panel-line-when-to-buy-perimeter-guarding",
+    "title": "When Does a Roof-Panel Line Need Perimeter Guarding?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "cold-storage-roof-single-envelope-vs-insulated-ceiling",
+    "title": "Cold-Storage Roofing: Insulate the Roof or Build a Separate Cold Ceiling?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-panel-delivery-protected-staging-vs-bay-calloff",
+    "title": "Metal Roof Panel Deliveries: Protected Staging or Call-Off by Bay?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "standing-seam-roof-installer-checks-vs-independent-inspection",
+    "title": "Standing-Seam Roof Inspection: Installer Checks or Added Independent Witnessing?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "warehouse-fixed-multiview-cameras-vs-ptz-access",
+    "title": "Warehouse Cameras: Fixed Multi-View Coverage or PTZ Verification?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "factory-overhead-cord-reels-vs-fixed-drop-outlets",
+    "title": "Factory Workstation Power: Retractable Cord Reels or Fixed-Drop Outlets?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "bridge-crane-wired-pendant-vs-radio-control-retrofit-access",
+    "title": "Bridge Crane Controls: Keep the Wired Pendant or Buy a Radio Retrofit?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "stage-fly-system-manual-counterweight-vs-motorized-line-sets",
+    "title": "Stage Fly Systems: Manual Counterweight or Motorized Line Sets?",
+    "cluster": "ceiling-buyer-decision"
+  }
+].map(article => Object.freeze(article)));
+export const NOVEMBER_27_BUYER_ARTICLE_SLUGS = Object.freeze(NOVEMBER_27_BUYER_ARTICLES.map(({ slug }) => slug));
+
 // Only reviewed, explicitly registered cohorts select the buyer audit and layout.
 // Publication metadata cannot grant itself a different content standard.
 export const BUYER_ARTICLE_COHORTS = Object.freeze([
@@ -2322,6 +2377,7 @@ export const BUYER_ARTICLE_COHORTS = Object.freeze([
   Object.freeze({ id: 'daily-20261124', date: '2026-11-24', standard: 'buyer-2026-11-24', articles: NOVEMBER_24_BUYER_ARTICLES, slugs: NOVEMBER_24_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261125', date: '2026-11-25', standard: 'buyer-2026-11-25', articles: NOVEMBER_25_BUYER_ARTICLES, slugs: NOVEMBER_25_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261126', date: '2026-11-26', standard: 'buyer-2026-11-26', articles: NOVEMBER_26_BUYER_ARTICLES, slugs: NOVEMBER_26_BUYER_ARTICLE_SLUGS }),
+  Object.freeze({ id: 'daily-20261127', date: '2026-11-27', standard: 'buyer-2026-11-27', articles: NOVEMBER_27_BUYER_ARTICLES, slugs: NOVEMBER_27_BUYER_ARTICLE_SLUGS }),
 ]);
 export const BUYER_ARTICLES = Object.freeze(BUYER_ARTICLE_COHORTS.flatMap(cohort => cohort.articles));
 export const BUYER_ARTICLE_SLUGS = Object.freeze(BUYER_ARTICLES.map(article => article.slug));
@@ -2366,6 +2422,7 @@ export const ALL_LIFT_PLATFORM_ARTICLES = Object.freeze([
   ...NOVEMBER_24_BUYER_ARTICLES,
   ...NOVEMBER_25_BUYER_ARTICLES,
   ...NOVEMBER_26_BUYER_ARTICLES,
+  ...NOVEMBER_27_BUYER_ARTICLES,
 ]);
 
 export const ALL_LIFT_PLATFORM_ARTICLE_SLUGS = Object.freeze(ALL_LIFT_PLATFORM_ARTICLES.map(({ slug }) => slug));
