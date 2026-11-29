@@ -8,6 +8,9 @@ export type GuideLink = { href: string; title: string; description: string };
 // Editorial topic boundaries, not keyword matching or automatic recommendations.
 export const GUIDE_TOPICS = [
   { name: 'Roof-level system selection', slugs: [
+    'cold-storage-roof-single-envelope-vs-insulated-ceiling',
+    'roof-panel-delivery-protected-staging-vs-bay-calloff',
+    'standing-seam-roof-installer-checks-vs-independent-inspection',
     'metal-roof-underlayment-self-adhered-vs-mechanically-fastened',
     'metal-roof-air-barrier-early-diagnostics-vs-final-test',
     'standing-seam-wind-uplift-attachment-kits-by-zone',
@@ -112,6 +115,8 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-folded-versus-working-envelope',
   ] },
   { name: 'Forming-line specification and interfaces', slugs: [
+    'roof-panel-hydraulics-air-cooling-vs-water-cooling',
+    'roof-panel-line-when-to-buy-perimeter-guarding',
     'roof-panel-roll-former-portable-vibration-checks-vs-fixed-sensors',
     'roof-panel-roll-former-manual-vs-active-strip-guiding',
     'stone-coated-roof-tile-plant-vs-long-run-metal-sheet-production',
@@ -260,6 +265,7 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-control-cabinet-site-conditions',
   ] },
   { name: 'Coil and roof-panel routes', slugs: [
+    'roof-panel-coil-storage-conditioned-store-vs-smaller-releases',
     'prepainted-roof-panel-coil-when-to-require-line-trial',
     'roof-panel-delivery-own-fleet-vs-specialist-haulage',
     'standing-seam-panel-completion-mains-vs-drill-driven-seamers',
@@ -336,6 +342,10 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-order-before-former-selection',
   ] },
   { name: 'Choosing a ceiling-access method', slugs: [
+    'warehouse-fixed-multiview-cameras-vs-ptz-access',
+    'factory-overhead-cord-reels-vs-fixed-drop-outlets',
+    'bridge-crane-wired-pendant-vs-radio-control-retrofit-access',
+    'stage-fly-system-manual-counterweight-vs-motorized-line-sets',
     'warehouse-led-trunking-vs-individual-high-bay-access',
     'tall-interior-wall-graphics-adhesive-film-vs-rigid-panels',
     'high-wall-jet-nozzles-vs-ceiling-diffusers-hall-access',
