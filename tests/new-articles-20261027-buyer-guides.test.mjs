@@ -121,6 +121,7 @@ describe('October27: ten practical illustrated buyer decisions', () => {
   });
 
   it('retains correct article dates, real assets and working internal routes in the current sitemap', async () => {
+    const targetIdsByPath = new Map();
     const sitemap = await readFile(resolve(root, 'dist/sitemap-0.xml'), 'utf8');
     const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
     expect(urls).toHaveLength(CURRENT_SITEMAP_COUNT);
@@ -145,8 +146,13 @@ describe('October27: ten practical illustrated buyer decisions', () => {
       for (const img of html.filter(node => node.tagName === 'img' && attr(node, 'src')?.startsWith('/images/'))) await access(resolve(root, 'dist', attr(img, 'src').slice(1)));
       for (const href of html.filter(node => node.tagName === 'a' && attr(node, 'href')?.startsWith('/')).map(node => attr(node, 'href'))) {
         const url = new URL(href, origin);
-        const target = await built(url.pathname);
-        if (url.hash) expect(target.some(node => attr(node, 'id') === decodeURIComponent(url.hash.slice(1))), href).toBe(true);
+        let targetIds = targetIdsByPath.get(url.pathname);
+        if (targetIds === undefined) {
+          const target = await built(url.pathname);
+          targetIds = new Set(target.map(node => attr(node, 'id')).filter(id => id !== undefined));
+          targetIdsByPath.set(url.pathname, targetIds);
+        }
+        if (url.hash) expect(targetIds.has(decodeURIComponent(url.hash.slice(1))), href).toBe(true);
       }
     }
   });
