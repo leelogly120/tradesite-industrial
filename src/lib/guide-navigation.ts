@@ -8,6 +8,8 @@ export type GuideLink = { href: string; title: string; description: string };
 // Editorial topic boundaries, not keyword matching or automatic recommendations.
 export const GUIDE_TOPICS = [
   { name: 'Roof-level system selection', slugs: [
+    'site-formed-metal-roof-handling-damage-approved-repair-vs-reform',
+    'solar-array-reroof-zoned-pv-removal-vs-one-full-release',
     'airport-hangar-roof-forming-lift-vs-low-envelope-panel-supply',
     'roof-forming-lift-active-loading-dock-segregated-setup-vs-reserved-window',
     'exposed-fastener-metal-roof-fastener-repair-vs-panel-replacement',
@@ -121,6 +123,9 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-folded-versus-working-envelope',
   ] },
   { name: 'Forming-line specification and interfaces', slugs: [
+    'metal-step-tile-press-before-vs-after-roll-forming',
+    'standing-seam-panel-end-finishing-cell-vs-separate-tools',
+    'roof-panel-roll-former-exit-straightener-vs-roll-tooling-correction',
     'roof-panel-runout-machine-mounted-vs-freestanding-rollers',
     'portable-roof-panel-former-storage-covered-bay-vs-machine-cover',
     'roof-panel-shear-knives-regrind-vs-replace',
@@ -275,6 +280,7 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-control-cabinet-site-conditions',
   ] },
   { name: 'Coil and roof-panel routes', slugs: [
+    'site-formed-metal-roof-same-coil-lot-vs-zoned-finish-transition',
     'roof-panel-coil-tail-last-piece-control-vs-measured-crop',
     'roof-panel-traceability-direct-print-vs-individual-labels',
     'roof-panel-coil-storage-conditioned-store-vs-smaller-releases',
@@ -354,6 +360,7 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-order-before-former-selection',
   ] },
   { name: 'Choosing a ceiling-access method', slugs: [
+    'work-platform-entry-gated-opening-vs-sliding-midrail',
     'high-bay-service-access-vertical-mast-lift-vs-crawler-platform',
     'high-wall-service-towable-boom-vs-crawler-platform',
     'overhead-water-leak-detection-spot-probes-vs-sensing-cable',
@@ -441,6 +448,7 @@ export const GUIDE_TOPICS = [
     'ceiling-platform-equipment-versus-access-service',
   ] },
   { name: 'Indoor routes, floors and work areas', slugs: [
+    'ceiling-platform-approved-tool-tray-vs-ground-tool-staging',
     'ceiling-platform-preorder-site-fit-trial-vs-drawing-review',
     'sloping-site-platform-access-self-levelling-vs-level-stations',
     'data-centre-aisle-containment-rack-supported-vs-freestanding',
@@ -467,6 +475,8 @@ export const GUIDE_TOPICS = [
     'ceiling-platform-ductwork-access-positions',
   ] },
   { name: 'Controls, maintenance and handover responsibilities', slugs: [
+    'mewp-fault-diagnostics-connected-portal-vs-offline-service-records',
+    'mewp-secondary-guarding-protective-frame-vs-pressure-sensing-device',
     'indoor-personnel-lift-electric-actuation-vs-hydraulic-lift',
     'roof-panel-roll-forming-controls-supplier-managed-vs-owner-maintainable',
     'roll-forming-lift-temporary-mains-vs-generator-supply',

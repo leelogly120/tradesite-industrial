@@ -2454,6 +2454,60 @@ export const NOVEMBER_29_BUYER_ARTICLES = Object.freeze([
 ].map(article => Object.freeze(article)));
 export const NOVEMBER_29_BUYER_ARTICLE_SLUGS = Object.freeze(NOVEMBER_29_BUYER_ARTICLES.map(({ slug }) => slug));
 
+export const NOVEMBER_30_BUYER_ARTICLES = Object.freeze([
+  {
+    "slug": "metal-step-tile-press-before-vs-after-roll-forming",
+    "title": "Metal Step-Tile Lines: Press Before or After Roll Forming?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "standing-seam-panel-end-finishing-cell-vs-separate-tools",
+    "title": "Standing-Seam Panel Ends: Buy a Finishing Cell or Separate Notching and Hemming Tools?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-panel-roll-former-exit-straightener-vs-roll-tooling-correction",
+    "title": "Roof-Panel Roll Forming: Exit Straightener or Roll-Tooling Correction?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "site-formed-metal-roof-same-coil-lot-vs-zoned-finish-transition",
+    "title": "Site-Formed Metal Roofing: Reserve One Coil Lot or Zone a Finish Transition?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "site-formed-metal-roof-handling-damage-approved-repair-vs-reform",
+    "title": "Site-Formed Roof Panel Damage: Accept a Local Repair or Re-Form the Panel?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "solar-array-reroof-zoned-pv-removal-vs-one-full-release",
+    "title": "Metal Reroofing Under Solar Panels: Zone the Release or Remove the Array First?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "mewp-fault-diagnostics-connected-portal-vs-offline-service-records",
+    "title": "MEWP Fault Diagnostics: Connected Portal or Offline Service Records?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "mewp-secondary-guarding-protective-frame-vs-pressure-sensing-device",
+    "title": "MEWP Secondary Guarding: Protective Frame or Pressure-Sensing Device?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "ceiling-platform-approved-tool-tray-vs-ground-tool-staging",
+    "title": "Ceiling Work Platforms: Approved Tool Tray or Ground Tool Staging?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "work-platform-entry-gated-opening-vs-sliding-midrail",
+    "title": "Work Platform Entry: Gated Opening or Sliding Midrail?",
+    "cluster": "ceiling-buyer-decision"
+  }
+].map(article => Object.freeze(article)));
+export const NOVEMBER_30_BUYER_ARTICLE_SLUGS = Object.freeze(NOVEMBER_30_BUYER_ARTICLES.map(({ slug }) => slug));
+
 // Only reviewed, explicitly registered cohorts select the buyer audit and layout.
 // Publication metadata cannot grant itself a different content standard.
 export const BUYER_ARTICLE_COHORTS = Object.freeze([
@@ -2488,6 +2542,7 @@ export const BUYER_ARTICLE_COHORTS = Object.freeze([
   Object.freeze({ id: 'daily-20261127', date: '2026-11-27', standard: 'buyer-2026-11-27', articles: NOVEMBER_27_BUYER_ARTICLES, slugs: NOVEMBER_27_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261128', date: '2026-11-30', standard: 'buyer-2026-11-30', articles: NOVEMBER_28_BUYER_ARTICLES, slugs: NOVEMBER_28_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261129', date: '2026-11-30', standard: 'buyer-2026-11-30', articles: NOVEMBER_29_BUYER_ARTICLES, slugs: NOVEMBER_29_BUYER_ARTICLE_SLUGS }),
+  Object.freeze({ id: 'daily-20261130', date: '2026-11-30', standard: 'buyer-2026-11-30', articles: NOVEMBER_30_BUYER_ARTICLES, slugs: NOVEMBER_30_BUYER_ARTICLE_SLUGS }),
 ]);
 export const BUYER_ARTICLES = Object.freeze(BUYER_ARTICLE_COHORTS.flatMap(cohort => cohort.articles));
 export const BUYER_ARTICLE_SLUGS = Object.freeze(BUYER_ARTICLES.map(article => article.slug));
@@ -2535,6 +2590,7 @@ export const ALL_LIFT_PLATFORM_ARTICLES = Object.freeze([
   ...NOVEMBER_27_BUYER_ARTICLES,
   ...NOVEMBER_28_BUYER_ARTICLES,
   ...NOVEMBER_29_BUYER_ARTICLES,
+  ...NOVEMBER_30_BUYER_ARTICLES,
 ]);
 
 export const ALL_LIFT_PLATFORM_ARTICLE_SLUGS = Object.freeze(ALL_LIFT_PLATFORM_ARTICLES.map(({ slug }) => slug));
