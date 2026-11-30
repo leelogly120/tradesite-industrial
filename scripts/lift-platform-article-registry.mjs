@@ -2400,6 +2400,60 @@ export const NOVEMBER_28_BUYER_ARTICLES = Object.freeze([
 ].map(article => Object.freeze(article)));
 export const NOVEMBER_28_BUYER_ARTICLE_SLUGS = Object.freeze(NOVEMBER_28_BUYER_ARTICLES.map(({ slug }) => slug));
 
+export const NOVEMBER_29_BUYER_ARTICLES = Object.freeze([
+  {
+    "slug": "roof-panel-coil-tail-last-piece-control-vs-measured-crop",
+    "title": "Roof-Panel Coil Tails: Last-Piece Control or a Measured Crop Rule?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-panel-runout-machine-mounted-vs-freestanding-rollers",
+    "title": "Roof-Panel Runout: Machine-Mounted Tables or Freestanding Roller Stands?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "portable-roof-panel-former-storage-covered-bay-vs-machine-cover",
+    "title": "Portable Roof-Panel Former Storage: Covered Bay or Fitted Machine Cover?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "crawler-roof-forming-lift-engineered-trench-crossing-vs-detour",
+    "title": "Crawler Roof-Forming Lifts: Engineer a Trench Crossing or Use a Detour?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "airport-hangar-roof-forming-lift-vs-low-envelope-panel-supply",
+    "title": "Airport Hangar Roofing: Elevated Forming or Lower-Envelope Panel Supply?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-forming-lift-active-loading-dock-segregated-setup-vs-reserved-window",
+    "title": "Roof-Forming Lifts at Active Loading Docks: Segregated Setup or Reserved Work Window?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "high-bay-service-access-vertical-mast-lift-vs-crawler-platform",
+    "title": "High-Bay Service Access: Vertical Mast Lift or Crawler Platform?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "high-wall-service-towable-boom-vs-crawler-platform",
+    "title": "High-Wall Service: Towable Boom Lift or Crawler Platform?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "indoor-personnel-lift-electric-actuation-vs-hydraulic-lift",
+    "title": "Indoor Personnel Lifts: Electric Actuation or Hydraulic Lift?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "ceiling-platform-preorder-site-fit-trial-vs-drawing-review",
+    "title": "Ceiling Platforms: Site Fit Trial or Drawing Review Before Order?",
+    "cluster": "ceiling-buyer-decision"
+  }
+].map(article => Object.freeze(article)));
+export const NOVEMBER_29_BUYER_ARTICLE_SLUGS = Object.freeze(NOVEMBER_29_BUYER_ARTICLES.map(({ slug }) => slug));
+
 // Only reviewed, explicitly registered cohorts select the buyer audit and layout.
 // Publication metadata cannot grant itself a different content standard.
 export const BUYER_ARTICLE_COHORTS = Object.freeze([
@@ -2433,6 +2487,7 @@ export const BUYER_ARTICLE_COHORTS = Object.freeze([
   Object.freeze({ id: 'daily-20261126', date: '2026-11-26', standard: 'buyer-2026-11-26', articles: NOVEMBER_26_BUYER_ARTICLES, slugs: NOVEMBER_26_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261127', date: '2026-11-27', standard: 'buyer-2026-11-27', articles: NOVEMBER_27_BUYER_ARTICLES, slugs: NOVEMBER_27_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261128', date: '2026-11-30', standard: 'buyer-2026-11-30', articles: NOVEMBER_28_BUYER_ARTICLES, slugs: NOVEMBER_28_BUYER_ARTICLE_SLUGS }),
+  Object.freeze({ id: 'daily-20261129', date: '2026-11-30', standard: 'buyer-2026-11-30', articles: NOVEMBER_29_BUYER_ARTICLES, slugs: NOVEMBER_29_BUYER_ARTICLE_SLUGS }),
 ]);
 export const BUYER_ARTICLES = Object.freeze(BUYER_ARTICLE_COHORTS.flatMap(cohort => cohort.articles));
 export const BUYER_ARTICLE_SLUGS = Object.freeze(BUYER_ARTICLES.map(article => article.slug));
@@ -2479,6 +2534,7 @@ export const ALL_LIFT_PLATFORM_ARTICLES = Object.freeze([
   ...NOVEMBER_26_BUYER_ARTICLES,
   ...NOVEMBER_27_BUYER_ARTICLES,
   ...NOVEMBER_28_BUYER_ARTICLES,
+  ...NOVEMBER_29_BUYER_ARTICLES,
 ]);
 
 export const ALL_LIFT_PLATFORM_ARTICLE_SLUGS = Object.freeze(ALL_LIFT_PLATFORM_ARTICLES.map(({ slug }) => slug));
