@@ -8,6 +8,8 @@ export type GuideLink = { href: string; title: string; description: string };
 // Editorial topic boundaries, not keyword matching or automatic recommendations.
 export const GUIDE_TOPICS = [
   { name: 'Roof-level system selection', slugs: [
+    'exposed-fastener-metal-roof-fastener-repair-vs-panel-replacement',
+    'metal-roof-overflow-parapet-scuppers-vs-emergency-drains',
     'cold-storage-roof-single-envelope-vs-insulated-ceiling',
     'roof-panel-delivery-protected-staging-vs-bay-calloff',
     'standing-seam-roof-installer-checks-vs-independent-inspection',
@@ -104,6 +106,7 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-rental-fleet-purchase-brief',
   ] },
   { name: 'Crawler routes and ground support', slugs: [
+    'roof-forming-lift-removable-mats-vs-granular-working-platform',
     'roll-forming-lift-ground-improvement-vs-offsite-panels',
     'one-roll-forming-lift-vs-two-concurrent-projects',
     'crawler-roll-forming-lift-access-route-survey',
@@ -115,6 +118,8 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-folded-versus-working-envelope',
   ] },
   { name: 'Forming-line specification and interfaces', slugs: [
+    'roof-panel-shear-knives-regrind-vs-replace',
+    'roof-panel-roll-former-grouted-base-vs-adjustable-supports',
     'roof-panel-hydraulics-air-cooling-vs-water-cooling',
     'roof-panel-line-when-to-buy-perimeter-guarding',
     'roof-panel-roll-former-portable-vibration-checks-vs-fixed-sensors',
@@ -265,6 +270,7 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-control-cabinet-site-conditions',
   ] },
   { name: 'Coil and roof-panel routes', slugs: [
+    'roof-panel-traceability-direct-print-vs-individual-labels',
     'roof-panel-coil-storage-conditioned-store-vs-smaller-releases',
     'prepainted-roof-panel-coil-when-to-require-line-trial',
     'roof-panel-delivery-own-fleet-vs-specialist-haulage',
@@ -342,6 +348,10 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-order-before-former-selection',
   ] },
   { name: 'Choosing a ceiling-access method', slugs: [
+    'overhead-water-leak-detection-spot-probes-vs-sensing-cable',
+    'high-level-window-retrofit-secondary-glazing-vs-replacement',
+    'high-bay-smoke-reservoir-fixed-baffles-vs-retractable-curtains',
+    'elevated-conveyor-barcode-top-reader-vs-multisided-tunnel',
     'warehouse-fixed-multiview-cameras-vs-ptz-access',
     'factory-overhead-cord-reels-vs-fixed-drop-outlets',
     'bridge-crane-wired-pendant-vs-radio-control-retrofit-access',

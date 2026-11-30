@@ -2346,6 +2346,60 @@ export const NOVEMBER_27_BUYER_ARTICLES = Object.freeze([
 ].map(article => Object.freeze(article)));
 export const NOVEMBER_27_BUYER_ARTICLE_SLUGS = Object.freeze(NOVEMBER_27_BUYER_ARTICLES.map(({ slug }) => slug));
 
+export const NOVEMBER_28_BUYER_ARTICLES = Object.freeze([
+  {
+    "slug": "roof-panel-shear-knives-regrind-vs-replace",
+    "title": "Roof-Panel Shear Knives: Regrind or Replace the Set?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-panel-roll-former-grouted-base-vs-adjustable-supports",
+    "title": "Roof-Panel Roll-Former Mounting: Grouted Base or Adjustable Supports?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-panel-traceability-direct-print-vs-individual-labels",
+    "title": "Roof-Panel Traceability: Direct Print or Individual Labels?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "exposed-fastener-metal-roof-fastener-repair-vs-panel-replacement",
+    "title": "Exposed-Fastener Metal Roofs: Repair the Attachments or Replace the Panels?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "metal-roof-overflow-parapet-scuppers-vs-emergency-drains",
+    "title": "Metal Roof Overflow: Parapet Scuppers or Separate Emergency Drains?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-forming-lift-removable-mats-vs-granular-working-platform",
+    "title": "Roof-Forming Lift Ground Support: Removable Mats or a Granular Working Platform?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "overhead-water-leak-detection-spot-probes-vs-sensing-cable",
+    "title": "Overhead Water Leak Detection: Spot Probes or Sensing Cable?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "high-level-window-retrofit-secondary-glazing-vs-replacement",
+    "title": "High-Level Windows: Add Secondary Glazing or Replace the Whole Unit?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "high-bay-smoke-reservoir-fixed-baffles-vs-retractable-curtains",
+    "title": "High-Bay Smoke Reservoirs: Fixed Baffles or Retractable Curtains?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "elevated-conveyor-barcode-top-reader-vs-multisided-tunnel",
+    "title": "Elevated Conveyor Barcodes: Top Reader or Multi-Sided Scanning?",
+    "cluster": "ceiling-buyer-decision"
+  }
+].map(article => Object.freeze(article)));
+export const NOVEMBER_28_BUYER_ARTICLE_SLUGS = Object.freeze(NOVEMBER_28_BUYER_ARTICLES.map(({ slug }) => slug));
+
 // Only reviewed, explicitly registered cohorts select the buyer audit and layout.
 // Publication metadata cannot grant itself a different content standard.
 export const BUYER_ARTICLE_COHORTS = Object.freeze([
@@ -2378,6 +2432,7 @@ export const BUYER_ARTICLE_COHORTS = Object.freeze([
   Object.freeze({ id: 'daily-20261125', date: '2026-11-25', standard: 'buyer-2026-11-25', articles: NOVEMBER_25_BUYER_ARTICLES, slugs: NOVEMBER_25_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261126', date: '2026-11-26', standard: 'buyer-2026-11-26', articles: NOVEMBER_26_BUYER_ARTICLES, slugs: NOVEMBER_26_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261127', date: '2026-11-27', standard: 'buyer-2026-11-27', articles: NOVEMBER_27_BUYER_ARTICLES, slugs: NOVEMBER_27_BUYER_ARTICLE_SLUGS }),
+  Object.freeze({ id: 'daily-20261128', date: '2026-11-30', standard: 'buyer-2026-11-30', articles: NOVEMBER_28_BUYER_ARTICLES, slugs: NOVEMBER_28_BUYER_ARTICLE_SLUGS }),
 ]);
 export const BUYER_ARTICLES = Object.freeze(BUYER_ARTICLE_COHORTS.flatMap(cohort => cohort.articles));
 export const BUYER_ARTICLE_SLUGS = Object.freeze(BUYER_ARTICLES.map(article => article.slug));
@@ -2423,6 +2478,7 @@ export const ALL_LIFT_PLATFORM_ARTICLES = Object.freeze([
   ...NOVEMBER_25_BUYER_ARTICLES,
   ...NOVEMBER_26_BUYER_ARTICLES,
   ...NOVEMBER_27_BUYER_ARTICLES,
+  ...NOVEMBER_28_BUYER_ARTICLES,
 ]);
 
 export const ALL_LIFT_PLATFORM_ARTICLE_SLUGS = Object.freeze(ALL_LIFT_PLATFORM_ARTICLES.map(({ slug }) => slug));
