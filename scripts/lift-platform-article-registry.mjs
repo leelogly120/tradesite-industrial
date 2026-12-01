@@ -2508,6 +2508,60 @@ export const NOVEMBER_30_BUYER_ARTICLES = Object.freeze([
 ].map(article => Object.freeze(article)));
 export const NOVEMBER_30_BUYER_ARTICLE_SLUGS = Object.freeze(NOVEMBER_30_BUYER_ARTICLES.map(({ slug }) => slug));
 
+export const DECEMBER_1_BUYER_ARTICLES = Object.freeze([
+  {
+    "slug": "roll-forming-lift-single-former-mount-vs-two-approved-adapters",
+    "title": "Roof-Forming Lift Mounts: One Former or Two Approved Adapter Sets?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-forming-lift-ground-service-vs-separate-maintenance-access",
+    "title": "Roof-Forming Lift Maintenance: Ground-Level Service or Separate Access Equipment?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roll-forming-lift-integrated-factory-acceptance-vs-separate-tests",
+    "title": "Roof-Forming Lift Acceptance: Test the Matched Assembly or Qualify Two Subsystems?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "gb-truck-mounted-roll-forming-lift-iva-vs-multistage-type-approval",
+    "title": "GB Truck-Mounted Forming Lifts: Individual or Multistage Approval?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "us-roll-forming-lift-import-post-import-assembly-valuation",
+    "title": "U.S. Roll-Forming Lift Imports: When to Price Local Assembly Separately",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "mewp-fleet-exact-machine-vs-approved-substitute",
+    "title": "MEWP Fleet Supply: Reserve the Exact Machine or Approve a Substitute?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "crawler-ceiling-platform-fixed-vs-variable-outrigger-footprint",
+    "title": "Crawler Ceiling Platforms: Fixed or Variable Outrigger Footprint?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "crawler-ceiling-platform-non-marking-vs-standard-tracks",
+    "title": "Crawler Ceiling Platforms: Non-Marking Tracks or Standard Tracks?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "ceiling-work-platform-fixed-vs-folding-guardrails",
+    "title": "Ceiling Work Platform Guardrails: Fixed or Factory-Folding?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "truck-mounted-roll-forming-lift-pto-vs-independent-hydraulic-power",
+    "title": "Truck-Mounted Roll-Forming Lifts: Chassis PTO or Independent Hydraulic Power?",
+    "cluster": "forming-buyer-decision"
+  }
+].map(article => Object.freeze(article)));
+export const DECEMBER_1_BUYER_ARTICLE_SLUGS = Object.freeze(DECEMBER_1_BUYER_ARTICLES.map(({ slug }) => slug));
+
 // Only reviewed, explicitly registered cohorts select the buyer audit and layout.
 // Publication metadata cannot grant itself a different content standard.
 export const BUYER_ARTICLE_COHORTS = Object.freeze([
@@ -2543,6 +2597,7 @@ export const BUYER_ARTICLE_COHORTS = Object.freeze([
   Object.freeze({ id: 'daily-20261128', date: '2026-11-30', standard: 'buyer-2026-11-30', articles: NOVEMBER_28_BUYER_ARTICLES, slugs: NOVEMBER_28_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261129', date: '2026-11-30', standard: 'buyer-2026-11-30', articles: NOVEMBER_29_BUYER_ARTICLES, slugs: NOVEMBER_29_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261130', date: '2026-11-30', standard: 'buyer-2026-11-30', articles: NOVEMBER_30_BUYER_ARTICLES, slugs: NOVEMBER_30_BUYER_ARTICLE_SLUGS }),
+  Object.freeze({ id: 'daily-20261201', date: '2026-12-01', standard: 'buyer-2026-12-01', articles: DECEMBER_1_BUYER_ARTICLES, slugs: DECEMBER_1_BUYER_ARTICLE_SLUGS }),
 ]);
 export const BUYER_ARTICLES = Object.freeze(BUYER_ARTICLE_COHORTS.flatMap(cohort => cohort.articles));
 export const BUYER_ARTICLE_SLUGS = Object.freeze(BUYER_ARTICLES.map(article => article.slug));
@@ -2591,6 +2646,7 @@ export const ALL_LIFT_PLATFORM_ARTICLES = Object.freeze([
   ...NOVEMBER_28_BUYER_ARTICLES,
   ...NOVEMBER_29_BUYER_ARTICLES,
   ...NOVEMBER_30_BUYER_ARTICLES,
+  ...DECEMBER_1_BUYER_ARTICLES,
 ]);
 
 export const ALL_LIFT_PLATFORM_ARTICLE_SLUGS = Object.freeze(ALL_LIFT_PLATFORM_ARTICLES.map(({ slug }) => slug));

@@ -123,6 +123,7 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-folded-versus-working-envelope',
   ] },
   { name: 'Forming-line specification and interfaces', slugs: [
+    'roll-forming-lift-single-former-mount-vs-two-approved-adapters',
     'metal-step-tile-press-before-vs-after-roll-forming',
     'standing-seam-panel-end-finishing-cell-vs-separate-tools',
     'roof-panel-roll-former-exit-straightener-vs-roll-tooling-correction',
@@ -312,6 +313,8 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-panel-bundle-staging-scope',
   ] },
   { name: 'Truck integration and transport boundaries', slugs: [
+    'gb-truck-mounted-roll-forming-lift-iva-vs-multistage-type-approval',
+    'truck-mounted-roll-forming-lift-pto-vs-independent-hydraulic-power',
     'mobile-roof-panel-roll-former-trailer-vs-demountable-base',
     'truck-mounted-roll-forming-lift-road-vs-all-wheel-drive-chassis',
     'ceiling-platform-transport-rear-ramps-vs-front-loading-lowbed',
@@ -324,6 +327,8 @@ export const GUIDE_TOPICS = [
     'truck-mounted-forming-lift-jobsite-setup-review',
   ] },
   { name: 'Shipping, documents and equipment handover', slugs: [
+    'roll-forming-lift-integrated-factory-acceptance-vs-separate-tests',
+    'us-roll-forming-lift-import-post-import-assembly-valuation',
     'retired-roof-forming-lift-auction-vs-negotiated-sale',
     'eu-forming-machinery-purchase-january-2027-transition',
     'us-forming-lift-import-diesel-engine-vs-engine-free-package',
@@ -360,6 +365,8 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-order-before-former-selection',
   ] },
   { name: 'Choosing a ceiling-access method', slugs: [
+    'mewp-fleet-exact-machine-vs-approved-substitute',
+    'ceiling-work-platform-fixed-vs-folding-guardrails',
     'work-platform-entry-gated-opening-vs-sliding-midrail',
     'high-bay-service-access-vertical-mast-lift-vs-crawler-platform',
     'high-wall-service-towable-boom-vs-crawler-platform',
@@ -448,6 +455,8 @@ export const GUIDE_TOPICS = [
     'ceiling-platform-equipment-versus-access-service',
   ] },
   { name: 'Indoor routes, floors and work areas', slugs: [
+    'crawler-ceiling-platform-fixed-vs-variable-outrigger-footprint',
+    'crawler-ceiling-platform-non-marking-vs-standard-tracks',
     'ceiling-platform-approved-tool-tray-vs-ground-tool-staging',
     'ceiling-platform-preorder-site-fit-trial-vs-drawing-review',
     'sloping-site-platform-access-self-levelling-vs-level-stations',
@@ -475,6 +484,7 @@ export const GUIDE_TOPICS = [
     'ceiling-platform-ductwork-access-positions',
   ] },
   { name: 'Controls, maintenance and handover responsibilities', slugs: [
+    'roof-forming-lift-ground-service-vs-separate-maintenance-access',
     'mewp-fault-diagnostics-connected-portal-vs-offline-service-records',
     'mewp-secondary-guarding-protective-frame-vs-pressure-sensing-device',
     'indoor-personnel-lift-electric-actuation-vs-hydraulic-lift',
