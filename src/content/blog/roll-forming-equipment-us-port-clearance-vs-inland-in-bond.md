@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-container-rear.webp"
 coverAlt: "Folded red equipment and separate frame sections are visible at the open rear of a container on a trailer."
 coverCaption: "Select the actual customs movement and receiving boundary for the identified machine cargo."
 draft: false
+noindex: true
 ---
 
 **Clear the equipment at the arrival port when that accepted route provides the needed customs services, inspections and onward delivery at a justified complete cost. Use an inland in-bond route when the broker and bonded carrier accept the actual movement to a named destination port and the inland clearance/receiving arrangement improves the complete purchase.** Obtain the broker's route assessment before booking. An inland factory address alone does not authorise moving uncleared cargo there.

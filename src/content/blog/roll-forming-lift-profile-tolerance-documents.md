@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify profile tolerances, forming accuracy or accepted machine capability."
 draft: false
+noindex: true
 ---
 
 A request for accurate panels is too broad to compare tooling proposals. The buyer needs to identify the actual features the project wishes to assess and the source of their requirements. A tolerance figure without a marked feature, drawing revision or agreed measurement basis can create a different misunderstanding rather than solve one. The useful output is a feature-referenced requirement sheet that asks the supplier for an attributable response.

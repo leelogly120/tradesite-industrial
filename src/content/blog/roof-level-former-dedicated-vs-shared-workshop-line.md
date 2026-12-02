@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-forming-line-truck.webp"
 coverAlt: "A long blue and orange forming assembly stands above a truck bed inside an industrial workshop."
 coverCaption: "Define the forming assembly, transport scope and installation interfaces before pricing a shared machine."
 draft: false
+noindex: true
 ---
 
 Choose a dedicated roof-level former when site work overlaps committed workshop orders or the proposed equipment has no documented transfer arrangement. Share one forming line only when the complete workshop-to-site-to-workshop absence fits the order book and the suppliers have defined both installations and their acceptance checks. Count the return to accepted workshop production as the end of each site assignment.

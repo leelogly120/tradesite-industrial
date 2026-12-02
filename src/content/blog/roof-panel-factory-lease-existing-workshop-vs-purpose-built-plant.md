@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-forming-line-truck.webp"
 coverAlt: "A long blue and orange machine assembly occupies a truck bed beneath workshop crane hooks."
 coverCaption: "Measure the complete machine and product route before committing premises to a forming operation."
 draft: false
+noindex: true
 ---
 
 Use an existing workshop when its professionally reviewed layout, infrastructure and permitted use serve the complete supported roof-panel business, including the actual product lengths and logistics. Commission dedicated premises when a documented continuing requirement cannot be met by suitable existing sites and the full site-development and production-launch plan is supported. Compare complete usable production premises, not rent against a bare building shell.

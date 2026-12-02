@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "Workers stand on a wide red deck raised beneath white roof steel in an unfinished hall."
 coverCaption: "Match the proposed work positions to each overhead lighting row and its breaks."
 draft: false
+noindex: true
 ---
 
 **Choose LED trunking when the approved lighting layout follows repeatable aisles and the complete rail, feeds and service package costs less. Choose individual high-bays where suitable attachment and connection points are scattered or roof interruptions make the rail route expensive. Use an ARC-F25 shortlist only where the reviewed equipment offer covers consecutive personnel positions from a released floor zone. Ask both lighting bidders for itemised quotes for one typical aisle and one interrupted aisle before committing either equipment package.**

@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261109-low-deck-workshop.webp"
 coverAlt: "A lowered red work deck stands beside a worker under a red overhead crane beam and roof lights."
 coverCaption: "Locate the parked crane and the proposed technician workfaces before costing the controls outage."
 draft: false
+noindex: true
 ---
 
 **Keep a compatible wired pendant when the accepted operator positions and existing cable path serve the normal transfer tasks. Buy a radio retrofit when those tasks need different approved operator positions and the crane specialist can supply a compatible, tested control package. Give both bidders the crane ID and accepted transfer tasks. Compare the complete return-to-service and support costs. Elevated personnel work requires an approved isolated outage.**

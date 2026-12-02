@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-hall-construction.webp"
 coverAlt: "An unfinished steel hall has rough construction ground, a foreground basket machine and a red raised broad-deck platform farther inside."
 coverCaption: "Plan temporary lighting around the floor that must remain available as construction progresses."
 draft: false
+noindex: true
 ---
 
 **Choose mobile light towers where work areas change frequently, a released floor position is available and the lighting designer can meet the required illumination without blocking movement. Choose suspended temporary fixtures for stable work areas where an accepted support and supply layout keeps the floor clear through several phases.** Include installation, relocation and final removal. A tower bringing lights to height is lighting equipment; the crew still needs separate personnel access for suspended work.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-material-interface.webp"
 coverAlt: "Red lifting apparatus beside an industrial building with steel coils in the foreground and a long white sheet."
 coverCaption: "Coil supply, the forming position and the outgoing sheet are connected stages in the same production route."
 draft: false
+noindex: true
 ---
 
 **Buy equipment to relieve the stage that limits accepted panel delivery. A faster former is useful when forming is the constraint; a forming lift is worth comparing when the outlet-to-roof route is the constraint. Neither purchase resolves a roof area that is unavailable for installation.** Start with a short observation of the complete route before asking for a larger package.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-yard.webp"
 coverAlt: "A green crawler-mounted platform is raised outdoors, with its broad horizontal deck, lifting structure, tracks, support legs and separate side boom visible."
 coverCaption: "Allocate machines and demonstration space to training only for periods the operating fleet can release."
 draft: false
+noindex: true
 ---
 
 **Buy places from an approved external training centre when operator demand is intermittent, several equipment categories are needed, or the business cannot sustain an audited training operation. Invest in your own approved centre when recurring eligible demand justifies qualified instructors, suitable facilities, equipment and continuing oversight.** Buying a fleet of mobile elevating work platforms (MEWPs) does not make a rental depot an approved training provider.

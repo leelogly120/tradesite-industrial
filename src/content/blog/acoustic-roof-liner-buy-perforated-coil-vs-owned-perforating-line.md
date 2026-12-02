@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261103-sheet-roller-bed.webp"
 coverAlt: "Polished parallel rollers on blue processing machinery occupy a workshop aisle."
 coverCaption: "The material handover into the forming operation belongs in both supply proposals."
 draft: false
+noindex: true
 ---
 
 Buy qualified perforated coil when a specialist meets the released pattern, material and former-entry requirements, and recurring savings cannot fund a complete owned plant. Own perforating and recoiling when sustained liner orders fund the entire operation and its coil-to-finished-liner trial passes. Where both routes qualify, choose ownership only when its complete cost is lower over the same period. Have the product and forming leads issue one finished-liner drawing and incoming-coil format to both bidders.

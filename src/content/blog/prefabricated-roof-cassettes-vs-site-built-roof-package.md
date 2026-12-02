@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Ribbed metal roof sheets border an open strip of steel framing, with separate sheet pieces at the front."
 coverCaption: "Identify which roof layers and connections arrive assembled and which remain site work before choosing the production and handling package."
 draft: false
+noindex: true
 ---
 
 Choose prefabricated roof cassettes when the accepted building design accommodates the supplied assemblies and their complete delivery, handling, connection and closure package beats site assembly. Choose separately installed roof layers when that accepted route fits the building, access and programme better. Order a roof-forming lift only for the metal-sheet production retained in the selected package; cassette placement belongs to a separately designed handling operation.

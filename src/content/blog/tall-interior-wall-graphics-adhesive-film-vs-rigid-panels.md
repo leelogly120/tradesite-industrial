@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261110-vehicle-lift-building-interface.we
 coverAlt: "A tall red access structure stands beside a white multi-storey building and a blue vertical stripe."
 coverCaption: "Record the wall height and usable space beside it in the same elevation and section set."
 draft: false
+noindex: true
 ---
 
 **Buy adhesive wall film for a tall mural when the selected film passes the substrate trial and the owner accepts its seams and future removal scope. Buy rigid printed panels when the protected printed surface is required and the selected system's supports and visible joints meet the brief. If both qualify, buy the lower complete installation and service offer for the same defined refresh or removal visit. Shortlist ARC-F25 where the offered deck can serve several adjacent personnel positions along the wall. Send both bidders the same scaled artwork and wall survey before paying to print the full image.**

@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261030-crawler-forming-site.webp"
 coverAlt: "A red crawler assembly raises a long enclosed unit at an outdoor worksite."
 coverCaption: "Write the exact forming assembly and base into the witness plan. Use separate contract entries for factory evidence and destination release."
 draft: false
+noindex: true
 ---
 
 Buy a matched factory integration trial when the factory can use both offered units, represent the ordered installation on a safe test layout and demonstrate the required shared functions. Buy two separate factory tests only when the missing interfaces are listed, an actual combined destination trial is funded and one contract owner accepts the assembled system there. Ask for a split-evidence matrix before signing either offer. Keep final acceptance tied to the evidence needed for the actual site.

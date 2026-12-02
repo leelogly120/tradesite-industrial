@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-embossed-panel-outlet.webp"
 coverAlt: "A wide silver-coloured sheet with repeated raised features is positioned at a blue machine outlet."
 coverCaption: "Specify the sheet's intended building function before treating its shape as an equipment specification."
 draft: false
+noindex: true
 ---
 
 **Choose roof-panel production when your committed orders are for weathering cladding and your business can supply the defined roof product. Enter structural metal-deck manufacture only with a separate product specification, engineering support, acceptance route and complete production proposal. If those resources are absent, buy the specified decking externally while retaining the roof-panel business.** Similar-looking ribs do not make the two products or their machines interchangeable.

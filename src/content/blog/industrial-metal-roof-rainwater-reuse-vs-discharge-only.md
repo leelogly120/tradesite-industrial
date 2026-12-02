@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets overlook uncovered steel roof framing and construction areas."
 coverCaption: "Assign roof fields to their designed water destination and preserve the accepted collection materials in each field."
 draft: false
+noindex: true
 ---
 
 Include a rainwater-reuse package when the owner has a defined non-potable demand, an accepted water-system design and a funded operating responsibility. Retain a discharge-only roof when those conditions are absent. Before ordering metal sheets, identify the selected catchment areas and obtain the water specialist's material and collection requirements for the intended use. Where reuse has no named connected demand, award the complete discharge roof and price any designed future provision as a separate owner decision.

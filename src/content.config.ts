@@ -5,7 +5,7 @@ const products = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/products' }),
   schema: z.object({
     title: z.string().min(10),
-    description: z.string().min(50).max(160),
+    description: z.string().min(50).max(165),
     category: z.string().optional(),
     price: z.object({
       min: z.number(),
@@ -30,10 +30,11 @@ const blog = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
   schema: z.object({
     title: z.string(),
-    description: z.string().max(160),
+    description: z.string().max(165),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     draft: z.boolean().default(false),
+    noindex: z.boolean().default(false),
     tags: z.array(z.string()).optional(),
     author: z.string().default('ARCLIFT Team'),
     coverImage: z.string().optional(),

@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify feed handedness, current material compatibility or an approved feed route."
 draft: false
+noindex: true
 ---
 
 An inlet arrow does not identify which material face a coil supply presents to the proposed former. The coil supplier's winding description, the profile owner's face requirement and the equipment provider's input convention need to describe the same intended material condition. The buyer's useful output is a material-to-inlet correspondence record: three attributable descriptions with any mismatch marked, without assuming that the material or machine can be reversed.

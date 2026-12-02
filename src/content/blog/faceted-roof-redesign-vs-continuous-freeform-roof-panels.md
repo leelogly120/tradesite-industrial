@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-embossed-panel-outlet.webp"
 coverAlt: "A ribbed sheet with repeated relief marks projects from a blue machine beside a grey cabinet."
 coverCaption: "A formed cross-section is one manufacturing input. The architect’s issued surface determines how that panel family fits the roof."
 draft: false
+noindex: true
 ---
 
 **Keep the continuous freeform roof in the tender when its uninterrupted appearance or geometry is an owner requirement. Price a faceted redesign when the owner will accept clearly defined planar faces and the design team can release their junctions, drainage and supports. Buy general roll-forming equipment only for the panel families the selected design assigns to it.** A lower machine price cannot settle a change to the building’s finished shape.

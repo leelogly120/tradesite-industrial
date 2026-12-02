@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Pale ribbed roof panels meet an uncovered strip of steel framing along a building edge."
 coverCaption: "Ribbed sheets end beside exposed steel. Mark the accepted receiving bays on the drawing that controls each dispatch."
 draft: false
+noindex: true
 ---
 
 Buy protected on-site staging and consolidate shipments when the site can keep the peak panel stock in the supplier’s specified conditions and the freight saving exceeds the extra cost of holding and moving it. Buy deliveries called off by released bay when suitable storage is limited and the supplier and carrier can commit to the required booking times. Compare both bids against the same panel schedule and one delayed bay.

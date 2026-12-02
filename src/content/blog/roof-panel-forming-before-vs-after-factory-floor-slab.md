@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-elevated-former-coils.webp"
 coverAlt: "An enclosed unit on elevated red equipment stands beside a steel building with coils on the ground."
 coverCaption: "The production position and material area need a defined supporting surface at the construction stage being purchased."
 draft: false
+noindex: true
 ---
 
 Choose pre-slab roof-panel production when an accepted temporary or external setup completes the supply route and the programme includes its later removal. Choose post-slab production only when the responsible engineer accepts the actual equipment cases on the completed floor and the main contractor reserves that floor for the work. If neither stage provides a complete accepted route, buy another panel-supply arrangement before ordering the lift.

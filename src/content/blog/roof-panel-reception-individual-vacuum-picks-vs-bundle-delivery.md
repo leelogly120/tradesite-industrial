@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets in the foreground overlook uncovered steel roof framing and construction areas."
 coverCaption: "Mark the proposed transfer point and the approved receiving area separately on the roof plan."
 draft: false
+noindex: true
 ---
 
 Choose individual vacuum picks when the panel and handling suppliers accept the exact sheet and an installation crew can receive each piece at the agreed workface. Order whole bundles only where an engineer accepts the landing position and the project funds onward distribution to the installers. For either bid, price the cost of one accepted panel at its installation position.

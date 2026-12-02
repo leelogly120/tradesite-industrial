@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot show a radio approval."
 draft: false
+noindex: true
 ---
 
 Treat a radio as a destination question, not as a ticked feature. "Remote included" does not mean the destination allows that radio to be used. Ask what the offer actually contains, then ask what the destination still has to answer. Station planning in general is in the [remote-control safety guide](/blog/remote-control-aerial-platform-safety-planning/). The control split between machines is in the [electrical interface guide](/blog/roll-forming-line-electrical-control-interfaces/).

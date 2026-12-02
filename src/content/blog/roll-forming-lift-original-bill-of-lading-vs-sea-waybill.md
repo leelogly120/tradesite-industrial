@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261031-port-handling.webp"
 coverAlt: "Shipboard cranes and a suspended spreader are visible above green equipment on a cargo-vessel deck."
 coverCaption: "Assign ocean cargo release and the workshop appointment to different owners before setting the modular lift delivery schedule."
 draft: false
+noindex: true
 ---
 
 **Choose an original negotiable bill of lading when the sale or financing terms require documentary control and the carrier supports the presentation route. Choose a sea waybill for an agreed named consignee when the payer, seller and carrier accept that release. Set the document type before the booking instructions are sent.**

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-twin-lines.webp"
 coverAlt: "Two blue and orange forming lines stand alongside one another inside a workshop."
 coverCaption: "Repeated equipment purchases benefit from an agreed specification that identifies what is common and what differs."
 draft: false
+noindex: true
 ---
 
 **Standardize the proven package for your repeat roofing duties, and keep a deliberate specialist configuration for work that the common package cannot serve.** Match equipment configuration records before treating parts, controls or training as interchangeable. The same model name or a similar-looking machine is too weak a basis for a common fleet specification.

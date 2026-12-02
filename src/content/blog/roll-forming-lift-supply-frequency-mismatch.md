@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot show supply frequency."
 draft: false
+noindex: true
 ---
 
 If the site record and the offer do not use the same frequency words, stop the comparison and ask. Do not average them, and do not pick the number that makes the quote look easier. Screen the height class while the words disagree. The rest of the electrical split is in the [electrical interface guide](/blog/roll-forming-line-electrical-control-interfaces/). The form rows are in the [RFQ data guide](/blog/high-altitude-roll-forming-lift-rfq-data/).

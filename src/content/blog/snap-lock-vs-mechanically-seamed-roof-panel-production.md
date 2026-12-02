@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-panel-edge-sample.webp"
 coverAlt: "A hand holds a white shaped component against the profiled edge of a blue sheet sample."
 coverCaption: "Use identified panel-edge samples with controlled drawings when reviewing the manufactured product."
 draft: false
+noindex: true
 ---
 
 **Choose snap-lock production when repeat accepted orders specify that complete roof product and its required components and installation resources are available. Choose mechanically seamed production when the released system requires that closure and the business can provide the corresponding completion route. Buy specified finished panels when neither complete production case is established.** The roof designer selects an eligible system; the equipment buyer invests in the product that actual customers accept.

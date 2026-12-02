@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils at ground level"
 coverCaption: "Reference photograph of elevated apparatus, building steelwork and ground-level coils. It does not verify active production, current performance or the complete equipment arrangement being offered."
 draft: false
+noindex: true
 ---
 
 A pre-purchase roll-forming lift demonstration is useful when the buyer can say which question it should answer and which equipment would actually be shown. A general video of a machine moving does not establish the offered combination's compatibility with your former, panel requirement or roof receiver. Start with the purchase question, then ask what observation the supplier can propose within a defined demonstration scope.

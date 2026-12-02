@@ -8,6 +8,7 @@ coverImage: "/images/equipment/transport-real-cover.webp"
 coverAlt: "Folded crawler apparatus carried on a separate low-bed trailer"
 coverCaption: "Reference photograph of crawler equipment on a separate carrier. It does not verify truck-mounted architecture, an approved transport arrangement or a completed ARCLIFT delivery."
 draft: false
+noindex: true
 ---
 
 A used roll-forming lift listing needs an evidence review before it becomes a defined purchase. Start by establishing which equipment is for sale, which former and options belong with it, and whether the available records describe that actual arrangement. A photograph can show appearance; it cannot establish identity, condition, remaining life or permission to use the machine for your roof project.

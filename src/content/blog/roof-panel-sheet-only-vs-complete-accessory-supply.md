@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-panel-edge-sample.webp"
 coverAlt: "A hand compares a white shaped component with the profiled edge of a blue sheet."
 coverCaption: "A coordinated supply package begins with identified product interfaces and matched documentation."
 draft: false
+noindex: true
 ---
 
 Sell roof sheets alone when the customer owns the roof-system design and has a defined route for every matching component. Offer a coordinated accessory package when you can control product compatibility, quantities, supplier responsibility and delivery for the specified roof. Buy specialist accessories before investing in additional manufacturing equipment when the immediate need is a complete order rather than a proven repeat accessory business.

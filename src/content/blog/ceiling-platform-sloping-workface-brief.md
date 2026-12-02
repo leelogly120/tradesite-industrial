@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify a sloping-workface capability or a permitted deck angle."
 draft: false
+noindex: true
 ---
 
 A sloping ceiling describes the task surface, not the way a platform deck is permitted to move. A buyer should ask **which actual proposed arrangement addresses the different points along that slope**, while keeping deck position, personnel task and building geometry separate. A broad deck underneath a roof is not evidence that it can incline, follow a roof angle or serve every part of the sloping workface.

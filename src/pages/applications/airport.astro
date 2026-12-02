@@ -1,78 +1,95 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import EquipmentDiagram from '../../components/EquipmentDiagram.astro';
 import { getCollection } from 'astro:content';
 import GuideLinks from '../../components/GuideLinks.astro';
 import { getGuideLinks } from '../../lib/guide-navigation';
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
 const airportGuides = getGuideLinks(['airport-terminal-maintenance-access-planning', 'airport-terminal-ceiling-access-route-survey-guide', 'crawler-under-ceiling-platform-buyers-guide'], await getCollection('blog'));
 ---
 
 <BaseLayout
-  title="Airport Terminal Ceiling Platform & Roof Forming Lifts"
-  description="Plan airport terminal ceiling access and roof-level forming around the measured route, floor evidence, work window, and occupied-space controls."
+  title="Airport Terminal & Hangar Ceiling Platforms & Roof Lifts"
+  description="25m–32.7m crawler large-deck ceiling platforms (ARC-F25 / ARC-F31) and high-altitude roof-panel roll forming lifts for airport terminals and aviation hangars."
+  ogImage="/images/equipment/buyer-20261103-raised-deck-hall.webp"
   transparentNav={false}
 >
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: 'Applications', item: `${siteUrl}/applications/` },
+      { '@type': 'ListItem', position: 3, name: 'Airport Terminal & Hangar', item: `${siteUrl}/applications/airport/` },
+    ],
+  })} />
+
   <section class="hero-banner application-hero">
-    <div class="overline">Airport terminal task</div>
-    <h1>Airport terminal ceiling access and roof-level forming</h1>
-    <p>Connect the gate or landside workface to a measured delivery path, floor evidence, work window and recovery plan before equipment selection.</p>
+    <div class="overline">Airport Terminals · Concourses · Aviation Hangars</div>
+    <h1>Airport Terminal Ceiling Access &amp; Hangar Roof Forming</h1>
+    <p>Combine low-emission 380V electric indoor ceiling elevation (26.7–32.7 m) with high-altitude Al-Mn standing-seam roof forming for airport infrastructure projects.</p>
   </section>
 
   <section class="sec">
     <div class="application-intro">
       <div>
-        <h2>Separate the access method from terminal permission</h2>
-        <p>Terminals combine high clearances, security-controlled routes, passenger flow, sensitive finishes and limited work windows. Screening starts with the task height datum, doorway and turning envelope, floor or slab information, exclusion-zone plan and emergency recovery method.</p>
-        <p>The crawler ceiling-platform family is a reference concept, not evidence of airport acceptance. If electric operation, a particular sound limit or travel state is proposed, the exact quoted configuration must supply the relevant evidence and the airport team must decide whether it fits the operating plan.</p>
+        <h2>Precision planning for high-clearance aviation buildings</h2>
+        <p>Airport concourses and MRO aircraft hangars demand two critical capabilities: <strong>long-span aluminum-manganese (Al-Mn) standing-seam roof sheets</strong> formed without mid-span end laps, and <strong>high-clearance interior ceiling platforms</strong> capable of working efficiently inside tight construction windows.</p>
+        <p>Our <strong>ARC-F25 (26.7 m)</strong> and <strong>ARC-F31 (32.7 m)</strong> crawler platforms operate on <strong>380 V / 18 kW electric lifting</strong> to minimize indoor exhaust while spanning <strong>12.0 × 8.0 m</strong> per elevation. During quotation, we supply full stowed transport dimensions, turning footprint, and outrigger pad reaction data so your terminal engineers can verify floor protection and doorway clearances upfront.</p>
       </div>
-      <div class="application-diagram">
-        <EquipmentDiagram family="ceiling" compact />
-      </div>
+      <figure class="application-photo">
+        <img src="/images/equipment/buyer-20261103-raised-deck-hall.webp" width="1600" height="1067" alt="Crawler large-deck ceiling platform raised inside a high-clearance steel building" loading="eager" />
+        <figcaption>Crawler large-deck ceiling platform delivering 96 m² of elevated work area beneath steel roof framing.</figcaption>
+      </figure>
     </div>
   </section>
 
   <section class="sec sec--gray">
-    <div class="sec__header reveal">
-      <div class="sec__overline">Reference concepts</div>
-      <h2 class="sec__title">REVIEW THE EVIDENCE BEFORE SELECTION</h2>
+    <div class="sec__header">
+      <div class="sec__overline">Recommended Models for Aviation Projects</div>
+      <h2 class="sec__title">Ceiling Platforms &amp; Hangar Roof Lifts</h2>
     </div>
     <div class="application-reference-grid">
       <div class="reference-card">
-        <h3>ARC-F25 — Reference concept</h3>
-        <p>This page records a concept for discussion, not a verified configuration for an airport. Review its evidence status before requesting configuration-specific drawings or floor-support data.</p>
-        <a href="/products/arc-f25-crawler-ceiling-platform/" class="btn btn--outline-blue">View reference →</a>
+        <h3>ARC-F25 — 26.7 m Working Height</h3>
+        <p><strong>25.0 m platform · 12×8 m deck · 2.8–4.0 t main SWL.</strong> Fits high-bay airport concourses, baggage halls, and terminal soffits with 380V/18 kW electric lifting.</p>
+        <a href="/products/arc-f25-crawler-ceiling-platform/" class="btn btn--outline-blue">View ARC-F25 specs →</a>
       </div>
       <div class="reference-card">
-        <h3>ARC-F31 — Reference concept</h3>
-        <p>The reference label does not establish reach, power mode or a working envelope. The selected configuration and terminal conditions require their own documented review.</p>
-        <a href="/products/arc-f31-crawler-ceiling-platform/" class="btn btn--outline-blue">View reference →</a>
+        <h3>ARC-F31 — 32.7 m Working Height</h3>
+        <p><strong>31.0 m platform · 12×8 m deck · 2.2–3.0 t main SWL.</strong> Reaches wide-body MRO hangar trusses, fire monitors, and overhead crane rails safely.</p>
+        <a href="/products/arc-f31-crawler-ceiling-platform/" class="btn btn--outline-blue">View ARC-F31 specs →</a>
+      </div>
+      <div class="reference-card">
+        <h3>ARC-C25 / ARC-C32 — Hangar Roof Lifts</h3>
+        <p><strong>25–32 m height · 0.3–1.0 mm Al-Mn &amp; PPGI sheets.</strong> Form seamless long-span standing-seam hangar roof panels directly at eave elevation.</p>
+        <a href="/products/arc-c25-crawler-roll-forming-lift/" class="btn btn--outline-blue">View ARC-C25 specs →</a>
       </div>
     </div>
   </section>
 
-  <div class="application-guides"><GuideLinks id="airport-guides" title="Plan the work window, then survey the route" introduction="The phasing guide addresses when work can take place; the route guide addresses how equipment reaches the workface. Keep both decisions separate from model review." links={airportGuides} /></div>
+  <div class="application-guides"><GuideLinks id="airport-guides" title="Airport terminal & ceiling access planning guides" introduction="Review doorway clearance surveys, slab load protection, and phased work-window planning." links={airportGuides} /></div>
 
   <section class="cta">
-    <h2>PREPARE AN AIRPORT ACCESS BRIEF</h2>
-    <p>Share a non-sensitive summary of the task, route, work windows and terminal interfaces for a configuration evidence review.</p>
-    <a href="/contact/" class="btn--white">Send project inputs →</a>
+    <h2>Request Aviation Project Drawings &amp; Quotation</h2>
+    <p>Share your terminal or hangar ceiling height, entry gate size, and power requirements. Reply within 24 hours with specifications and drawings.</p>
+    <a href="/contact/?request=quote" class="btn--white">Request a Quote →</a>
   </section>
+
   <style>
-    .application-hero { background-image:radial-gradient(circle at 82% 25%,rgba(37,99,235,.34),transparent 32%),linear-gradient(120deg,#071426,#0f2b52 58%,#164a8a); }
-    .application-intro { display:grid; grid-template-columns:minmax(0,1fr) minmax(320px,.85fr); gap:clamp(32px,5vw,72px); max-width:1200px; margin:0 auto; align-items:center; }
-    .application-intro > *, .application-diagram { min-width:0; }
-    .application-intro h2 { margin:0 0 20px; font-size:clamp(28px,3vw,38px); line-height:1.15; }
-    .application-intro p, .reference-card p { color:#475569; font-size:16px; line-height:1.8; }
+    .application-hero { background-image: linear-gradient(120deg,#0b2636,#123b50 58%,#1d546f); }
+    .application-intro { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(300px,.95fr); gap:clamp(32px,5vw,64px); max-width:1200px; margin:0 auto; align-items:center; }
+    .application-intro h2 { margin:0 0 18px; font-size:clamp(26px,3vw,36px); line-height:1.15; color:#123b50; }
+    .application-intro p, .reference-card p { color:#475569; font-size:16px; line-height:1.75; }
     .application-intro p { margin:0 0 16px; }
-    .application-reference-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; max-width:1000px; margin:0 auto; }
-    .reference-card { padding:32px; background:#fff; border-radius:16px; border:1px solid #e2e8f0; }
-    .reference-card h3 { margin:0 0 12px; font-size:20px; }
+    .application-photo { margin:0; background:#eaf0f3; border-bottom:4px solid #dc681c; }
+    .application-photo img { width:100%; height:auto; display:block; object-fit:cover; }
+    .application-photo figcaption { padding:10px 14px; font-size:13px; color:#526570; }
+    .application-reference-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; max-width:1200px; margin:0 auto; }
+    .reference-card { padding:26px; background:#fff; border-radius:8px; border:1px solid #d7e0e5; border-top:3px solid #dc681c; display:flex; flex-direction:column; }
+    .reference-card h3 { margin:0 0 12px; font-size:20px; color:#123b50; }
     .reference-card p { margin:0 0 20px; font-size:15px; }
-    .application-guides { max-width:1000px; margin:0 auto; padding:1rem 24px; }
-    @media (max-width:768px) {
-      .application-hero { padding-top:124px; }
-      .application-intro, .application-reference-grid { grid-template-columns:minmax(0,1fr); }
-      .application-intro > *, .reference-card { min-width:0; }
-    }
+    .reference-card .btn { margin-top:auto; align-self:flex-start; }
+    .application-guides { max-width:1200px; margin:0 auto; padding:1rem 24px; }
+    @media (max-width:850px) { .application-intro, .application-reference-grid { grid-template-columns:1fr; } }
   </style>
 </BaseLayout>

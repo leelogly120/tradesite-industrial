@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A broad red deck stands raised inside a steel-framed hall above crawler tracks and supporting feet."
 coverCaption: "Locate the sound-system work positions on the hall section before choosing installation access."
 draft: false
+noindex: true
 ---
 **Choose a distributed loudspeaker layout when the accepted acoustic design serves separate occupied zones through local devices at the required operating noise states. Choose a suspended array when its accepted coverage plan serves the audience and the building accepts its concentrated supporting arrangement.** Have the audio designer issue the coverage and mounting layout first; buy the complete installed system and the personnel access that layout retains. Speaker count alone cannot rank these alternatives.
 

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot show a screen language."
 draft: false
+noindex: true
 ---
 
 Name the language on the screen, on the fixed labels, and in the instructions as three lines. "English available" is not all three, and it is not a promise about alarms. Say which language the crew will actually read, then ask what the offer includes. The document set around the machine is in the [technical document package](/blog/roll-forming-lift-technical-document-package/). The control boundary between machines is in the [electrical interface guide](/blog/roll-forming-line-electrical-control-interfaces/).

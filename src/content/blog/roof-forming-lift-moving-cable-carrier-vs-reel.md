@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261102-elevated-former-coils.webp"
 coverAlt: "A red lifting structure holds a long enclosure beside a building, with several metal coils at ground level."
 coverCaption: "Identify the fixed and moving ends on the offered machine. Keep the path along the lift distinct from the supply lead that brings power to it."
 draft: false
+noindex: true
 ---
 
 Choose a cable carrier when the lift manufacturer approves a supported route through every working and folded position. Choose a retracting reel when the manufacturer approves the actual payout path, cable duty and controlled pull for that motion. Reject either layout if the supplier cannot document clearance through intermediate positions. Start with the maker's moving-interface drawing.

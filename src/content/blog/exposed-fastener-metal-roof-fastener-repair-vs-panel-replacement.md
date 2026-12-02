@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-roof-panels.webp"
 coverAlt: "Long metal roof panels run toward a white structure at the roof edge."
 coverCaption: "Mark the roof panel runs, support rows and transitions on a bay plan before commissioning the attachment survey."
 draft: false
+noindex: true
 ---
 
 **Buy a targeted attachment repair when the roofer and roof designer approve the retained sheet, support and weathering detail at the affected fastener locations. Replace affected panel runs when those conditions cannot be met with a defined repair.** Include any failed supports in the renewal scope. Start by commissioning a condition map that ties each sampled screw row to the panel above and the identified support below. Purchase quantities follow that map and the approved disposition per defect group.

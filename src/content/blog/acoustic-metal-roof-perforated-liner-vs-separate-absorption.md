@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets overlook uncovered steel roof framing and construction areas."
 coverCaption: "Roof sheets and open framing mark different roof layers; choose the interior acoustic construction before releasing their separate supply scopes."
 draft: false
+noindex: true
 ---
 
 Choose a perforated-liner roof assembly when a new building needs room absorption across the roof underside and the accepted acoustic design uses that complete construction. Keep a solid liner and buy separate absorbers when treatment must follow selected work areas, remain independently replaceable or fit a later refurbishment. Give the roof contractor and acoustic specialist the same occupied-room brief before releasing the weather-sheet order. For an existing sound roof with a retained solid liner, favour separate treatment when it meets the accepted room brief without replacing that liner.

@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261030-deck-site-wide.webp"
 coverAlt: "A red work deck is raised near the far end of an unfinished hall under white roof framing."
 coverCaption: "Price the overhead work position for each drop and the floor occupation required to reach it."
 draft: false
+noindex: true
 ---
 
 **Choose retractable cord reels where intermittent tool use requires an outlet to reach several accepted positions and then return to an approved parked location. Choose fixed-drop outlets where one stable connection position serves the work and keeps the drop clear of other operations. When both meet the same tool and clearance duty, buy the lower complete installed and service cost. Have production mark the use positions, idle outlet location and clear routes before the electrical contractor quotes.**

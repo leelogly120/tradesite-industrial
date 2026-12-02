@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-corridor.webp"
 coverAlt: "A red upright guarded work frame stands between industrial buildings beside exposed wall rails."
 coverCaption: "Reserve both the doorway workface and the complete equipment approach beside the opening."
 draft: false
+noindex: true
 ---
 **For a new high-cycle industrial opening, choose a fabric door when its exact assembly meets the released traffic, environmental and cleaning brief, including any separately retained security closure. Choose a rigid rolling assembly when the accepted security or enclosure duty calls for its construction.** Release the operating brief and measured head/side clearances to qualified door providers, then compare complete installed doors. Book personnel access from the chosen assembly's work positions rather than its advertised opening speed.
 

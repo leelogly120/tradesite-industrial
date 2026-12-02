@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Metal strip coils on separate stands sit beside blue processing machinery, motors and sheet offcuts."
 coverCaption: "Price the route between stored material and the production equipment alongside the former."
 draft: false
+noindex: true
 ---
 
 **Choose an overhead crane installation when its engineered building arrangement serves the actual coil store and transfer points at the better complete cost. Choose a dedicated coil-handling vehicle when its accepted floor routes, storage geometry and movement cycle serve those same duties better.** Keep a mixed arrangement when each resource has a defined task and the transfer between them is included. Compare complete material movements before buying either system.

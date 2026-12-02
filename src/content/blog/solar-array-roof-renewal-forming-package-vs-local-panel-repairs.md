@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-long-roof-panels.webp"
 coverAlt: "Long straight metal roof ribs extend toward distant workers beneath an overcast sky."
 coverCaption: "The accepted extent of roof-panel renewal determines the production workload and receiving programme."
 draft: false
+noindex: true
 ---
 
 Choose a continuous re-roofing production package when the responsible roof and PV teams have released a full renewal scope, defined array-related work and established a complete panel-receiving route. For an accepted local repair, buy the specified replacement panels and required specialist services before investing in a forming line. Existing solar equipment makes the intervention boundary a first purchasing decision, not a reason to assume the entire roof needs replacement.

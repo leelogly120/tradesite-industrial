@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify panel length, cutting accuracy or current production capability."
 draft: false
+noindex: true
 ---
 
 A quotation can repeat the requested panel length while leaving its meaning unclear. The buyer may mean the ordered product dimension, the line provider may describe a machine setting, and the roof drawing may identify a different installation reference. Before comparing offers, define the physical endpoints and document that govern the ordered panel. The useful output is a measurement-basis sheet, not a calibration instruction.

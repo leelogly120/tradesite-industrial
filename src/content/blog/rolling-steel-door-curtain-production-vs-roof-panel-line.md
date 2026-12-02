@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-embossed-sheet-sample.webp"
 coverAlt: "Several formed metal profile samples, including embossed sections, lie side by side on a workshop floor."
 coverCaption: "Identify the accepted profile and its mating interfaces before choosing the production machinery."
 draft: false
+noindex: true
 ---
 
 **Choose a dedicated rolling-door slat business when customers will buy the specified compatible slats and you can supply their required finishing and interface details. For complete-door orders, fund the curtain assembly and coordinated door components as well. Choose roof-panel production when the contracted output is a released roof profile and its required accessories.** A roof-panel roll former is not a general machine for manufacturing either finished product.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-ceiling-interface.webp"
 coverAlt: "The underside of a red mesh work deck stands beneath white steel members and partially installed ceiling panels."
 coverCaption: "Locate the installation and service workfaces beneath the coordinated roof and services layout."
 draft: false
+noindex: true
 ---
 
 **Shortlist radiant tubes for defined spot-heating zones when the heating designer accepts their coverage, clearances and building interfaces. Shortlist warm-air unit heaters when the brief calls for distributed warm air and their discharge and service routes fit the operating layout.** Buy only a proposal accepted for the actual heating brief. If both qualify, compare complete ownership cost, including specialist installation and personnel access; appliance price and unit count omit different overhead work.

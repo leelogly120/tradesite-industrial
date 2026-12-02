@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261110-vehicle-lift-building-interface.we
 coverAlt: "Red elevating machinery raised alongside a multistory industrial building"
 coverCaption: "The raised equipment is shown alongside the building. Identify the normal lift power source and approved vehicle on the integration drawing for your project."
 draft: false
+noindex: true
 ---
 
 Choose **chassis PTO power** when the body builder approves the exact truck and power take-off, the site accepts its required engine-running windows, and the documented package covers the lift’s normal parked duty. Choose a **separately energized hydraulic power unit** when the lift must complete normal work with the chassis engine stopped and that unit demonstrably supplies the required duty and fits the truck. If neither package meets the site constraint and the approved vehicle installation, change the chassis, job sequence or access equipment before ordering. Compare installed cost and routine operating cost when both options serve the same documented sequence, obey the site rules and leave the same required allowance for the forming equipment.

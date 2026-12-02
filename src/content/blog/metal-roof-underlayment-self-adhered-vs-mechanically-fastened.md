@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Pale ribbed metal sheets sit next to uncovered white roof framing on a construction site."
 coverCaption: "Pale roof sheets sit beside exposed framing. Use a section through your own deck-supported roof to release the underlayment before sheeting."
 draft: false
+noindex: true
 ---
 
 Choose a mechanically fastened synthetic underlayment when the approved deck-supported roof permits it in the main field. Include the specified self-adhered zones in that bid. Buy full-deck self-adhered coverage where the roof specification requires it and the installation conditions meet the product instructions. If both build-ups qualify, award the lower installed cost that meets the planned panel start. Ask the roof designer to issue the marked coverage plan and roof section first.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red broad deck is raised beneath white roof framing above a crawler base and deployed supports."
 coverCaption: "Buy the personnel positions retained by the released overhead installation."
 draft: false
+noindex: true
 ---
 
 **For an approved fabric air-distribution system, buy access for its specified suspension, retention components, textile connections and completion checks. For an approved rigid metal system, buy access for its actual supports, duct and fitting interfaces, joints and commissioning tasks.** Select a broad-deck package where the retained adjacent work positions and reviewed building arrangement support it; price a separate access arrangement for isolated or obstructed positions. Keep specialist component handling in both complete offers.

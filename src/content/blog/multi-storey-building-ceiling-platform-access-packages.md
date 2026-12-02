@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "Red crawler platform raised beneath roof framing in an open steel building, with its tracked base on the ground."
 coverCaption: "An open vertical space connects the ground-based machine to the roof workface in this scene."
 draft: false
+noindex: true
 ---
 
 **Use a ground-based large-deck proposal for a full-height hall or atrium when an unobstructed, approved working arrangement connects the base to every required task position. Specify floor-by-floor access for ceilings separated by structural floors. Choose equipment from the supporting level to the local workface; the building's total height is not the required platform height on every floor.**

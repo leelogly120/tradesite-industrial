@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-vehicle-lift-building-interface.we
 coverAlt: "A red lifting structure on a wheeled vehicle rises beside a white factory building with a blue vertical stripe."
 coverCaption: "Fund the identified equipment and its complete route to the first accepted production job."
 draft: false
+noindex: true
 ---
 
 **Pay cash when the complete acquisition leaves the business able to fund its committed material, installation and operating needs, and that funded route compares favourably with the actual finance offer. Choose hire purchase when its complete payments and equipment-use terms fit the business and preserving working funds justifies the additional commitment.** Defer the purchase when neither route funds accepted production readiness. Compare the same equipment and start-up scope before choosing how to pay.

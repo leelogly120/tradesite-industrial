@@ -10,6 +10,7 @@ coverAlt: "Silver strip enters profiled rollers on a blue forming line beside ex
 coverCaption: "Match the strip-forming process to the identified coil surface before buying an added lubrication system."
 articleStandard: "buyer-2026-11-19"
 draft: false
+noindex: true
 ---
 
 Choose dry roof-panel forming when the coil producer specifies processing the supplied surface without added lubricant and the proposed line delivers the required panel. Buy an added lubrication package when the actual material and forming duty require a compatible fluid process. Include application, collection and the panel's clean, dry condition at packing in that purchase. Obtain the material-specific process response before awarding the line, rather than adding a standard spray system after the price is agreed.

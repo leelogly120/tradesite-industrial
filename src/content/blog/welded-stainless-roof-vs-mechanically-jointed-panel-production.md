@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-profiled-sheet.webp"
 coverAlt: "A silver wavy-profiled metal sheet lies across the rollers of a blue forming line with a control cabinet alongside."
 coverCaption: "This formed profile illustrates the workshop output. Identify the specific stainless strip, edge geometry and joining route for the proposed roof."
 draft: false
+noindex: true
 ---
 
 Choose a continuously welded stainless roof package only when the designer specifies or accepts that complete system and the bid includes qualified sheet preparation, specialist joining and project acceptance. Retain a mechanically jointed roof package when it satisfies the design duty and its authorized components, installer and evidence can be supplied together.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A red crawler platform stands elevated below steel roof framing in an unfinished industrial hall."
 coverCaption: "Locate the overhead task and access footprint alongside the facility's separate environmental assessment."
 draft: false
+noindex: true
 ---
 
 Buy a specialist access package matched to the facility's hazardous-area requirements when its issued area schedule places the task or equipment route in a classified zone. Compare an ordinary ceiling platform only for a work package whose location and conditions the responsible facility team has accepted for ordinary equipment. An electric drive or a production shutdown is not a substitute for that decision.

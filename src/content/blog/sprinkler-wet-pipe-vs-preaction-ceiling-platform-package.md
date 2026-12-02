@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-raised-yard.webp"
 coverAlt: "An unoccupied red broad deck is raised above crawler equipment and extended supports in a workshop yard."
 coverCaption: "Purchase the personnel work surface against the accepted pipework and detection installation positions."
 draft: false
+noindex: true
 ---
 
 **Buy a wet-pipe package when the fire designer accepts water-filled pipework for the actual building conditions. Buy the defined preaction package when the accepted design specifies that releasing architecture for the documented risk. Shortlist ARC-F25 for repeated adjacent pipe and associated ceiling tasks where its offered arrangement fits; use separate access for obstructed or isolated positions. Where both designs are accepted, choose the lower complete installed and maintainable cost over the same stated period. First obtain a coordinated pipework, detection and acceptance task map.**

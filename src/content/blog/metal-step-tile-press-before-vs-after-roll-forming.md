@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261102-embossed-sheet-sample.webp"
 coverAlt: "Ribbed silver sheets with rows of small embossed marks lie on a green workshop floor."
 coverCaption: "Write the longitudinal feature coordinates and end references on the finished-part drawing before comparing machine sequences."
 draft: false
+noindex: true
 ---
 
 Choose roll forming before pressing when the tile-step die needs the formed rib shape for location and support. Choose pressing before roll forming when the approved part uses a stamped blank that transfers cleanly and its side locks meet the drawing after rolling. Require a completed mating sample and a timed mixed-length run from each bidder. Stop the award when the equipment produces a good-looking sheet but its course positions or roof joints fall outside the released requirements.

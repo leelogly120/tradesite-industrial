@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot show the site supply."
 draft: false
+noindex: true
 ---
 
 Keep the site source and the machine requirement in two columns. A voltage copied from a brochure is not a site record, and a site drawing is not a statement of what the lift or the former needs. Screen the height class while both columns are still open. The boundary between machines is in the [electrical interface guide](/blog/roll-forming-line-electrical-control-interfaces/). What to attach to the form is in the [RFQ data guide](/blog/high-altitude-roll-forming-lift-rfq-data/).

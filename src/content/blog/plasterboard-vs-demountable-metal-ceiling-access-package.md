@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-raised-deck-hall.webp"
 coverAlt: "A red broad working deck is raised beneath white steel roof framing above a crawler base."
 coverCaption: "Price the elevated work that the accepted ceiling system actually leaves with your crew."
 draft: false
+noindex: true
 ---
 
 **Buy access for board fixing, joint finishing and the specified return visits when the contract calls for a fixed plasterboard ceiling. Buy access for the selected suspension, metal-panel placement and service interfaces when it calls for a demountable metal system.** Choose the accepted ceiling assembly first. Then compare the complete work programme, including the tasks after the first visible surface is installed.

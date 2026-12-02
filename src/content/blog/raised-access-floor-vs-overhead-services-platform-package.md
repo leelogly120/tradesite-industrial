@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red broad mesh deck is raised above its crawler base and extended supports in a steel-framed hall."
 coverCaption: "Locate the retained overhead tasks before allocating a broad-deck access package."
 draft: false
+noindex: true
 ---
 
 **Choose a raised-access-floor service route when the released design provides the required void, floor interfaces and access to components below. Choose overhead distribution when a raised floor conflicts with required thresholds or room height, and the coordinated overhead zone provides the specified clearances and maintainable work positions. When both routes fit, compare installed cost and planned service changes over the same period.** Buy a ceiling platform for the selected design's retained overhead work.

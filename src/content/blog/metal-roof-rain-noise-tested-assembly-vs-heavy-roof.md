@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets overlook uncovered steel roof framing and construction areas."
 coverCaption: "The exposed roof structure and sheet field belong in the complete construction assessed for rainfall sound."
 draft: false
+noindex: true
 ---
 
 Keep a metal roof when an acoustic specialist accepts a complete rain-tested assembly for the intended occupancy and the building team can deliver that construction. Compare a heavier alternative roof when the eligible metal packages cannot satisfy the brief within the available structure, space and programme. Obtain the acoustic acceptance basis before selecting sheet gauge or buying a roll former. Keep the existing roof concept only after the proposed complete construction addresses the rainfall criterion; adding room absorption alone is a different purchase.

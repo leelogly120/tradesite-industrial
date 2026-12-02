@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-forming-line-truck.webp"
 coverAlt: "A long blue and orange machine assembly sits above a green-sided truck bed beneath workshop crane hooks."
 coverCaption: "Transporting the forming machine is only one activity in relocating an operating production line."
 draft: false
+noindex: true
 ---
 
 Relocate the existing roof-panel line when it passes the product and condition assessment, fits the receiving premises, and the priced move, reinstatement and order cover cost less than a new cell serving the same orders. Buy new when the retained equipment fails those product/site conditions or moving the only line cannot provide the required production overlap. Keep the old factory operating until the agreed transition point when that is the selected order-cover route.

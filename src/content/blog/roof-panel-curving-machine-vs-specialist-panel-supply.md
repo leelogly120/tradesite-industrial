@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-line-frame.webp"
 coverAlt: "Rows of steel forming rollers and blue bearing blocks on machine frames inside a workshop."
 coverCaption: "Profile-forming equipment is one stage of a curved-panel production package."
 draft: false
+noindex: true
 ---
 
 **Buy specialist curved panels for occasional projects or when the required shapes fall outside a repeatable production family. Invest in curving equipment when committed work uses an accepted profile, material and curvature range, and your plant can support forming, curving, inspection and handling. Compare delivered accepted panels, including shape-preserving transport, before funding the equipment.**

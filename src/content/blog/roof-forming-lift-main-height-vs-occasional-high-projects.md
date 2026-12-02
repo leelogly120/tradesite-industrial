@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-truck-roof.webp"
 coverAlt: "A red truck-mounted lift and a long blue sheet stand beside a multi-storey building."
 coverCaption: "The proposed machine position and roof receiving point belong in both the regular-work and high-project comparison."
 draft: false
+noindex: true
 ---
 
 **Buy a roll-forming lift that fits your committed regular work, and obtain a specific outside solution for rare higher projects. Choose the higher candidate when those projects justify the additional purchase and its complete configuration also fits everyday sites.** If a high roof is already a contractual obligation, an unspecified future rental or subcontractor is too weak a basis for choosing the regular-work machine.

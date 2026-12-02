@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261102-wrapped-former.webp"
 coverAlt: "A blue forming line partly wrapped in clear film stands on a workshop floor with a striped near-end assembly."
 coverCaption: "Identify the particular machine and its recorded completion and supply events before selecting the procurement route."
 draft: false
+noindex: true
 ---
 
 Use the Machinery Directive route only when the individual machine's lawful placement on the EU market before 20 January 2027 is established. For first placement when Regulation (EU) 2023/1230 applies, buy against that applicable regime and the actual machine's conformity route. If credible earlier-placement evidence is absent, select a unit and offer planned for the later regime, with the responsible parties and deliverables in the order. Establish the actual event from its facts; the buyer's preferred date cannot choose the law. Start the unit-specific timeline before signing.

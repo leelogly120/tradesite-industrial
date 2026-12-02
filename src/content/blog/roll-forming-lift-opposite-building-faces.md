@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify coverage of opposite workfaces by one forming-lift arrangement."
 draft: false
+noindex: true
 ---
 
 Two opposite faces of one building can have the same roof level and very different forming-equipment requirements. A road may serve one face while a narrow service strip serves the other; the intended receiver and material side can also change. The buyer needs **two destination briefs before asking how equipment might move between them**. A crawler base does not make the second face a copy of the first.

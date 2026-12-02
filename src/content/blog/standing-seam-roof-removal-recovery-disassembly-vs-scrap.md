@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Silver roof sheets fill the foreground with open roof framing beyond them beneath a cloudy sky."
 coverCaption: "Mark the covering to remove and the structure to retain in the common removal scope."
 draft: false
+noindex: true
 ---
 
 Choose recovery-oriented disassembly when the owner requires an accepted panel-reuse output and its contract delivers that output by the removal deadline. Choose the complete scrap route when recyclable material is the required output. When either output is acceptable, choose the lower complete net removal cost after both proposals meet the same handback deadline. Obtain the recipient's acceptance and value terms, then request two complete net contract prices before assigning a recovery credit.

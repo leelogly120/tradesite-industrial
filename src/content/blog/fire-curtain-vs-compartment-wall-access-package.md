@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-broad-deck-yard.webp"
 coverAlt: "An orange broad-deck crawler lift stands outside a metal-clad factory with its supports extended."
 coverCaption: "The broad deck, crawler base and supports occupy separate parts of the setup used to price high-level personnel access."
 draft: false
+noindex: true
 ---
 
 Buy installation access for the fire-separation solution selected in the project's approved fire strategy. Where the responsible fire designer accepts both a retractable fire curtain and a fixed compartment wall for the specific boundary, compare their complete installed and handed-over packages, including upper interfaces, specialist attendance and future service access. Choose the compliant package that meets the required room use and completion date at the lower complete cost. A cheaper platform or a clear floor layout is never a basis for substituting one fire-separation solution for another.

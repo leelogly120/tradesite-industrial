@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-folded.webp"
 coverAlt: "Green crawler equipment with its broad deck lowered, a side boom and extended supports in a factory yard."
 coverCaption: "Base maintenance planning on the delivered machine and its documented assemblies, not the fleet's generic equipment label."
 draft: false
+noindex: true
 ---
 
 **Build an in-house maintenance team when recurring workload supports competent staff, equipment-specific technical information and suitable facilities. Use a qualified service contractor when those resources are absent. A mixed arrangement works when routine duties and specialist jobs are assigned explicitly; operator training alone does not qualify someone to repair the machine.**

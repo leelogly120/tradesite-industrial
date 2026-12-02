@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-hall-construction.webp"
 coverAlt: "White roof framing spans an unfinished industrial hall with rough ground, equipment and a raised red deck farther inside."
 coverCaption: "Coordinate detection work positions with the completed warehouse layout before buying installation access."
 draft: false
+noindex: true
 ---
 
 **Choose a fire-designer-approved beam proposal when its optical corridors remain clear through the actual rack, stock and moving-equipment layout, with accessible device positions. Choose an approved aspirating proposal when its specified sampling positions and pipe route serve the protected zones.** If both satisfy the same fire brief, compare complete installed and maintained costs, including personnel access. A cheaper device count cannot replace the accepted detection design.

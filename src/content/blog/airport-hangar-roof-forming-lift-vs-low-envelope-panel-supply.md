@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261031-crawler-roof-side.webp"
 coverAlt: "Red crawler lifting equipment raises an enclosed forming assembly beside an industrial steel building."
 coverCaption: "Give the project team the complete raised assembly outline and the measured ground reference at each setup position."
 draft: false
+noindex: true
 ---
 
 **Choose elevated forming on an airport hangar project when the airport’s issued works conditions cover the proposed equipment, positions and sequence and the roof team accepts the receiving plan. Choose a lower-envelope supply route when a raised former falls outside those conditions and a separately accepted panel and handling package fits them.** Give both bidders the same surveyed positions and require a phase-by-phase envelope drawing. Book the forming lift only after the applicable airport works process accepts the proposed package.

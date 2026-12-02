@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261103-roof-level-former-v2.webp"
 coverAlt: "An elevated orange crawler forming lift is seen from above near a worksite lane."
 coverCaption: "The lift base and elevated forming equipment are distinct. Use the equipment drawing to identify which service circuit needs the replacement."
 draft: false
+noindex: true
 ---
 
 **Buy the original equipment manufacturer’s complete hose assembly when the machine approval requires it or the local supplier cannot match the released specification. Choose qualified local supply when the equipment manufacturer accepts it in writing and the assembler can document the complete replacement. Request both routes against the same machine serial and circuit reference.**

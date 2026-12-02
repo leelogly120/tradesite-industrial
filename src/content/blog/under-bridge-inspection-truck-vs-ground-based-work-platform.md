@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-installation.webp"
 coverAlt: "A yellow upright work frame stands beside wall panels and steelwork above unfinished ground."
 coverCaption: "Mark the task face relative to the supporting surface before choosing an access architecture."
 draft: false
+noindex: true
 ---
 
 Buy a specialist under-bridge truck package when the work must reach from the bridge deck around its edge and back beneath the structure, and the accepted road occupation supports that package. Compare ground-based access when usable positions below the bridge connect to the required workfaces. Price the complete access route, not the bridge's overall height.

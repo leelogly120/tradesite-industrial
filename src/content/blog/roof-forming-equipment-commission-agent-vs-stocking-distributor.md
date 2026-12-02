@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-former-truck-workshop.webp"
 coverAlt: "A long blue and orange machine assembly rests above a green-sided truck bed beneath workshop crane hooks."
 coverCaption: "Choose the commercial role before committing capital to equipment stock and delivery resources."
 draft: false
+noindex: true
 ---
 
 **Choose a commission-agent arrangement when an identified supplier contracts with the equipment customer and your business is funded to perform its agreed sales role. Choose resale distribution when you can fund equipment purchases and deliver your own written customer obligations.** Obtain actual partner terms before treating either route as available. A local contact, a catalogue and an attractive sales forecast do not establish an agency or distribution agreement.

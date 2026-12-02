@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roller-train-detail.webp"
 coverAlt: "Shaped silver rollers and a side chain extend along a blue forming-machine bed."
 coverCaption: "The roof-profile roller train is one process boundary; a required surface texture needs its own material and acceptance definition."
 draft: false
+noindex: true
 ---
 
 Buy embossed coil when the supplier can deliver the approved material and texture for your roof-panel orders and its complete delivered cost beats owning the additional process. Add an embossing line only when supported textured-product orders fund the complete embossing operation and an accepted sample proves the required finish after the downstream roof-panel process. If either the funded demand or the finished-panel acceptance is missing, retain bought material rather than purchasing embossing rolls on appearance alone.

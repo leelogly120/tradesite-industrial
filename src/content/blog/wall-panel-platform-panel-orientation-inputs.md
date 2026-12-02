@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify wall-panel support, reach or an approved installation task."
 draft: false
+noindex: true
 ---
 
 A wall-panel dimension does not tell an access provider how the panel relates to the workface. The same product can be required in different installed orientations, with different positions needed by people and tools. The buyer's useful output is a task-view drawing that separates the installed panel, required access positions and the material service proposed by another party. It should answer a physical question before the enquiry becomes a platform-height comparison.

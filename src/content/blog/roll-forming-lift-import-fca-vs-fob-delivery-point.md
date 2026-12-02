@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-container-rear.webp"
 coverAlt: "The open rear of a container shows folded red equipment and separate red frame sections."
 coverCaption: "State the named carrier handover point for the actual packed equipment."
 draft: false
+noindex: true
 ---
 
 **Use an FCA discussion for containerised or multimodal equipment delivered to the buyer's nominated carrier at a precise agreed place. Use an FOB discussion for sea or inland-waterway cargo where the seller actually undertakes delivery on board the nominated vessel at the named shipment port.** Agree the complete term, named point and Incoterms® 2020 reference with the contracting parties. A familiar three-letter abbreviation is inadequate when it describes a handover nobody performs.

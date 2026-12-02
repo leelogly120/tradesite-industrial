@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-coil-feed.webp"
 coverAlt: "Metal strip unwinds from a coil into blue processing equipment inside a workshop."
 coverCaption: "A forming-line purchase starts with the material that will actually arrive at its inlet."
 draft: false
+noindex: true
 ---
 
 Buy coil already slit to the agreed input width when your roof-panel orders are intermittent, material combinations vary, or your team is still establishing production. Consider a separate slitting investment when repeat demand, a workable width mix and a supported handling operation justify it together. Choose the roof-panel former against its confirmed input material first; a cheaper wide coil is not a complete reason to buy another production line.

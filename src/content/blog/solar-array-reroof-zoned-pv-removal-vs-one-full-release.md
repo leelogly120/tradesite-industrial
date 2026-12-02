@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
 coverAlt: "A lowered red crawler supports a blue former in a paved yard with its track and stabilizers visible."
 coverCaption: "Plot the forming lift’s travel and support states before accepting a sequence of roof workface releases."
 draft: false
+noindex: true
 ---
 
 **Use zoned solar-array releases when the PV specialist can hand over and take back each defined roof area independently and the roofer can complete its approved panel runs within that boundary. Remove the full affected array first when shared PV interfaces or continuous roof runs prevent independent turnover.** Before booking equipment, ask the PV and roof contractors for one signed map with a released area, receiving point and allowed date for every proposed forming position.

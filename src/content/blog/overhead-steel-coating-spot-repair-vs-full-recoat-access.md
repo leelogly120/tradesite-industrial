@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-wide-deck-yard.webp"
 coverAlt: "An orange broad working deck stands above a crawler base and extended supports in a factory yard."
 coverCaption: "Buy access for the accepted preparation, coating and inspection tasks rather than steel area alone."
 draft: false
+noindex: true
 ---
 
 **Choose localized protective-coating repair when the appointed coating specialist accepts the retained system and defines a bounded repair. Buy a full preparation and recoat campaign when the assessed condition and accepted specification require it.** Price containment, surface preparation, application and inspection as separate resource demands within one completed project. A visually small defect does not define the eventual repair quantity.

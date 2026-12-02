@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-transport.webp"
 coverAlt: "A folded red crawler lifting assembly is carried on a low-bed trailer outside industrial buildings."
 coverCaption: "A standby asset needs a defined transfer route before it can become a working replacement."
 draft: false
+noindex: true
 ---
 
 Buy a standby forming lift only when an interruption to the lift itself is the gap you need to cover and a compatible former, crew and recovery route remain available. Compare a complete reserve package when production must continue independently of both the primary lift and former. Choose outside panel supply when it can deliver the accepted product to the required receiver within the project's recovery window and duplicate ownership is not justified.

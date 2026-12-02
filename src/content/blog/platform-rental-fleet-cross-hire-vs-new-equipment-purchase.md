@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-yard.webp"
 coverAlt: "A yellow upright work frame and lifting structure stand on a crawler base in a paved yard."
 coverCaption: "Define the exact asset and task configuration before treating a fleet gap as a purchase requirement."
 draft: false
+noindex: true
 ---
 
 Cross-hire a missing platform for isolated customer work when an identified upstream offer covers the accepted task, dates and service package and the customer price covers the complete upstream hire, delivery and support costs plus the firm's required contribution. Buy another asset when repeat committed hires support its full ownership and delivery costs and the business can maintain and support that equipment. Do not turn an enquiry list into an investment forecast.

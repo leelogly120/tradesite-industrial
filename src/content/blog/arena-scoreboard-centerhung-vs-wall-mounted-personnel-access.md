@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A broad red work deck with workers is raised under white roof steel above crawler tracks and supports."
 coverCaption: "Match the crew's installation positions to the accepted roof or wall support arrangement."
 draft: false
+noindex: true
 ---
 
 **Choose a centerhung scoreboard when the accepted audience brief calls for central viewing and the roof support, event envelope and maintenance route fit. Choose wall-mounted boards when they satisfy the same viewing brief and their supported, serviceable installation has the lower complete cost through the same venue handback. Shortlist ARC-F25 for sustained adjacent ceiling or wall work; use separate local access where seating or obstructions prevent its approach. First overlay the display, service faces and access footprints on the actual event layouts.**

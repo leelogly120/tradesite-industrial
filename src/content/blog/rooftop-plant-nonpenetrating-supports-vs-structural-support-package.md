@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets in the foreground overlook uncovered steel roof framing and construction areas."
 coverCaption: "The new roof panels and exposed framing mark different work packages. Locate plant supports against both the structure and the covering."
 draft: false
+noindex: true
 ---
 
 Buy nonpenetrating surface supports only when the structural designer and roof system owner accept the plant, frame, bearing arrangement and complete roof build-up. Select supports connected to the structure where the design requires that load path. Release the affected panel lengths and flashings only after the selected support details are coordinated.

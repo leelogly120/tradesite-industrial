@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-installation.webp"
 coverAlt: "An upright guarded work frame is positioned beside a tall industrial wall-panel installation."
 coverCaption: "Include the wall workface and the route below it when planning high-level access."
 draft: false
+noindex: true
 ---
 
 Choose an accepted modular cable transit when repeated planned cable changes justify re-entry and the complete frame arrangement fits the opening. Choose an accepted sealed-penetration system for fixed services when its installed and later reinstatement scope gives the better qualified offer. Compare complete systems accepted for the actual wall, cables and project requirements. A frame and a sealant cartridge are components, not competing finished firestop assemblies.

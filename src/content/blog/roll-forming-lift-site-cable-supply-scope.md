@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot show a cable run."
 draft: false
+noindex: true
 ---
 
 Name who supplies the cable between the site source and the machine, and name both ends. A word like "plug" or "lead included" is not that cable. Screen the height class while the ends are still blank. The electrical split between machines is in the [electrical interface guide](/blog/roll-forming-line-electrical-control-interfaces/). The rows that belong on the form are in the [RFQ data guide](/blog/high-altitude-roll-forming-lift-rfq-data/).

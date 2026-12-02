@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-roller-bed-perspective.webp"
 coverAlt: "Rows of shaped silver rollers extend along a blue forming-machine frame in a workshop."
 coverCaption: "Define which customer orders the line must complete before selecting its production package."
 draft: false
+noindex: true
 ---
 
 **Choose a trade-counter roof-panel business when you can support a defined product range, controlled order acceptance and practical customer collection. Choose scheduled project production when committed quantities, drawing releases and staged site deliveries drive the business. If you serve both, reserve capacity and collection resources for each promise before buying a faster former.** A walk-in customer and a project buyer are purchasing different service arrangements, even when their panels use the same tooling.

@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Red lifting apparatus with a broad work platform beneath steel roof framing inside a building"
 coverCaption: "Reference photograph of a broad platform beneath roof steelwork. It does not verify the proposed model, deck dimensions, permitted occupancy or task suitability."
 draft: false
+noindex: true
 ---
 
 A crawler ceiling-platform rental enquiry should describe the hire package the project needs, rather than request a rate for an unnamed large platform. The task, availability period, delivery boundary, site resources, handover and return obligations can all change what a provider is pricing. Compare those services before interpreting a headline hire price.

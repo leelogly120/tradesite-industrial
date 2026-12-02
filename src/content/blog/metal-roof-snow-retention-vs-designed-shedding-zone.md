@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-roof-panels.webp"
 coverAlt: "Long straight metal roof panels extend toward the building edge, with a green line and a partly visible worker at the right edge."
 coverCaption: "Trace the area below the eaves on the site plan. The roof layout is only part of the purchasing decision."
 draft: false
+noindex: true
 ---
 
 Reserve a snow-shedding zone only when the responsible designer accepts that strategy and the owner can keep the affected area compatible with it throughout the building's use. Procure engineered retention when the accepted design requires snow to remain on the roof. Release panel production against the complete selected roof and attachment arrangement.

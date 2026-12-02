@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-roller-bed-perspective.webp"
 coverAlt: "Rows of shaped silver rollers and a side chain extend along a blue forming-machine bed."
 coverCaption: "Repeated production of a released panel section is the work a roll-forming proposal must demonstrate."
 draft: false
+noindex: true
 ---
 
 **Keep a supported folding or brake route for short, varied standing-seam orders when its actual equipment and handling arrangement serve the accepted product. Buy a roll-forming line when repeat released sections and lengths justify the complete line, material supply and receiving operation. Purchase specialist panels for exceptions that neither proposed process serves.** Compare the same finished panels; a cheaper process for a changed product is a different offer.

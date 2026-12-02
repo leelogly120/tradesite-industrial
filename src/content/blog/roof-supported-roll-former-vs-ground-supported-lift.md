@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-crawler-forming-site.webp"
 coverAlt: "A red tracked lift rises from a construction site with an enclosed unit above its lifting structure."
 coverCaption: "An exterior machine takes up ground space throughout production. Mark that position as well as the desired panel outlet."
 draft: false
+noindex: true
 ---
 
 Choose a roof-supported roll former when the construction-stage structure is accepted for the complete operating station and the contractor can bring in coil, receive panels and remove the machine on schedule. Choose a ground-supported forming lift when a usable exterior position can deliver the specified panel to the roof. If neither route has a workable support and material path, price finished-panel supply or production at another location before buying equipment.

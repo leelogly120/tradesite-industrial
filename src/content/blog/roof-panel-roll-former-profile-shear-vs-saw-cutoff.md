@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261102-profile-tooling-closeup.webp"
 coverAlt: "A ribbed silver sheet sits beneath a shaped metal tool in a blue and orange machine frame."
 coverCaption: "Match the cutting tool to every rib, valley and edge in the released panel section."
 draft: false
+noindex: true
 ---
 
 Start with a profile-matched shear for thin, open roof-panel sections when a representative trial preserves the required cut end and seam detail. Select a saw route when the proposed shear fails the specified end condition on the actual material or section, and the complete saw package passes with its cleaning and finishing included. Choose between dispatchable panels, rather than two ways of separating metal. The next step is an end-sample trial tied to the sold product drawing.

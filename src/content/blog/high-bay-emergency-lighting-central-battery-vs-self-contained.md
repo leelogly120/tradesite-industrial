@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A broad red deck is raised on a crawler above rough ground inside a white-framed hall."
 coverCaption: "Map recurring high-level service positions before comparing the two emergency-battery architectures."
 draft: false
+noindex: true
 ---
 
 Choose the eligible emergency-lighting architecture with the lower complete installed-and-maintained cost over the same ownership period. Compare central batteries with self-contained fittings against identical accepted coverage, circuit, compartment and occupation requirements. If only one arrangement meets those requirements, select that qualifying route and fund its service visits. First obtain complete distribution and maintenance prices for both eligible designs.

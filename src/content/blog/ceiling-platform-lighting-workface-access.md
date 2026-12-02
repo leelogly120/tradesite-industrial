@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify lighting-task suitability, electrical permission or a permitted platform position."
 draft: false
+noindex: true
 ---
 
 A lighting task needs a description of the actual fixture face being reached, not just the ceiling height. Inspecting a visible face, accessing a connection area and replacing an identified assembly can ask different questions of the access proposal. The buyer's useful output is a fixture-side workface map with the required positions and the appointed trade's separate service boundary clearly shown.

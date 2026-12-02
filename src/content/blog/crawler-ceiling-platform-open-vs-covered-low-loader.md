@@ -11,6 +11,7 @@ coverImage: "/images/equipment/transport-real-cover.webp"
 coverAlt: "A folded red tracked lift sits on an open trailer behind a red truck cab"
 coverCaption: "Measure the prepared cargo from the carrier deck, then check the loaded road envelope and the space needed to receive it."
 draft: false
+noindex: true
 ---
 
 Choose an **open low loader** when the prepared platform can accept the route exposure and arrive in the required handover condition. Buy a **covered low loader** when protection is required and the actual enclosure clears the machine, loading route and approved securing access. Reject any carrier that fails those checks. Start with the prepared load drawing.

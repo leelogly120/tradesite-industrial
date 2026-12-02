@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-ceiling-interface.webp"
 coverAlt: "The underside of a red mesh work deck appears beside white roof members with people visible through the mesh."
 coverCaption: "Draw the support and connection tasks retained by the released overhead-services design."
 draft: false
+noindex: true
 ---
 
 **Buy access for the actual modular supports and connection positions when the project releases a busbar-trunking design. For a released cable-and-tray design, price its support, cable-installation and termination duties as a complete separate package.** Compare personnel access, material handling and specialist acceptance together. A common overhead route does not mean both systems consume the same equipment resources.

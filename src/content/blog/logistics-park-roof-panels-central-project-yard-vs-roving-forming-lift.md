@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-forming-line-truck.webp"
 coverAlt: "A long blue and orange machine assembly lies above a truck bed beneath workshop crane hooks."
 coverCaption: "The complete forming assembly has its own transfer footprint when production moves between buildings."
 draft: false
+noindex: true
 ---
 
 Choose a temporary central production yard when an accepted internal distribution route can deliver the specified panels to every assigned building. Choose a roving elevated forming package when each building has an accepted production position and receiver, and the complete moves fit its release programme. Use a defined mixed route for exceptions rather than assuming one arrangement covers the whole logistics park.

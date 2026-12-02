@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Pale metal roof sheets adjoin open white roof framing on a construction site."
 coverCaption: "Specify the sheet duties and connections in the issued roof-stability scheme before ordering the manufactured component."
 draft: false
+noindex: true
 ---
 
 Buy a designed roof-diaphragm package when the structural engineer accepts the exact sheet, connections, openings and load path, and the panel business can fund their controlled manufacture and handover. Retain the engineer-accepted separately braced roof scheme when that supported diaphragm route is absent. Compare complete engineer-accepted schemes for the same building before committing forming tools. First obtain the issued stability drawings and identify the roof-sheet duties in each offer.

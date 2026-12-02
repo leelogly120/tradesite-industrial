@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-panel-samples.webp"
 coverAlt: "Short profiled sheet pieces lie beside blue and orange forming-line outlets."
 coverCaption: "Define every manufactured and purchased part in the roof-seam product basket."
 draft: false
+noindex: true
 ---
 
 Choose a separate-cap roof system when its accepted appearance and complete panel, cap and fastener route serve the project. Choose folded standing seam when its specified closure, components and details form the accepted product. Invest in production only for the defined family supported by repeat orders. A panel former without the required cap or closure route is an incomplete purchase. Release the panel, cap and component quantities together before ordering production tools.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A broad red deck is raised beneath white roof steelwork inside an unfinished hall."
 coverCaption: "The accepted duct-protection assembly determines the actual overhead working faces and access period."
 draft: false
+noindex: true
 ---
 **Choose an accepted flexible-wrap assembly when the available service space favors its documented compact enclosure and installers can reach every required wrap, joint and fixing face. Choose an accepted board enclosure when the released retained-metal-duct detail calls for formed board cladding and the coordinated space allows its panels, joints and inspection work.** Have the fire/system designer release the exact assembly and penetration details first. Then compare complete installed protection and the access needed to inspect it.
 

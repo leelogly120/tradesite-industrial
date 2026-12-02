@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify the output direction of a quoted forming line."
 draft: false
+noindex: true
 ---
 
 A former illustrated on a lifting structure can look correct while **its material inlet and cutter face the opposite way from the intended roof route**. A roof-forming lift positions a compatible roof-panel roll former; it does not make every machine orientation interchangeable. Before comparing offers, the buyer needs one agreed drawing convention that names the inlet, cutter, roof receiver and viewing direction.

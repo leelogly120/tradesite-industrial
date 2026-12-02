@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-ceiling-interface.webp"
 coverAlt: "Underside of a red mesh work deck positioned beside white ceiling panels and roof steel"
 coverCaption: "Map the deck edge, ceiling panel and adjacent steel as separate objects in the workface visibility review."
 draft: false
+noindex: true
 ---
 
 <!-- audit-section: buyer-intent -->

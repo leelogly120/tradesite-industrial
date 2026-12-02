@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines stand side by side on a workshop floor."
 coverCaption: "Choose the saleable panel section before comparing machines that look similar in a workshop."
 draft: false
+noindex: true
 ---
 
 Choose a corrugated roof-panel line when repeat customers order a defined corrugated section and its complete roofing package is available for those jobs. Choose a trapezoidal line when the awarded work specifies that rib geometry and the matching details. If neither profile has a documented order base, buy finished panels for the first orders and use the sales records to select the first tooling investment.

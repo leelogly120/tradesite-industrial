@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-coil-feed.webp"
 coverAlt: "Metal strip unwinds from a coil into blue processing equipment inside a workshop."
 coverCaption: "Identify the owner and specification of incoming material before pricing the processing order."
 draft: false
+noindex: true
 ---
 
 **Choose toll forming when customers supply specified coil and committed processing orders. Choose material-inclusive panel sales when your business can purchase coil, fund inventory and customer credit, and manage the complete product supply. Buy the forming line for the contracted profile and output; customer ownership of the coil does not remove your responsibility for the processing work.**

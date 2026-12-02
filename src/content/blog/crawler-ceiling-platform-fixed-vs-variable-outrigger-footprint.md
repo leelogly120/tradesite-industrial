@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-yard.webp"
 coverAlt: "Raised green ceiling work deck above a tracked base with deployed supports in a paved yard"
 coverCaption: "The raised deck, tracks and supports are all visible. Compare the support dimensions against the pavement boundaries on the site drawing."
 draft: false
+noindex: true
 ---
 
 Choose a **fixed outrigger footprint** when the same approved setup reaches every ceiling work point, all support pads fit their designated bearing zones, and the planned aisle remains open. Choose a **variable footprint** when at least one required station defeats the fixed footprint and an offered alternate support arrangement passes those same three checks at that station. If no offered arrangement passes, move the station, change the access method or replan the obstruction before buying. Give the variable option credit only for the stations it actually recovers. If the narrow geometry clears the aisle by forcing extra stations, price those extra stops before comparing the equipment costs.

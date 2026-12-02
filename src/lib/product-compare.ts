@@ -12,10 +12,16 @@ export type CompareView = {
     scope: string;
     value: string;
   };
+  keySpecs: {
+    capacity: string;
+    power: string;
+    dimensions: string;
+    weight: string;
+  };
   confirmationGate: string;
   primaryProjectInputs: readonly string[];
   requiredDocuments: readonly string[];
-  imageRole: 'Editorial planning visual';
+  imageRole: string;
   imageDisclosure: string;
 };
 
@@ -54,9 +60,9 @@ export function renderCompareRegion(views: readonly CompareView[]): string {
   if (views.length === 0) {
     return [
       '<div class="comparison-notice comparison-notice--empty" role="status">',
-      '<h2>No valid references selected</h2>',
-      '<p>Return to the product selector and choose up to four archived references.</p>',
-      '<a href="/products/">Choose references</a>',
+      '<h2>No models selected</h2>',
+      '<p>Return to the product catalog and choose up to four ARCLIFT models to compare side by side.</p>',
+      '<a href="/products/">Browse models</a>',
       '</div>',
     ].join('');
   }
@@ -69,29 +75,20 @@ export function renderCompareRegion(views: readonly CompareView[]): string {
     '</tr>',
   ].join('');
   const rows = [
-    row('Family', 'family', views.map(view => view.familyName)),
-    row('Reference status', 'status', views.map(view => `${view.status} — ${view.statusNote}`)),
+    row('Equipment family', 'family', views.map(view => view.familyName)),
+    row('Model highlight', 'scope', views.map(view => view.scopeStatement)),
+    row('Primary rating / height', 'orientation', views.map(view => `${view.orientation.label}: ${view.orientation.value}`)),
+    row('Capacity / thickness', 'capacity', views.map(view => view.keySpecs.capacity)),
+    row('Power system', 'power', views.map(view => view.keySpecs.power)),
+    row('Dimensions / deck', 'dimensions', views.map(view => view.keySpecs.dimensions)),
+    row('Machine weight', 'weight', views.map(view => view.keySpecs.weight)),
+    row('Key project inputs', 'primary-project-inputs', views.map(view => view.primaryProjectInputs.join('; '))),
+    row('Quotation documents', 'required-documents', views.map(view => view.requiredDocuments.join('; '))),
   ];
 
-  if (mode !== 'cross-family') {
-    const orientationLabel = `${views[0].orientation.label} (${views[0].orientation.scope})`;
-    rows.push(row(orientationLabel, 'orientation', views.map(view => view.orientation.value)));
-  }
-
-  rows.push(
-    row('Reference scope', 'scope', views.map(view => view.scopeStatement)),
-    row('Buyer question', 'buyer-question', views.map(view => view.buyerQuestion)),
-    row('Confirmation gate', 'confirmation-gate', views.map(view => view.confirmationGate)),
-    row('Primary project inputs', 'primary-project-inputs', views.map(view => view.primaryProjectInputs.join('; '))),
-    row('Evidence and documents still required', 'required-documents', views.map(view => view.requiredDocuments.join('; '))),
-    row('Editorial visual role', 'editorial-visual-role', views.map(view => `${view.imageRole}. ${view.imageDisclosure}`)),
-  );
-
-  const notice = mode === 'cross-family'
-    ? '<p class="comparison-notice" role="note">Orientation is omitted for cross-family comparisons because each family uses a different catalog reference basis.</p>'
-    : mode === 'single'
-      ? '<p class="comparison-notice" role="status">Add at least one more reference to compare project-review boundaries.</p>'
-      : '';
+  const notice = mode === 'single'
+    ? '<p class="comparison-notice" role="status">Select at least one more model from the catalog to compare side by side.</p>'
+    : '';
   const columns = views.map(view => [
     '<th scope="col">',
     `<a href="/products/${escapeHtml(view.slug)}/">${escapeHtml(view.model)}</a>`,
@@ -102,8 +99,8 @@ export function renderCompareRegion(views: readonly CompareView[]): string {
     notice,
     '<div class="comparison-table-wrap">',
     '<table class="comparison-table">',
-    '<caption>Catalog models and project-review boundaries</caption>',
-    `<thead><tr><th scope="col">Review field</th>${columns}</tr></thead>`,
+    '<caption>ARCLIFT model specifications comparison</caption>',
+    `<thead><tr><th scope="col">Specification</th>${columns}</tr></thead>`,
     `<tbody>${rows.join('')}</tbody>`,
     '</table>',
     '</div>',
@@ -124,7 +121,7 @@ export function renderCompareQuery(
   });
   const validUniqueCount = new Set((input ?? '').split(',').map(item => item.trim()).filter(slug => viewsBySlug.has(slug))).size;
   const limitNotice = validUniqueCount > 4
-    ? '<p class="comparison-notice" role="status">Only the first four valid references are shown.</p>'
+    ? '<p class="comparison-notice" role="status">Showing the first four selected models.</p>'
     : '';
   return `${limitNotice}${renderCompareRegion(selectedViews)}`;
 }

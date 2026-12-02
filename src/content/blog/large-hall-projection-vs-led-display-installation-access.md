@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A broad red deck stands raised beneath steel roof members inside an unfinished hall."
 coverCaption: "Price the new display system and the personnel positions its support and service arrangement retain."
 draft: false
+noindex: true
 ---
 **Choose projection when the accepted image and room-lighting design works with a protected, unobstructed optical path and a suitable image surface. Choose direct-view LED when its design delivers the required viewing result in the adopted lighting state and its supporting structure and service space fit the venue.** Have the display designer release the room-based alternatives, then compare complete installed and maintainable systems. Buy ceiling and wall access for their actual work positions instead of treating screen area as the equipment requirement.
 

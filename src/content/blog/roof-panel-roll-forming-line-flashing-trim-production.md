@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-panel-outlet.webp"
 coverAlt: "A profiled metal sheet extends from a blue forming line onto a support frame in a workshop."
 coverCaption: "Name the panel produced by the offered line and list other roofing components as separate supply items."
 draft: false
+noindex: true
 ---
 
 Choose your own roof-panel roll-forming line for repeat panel demand with a confirmed profile and material supply. Buy low-volume, varied flashings and trims from a suitable fabricator unless their recurring workload supports a separate fabrication operation. A roof-panel former alone is not a complete roofing-component workshop. Keep panel production, custom folded parts and installation accessories as distinct purchase scopes, then coordinate their delivery to the same project.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-hall-construction.webp"
 coverAlt: "An unfinished steel hall has rough ground and construction machinery, with a red raised deck farther inside."
 coverCaption: "The open frame and unfinished ground show a construction setting before completed-room access is established."
 draft: false
+noindex: true
 ---
 
 Choose the ambient construction period for large-area cold-store ceiling work when the building programme can complete installation and remove the equipment before cooldown. Shortlist a large-deck platform against that construction task. For maintenance inside an operating cold store, purchase an access arrangement whose actual equipment documentation covers the specified environment; do not carry the construction platform into that shortlist solely because it reached the ceiling before refrigeration began.

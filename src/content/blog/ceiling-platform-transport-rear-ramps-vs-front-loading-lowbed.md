@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A low red broad-deck assembly stands on a crawler base with extended supports inside a workshop."
 coverCaption: "Identify the complete machine and prepared transport arrangement before selecting its carrier."
 draft: false
+noindex: true
 ---
 
 Use rear-ramp transport when the exact platform/carrier combination passes its loading-transition, deck-support and road-route assessment and both sites preserve the rear approach. Choose a front-loading lowbed when its offered deck and entry geometry resolve a clearance or transition constraint and both sites accommodate the detached neck and tractor movement. When both qualify, choose the lower complete delivery-and-collection cost. Shortlist ARC-F25 when the projects need shared ceiling or wall workspace; carry its offered configuration into the issued transport-state record. Assess both loading-area plans before awarding the machinery and transport package.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A lowered red platform on a black crawler stands on deployed supports beneath a workshop crane."
 coverCaption: "Include both the route into the work bay and the platform’s individual support positions in the building review."
 draft: false
+noindex: true
 ---
 
 **Fund temporary propping for a ceiling platform when an engineered scheme releases every required travel and work position and the building operator can give the contractor the supporting space below for the full period. Buy an alternative access package when it completes the same ceiling tasks within accepted structural limits at lower disruption or cost.** Where neither route has an accepted support arrangement, commission a revised access design before reserving equipment.

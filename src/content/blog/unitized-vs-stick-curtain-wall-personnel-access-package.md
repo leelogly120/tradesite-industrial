@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-vertical-wall-access-frame.webp"
 coverAlt: "An orange upright access frame with mesh cages stands beside a metal-clad factory wall."
 coverCaption: "Map the required personnel workfaces and separate material service for the actual facade package."
 draft: false
+noindex: true
 ---
 
 **For a released unitized curtain wall, buy specialist unit delivery and positioning together with personnel access for the retained anchors, connections, joints and closure checks. For a released stick system, buy access for its actual framing, field-glazing, sealing and acceptance stages.** Compare complete eligible packages through the same accepted facade and required closure dates. Choose the supported lower-cost route, or the accepted route meeting a required closure date the alternative cannot serve. Where the design fixes the system, price that system's full retained work.

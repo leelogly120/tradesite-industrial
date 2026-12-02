@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-deck-site-wide.webp"
 coverAlt: "A broad red work deck stands raised beneath the steel framing of an industrial building."
 coverCaption: "Mark the complete overhead distribution route before pricing installation access."
 draft: false
+noindex: true
 ---
 
 Choose an engineered compressed-air ring for dispersed users when the complete return route fits the building and the accepted network calculation supports the required demand. Choose a branched layout for a bounded demand area when its actual flow and pressure calculation serves every specified user at the lower complete installed cost. Select the network layout before ordering pipe lengths or ceiling-platform access. A ring label alone establishes neither the pressure available at a tool nor a financial saving.

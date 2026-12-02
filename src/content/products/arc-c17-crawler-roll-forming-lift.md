@@ -1,31 +1,34 @@
 ---
-title: "ARC-C17 Crawler Roll Forming Lift — 17m Catalog Model"
-description: "ARC-C17 crawler catalog reference for the 17m class. Load, transport, and documents are confirmed on RFQ."
+title: "ARC-C17 Crawler Roof Panel Roll Former Lift (17–18m / 8 t)"
+description: "ARC-C17 crawler high-altitude roof panel roll former lift: 17–18m lifting height, 8 t rated capacity, 2.28m container-width option, 110–150 HP diesel travel."
 category: "Crawler Roll Forming Lifts"
 specifications:
-  "Archived Height Class": "Catalog reference — confirm on RFQ; 17m class; project-specific confirmation required"
-  "Archived Payload Class": "Historical reference — 8t class; final allowable load follows the approved load chart"
-  "Archived Sheet Thickness": "Historical reference — 0.3–1.0mm; final material, profile, yield and tooling require confirmation"
-  "Archived Power Basis": "Historical reference — 380V-class supply; final voltage, frequency and phase are destination-specific"
-  "Mobility Concept": "Reference configuration — crawler base and support system; final ground pressure, reactions and travel conditions require review"
-  "Forming-Line Interface": "To be confirmed — footprint, mass, feed direction, power, controls and access clearances"
-  "Final Confirmation": "Signed technical schedule, approved drawings and approved load chart"
+  "Max Lifting Height": "17–18 m (cutter outlet datum)"
+  "Rated Lifting Capacity": "8 t full-stroke (incl. platform)"
+  "Panel Output Radius": "≤ 6,000 mm (360° slewing)"
+  "Sheet Thickness": "0.3–1.0 mm (PPGI / GI / Al-Mn)"
+  "Diesel Engine": "110–150 HP turbocharged"
+  "Electric Lifting Power": "380 V, 50 Hz, 2 × 7.5 kW"
+  "Retracted Dimensions": "12.0 × 2.28 / 2.95 × 2.5 m"
+  "Machine Weight": "Approx. 20–24 t (excl. former)"
 images:
-  - "/images/hero/hero-2.webp"
-  - "/images/editorial/roof-level-workflow.svg"
-  - "/images/editorial/roll-forming-input-map.svg"
+  - "/images/equipment/buyer-20261101-crawler-former-yard.webp"
+  - "/images/equipment/transport-real-stowed.webp"
+  - "/images/equipment/buyer-20261103-low-deck-workshop.webp"
 features:
-  - "Site-data review — selection begins with height, outreach, roof geometry, access route, ground information and weather limits"
-  - "Interface control — the forming line, support structure, power and material path are checked as one project package"
-  - "Document gate — quoted dimensions and operating limits become controlling only in signed project documents"
-  - "Editorial visual boundary — page images explain the equipment family and do not prove this model or its performance"
+  - "17–18 m cutter-outlet lifting height for mid-height PEB warehouses and industrial plants"
+  - "8 t full-stroke hydraulic lifting capacity supporting standard roof-panel roll formers"
+  - "2.28 m narrow-track container option simplifies international sea freight"
+  - "Self-propelled 500/600 mm steel tracks with 110–150 HP diesel drive and wireless remote"
 faq:
-  - question: "Does ARC-C17 currently guarantee a 17m working height?"
-    answer: "No. 17m is an archived source reference class, not a current-model guarantee. The required work height, outreach and configuration must be checked against the project geometry and confirmed in the signed technical schedule and approved drawings."
-  - question: "What must be supplied before a configuration review?"
-    answer: "Send roof plans and sections, required work zones, panel profile and material, coil and forming-line data, ground or support information, access constraints, destination power and local documentation requirements."
-  - question: "Which documents control the final order?"
-    answer: "The signed technical schedule, approved general-arrangement drawings, approved load chart, interface list and project packing data control the final configuration. Website text and editorial visuals do not."
+  - question: "What roof eave height does ARC-C17 cover?"
+    answer: "ARC-C17 delivers a 5–18 m roof-panel output height measured at the roll former cutter outlet, making it well suited to 10–17 m eave-height steel warehouses and factories."
+  - question: "Can ARC-C17 ship in a standard container?"
+    answer: "Yes. The 2.28 m narrow-track container build (approx. 20 t) is configured for container loading, while the 2.95 m wide-track version ships by flat-rack or Ro-Ro."
+  - question: "Which roll forming machines can mount on ARC-C17?"
+    answer: "It carries compatible 760, 820, 470 standing-seam and 840/900 trapezoidal roof-panel formers using motor-reducer drive and hydraulic post-cut shear within the 8 t load chart."
+  - question: "Can the electric power be adapted to local site voltage?"
+    answer: "Yes. Standard lifting power is 380 V / 50 Hz (2 × 7.5 kW dual pumps); 415 V, 440 V, or 60 Hz configurations are built to destination requirements."
 relatedProducts:
   - "arc-c21-crawler-roll-forming-lift"
   - "arc-c25-crawler-roll-forming-lift"
@@ -34,30 +37,19 @@ date: 2026-07-25
 draft: false
 ---
 
-## Decide whether the lower archive-height route deserves study
+## Compact 17–18m crawler high-altitude roll forming platform
 
-Use ARC-C17 to ask whether a lower archive-height crawler reference is worth reviewing where restricted setup areas shape the work plan. The 17m label is an archived reference class, not a confirmed work envelope. ARCLIFT acts as an integrated equipment supplier; it can organize a technical review, but the site geometry and issued project records must define the configuration.
+**ARC-C17** is a self-propelled crawler high-altitude lifting platform engineered to elevate a complete roof-panel or standing-seam roll forming machine directly to roof eave level (5–18 m cutter outlet height). By forming long panels at roof elevation instead of ground level, steel-structure contractors eliminate repetitive crane picks and reduce sheet creasing on long-span PEB roofs.
 
-This page helps frame an early route choice between a crawler-supported arrangement, a truck-mounted route, or another panel-handling method. It does not establish payload, material window, power, performance, or site suitability.
+With an **8 t full-stroke lifting capacity**, **≤ 6,000 mm output radius**, and heavy-duty Komatsu-class 50 t crawler tracks, ARC-C17 repositions smoothly across unpaved construction yards where highway trucks cannot easily maneuver.
 
-## Check the access path before height
+## Key engineering highlights
 
-The configuration review changes with the access route, ground bearing data, support geometry, work elevation, panel run-out, and weather and rescue controls. For this lower reference, mark every gate, turn, slope, setup pocket, roof handover point, and exclusion zone rather than supplying only a maximum height.
+- **Export-friendly footprint:** Available in a 2.28 m retracted container-width build (approx. 20 t) or 2.95 m standard wide-track build (approx. 24 t).
+- **Dual hydraulic pump efficiency:** Two 7.5 kW electric pumps (380 V / 50 Hz standard, customizable) separate lifting and shearing circuits for smooth, responsive control.
+- **Heavy-duty safety cylinders:** Four hydraulic outriggers built with quenched 42CrMo piston rods (OD 135/160 mm) and imported Huntsman seals stabilize the machine before elevation.
+- **Integrated controls:** Onboard PLC electrical cabinet, hydraulic pump station, and wireless remote let the operator manage leveling, elevation, slewing, and panel feed coordination.
 
-Please prepare:
+## How to request an ARC-C17 quotation
 
-- Access route dimensions and the intended movement sequence
-- Ground bearing report, slope, drainage, and buried-service information
-- Support geometry, setup positions, and work elevation by roof zone
-- Panel run-out and handover path, including obstructions and edge conditions
-- Weather and rescue controls, plus the competent local review route
-
-## Know when to stop this route
-
-The crawler route may not fit if the access corridor cannot support the reviewed envelope, ground information is missing, setup reactions cannot be assessed, or the handover and rescue paths remain unresolved. A model label cannot replace the site method statement or competent work-at-height planning.
-
-## Send a bounded review package
-
-The signed technical schedule and approved drawings control the final configuration. The approved load chart, interface schedule, and packing data must also match the selected project arrangement. Ask ARCLIFT to review the marked plans and available records as a technical selection and supply partner; local approvals and site execution remain outside this page.
-
-**Image disclosure:** Representative editorial image — not model-specific evidence. The raster is an **AI-assisted editorial composite**, and the diagrams explain planning inputs only; none confirms ARC-C17 identity, configuration, or performance.
+Share your building eave height, roof panel profile (or existing roll former weight and footprint), coil weight, destination port, and local voltage. Standard factory reference specifications are listed above; final build parameters, drawings, and load chart are confirmed in your signed quotation package.

@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-corridor.webp"
 coverAlt: "Tall red railed access assembly in a narrow passage between industrial façades"
 coverCaption: "Work-state guardrails and route geometry are separate parts of the equipment comparison. Request full stowed and work-state outlines for the offered machine."
 draft: false
+noindex: true
 ---
 
 Choose **fixed guardrails** when the stowed platform clears the route and the working deck meets protection requirements. Choose **factory-folding guardrails** if fixed rails prevent passage, the manufacturer approves low-clearance travel, and the crew can restore and inspect full protection before elevation. Otherwise, change the route or platform.

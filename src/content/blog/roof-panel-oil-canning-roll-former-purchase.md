@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-roller-row.webp"
 coverAlt: "A long row of silver-coloured forming rollers sits in a blue workshop machine frame."
 coverCaption: "Locate the source of the panel problem before committing money to a new roller train."
 draft: false
+noindex: true
 ---
 
 **Keep the existing former while a documented investigation separates material, forming, handling and installation effects. Buy a replacement or defined tooling upgrade when trials connect the unacceptable result to the existing production configuration and demonstrate the required improvement. If the comparison identifies a material or installation cause, direct the corrective purchase to that cause.** A new machine is not a universal cure for visible panel waviness.

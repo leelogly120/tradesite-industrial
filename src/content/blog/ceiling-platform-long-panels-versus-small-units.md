@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify long-panel handling, tile installation or a permitted task load."
 draft: false
+noindex: true
 ---
 
 A ceiling made from long panels and one made from small units can occupy the same room while asking different questions of access equipment. The difference is not captured by total material mass or ceiling height. The buyer needs to describe the whole component, the work positions it creates and the separate material service expected at the workface. The useful output is a two-task comparison, completed before a configuration-specific load review.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot show a generator."
 draft: false
+noindex: true
 ---
 
 A generator is in this purchase only when a quotation line names it, names the machine it supplies, and says what is excluded. "Power included" is not a generator. Screen 18.5m or 25m while that line is still blank. Machine boundaries sit in the [electrical interface guide](/blog/roll-forming-line-electrical-control-interfaces/). The combined purchase still belongs in the [line specification](/blog/roll-forming-line-specification-long-span-roof-panels/).

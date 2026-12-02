@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261030-panel-samples.webp"
 coverAlt: "Two blue and orange roll-forming machines stand beside short profiled metal samples in a workshop."
 coverCaption: "Compare the forming equipment against a complete accepted panel with both required seam edges."
 draft: false
+noindex: true
 ---
 
 **Choose single-edge forming when its accepted shaping process, full-length return space and handling attendance fit the order calendar. Choose an accepted width-tracking package when its actual process resolves a return-stage space, staffing or calendar constraint, or frees priced production occupation that justifies the added investment.** Qualify both against the same seam, material and taper. If both complete routes fit, choose the lower installed and supported total over the same ownership period. Release one panel family and obtain complete process offers before ranking machinery.

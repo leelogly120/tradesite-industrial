@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261110-roller-train-detail.webp"
 coverAlt: "Polished rollers run between metal side supports on a long blue roll-forming machine."
 coverCaption: "Ask for the exact bearing and housing at each critical forming stand. Use the stand drawing to distinguish drive-side and outside access."
 draft: false
+noindex: true
 ---
 
 Choose a sealed bearing package when the line builder supports its grease life at the actual duty and the crew can replace it within the allowed outage. Choose relubricatable stands when the supplier specifies service within that duty and the team can reach every service point on schedule. Request an itemized bearing map before comparing offers.

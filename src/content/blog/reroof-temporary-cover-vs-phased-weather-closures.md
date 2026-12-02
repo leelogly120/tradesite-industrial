@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-roof-panels.webp"
 coverAlt: "Long ribbed metal panels extend toward the edge of a roof with a green line across the surface."
 coverCaption: "Follow each roof run to its boundary. A weather closure also needs a workable detail where that run meets the existing building."
 draft: false
+noindex: true
 ---
 
 Buy an engineered temporary roof when the replacement work must stay open across shifts and the building operator requires continuous protection below it. Choose phased weather closures when the roofing contractor can finish each released section or make it temporarily weathertight within its agreed window. If the operator rejects the exposure under both proposals, change the occupation or work sequence before booking a forming lift.

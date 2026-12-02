@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A broad red deck is elevated inside an open steel-framed hall above its crawler base and deployed supports."
 coverCaption: "Draw the crew's installation positions independently from the crane's moving electrical system."
 draft: false
+noindex: true
 ---
 
 Choose a conductor-rail package for a crane axis when the crane designer accepts its electrical duty, collector path and environment, especially where a proposed festoon's loops or storage stack cannot fit. Choose a festoon package when the accepted moving cable or hose bundle and its travel, hanging envelope and parked stack fit the installation. Specify different systems on bridge travel and trolley travel when those axes have different requirements. Buy personnel access against the resulting installation positions, not the crane's advertised lifting capacity.

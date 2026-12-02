@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261101-deck-underside.webp"
 coverAlt: "The underside of a red mesh work deck rises beside large white steel framing members."
 coverCaption: "Locate the nearest steelwork in plan and section, then mark each occupant position on the offered platform drawing."
 draft: false
+noindex: true
 ---
 
 **Choose a manufacturer-approved protective frame when the exact configuration and task assessment show a usable protective zone at the relevant occupant positions and the frame fits the required envelope. Choose a manufacturer-approved pressure-sensing device when its documented sensing area and machine response address the identified exposure. Reject an offer if the competent review finds a material entrapment exposure outside the accepted controls. If neither offer qualifies, change the access arrangement before buying. Give both bidders the same obstruction drawings and occupant-position map.**

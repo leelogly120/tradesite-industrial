@@ -1,31 +1,34 @@
 ---
-title: "ARC-T12 Truck-Mounted Roll Forming Lift — 12m Catalog Model"
-description: "ARC-T12 truck-mounted catalog reference for the 12m class. Load, transport, and chassis are confirmed on RFQ."
+title: "ARC-T12 Truck-Mounted Roof Panel Roll Former Lift (12m Class)"
+description: "ARC-T12 compact 12m truck-mounted high-altitude roof panel roll former lift: 8 t typical capacity, 15 kW hydraulic lift, fast highway transit between urban jobsites."
 category: "Truck-Mounted Roll Forming Lifts"
 specifications:
-  "Archived Height Class": "Catalog reference — confirm on RFQ; 12m class; project-specific confirmation required"
-  "Archived Payload Class": "Historical reference — 8t class; final allowable load follows the approved load chart"
-  "Archived Sheet Thickness": "Historical reference — 0.3–1.0mm; final material, profile, yield and tooling require confirmation"
-  "Archived Power Basis": "Historical reference — 380V-class supply; final voltage, frequency and phase are destination-specific"
-  "Vehicle Interface": "Reference configuration — chassis, axle loads, mounting, registration and road use require destination review"
-  "Forming-Line Interface": "To be confirmed — footprint, mass, feed direction, power, controls and access clearances"
-  "Final Confirmation": "Signed technical schedule, approved drawings, approved load chart and chassis interface schedule"
+  "Max Lifting Height": "12 m class (cutter outlet datum)"
+  "Rated Lifting Capacity": "8 t typical (project-confirmed)"
+  "Compatible Roll Formers": "760, 820, 470, 840, 900 profiles"
+  "Sheet Thickness": "0.3–1.0 mm (PPGI / GI / Aluminum)"
+  "Continuous Panel Length": "1–120 m+"
+  "Electric Lifting Power": "380 V, 50 Hz, 15 kW"
+  "Chassis Supply": "Complete truck or upper module"
+  "Controls": "4 hydraulic outriggers, 360° slewing, wireless remote"
 images:
-  - "/images/editorial/truck-site-roll-forming-lift.webp"
-  - "/images/editorial/crawler-truck-selection-matrix.svg"
-  - "/images/editorial/roof-level-workflow.svg"
+  - "/images/equipment/buyer-20261027-truck-roof.webp"
+  - "/images/equipment/coil-real-cover.webp"
+  - "/images/equipment/buyer-20261028-truck-dispatch.webp"
 features:
-  - "Route-first review — road rules, axle limits, bridge clearances, permits and site entry are checked before chassis selection"
-  - "Chassis interface control — mounting loads, axle distribution, outriggers and local registration remain project-specific"
-  - "Forming-line integration — profile, material, machine mass, power, controls and feed direction are reviewed together"
-  - "Editorial visual boundary — page images illustrate the family and do not prove a model-specific vehicle or performance"
+  - "Compact 12 m class vehicle-mounted lift tailored to standard single-story warehouses & workshops"
+  - "Fast road-legal drive-in / drive-out mobility between multiple roofing jobsites"
+  - "8 t typical lifting capacity compatible with standard standing-seam & ribbed roof formers"
+  - "Available as a complete truck unit or upper lift module for local chassis mounting"
 faq:
-  - question: "Is ARC-T12 a current 12m road-ready specification?"
-    answer: "No. 12m is an archived source reference class. Road legality, chassis selection, axle distribution, work envelope and allowable loads depend on the destination and require project-specific confirmation."
-  - question: "Can road travel or setup time be promised from this page?"
-    answer: "No. Travel, permits, site entry, setup sequence and recovery arrangements depend on the selected chassis, route, site and local rules. They are reviewed in the project method and signed documents."
-  - question: "What closes the technical review?"
-    answer: "The signed technical schedule, approved drawings, approved load chart, chassis interface schedule and approved packing data define the order. Editorial visuals and archived website values do not."
+  - question: "Who is ARC-T12 designed for?"
+    answer: "Roofing contractors and rental operators handling frequent short-duration 8–12 m eave warehouse, agricultural, and commercial roof jobs where rapid road travel matters most."
+  - question: "Can I mount the ARC-T12 upper assembly on my own local truck?"
+    answer: "Yes. Many overseas buyers import the upper lift assembly to mount on a locally registered commercial truck chassis, avoiding import homologation hurdles."
+  - question: "Which roof profiles can be formed?"
+    answer: "Compatible with 760, 820, 470 standing-seam and 840/900 trapezoidal roll formers handling 0.3–1.0 mm PPGI, galvanized, or aluminum coil."
+  - question: "What if some of my jobs exceed 12 m eave height?"
+    answer: "Compare ARC-T18 (18.5 m) or ARC-T25 (25 m) if your typical PEB projects have higher eaves."
 relatedProducts:
   - "arc-t18-truck-mounted-roll-forming-lift"
   - "arc-t25-truck-mounted-roll-forming-lift"
@@ -34,31 +37,16 @@ date: 2026-07-25
 draft: false
 ---
 
-## Start with a compact destination chassis and tight site access
+## Compact 12m truck-mounted high-altitude roll forming lift
 
-ARC-T12 is an archived 12m-class reference for deciding whether a compact destination chassis route should be investigated where tight site access governs the plan. It is not a road-ready vehicle specification. ARCLIFT works as a technical selection and supply partner, coordinating module, chassis, route, and site questions without certifying any of them.
+**ARC-T12** brings roof-level roll forming efficiency to contractors working on lower-eave industrial workshops, agricultural buildings, and urban commercial warehouses up to **12 m**. Mounted on a road-going truck chassis, it drives directly from site to site without low-bed trailer mobilization.
 
-The first comparison is between the proposed vehicle envelope and the actual gate, turning, road, and setup constraints. Archive height does not establish axle distribution, registration, or a working envelope.
+## Key operational advantages
 
-## Check vehicle and site variables together
+- **Fast site-to-site turnaround:** Drive onto the jobsite, deploy four hydraulic outriggers, elevate the roll former to eave height, and start forming continuous roof panels directly onto the purlins.
+- **8 t typical load capacity:** Supports standard 0.3–1.0 mm standing-seam (760/820/470) and trapezoidal (840/900) roll forming machines with onboard 15 kW electric hydraulic power.
+- **Local chassis flexibility:** Order as a complete vehicle or as an export upper lift module engineered to bolt onto your locally sourced truck chassis.
 
-The configuration review changes with destination road and chassis rules, travel and working envelopes, outriggers and ground conditions, the transport route, panel run-out, and approval documents. Include the proposed frame, wheelbase, axle basis, mounting boundary, and setup sequence in one review pack.
+## Request an ARC-T12 quotation
 
-Please send:
-
-- Destination road and chassis rules plus the proposed chassis drawing
-- Travel and working envelopes against gates, turns, bridges, and overhead limits
-- Outriggers and ground information for every intended setup position
-- Transport route, site-entry survey, and recovery constraints
-- Panel run-out and forming-line interface at the roof handover
-- Approval documents, inspection route, and local registration requirements
-
-## When the compact route may not fit
-
-The reference may not fit if the chassis basis is unavailable, the route envelope is unresolved, setup reactions cannot be checked, or the panel path conflicts with site access. This page does not promise registration, travel state, setup time, or operational performance.
-
-## Request a route-and-interface review
-
-The signed technical schedule and approved drawings control the final configuration. The approved load chart, chassis interface schedule, and packing data must match the selected arrangement. Ask ARCLIFT to review the route file and chassis boundary as an integrated equipment supplier; destination approval remains project-specific.
-
-**Image disclosure:** Representative editorial image — not model-specific evidence. The truck raster is an **AI-assisted editorial composite** and the diagrams are planning aids, not proof of ARC-T12 road status or configuration.
+Share your target eave heights, whether you prefer local chassis mounting or complete truck supply, your panel profile, and destination port. Standard factory reference specifications are listed above; final dimensions and load chart are confirmed in your signed quotation package.

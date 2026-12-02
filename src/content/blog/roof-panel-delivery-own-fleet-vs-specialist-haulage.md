@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Silver profiled roof sheets adjoin an open strip of steel framing, with loose sheet pieces in front."
 coverCaption: "Define the panel and receiving location before choosing the delivery operation."
 draft: false
+noindex: true
 ---
 
 Contract specialist panel haulage when your proposed vehicles cannot serve the actual long packs and receiving sites, or repeat loads cannot fund qualified staff and backup. Buy a matched delivery fleet when repeat loads fund suitable vehicles, qualified people and backup, and the complete operation costs less for the same accepted site handoff. First have dispatch and the receiving contractors issue one lane-by-lane pack schedule with measured access, unloading positions and named unloading providers.

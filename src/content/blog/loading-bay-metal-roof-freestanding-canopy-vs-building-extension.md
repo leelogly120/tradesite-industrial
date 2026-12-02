@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-elevated-former-coils.webp"
 coverAlt: "An enclosed forming module stands on red elevated equipment beside a building, with coils on the ground."
 coverCaption: "The equipment beside the building illustrates production occupation that must be coordinated with the loading shelter and retained vehicle routes."
 draft: false
+noindex: true
 ---
 
 Choose a freestanding loading-bay canopy when its foundations and column positions fit vehicle operations and an independent structure meets the weather-cover brief. Choose a building-attached extension when the engineer accepts its connections to the existing building and the complete junction and construction package suits the operation. Draw the truck movements and required sheltered area before selecting either roof. Where neither a workable column position nor an accepted building connection exists, revise the shelter design before buying either nominal roof area.

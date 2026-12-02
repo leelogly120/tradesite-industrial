@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-wide-deck-yard.webp"
 coverAlt: "An orange broad working deck is raised above a crawler base and extended supports in a factory yard."
 coverCaption: "Buy the personnel work surface separately from any display-support or material-lifting system."
 draft: false
+noindex: true
 ---
 
 **Buy a bounded service campaign when the actual display provider accepts the retained system and identifies the required replacement parts and work positions. Buy complete renewal when the accepted project changes the display, its support arrangement or its service geometry beyond that retained scope.** Price personnel access, specialist handling and the completed display handback separately. ARC-F25 is a personnel-access candidate, not a display-lifting tool.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-roof-panels.webp"
 coverAlt: "Long straight metal roof panels extending toward a distant building, with a worker at the right edge."
 coverCaption: "Use the specified roof-panel system to define the seam-completion tools and work package."
 draft: false
+noindex: true
 ---
 
 **Buy system-matched seaming tools when recurring mechanically seamed roofing orders justify ownership and your installation crew can complete the specified closure work. Hire the correct tools when the crew already has that capability but the tool demand is intermittent. Buy a defined closure service when the missing resource is a competent crew, supervision or responsibility for the completed work.** A roll-forming machine purchase alone does not fill those gaps.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-forming-line-truck.webp"
 coverAlt: "Long blue and orange machinery sits above a green-sided truck bed under workshop crane hooks."
 coverCaption: "Tooling architecture belongs to the identified machine and its complete operating and transport arrangement."
 draft: false
+noindex: true
 ---
 
 **Buy a supported cassette or raft-style tooling system when repeated eligible product changes justify the complete exchange, storage, handling and accepted-restart package. Retain conventional roll changes when their actual work fits your order schedule and competent resources. Buy occasional alternative profiles externally when neither ownership case is supported.** Compare complete changes between accepted products, rather than a short demonstration of moving one tool assembly.

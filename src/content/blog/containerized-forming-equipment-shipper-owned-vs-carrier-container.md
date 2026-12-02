@@ -10,6 +10,7 @@ coverAlt: "Open rear doors reveal red folded machinery and separate frame sectio
 coverCaption: "Decide who provides the box only after the machinery packing and receiving arrangements are established."
 articleStandard: "buyer-2026-11-19"
 draft: false
+noindex: true
 ---
 
 **Use a carrier-owned container for a one-off machinery delivery when the receiver can unload it and complete the agreed empty-return cycle. Price a shipper-owned container when retaining the box or a committed reuse programme has concrete value and the carrier accepts that specific equipment and route.** Before purchasing a box, obtain the carrier's response to its identity and the full destination retention plan. Compare the machine delivery together with the container's eventual disposition. When both arrangements meet the real retention need, choose the lower complete cost through that agreed endpoint.

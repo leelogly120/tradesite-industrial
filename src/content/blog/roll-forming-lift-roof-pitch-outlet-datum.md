@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify a roof pitch, outlet datum or machine-orientation capability."
 draft: false
+noindex: true
 ---
 
 A pitched roof is not described adequately by its highest point. The buyer needs to explain **which point on the sloping workface must relate to the former's outlet**. A roll-forming lift carries a compatible roof-panel roll former toward the intended receiving level. Neither that architecture nor a height label establishes that the former tilts to the roof angle or that an emerging panel follows the slope.

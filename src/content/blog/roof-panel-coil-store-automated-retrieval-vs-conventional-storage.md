@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-elevated-former-coils.webp"
 coverAlt: "A red elevated structure holds a long enclosed forming unit beside a steel building, with metal coils and puddles visible at ground level."
 coverCaption: "Coils at the ground-level work area illustrate the material that the storage and retrieval system must deliver to the next accepted handover."
 draft: false
+noindex: true
 ---
 
 Buy automated coil storage and retrieval when the qualified coil population, peak retrieval demand and available footprint justify an integrated store with a workable recovery route. Keep conventional storage when accessible planned locations, an accepted handling method and disciplined part-coil identification can serve the actual roof-panel orders on time.

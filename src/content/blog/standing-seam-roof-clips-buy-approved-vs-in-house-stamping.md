@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-profile-tooling-closeup.webp"
 coverAlt: "A silver ribbed and embossed sheet is positioned beneath a shaped metal tool in a blue and orange machine frame."
 coverCaption: "A ribbed formed sheet sits beneath a shaped tool. Match the released roof-section drawing to the specified clip schedule."
 draft: false
+noindex: true
 ---
 
 Purchase the specified clips when the project's accepted roof assembly names a supplier or part that your business has no authority to replace. Invest in stamping only for released clip designs whose system owners accept your manufacturing route and whose committed order families support tooling, inspection, finishing and traceable supply.

@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261103-coil-workshop-context.webp"
 coverAlt: "Several metal coils sit on stands behind blue and orange processing equipment in a workshop."
 coverCaption: "Workshop example. Match planned coil releases to the stock that must stay in protected storage."
 draft: false
+noindex: true
 ---
 
 Buy smaller, scheduled releases of prepainted roof-panel coil when the supplier can deliver the specified finish lots early enough for dry receipt, any required acclimation and quality release before the booked run. Pay for a conditioned buffer when booked orders need local cover and ordinary storage cannot hold that coil within the supplier's conditions. Pick one finish and have the planner replay its last cold or wet receipts, tracking when each coil was released or replaced.

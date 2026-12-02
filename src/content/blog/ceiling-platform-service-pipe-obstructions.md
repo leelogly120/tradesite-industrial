@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify clearance around existing pipes or the status of building services."
 draft: false
+noindex: true
 ---
 
 Existing pipes and services can occupy the access space beside a ceiling installation strip even when they are not the objects being worked on. The buyer needs **a located service-corridor record tied to the actual task**, with uncertain geometry and service status preserved. A line labelled pipe on a drawing does not establish its diameter, supports, surrounding fittings or whether the project has reliable current information about it.

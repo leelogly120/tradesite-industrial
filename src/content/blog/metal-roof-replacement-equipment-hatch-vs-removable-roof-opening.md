@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal roofing in the foreground borders open steel framing over the unfinished building."
 coverCaption: "Mark the engineered opening and the fixed roof sheets on the same plan before committing the forming order."
 draft: false
+noindex: true
 ---
 
 Buy an equipment roof hatch when the largest planned replacement unit can pass through its clear opening and the complete transfer route remains available with the lid open. Choose a purpose-designed removable roof section when a whole machine needs a larger clear bay and the owner can provide the handling space, temporary weather protection and reinstatement that each removal requires.

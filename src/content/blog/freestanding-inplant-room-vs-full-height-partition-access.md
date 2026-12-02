@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-raised-yard.webp"
 coverAlt: "A red mesh deck is raised above a crawler base and extended supports, with a yellow side arm visible."
 coverCaption: "Retain a large-deck platform only where the accepted room or partition work creates suitable elevated personnel positions."
 draft: false
+noindex: true
 ---
 
 **Choose a separately roofed in-plant room when the accepted brief requires a defined enclosure within the host building and its own complete roof, wall and service package. Choose full-height partitions when the required division uses the host building's envelope and the accepted design specifies connections to it.** Buy high-level access for the tasks that remain in that chosen arrangement. A low internal room does not justify a large elevated platform merely because the surrounding factory is tall.

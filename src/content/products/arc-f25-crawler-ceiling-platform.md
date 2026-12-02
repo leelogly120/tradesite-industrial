@@ -1,29 +1,34 @@
 ---
-title: "ARC-F25 Crawler Large-Deck Ceiling Work Platform (25m Class)"
-description: "ARC-F25 crawler large-deck platform for ceiling and wall-panel work. 25m catalog height class. Deck load is confirmed on RFQ."
+title: "ARC-F25 Crawler Large-Deck Ceiling Platform (25m / 12×8m Deck)"
+description: "ARC-F25 25m crawler reverse ceiling work platform: 26.7m working height (25m platform), 12×8m expanded deck (96 m²), 2.8–4 t main SWL, 30–32.6 t deadweight."
 category: "Crawler Ceiling Platforms"
 specifications:
-  "Archived Height Class": "Catalog reference — 25m class; deck load and transport confirm on RFQ"
-  "Platform load": "Confirm on RFQ"
-  "Transport size": "Confirm on RFQ"
-  "Chassis included": "Confirm on RFQ"
+  "Max Working Height": "26.7 m (25.0 m platform height)"
+  "Main Deck Size": "12.0 × 3.0 m"
+  "Expanded Deck Size": "12.0 × 8.0 m (96 m²)"
+  "Main Deck SWL": "2.8–4.0 t"
+  "Extension Deck SWL": "0.3–0.5 t"
+  "Crew Capacity": "6–10 workers"
+  "Machine Deadweight": "Approx. 30–32.6 t"
+  "Power System": "380 V / 18 kW lift + 110 kW diesel"
 images:
-  - "/images/editorial/large-deck-steel-structure.webp"
-  - "/images/editorial/ceiling-platform-underside.webp"
-  - "/images/editorial/ceiling-platform-project-data.svg"
+  - "/images/equipment/buyer-20261029-deck-hall.webp"
+  - "/images/equipment/buyer-20261103-raised-deck-hall.webp"
+  - "/images/equipment/buyer-20261103-wide-deck-yard.webp"
 features:
-  - "Large-deck catalog model for under-ceiling and wall-panel access"
-  - "25m catalog height class for RFQ screening"
-  - "Deck load, entry route, and carrier scope confirmed on RFQ"
+  - "26.7 m working height (25.0 m platform height) for high-bay warehouses & airport concourses"
+  - "12.0 × 3.0 m main deck expanding hydraulically to 12.0 × 8.0 m (96 m² work area)"
+  - "2.8–4.0 t main-deck SWL (0.3–0.5 t extension SWL) supporting 6–10 crew + ceiling panels"
+  - "380 V / 18 kW electric lifting + 110 kW diesel crawler travel with K3V63 hydraulic pump"
 faq:
-  - question: "Is ARC-F25 a 25m catalog platform I can enquire on?"
-    answer: "Yes. 25m is the catalog height class. Actual platform height, outreach, deck size, load distribution, and movement limits for your building are confirmed in the quotation package."
-  - question: "What project data speeds up a large-deck review?"
-    answer: "Reflected ceiling plans, sections, work-zone heights, obstructions, floor route and slab information, openings, the task sequence, crew and materials, power, and local access rules."
-  - question: "Is this the same as a roof-panel roll former lift?"
-    answer: "No. ARC-F25 is a work platform for ceiling and wall access. To lift a roll former, see ARC-T18, ARC-T25, or ARC-C25."
-  - question: "Which documents define the final platform?"
-    answer: "The technical schedule, approved drawings, load chart, floor-route review, and transport or packing data for the agreed arrangement."
+  - question: "Where is ARC-F25 most commonly used?"
+    answer: "High-bay PEB logistics centers, airport terminals, exhibition halls, and heavy industrial workshops with 20–26 m underside truss heights."
+  - question: "How much weight can ARC-F25 carry on its work deck?"
+    answer: "The 12×3 m main deck carries 2.8–4.0 t depending on configuration, while the side extension zones are rated separately at 0.3–0.5 t."
+  - question: "What building entry data should I share before quoting?"
+    answer: "Provide entry gate height and width, ramp gradients, column bay spacing, concrete slab thickness/bearing, and local electrical voltage."
+  - question: "Can ARC-F25 also be used for tall interior wall cladding?"
+    answer: "Yes. Its 12 m deck length lets crews align and fasten tall interior wall panels, fire partitions, and curtain-wall framing quickly."
 relatedProducts:
   - "arc-f20-crawler-ceiling-platform"
   - "arc-f31-crawler-ceiling-platform"
@@ -32,20 +37,16 @@ date: 2026-07-25
 draft: false
 ---
 
-## Enquire on a large-deck ceiling platform, not a former lift
+## 25m crawler large-deck ceiling & wall platform (26.7m working height)
 
-ARC-F25 is the 25m catalog model for buyers who need a broad working deck under a ceiling or along a wall. Warehouse, stadium, and terminal jobs belong in this conversation when a basket is too small for the crew and materials. If the job is raising a roll former, leave this page and open a truck or crawler forming-lift model instead.
+**ARC-F25** is our most versatile large-deck reverse ceiling lifting platform for high-bay industrial buildings, exhibition halls, and airport concourses. Reaching a **26.7 m working height** (**25.0 m platform height**), it replaces slow full-bay birdcage scaffolding with a mobile **96 m²** elevated work deck.
 
-## Building inputs for the deck quote
+## High-productivity overhead access
 
-Send clear height, obstructions, the indoor access path, floor or ground bearing, and the deck, crew, and tool basis, plus rescue and local rules. Add the destination, whether the carrier is included, and the timing. Deck load and the entry route stay on the RFQ.
+- **12×8 m hydraulic deck:** Main deck measures **12.0 × 3.0 m** (**2.8–4.0 t SWL**) with hydraulic side extensions to **12.0 × 8.0 m** (**0.3–0.5 t SWL**) for **6–10 installers**.
+- **Tracked stability & dual drive:** **110 kW diesel crawler undercarriage** (30% gradeability) paired with **380 V / 18 kW electric lifting** and a K3V63 main hydraulic pump.
+- **Material hoisting option:** Optional **5 t auxiliary crane** feeds ceiling sheet bundles and MEP hardware straight to the elevated platform.
 
-The configuration may change when slab data, door openings, or the workface sequence differ from the first sketch. This large-deck catalog model may not fit if the building entry or the floor route cannot accept the proposed deck.
+## Request an ARC-F25 quotation
 
-The signed technical schedule and approved drawings control the final configuration.
-
-ARCLIFT acts as an integrated equipment supplier. Ask ARCLIFT to review the ceiling workface before anyone reads the 25m label as a finished platform.
-
-**Image disclosure:** Representative editorial image — not model-specific evidence. The **AI-assisted editorial composite** shows a large-deck context beneath steelwork, not a verified ARC-F25 rating plate.
-
-Request an ARC-F25 quote on the contact form, WhatsApp +86 15515922444, or leelogly120@gmail.com.
+Send your ceiling clearance height, building door dimensions, slab bearing notes, and destination port. Standard factory reference specifications are listed above; final configuration, stowed dimensions, and load chart are confirmed in your signed quotation package.

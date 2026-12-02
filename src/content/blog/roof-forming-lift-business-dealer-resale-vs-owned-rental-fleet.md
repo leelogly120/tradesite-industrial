@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-forming-line-truck.webp"
 coverAlt: "A long machine assembly extends above a green-sided truck bed inside a workshop."
 coverCaption: "Resale and fleet ownership need different continuing arrangements for the same equipment category."
 draft: false
+noindex: true
 ---
 
 Choose dealer resale when your business can specify, supply and hand over machinery but cannot fund and resource a complete hire cycle. Build an owned fleet when accepted compatible bookings cover that cycle's cost over the defined planning period, named providers cover inspection, maintenance, transport and staffing, and the asset calendar has no conflicting commitments. Use a mixed model only with separately identified sales and fleet assets, commitments and costs.

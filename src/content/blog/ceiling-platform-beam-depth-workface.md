@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify access to a recessed ceiling face or a permitted platform position."
 draft: false
+noindex: true
 ---
 
 A ceiling task can lie above the underside of a deep beam while the proposed platform sits below it. A general ceiling-height figure then hides the real question: **does the actual proposed arrangement address the recessed fixing face, rather than merely the open space beneath the structure?** A broad deck is relevant to ceiling work, but its width does not establish access around a beam or the position of people and materials.

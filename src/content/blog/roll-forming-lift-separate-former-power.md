@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot split two power loads."
 draft: false
+noindex: true
 ---
 
 Write the lift, the former, and any feed equipment as three power rows. One number does not cover three machines. Screen the height class while the rows are open, and do not add the rows together in your head. How the machines meet is in the [electrical interface guide](/blog/roll-forming-line-electrical-control-interfaces/). The line they belong to is in the [line specification](/blog/roll-forming-line-specification-long-span-roof-panels/).

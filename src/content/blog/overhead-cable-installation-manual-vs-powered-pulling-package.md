@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-top.webp"
 coverAlt: "A red mesh deck has perimeter rails, cables and separate orange boom structures above its working surface."
 coverCaption: "A cable-installation purchase must distinguish personnel access from every equipment and pulling-force interface."
 draft: false
+noindex: true
 ---
 **Choose a planned manual cable-placement method only when the contractor accepts the effort and control for the actual cable and route. Buy a complete engineered powered-pulling package when the contractor's route assessment rules out its planned manual method.** Have the electrical contractor issue its route, pull assessment and work method first, then price the full placement operation and separate personnel access. Purchasing a stronger puller alone does not complete that method.
 

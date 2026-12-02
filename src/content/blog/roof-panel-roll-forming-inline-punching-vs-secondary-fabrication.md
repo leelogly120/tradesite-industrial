@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-profile-cutter.webp"
 coverAlt: "A shaped metal cutting tool is mounted inside a blue workshop machine frame."
 coverCaption: "Tool shape is a defined part of the equipment purchase and must follow the required product."
 draft: false
+noindex: true
 ---
 
 Choose inline punching or notching for repeated, released features that belong to a stable panel product and justify dedicated tooling and integration. Keep variable project details in a separately purchased fabrication operation when locations change late or volumes do not support the integrated process. Compare the cost of an accepted completed panel, including revision control and any remaining operations, before buying extra stations for the line.

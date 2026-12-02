@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines with silver rollers stand beside loose roller shafts inside a workshop."
 coverCaption: "Separate the line's finished-sheet output from the pack that a carrier can collect."
 draft: false
+noindex: true
 ---
 
 Buy automatic packaging when repeat roof-panel pack families account for enough dispatched orders to keep the complete packaging cell economically occupied. Staff a flexible packing station for mixed lengths, unusual profiles, split-site deliveries and changing protection details when those orders would continue to need a separate crew alongside automation.

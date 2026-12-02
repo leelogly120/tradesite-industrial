@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-cover.webp"
 coverAlt: "Suspended steel coil beside red vehicle-mounted lifting apparatus"
 coverCaption: "Reference photograph showing a suspended coil beside vehicle-mounted apparatus. It does not verify an approved handling method, included coil equipment or the scope of this purchase."
 draft: false
+noindex: true
 ---
 
 A useful roll-forming lift lead-time discussion identifies the decisions and inputs needed before a supplier can commit to a defined delivery boundary. Machine records, panel requirements, chassis selection, packing and destination work can affect different parts of that discussion. Ask which dependencies remain open rather than requesting one duration for an unidentified package.

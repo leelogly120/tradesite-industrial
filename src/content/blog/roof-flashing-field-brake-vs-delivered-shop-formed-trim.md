@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-panel-samples.webp"
 coverAlt: "Blue and orange forming lines stand in a workshop; short formed metal panel pieces lie beside the outlet."
 coverCaption: "Short formed pieces sit by a roll former. List the separate flashing parts and decide where each can receive its final dimensions."
 draft: false
+noindex: true
 ---
 
 Deploy a portable field brake when late site dimensions recur, blank material can reach the work area and representative parts fit the offered equipment and skills. Order finished shop trim when dimensions can be released early and long, complex or finish-sensitive parts travel successfully to their installation positions.

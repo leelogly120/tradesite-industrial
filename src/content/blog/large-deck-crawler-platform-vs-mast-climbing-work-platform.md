@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-yard.webp"
 coverAlt: "Green crawler lifting equipment with a broad raised deck and extended supports outside a factory."
 coverCaption: "Compare the deck's working orientation and its ground footprint with the actual workface."
 draft: false
+noindex: true
 ---
 
 **Shortlist a large-deck crawler platform for ceiling or wall work that requires a series of reachable positions along a usable floor route. Obtain a specialist mast-climbing proposal for sustained work along a vertical facade. Choose between complete site arrangements, including base design and relocation; a similar platform length or headline height does not make the two systems interchangeable.**

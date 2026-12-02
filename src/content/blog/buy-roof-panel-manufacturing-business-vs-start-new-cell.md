@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-forming-lines-workshop.webp"
 coverAlt: "Two blue forming lines stand in a workshop beside loose tooling shafts."
 coverCaption: "Machinery is one part of an operating business; its products, people and continuing arrangements need separate evidence."
 draft: false
+noindex: true
 ---
 
 Buy an existing roof-panel business only when a professionally reviewed transaction transfers the complete operating resources needed for your intended products and customer commitments. Start a new production cell when the required product, premises, team and supply routes must be built independently or the offered enterprise does not fit that plan. A used forming machine alone is an equipment purchase, not an operating-business acquisition.

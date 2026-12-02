@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-line-frame.webp"
 coverAlt: "Forming rollers and grey machine plates with blue bearing blocks fill the foreground of a workshop."
 coverCaption: "The forming equipment is one defined part of a purchase that adds a separate material-application process."
 draft: false
+noindex: true
 ---
 
 Buy specified factory-applied condensation-control roof panels when demand is occasional or your business lacks a supported application process. Add a dedicated membrane-application operation only when repeat orders, the material supplier's process requirements, forming compatibility and finished-product acceptance justify the complete investment. Owning a roof-panel former alone does not supply this additional product capability.

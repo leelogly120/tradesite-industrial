@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-raised-deck-hall.webp"
 coverAlt: "A broad red work deck is raised beneath white roof framing above a crawler base in an unfinished hall."
 coverCaption: "The accepted building system determines which support and completion tasks require personnel access."
 draft: false
+noindex: true
 ---
 
 **Buy the specialist-accepted exclusion system for the actual building problem, then purchase the access its installation retains. Compare a defined net/support package with a defined rigid-lining package only when the appointed building and ecology providers accept those alternatives.** Include service access, maintenance and facility handback in the comparison. Personnel-platform supply is separate from exclusion design or any treatment work.

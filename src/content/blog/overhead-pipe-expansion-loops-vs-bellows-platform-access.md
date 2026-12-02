@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A red broad-deck crawler platform stands raised beneath the steel roof of an unfinished industrial hall."
 coverCaption: "Include the overhead workface and the unfinished floor route in the pipework access package."
 draft: false
+noindex: true
 ---
 
 Choose an engineered pipe expansion loop when its complete envelope fits the coordinated overhead route and the released support arrangement suits the building. Choose a bellows package when the required movement and available space justify that arrangement, with its anchors, guides and service access included in the accepted design. Compare installed pipework for the same operating duty, then select personnel access for its actual workfaces. A bellows unit price and a length of bent pipe are different purchase boundaries.

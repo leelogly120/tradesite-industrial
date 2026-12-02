@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-yard.webp"
 coverAlt: "A green crawler platform stands raised in a yard with its support legs on the ground."
 coverCaption: "Price the work positions and the transitions between them as separate parts of the platform duty."
 draft: false
+noindex: true
 ---
 
 Pay for an elevated-travel capability when the actual equipment documents permit the required movement, the site accepts its complete route and repeated task transitions create a measured commercial advantage. Choose a repositioned arrangement when the work consists of separate released positions or the route cannot support that travel duty. A tracked base alone answers neither question.

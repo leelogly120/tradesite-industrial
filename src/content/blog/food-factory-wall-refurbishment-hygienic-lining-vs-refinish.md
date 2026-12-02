@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-wall-access-frame.webp"
 coverAlt: "An orange crawler-mounted access frame provides vertical personnel positions beside a factory wall."
 coverCaption: "The accepted wall-renewal scope determines the preparation, junction and finishing tasks requiring access."
 draft: false
+noindex: true
 ---
 
 **Buy a specified refinish when the assessed retained wall supports that route and the facility's quality team accepts the proposed finish and cleaning requirements. Buy a complete lining and substrate-repair package when the released design requires renewal beyond the existing surface.** Include production protection, junction completion and QA handback in both costs. A new white finish is not a sanitation certificate or automatic permission to restart production.

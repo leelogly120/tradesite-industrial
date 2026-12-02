@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-roller-bed-perspective.webp"
 coverAlt: "Shaped silver rollers and a side-drive chain extend along a blue forming-machine frame."
 coverCaption: "The supplier's actual arrangement identifies which components drive the material and which form its profile."
 draft: false
+noindex: true
 ---
 
 **Choose a separate-drive/forming proposal when its documented trial and complete support case serve your required product and material changes. Choose a driven-forming-roll configuration when it meets the same accepted output, order mix and maintenance requirements at the better complete cost. Compare actual offered systems using common input material and product criteria.** Do not select the architecture from a universal promise that one roller material prevents every surface or shape defect.

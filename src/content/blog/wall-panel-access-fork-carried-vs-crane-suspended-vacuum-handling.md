@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-vertical-wall-access-frame.webp"
 coverAlt: "A red upright personnel-access structure stands beside a metal-clad industrial building with an open yard approach."
 coverCaption: "Define fixing-crew positions separately from the equipment presenting the panel."
 draft: false
+noindex: true
 ---
 
 Buy a documented fork-carried vacuum package when its actual carrier and adapter present every nominated panel and remain available for the required slots. Choose an accepted crane-suspended package where its geometry serves positions the fork route excludes or competing carrier work makes that route incomplete. When both complete the same wall on time, choose the lower complete handling and personnel-access cost, including exceptions and returns. Shortlist ARC-F25 for separate repeated fixing and sealing positions served by its configuration. First put panel, device, carrier and people positions on one wall section and floor plan, then request both complete offers.

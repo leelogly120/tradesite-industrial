@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-port-handling.webp"
 coverAlt: "Green folded equipment stands on a cargo-vessel deck beneath a crane hook and spreader, with a truck in front."
 coverCaption: "Match shipment protection to the complete equipment route and its handling boundaries."
 draft: false
+noindex: true
 ---
 
 **Buy suitable cargo cover when the business cannot accept the remaining shipment loss after the actual carrier-liability terms and any existing policy are assessed. Rely on existing arrangements only when the appointed insurance adviser and commercial owner establish the applicable protection and explicitly accept the retained exposure.** A freight provider having insurance does not automatically insure the buyer's machine for its complete purchase value.

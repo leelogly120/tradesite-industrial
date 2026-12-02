@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-top.webp"
 coverAlt: "A red mesh work deck with perimeter rails, cables and orange auxiliary arms is seen from above beside workshop buildings."
 coverCaption: "Allocate the elevated personnel workface separately from the conveyor and its component-handling equipment."
 draft: false
+noindex: true
 ---
 
 **Choose an overhead conveyor when the specified product can use its proposed suspended carrier, the building accepts the supports, and the route preserves required floor circulation. Choose a floor conveyor when the process needs base-supported product presentation or the overhead route cannot meet those conditions.** Compare complete qualifying systems through the same transfer stations, including installation and service access. Floor area saved along a track is only one part of that purchase.

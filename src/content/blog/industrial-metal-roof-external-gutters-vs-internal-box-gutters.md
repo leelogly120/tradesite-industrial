@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets overlook uncovered steel roof framing and construction areas."
 coverCaption: "The sheet field ends at a construction boundary; locate the collection channel and adjoining supports on its issued edge section."
 draft: false
+noindex: true
 ---
 
 Choose external eaves gutters when the building geometry and accepted discharge layout allow collection at the outside edge with practical maintenance access. Buy internal box gutters when the roof arrangement requires internal collection and the designed support, overflow route and servicing package are funded together. Mark the water collection lines on the roof plan before releasing panel lengths. For a simple roof with an accepted external discharge route, start the comparison at the eaves; internal collection needs a specific geometric or operational reason.

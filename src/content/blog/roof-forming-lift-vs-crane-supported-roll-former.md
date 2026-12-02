@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-crawler-line-low.webp"
 coverAlt: "A blue forming line rests on a low red crawler lifting assembly with supports extended outside a workshop."
 coverCaption: "The forming line and its dedicated supporting machine are visible together in this low-position arrangement."
 draft: false
+noindex: true
 ---
 
 Choose a dedicated roof-forming lift when repeated projects justify an owned, compatible line-and-lift package and each site can provide its working position. Compare a specialist crane-supported forming system when the roof product supplier offers that complete production method and the project can reserve the required crane throughout its occupation. A crane already on site is useful only if its actual duties, configuration and booking support that production assignment.

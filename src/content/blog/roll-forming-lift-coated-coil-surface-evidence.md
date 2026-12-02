@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify coating identity, finish acceptance or current forming capability."
 draft: false
+noindex: true
 ---
 
 A coated-coil enquiry needs to explain what the finished panel should look like, where that appearance matters and which material the buyer actually intends to supply. A colour name and a photograph of a good-looking panel leave important questions open. The practical output is a face-and-sample package that lets the tooling provider respond to the same cosmetic requirement the project intends to judge.

@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-former-entry.webp"
 coverAlt: "A blue forming line carries silver profile pieces beside a control console in a workshop."
 coverCaption: "Allocate the repeated panel and flashing products to their actual machine cells."
 draft: false
+noindex: true
 ---
 
 Choose a dedicated trim roll-forming cell when it completes the recurring flashing family on accepted materials and costs less, including retained special work, than qualified folding over the same ownership period. Keep parts on a programmable folder when changing sections or small mixed orders make dedicated tooling and stock preparation uneconomic, or the former excludes recurring geometry. First issue the repeat-part register and a real mixed week of orders; compare incoming stock through accepted packed trims.

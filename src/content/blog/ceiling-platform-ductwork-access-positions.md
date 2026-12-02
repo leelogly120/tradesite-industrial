@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify ductwork reach, task suitability or a permitted platform position."
 draft: false
+noindex: true
 ---
 
 A duct can be an obstruction in one access enquiry and the object being worked on in another. When it is the task object, knowing its lowest point is not enough. The buyer needs to identify which side, underside or other face the appointed trade must reach and which positions a proposed platform actually addresses. The useful output is a task-face map, with hidden or unresolved sides kept visible in the equipment comparison.

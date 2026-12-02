@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming-machine beds and loose roller shafts occupy a workshop."
 coverCaption: "Plan flashing capacity alongside the roof-panel workshop whose orders it must complete."
 draft: false
+noindex: true
 ---
 
 Choose a single-direction folder when your actual roof-flashing range has an accepted bending and turning sequence that the available crew can complete economically. Buy an offered up-and-down folder when repeated opposite bends and long-blank turns constrain the order book, and a complete-batch trial shows that removing those actions justifies the additional machine cost. Start with released flashing drawings and measure loading through accepted stacking.

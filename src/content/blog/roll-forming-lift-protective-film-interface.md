@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify protective-film compatibility, process settings or forming performance."
 draft: false
+noindex: true
 ---
 
 Protective film should appear as an identified condition of the proposed input, not a detail left to a photograph or a later conversation. The buyer needs to explain which face is covered, what actual material information is available and what condition is expected in the delivered panel. The useful output is a material-state brief that asks the provider which interface questions it needs answered before its equipment proposal can be meaningful.

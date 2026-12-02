@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-profiled-sheet.webp"
 coverAlt: "A silver wavy-profiled metal sheet lies across the rollers of a blue forming line with a control cabinet alongside."
 coverCaption: "A formed sheet is one element of an installed roof. Identify who undertakes each obligation for the finished building."
 draft: false
+noindex: true
 ---
 
 Choose the roof manufacturer's weathertightness program when the owner's contract requires that undertaking and the specified system, producer, installer and review stages qualify. Buy separate product and installation undertakings only where the owner accepts their written scope and the responsible parties can deliver the agreed remedy.

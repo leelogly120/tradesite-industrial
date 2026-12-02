@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261031-crawler-line-low.webp"
 coverAlt: "A blue forming bed rests on a low red crawler-mounted assembly outside an industrial building."
 coverCaption: "Describe the former, crawler and included items as one sale boundary before comparing disposal routes."
 draft: false
+noindex: true
 ---
 
 Choose an actual auction proposal when its sale timetable, bidding terms, fees and collection arrangements meet your release deadline and accepted downside. Choose negotiated sale when retaining price-acceptance control and finding a buyer for the particular configuration justify the extra holding time and selling work. Before appointing either route, use the same review deadline to compare net cash received, physical removal and the funded outcome if the asset remains unsold. Select the route whose accepted downside still leaves the retirement plan workable.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Silver ribbed roofing adjoins an open strip of roof framing with loose sheet pieces in the foreground."
 coverCaption: "Name the protected receiving position and distinguish the construction period from later roof maintenance."
 draft: false
+noindex: true
 ---
 
 Buy permanent engineered edge protection where the owner needs repeated roof access and the project can commission the relevant protection in time for the roofing work. Select temporary collective protection where the construction sequence needs a different arrangement, and include a funded access plan for later maintenance in the owner's handover.

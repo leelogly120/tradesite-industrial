@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261102-profile-tooling-closeup.webp"
 coverAlt: "A shaped silver cutoff blade sits over a ribbed sheet inside a red and blue machine frame."
 coverCaption: "The blade follows the ribs and valleys. Use the approved tool and panel drawings to identify the matching set."
 draft: false
+noindex: true
 ---
 
 Regrind the approved knife set when the toolmaker identifies both members, accepts the damage as recoverable and documents that enough stock will remain after grinding to retain the approved contour and setup. Buy the correct matched replacement when a member is rejected, the allowance is exhausted or the restored set falls outside the maker's limits. Give both bids the same release test on production material. Before sending tools out, ask maintenance to save the set identifiers and QA to keep a suspect cut next to an accepted sample.

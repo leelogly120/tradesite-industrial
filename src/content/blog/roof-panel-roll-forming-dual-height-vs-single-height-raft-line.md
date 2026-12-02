@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-former-entry.webp"
 coverAlt: "A metal section sits between shaped rollers on a blue forming bed beside a raised control screen and side chains."
 coverCaption: "Map the complete product route through the forming bed, entry and cutting equipment."
 draft: false
+noindex: true
 ---
 
 Choose a supported dual-height line when keeping two fixed profile trains installed avoids a raft-exchange resource conflict and the complete entry, cutting and receiving arrangement accepts both pass levels. Choose a single-height rafted line when a fixed pass level is necessary and the funded handling, preparation and storage arrangement makes tooling exchange practical. When both fit, award the lower complete cost over the same two-profile order sequence. Put both material paths on a supplier-issued elevation before accepting either machine price.

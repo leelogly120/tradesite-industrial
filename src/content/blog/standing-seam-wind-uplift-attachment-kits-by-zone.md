@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-roof-panels.webp"
 coverAlt: "Parallel raised seams run along pale roof panels with a green line resting across the sheets."
 coverCaption: "Long runs of roof sheet can cross several wind zones. Locate each zone and its attachment detail on the issued drawings."
 draft: false
+noindex: true
 ---
 
 Buy one standing-seam wind-attachment package when the designer accepts the same uplift components and pattern for all zones and that option has the lower total installed cost. Buy zone-specific kits when the released uplift pattern or components vary by position. Obtain the engineer's roof-zone map and attachment drawing before pricing either route, and preserve the separate details for panel movement.

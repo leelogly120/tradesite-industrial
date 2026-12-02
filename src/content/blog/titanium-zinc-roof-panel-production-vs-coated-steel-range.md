@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-roller-row.webp"
 coverAlt: "Shaped silver rollers extend along a blue and grey forming-machine frame."
 coverCaption: "A new roof metal needs a defined forming and detailing process before its tooling is ordered."
 draft: false
+noindex: true
 ---
 
 Enter titanium-zinc roof-panel production when repeat orders specify accepted zinc assemblies, the business can supply their details and components, and a demonstrated material/tooling process supports the work. Retain coated steel as the base range and purchase specialist zinc panels when demand is occasional or fabrication resources remain unfunded. Budget the zinc fabrication team, working environment and complete component basket alongside the available line hours. Cost one complete zinc roof-material order before allocating capital to the new range.

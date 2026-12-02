@@ -10,6 +10,7 @@ coverAlt: "A low red work deck and gray lifting assembly stand on a crawler base
 coverCaption: "Compare the energy package against the whole machine, its working cycle and the owner’s service resources."
 articleStandard: "buyer-2026-11-19"
 draft: false
+noindex: true
 ---
 
 **Choose an offered lithium-ion system when its documented duty covers the ceiling-work cycle, its charging arrangement fits the real breaks, and destination support makes the complete package worth buying. Choose lead-acid when the required work fits its documented duty and the owner can provide its charging and care resources. Separate flooded batteries from AGM before comparing prices.** First send the work sequence and available charging windows to the equipment maker; compare complete platform proposals against that same schedule. When both complete offers meet it, select the lower supported ownership total over the same buyer-approved period.

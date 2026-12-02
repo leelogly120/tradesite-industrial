@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-deck-underside.webp"
 coverAlt: "The underside of a red mesh work deck is raised between white steel members in an unfinished hall."
 coverCaption: "Broad-deck construction access needs a separate plan from access inside a handed-over clean area."
 draft: false
+noindex: true
 ---
 
 Complete bulky ceiling installation before clean handover when the programme allows the equipment to leave before the final cleaning and release sequence. For work after handover, select access through the facility's approved contamination-control and entry process. Keep a construction platform on that later shortlist only when its actual configuration and proposed method satisfy the facility's stated requirements.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-coil-workshop-context.webp"
 coverAlt: "Metal coils and strip share a workshop with a blue machine, motors and sheet offcuts."
 coverCaption: "Existing material resources are useful inputs, but the panel business still needs its own accepted production route."
 draft: false
+noindex: true
 ---
 
 Add roof-panel forming when committed orders match the proposed tooling and material route, the missing production resources are funded, and the complete internal route either costs less than accepted outside supply or fills a documented delivery/product gap that route cannot serve. Keep buying finished panels when those conditions are absent. Use purchased panels for a defined market trial before treating prospects as production demand.

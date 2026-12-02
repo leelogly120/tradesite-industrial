@@ -2,27 +2,214 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { EQUIPMENT_CATALOG } from '../lib/equipment-catalog';
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
+
+const workshopGallery = [
+  {
+    src: '/images/equipment/buyer-20261103-low-deck-workshop.webp',
+    width: 1600,
+    height: 1200,
+    alt: 'Heavy steel boom and crawler undercarriage under overhead crane in fabrication workshop',
+    caption: 'Heavy steel boom & crawler undercarriage fabrication bay in Henan, China.',
+  },
+  {
+    src: '/images/equipment/buyer-20261027-forming-line.webp',
+    width: 1600,
+    height: 1200,
+    alt: 'Roof-panel standing-seam roll forming machine assembled in workshop with safety guards',
+    caption: 'Roof-panel roll forming line assembly and pre-delivery test-rolling.',
+  },
+  {
+    src: '/images/equipment/buyer-20261028-truck-dispatch.webp',
+    width: 800,
+    height: 600,
+    alt: 'Completed roof-panel roll forming equipment loaded onto flatbed truck for delivery',
+    caption: 'Completed forming lines loaded for factory dispatch.',
+  },
+  {
+    src: '/images/equipment/buyer-20261031-container-rear.webp',
+    width: 1200,
+    height: 1600,
+    alt: 'High-altitude roll forming lift packed inside 40HQ shipping container for export',
+    caption: 'Modular 40HQ export container loading with secured steel bracing.',
+  },
+];
 ---
-<BaseLayout title="About ARCLIFT Equipment — Roof Panel Lift Platforms"
-  description="ARCLIFT Equipment Co., Ltd. supplies truck-mounted and crawler roof-panel roll former lift platforms and large-deck work platforms from Xinxiang, Henan, China."
-  ogImage="/images/equipment/transport-real-cover.webp" transparentNav={false}>
-  <section class="a2-page-head a2-shell"><p class="a2-eyebrow">About ARCLIFT</p><h1>Roof-panel lift platforms<br />selected around your job.</h1><p class="a2-lead">Equipment supply for roof-panel forming at height, ceiling installation, and wall-panel access.</p></section>
-  <section class="a2-shell about-intro" aria-labelledby="about-title">
-    <figure><img src="/images/equipment/transport-real-cover.webp" width="744" height="419" alt="Folded red crawler lifting equipment carried on a low-bed trailer" fetchpriority="high" /><figcaption>Crawler equipment on a low-bed carrier. A reference scene for equipment and transport planning.</figcaption></figure>
-    <div><p class="a2-eyebrow">Xinxiang, Henan, China</p><h2 id="about-title">ARCLIFT Equipment Co., Ltd.</h2><p>ARCLIFT Equipment Co., Ltd. is an integrated equipment supplier and technical selection and supply partner based in Xinxiang, Henan, China. We help contractors, distributors, and importers specify truck-mounted and crawler lifts that carry compatible roof-panel or standing-seam roll formers, plus large-deck platforms for under-ceiling work.</p><p>We connect the equipment arrangement with building height, site access, and delivery requirements — then quote a clear supply scope. Factory photography and export-document scans are added here only when the real files are available.</p><a class="a2-text-link" href="/contact/?request=quote">Get a quote →</a></div>
+<BaseLayout
+  title="About ARCLIFT — High-Altitude Roll Forming Lift Supplier"
+  description="ARCLIFT Equipment Co., Ltd. (Xinxiang, Henan, China) supplies truck-mounted & crawler high-altitude roof-panel roll forming lifts and large-deck ceiling platforms worldwide."
+  ogImage="/images/equipment/buyer-20261103-low-deck-workshop.webp"
+  transparentNav={false}
+>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'ARCLIFT Equipment Co., Ltd.',
+    url: siteUrl,
+    logo: `${siteUrl}/images/logo.png`,
+    description: 'Integrated equipment supplier and export partner for truck-mounted and crawler roof-panel roll former lifts and crawler large-deck ceiling work platforms, based in Xinxiang, Henan, China.',
+    email: 'leelogly120@gmail.com',
+    telephone: '+86 15515922444',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Xinxiang',
+      addressRegion: 'Henan',
+      addressCountry: 'CN',
+    },
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: '+86 15515922444',
+      email: 'leelogly120@gmail.com',
+      contactType: 'sales',
+      availableLanguage: ['English', 'Chinese'],
+    },
+  })} />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: 'About', item: `${siteUrl}/about/` },
+    ],
+  })} />
+
+  <section class="a2-page-head a2-shell">
+    <p class="a2-eyebrow">About ARCLIFT · Xinxiang, Henan, China</p>
+    <h1>Built for steel-structure roofers &amp; international importers.</h1>
+    <p class="a2-lead">Specialized high-altitude roof-panel roll forming lifts (12–32 m) and 12×8 m reverse ceiling work platforms (20–35 m), configured for global export and local jobsite realities.</p>
   </section>
-  <section class="about-band" aria-labelledby="scope-title"><div class="a2-shell"><div class="about-heading"><p class="a2-eyebrow">Equipment scope</p><h2 id="scope-title">Four application groups.<br />One clear starting point.</h2></div><div class="about-families">{EQUIPMENT_CATALOG.map((family,index)=><article><span>0{index+1}</span><h3><a href={`/products/#${family.id}`}>{family.name}</a></h3><p>{family.description}</p></article>)}</div><p class="about-related">The forming-machine interface is part of system selection. Explore <a href="/products/#roll-forming-machines">related forming-equipment references</a>.</p></div></section>
-  <section class="a2-shell about-process" aria-labelledby="process-title"><div class="about-heading"><p class="a2-eyebrow">Working with ARCLIFT</p><h2 id="process-title">From the task to the supply scope.</h2><p>Begin with the job you need to do. Detailed documents can follow as the arrangement takes shape.</p></div><ol>
-    <li><span class="step">01</span><h3>Tell us about the work</h3><p>Share the roof-panel profile or installation task, target work area, project location and any equipment you already have.</p><p class="result"><strong>Starting point:</strong> a shared description of the application.</p></li>
-    <li><span class="step">02</span><h3>Match the configuration</h3><p>Bring the lift, forming machine or work deck together with the site route, setup footprint, power and transport requirements.</p><p class="result"><strong>Selection:</strong> the proposed equipment arrangement and its interfaces.</p></li>
-    <li><span class="step">03</span><h3>Define what is included</h3><p>Separate supplied equipment, agreed options, locally sourced items and assembly responsibilities. Identify the drawings and technical documents available for that proposal.</p><p class="result"><strong>Proposal:</strong> an equipment schedule and a clearly stated supply scope.</p></li>
-  </ol></section>
-  <section class="a2-shell about-details" aria-labelledby="proposal-title"><div><h2 id="proposal-title">Useful detail for a purchasing decision.</h2><p>A project quote should identify the height datum, loads and load distribution, machine or deck dimensions, support footprint, transport envelope, and power or control arrangement.</p><p>Catalog height classes on this site are orientation for RFQ. The technical schedule and drawings establish the order. Destination requirements and site approval stay with the responsible parties for the project.</p></div><aside><h3>Contact ARCLIFT</h3><p>Legal name: ARCLIFT Equipment Co., Ltd.</p><p>Xinxiang, Henan, China</p><a href="mailto:leelogly120@gmail.com">leelogly120@gmail.com</a><a href="https://wa.me/8615515922444">WhatsApp: +86 15515922444</a><a class="a2-button" href="/contact/">Get a quote</a></aside></section>
-  <script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'Organization',name:'ARCLIFT Equipment Co., Ltd.',url:siteUrl,description:'Integrated equipment supplier and technical selection and supply partner for roof-panel forming lifts and ceiling or wall work platforms.',email:'leelogly120@gmail.com',contactPoint:{'@type':'ContactPoint',telephone:'+86 15515922444',email:'leelogly120@gmail.com',contactType:'sales',availableLanguage:['English','Chinese']}})} />
+
+  <section class="a2-shell about-intro" aria-labelledby="about-title">
+    <figure>
+      <img src="/images/equipment/buyer-20261101-crawler-former-yard.webp" width="1600" height="1200" alt="Crawler hydraulic lift carrying a roof-panel roll forming machine in factory test yard" fetchpriority="high" />
+      <figcaption>Crawler high-altitude lifting platform staged with mounted roll former during factory inspection.</figcaption>
+    </figure>
+    <div>
+      <p class="a2-eyebrow">Our Role &amp; Supply Hub</p>
+      <h2 id="about-title">ARCLIFT Equipment Co., Ltd.</h2>
+      <p>Located in <strong>Xinxiang, Henan Province</strong> — the heart of China's lifting equipment and steel-structure manufacturing belt — ARCLIFT Equipment Co., Ltd. is a dedicated international equipment supplier and technical export partner for PEB contractors, roofing specialists, and machinery distributors across Southeast Asia, the Middle East, South Asia, Oceania, and the Americas.</p>
+      <p>Rather than offering generic scissor lifts, we focus strictly on two high-impact jobsite systems: <strong>elevated roll-forming lifts</strong> that bring your roof-panel machine up to eave level, and <strong>large-deck crawler platforms</strong> that give ceiling and wall crews a 96 m² mobile workspace overhead.</p>
+      <a class="a2-text-link" href="/contact/?request=quote">Request a quote or factory video →</a>
+    </div>
+  </section>
+
+  <section class="workshop-section" aria-labelledby="workshop-title">
+    <div class="a2-shell">
+      <div class="about-heading">
+        <p class="a2-eyebrow">Workshop &amp; Export Dispatch</p>
+        <h2 id="workshop-title">Real equipment, real workshop assembly &amp; 40HQ loading.</h2>
+        <p>Every unit undergoes hydraulic pressure testing, elevation cycles, and pre-shipment photo/video inspection before export packing.</p>
+      </div>
+      <div class="workshop-grid">
+        {workshopGallery.map(item => (
+          <figure class="workshop-card">
+            <img src={item.src} width={item.width} height={item.height} alt={item.alt} loading="lazy" />
+            <figcaption>{item.caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="about-band" aria-labelledby="scope-title">
+    <div class="a2-shell">
+      <div class="about-heading">
+        <p class="a2-eyebrow">Equipment Scope</p>
+        <h2 id="scope-title">Four product series covering 12m to 35m projects.</h2>
+      </div>
+      <div class="about-families">
+        {EQUIPMENT_CATALOG.map((family, index) => (
+          <article>
+            <span>0{index + 1}</span>
+            <h3><a href={`/products/#${family.id}`}>{family.name}</a></h3>
+            <p>{family.description}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="a2-shell about-process" aria-labelledby="process-title">
+    <div class="about-heading">
+      <p class="a2-eyebrow">How We Work With Buyers</p>
+      <h2 id="process-title">Clear engineering from first inquiry to unloading at port.</h2>
+    </div>
+    <ol>
+      <li>
+        <span class="step">01</span>
+        <h3>Match Model &amp; Roll Former</h3>
+        <p>Tell us your eave height (12–35 m), panel profile or existing roll former mass, and site ground conditions. We shortlist the exact truck or crawler lift within 24 hours.</p>
+        <p class="result"><strong>Deliverable:</strong> Technical schedule, load chart &amp; FOB/CIF quotation.</p>
+      </li>
+      <li>
+        <span class="step">02</span>
+        <h3>Customize Power, Chassis &amp; Packing</h3>
+        <p>We align destination grid voltage (380V/415V/440V), optional 5 t crane or ceiling deck, and either complete truck supply or 40HQ container packing for local chassis mounting.</p>
+        <p class="result"><strong>Deliverable:</strong> Signed drawings, chassis interface &amp; packing list.</p>
+      </li>
+      <li>
+        <span class="step">03</span>
+        <h3>Test, Ship &amp; Commission</h3>
+        <p>Production typically runs 15–25 days after deposit, followed by full elevation test videos, export packing, and remote assembly/commissioning support on arrival.</p>
+        <p class="result"><strong>Deliverable:</strong> Inspection video, shipping docs &amp; ongoing spare parts support.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="a2-shell about-details" aria-labelledby="proposal-title">
+    <div>
+      <h2 id="proposal-title">Why contractors &amp; distributors choose ARCLIFT</h2>
+      <p><strong>No guesswork on compatibility:</strong> We engineer lift mounting brackets, electrical cabinets, and hydraulic tie-ins around your exact roof-panel roll former (760, 820, 470, 840, 900, or custom profiles).</p>
+      <p><strong>Export-first logistics:</strong> Models like <a href="/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/">ARC-T25HQ</a> and our 2.28 m container-width crawler lifts are designed specifically to reduce ocean freight costs and simplify local truck registration.</p>
+      <p><strong>Transparent documentation:</strong> Standard factory reference specs are published openly on our product pages; final configuration, drawings, and rated load charts are confirmed in your signed quotation package.</p>
+    </div>
+    <aside>
+      <h3>Contact ARCLIFT Sales</h3>
+      <p><strong>ARCLIFT Equipment Co., Ltd.</strong></p>
+      <p>Xinxiang, Henan Province, China</p>
+      <p>Reply time: Within 12–24 hours (Mon–Sat)</p>
+      <a href="https://wa.me/8615515922444" target="_blank" rel="noopener">WhatsApp: +86 15515922444</a>
+      <a href="mailto:leelogly120@gmail.com">Email: leelogly120@gmail.com</a>
+      <a class="a2-button a2-button--orange" href="/contact/?request=quote">Request a Quote →</a>
+    </aside>
+  </section>
+
   <style>
-    .about-intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding-bottom:64px}.about-intro figure{margin:0}.about-intro img{width:100%;height:auto;display:block;object-fit:contain}.about-intro figcaption{font-size:13px;color:#526570;line-height:1.5;padding-top:12px}.about-intro h2,.about-heading h2,.about-details h2{font-size:38px;color:#123b50;margin:0}.about-intro p,.about-details p{margin:20px 0;line-height:1.65}.about-band{padding-block:60px;background:#eaf0f3}.about-heading{max-width:760px;margin-bottom:36px}.about-heading p:not(.a2-eyebrow){margin-top:20px}.about-families{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}.about-families article{border-top:1px solid #b3c5cf;padding-top:18px}.about-families span,.step{font-size:14px;color:#a94808;letter-spacing:.08em}.about-families h3{font-size:25px;margin:14px 0}.about-families h3 a{color:#123b50}.about-families h3 a:hover{text-decoration:underline}.about-families p{font-size:16px;line-height:1.6}.about-related{font-size:16px;margin:30px 0 0}.about-related a{color:#123b50;text-decoration:underline}.about-process{padding-block:64px}.about-process ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px;margin:0;padding:0}.about-process li{border-top:1px solid #c4d0d7;padding-top:20px}.about-process h3{font-size:27px;color:#123b50;margin:16px 0}.about-process p{font-size:17px;line-height:1.65}.about-process .result{font-size:15px;background:#f4f7f8;padding:15px;margin-top:20px}.about-details{border-top:1px solid #c4d0d7;padding-block:50px 70px;display:grid;grid-template-columns:1.4fr 1fr;gap:80px}.about-details aside{background:#eaf0f3;padding:30px;align-self:start}.about-details aside h3{font-size:26px;color:#123b50}.about-details aside a{display:block;color:#123b50;overflow-wrap:anywhere;margin:12px 0}.about-details aside .a2-button{color:#fff;display:inline-flex;margin-top:20px}
-    @media(max-width:1000px){.about-families{grid-template-columns:1fr 1fr}.about-intro{gap:35px}.about-details{gap:35px}}
-    @media(max-width:768px){.about-intro,.about-process ol,.about-details{grid-template-columns:1fr}.about-intro{gap:28px}.about-intro>div{order:-1}.about-intro h2,.about-heading h2,.about-details h2{font-size:32px}.about-band,.about-process{padding-block:42px}.about-process ol{gap:26px}.about-details{padding-bottom:48px}.about-details aside{padding:24px}}
-    @media(max-width:480px){.about-families{grid-template-columns:1fr;gap:24px}}
+    .about-intro{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-bottom:60px}
+    .about-intro figure{margin:0}
+    .about-intro img{width:100%;height:auto;display:block;object-fit:cover;border-radius:4px}
+    .about-intro figcaption{font-size:13px;color:#526570;line-height:1.5;padding-top:10px}
+    .about-intro h2,.about-heading h2,.about-details h2{font-size:36px;color:#123b50;margin:0}
+    .about-intro p,.about-details p{margin:18px 0;line-height:1.65;color:#334e5c}
+    .about-details a{color:#123b50;font-weight:700}
+    .workshop-section{padding-block:58px;border-top:1px solid #c4d0d7;background:#f8fafc}
+    .workshop-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+    .workshop-card{margin:0;background:#fff;border:1px solid #d7e0e5;border-radius:6px;overflow:hidden}
+    .workshop-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+    .workshop-card figcaption{padding:12px 14px;font-size:13px;color:#475569;line-height:1.45}
+    .about-band{padding-block:58px;background:#eaf0f3}
+    .about-heading{max-width:760px;margin-bottom:32px}
+    .about-heading p:not(.a2-eyebrow){margin-top:14px;color:#475569}
+    .about-families{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+    .about-families article{border-top:2px solid #dc681c;padding-top:16px}
+    .about-families span,.step{font-size:14px;font-weight:700;color:#dc681c;letter-spacing:.08em}
+    .about-families h3{font-size:22px;margin:12px 0;color:#123b50}
+    .about-families h3 a{color:inherit;text-decoration:none}
+    .about-families h3 a:hover{text-decoration:underline}
+    .about-families p{font-size:15px;line-height:1.6;color:#475569}
+    .about-process{padding-block:60px}
+    .about-process ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin:0;padding:0}
+    .about-process li{border-top:2px solid #c4d0d7;padding-top:20px}
+    .about-process h3{font-size:24px;color:#123b50;margin:14px 0}
+    .about-process p{font-size:16px;line-height:1.65;color:#475569}
+    .about-process .result{font-size:14px;background:#f4f7f8;padding:14px;margin-top:18px;border-left:3px solid #123b50;color:#123b50}
+    .about-details{border-top:1px solid #c4d0d7;padding-block:50px 70px;display:grid;grid-template-columns:1.35fr 1fr;gap:64px}
+    .about-details aside{background:#eaf0f3;padding:28px;align-self:start;border:1px solid #c4d0d7;border-radius:4px}
+    .about-details aside h3{font-size:24px;color:#123b50;margin:0 0 12px}
+    .about-details aside p{margin:6px 0;font-size:15px}
+    .about-details aside a{display:block;color:#123b50;overflow-wrap:anywhere;margin:10px 0;font-weight:700}
+    .about-details aside .a2-button{color:#fff;display:inline-flex;margin-top:16px}
+    @media(max-width:1000px){.about-families,.workshop-grid{grid-template-columns:1fr 1fr}.about-intro,.about-details{gap:32px}}
+    @media(max-width:768px){.about-intro,.about-process ol,.about-details{grid-template-columns:1fr}.about-intro>div{order:-1}.about-intro h2,.about-heading h2,.about-details h2{font-size:30px}.about-band,.about-process,.workshop-section{padding-block:40px}.workshop-grid,.about-families{grid-template-columns:1fr}}
   </style>
 </BaseLayout>

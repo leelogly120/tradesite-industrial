@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-deck-hall-low.webp"
 coverAlt: "A low raised red mesh deck on a crawler base stands within unfinished white steel framing, with workers, a side boom and rough ground visible."
 coverCaption: "Allow floor space for the support arrangement as well as the elevated working surface."
 draft: false
+noindex: true
 ---
 
 **Buy aircraft docking when repeated maintenance visits need several technicians at defined aircraft zones and the dock supplier can show a suitable interface for the fleet. Choose mobile access for intermittent, separated tasks when the maintenance organisation accepts every proposed approach and the aircraft can leave the bay on schedule.** A mobile platform for changing hangar lights is a separate purchase from equipment that brings people close to an aircraft.

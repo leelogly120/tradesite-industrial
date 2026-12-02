@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-former-entry.webp"
 coverAlt: "Metal sheet extends between shaped rollers in a blue forming line beside a raised control screen."
 coverCaption: "Define the metal-sheet production endpoint separately from the completed solar-roof product."
 draft: false
+noindex: true
 ---
 
 **Keep a metal-sheet supply business when the project uses a separately specified PV installation and your contract ends at accepted roof panels. Enter a roof-integrated solar package only with an appointed system provider and an agreed route through panel production, PV integration, electrical completion and future replacement.** Buy forming equipment for the metal work retained in that route. Base a forming-line investment on the metal-sheet work your business retains.

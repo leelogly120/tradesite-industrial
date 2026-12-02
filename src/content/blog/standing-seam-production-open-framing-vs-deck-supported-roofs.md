@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-roof-edge-interface.webp"
 coverAlt: "Parallel silver metal roof ribs extend beside a narrow adjoining roof strip."
 coverCaption: "Specify the support beneath the roof product from the actual assembly drawing rather than its visible seam."
 draft: false
+noindex: true
 ---
 
 Choose tooling for the standing-seam product accepted on the customer's actual support assembly. Count open-framing and deck-supported orders together only when the responsible product and design parties support the same manufactured panel for both. Otherwise buy the distinct product package each market requires, or purchase the exceptional panels externally while investing in the supported repeat range.

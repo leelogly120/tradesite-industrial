@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261102-wrapped-former.webp"
 coverAlt: "A long blue roll former with an orange cutter is partly wrapped in clear protective film inside a workshop."
 coverCaption: "Define the former output before buying the equipment that completes its specified seam."
 draft: false
+noindex: true
 ---
 
 **Choose a dedicated mains-motor seamer when it qualifies for the accepted panel and its complete power route serves the closure programme at lower ownership cost. Choose a drill-driven system when its specified host drill, batteries, charging and support meet that same accepted duty and either the mains route is ineligible or the drill-driven package has the lower complete ownership cost.** First qualify both on the actual former output; compare the complete systems over one fixed ownership period.

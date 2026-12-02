@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-roof-panels.webp"
 coverAlt: "Long straight metal roof panels lie beside a worker near the edge of a building."
 coverCaption: "A replacement order must join the retained roof at defined interfaces, not merely resemble its colour."
 draft: false
+noindex: true
 ---
 
 **Buy demonstrated compatible replacement sheets for a small repair before investing in dedicated roll-forming tooling. Purchase reproduction equipment when repeated demand, a controlled panel definition and accepted interfaces support the investment. If a compatible repair product cannot be established, obtain a designer-defined replacement zone and price that complete route.** An obsolete profile name is a reason to compare these options, not an automatic reason to buy a machine.

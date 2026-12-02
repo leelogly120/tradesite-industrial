@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets overlook uncovered steel roof framing and construction areas."
 coverCaption: "Open framing beside the sheet field identifies the interfaces to coordinate before ordering a complete roof curb and adjoining panels."
 draft: false
+noindex: true
 ---
 
 Buy prefabricated curb assemblies when opening dimensions and the accepted roof details are stable, and the finished units can reach their installation positions. Buy specialist site fabrication when as-built interfaces must be resolved at the workface and the appointed designer accepts that complete fabrication and inspection route. Release adjoining panels against the selected curb detail, not a generic opening note. For repeated curbs on released identical openings, start with the prefabricated package; reserve site fabrication for the actual late dimensions or interfaces that require it.

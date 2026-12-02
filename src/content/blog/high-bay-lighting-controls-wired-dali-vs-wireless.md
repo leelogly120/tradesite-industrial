@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red personnel deck stands raised beneath a high hall roof."
 coverCaption: "Locate the physical installation and commissioning visits behind each lighting-control proposal."
 draft: false
+noindex: true
 ---
 
 Choose the qualifying controls architecture with the lower complete installed-and-supported cost for the same accepted zone functions. Buy wireless when the actual building trial passes and priced control-cable and shutdown savings exceed its added network, gateway, commissioning and support costs. Buy wired DALI when its accepted routes and complete component package produce the lower total. Retain mains work in both offers and compare complete commissioned systems.

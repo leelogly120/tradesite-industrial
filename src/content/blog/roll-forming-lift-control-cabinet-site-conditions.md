@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-crawler-line-low.webp"
 coverAlt: "Blue roll-forming line on a lowered orange crawler lift with a side-mounted electrical cabinet open"
 coverCaption: "The side-mounted cabinet places enclosure access and ground-level exposure in the same layout review."
 draft: false
+noindex: true
 ---
 
 <!-- audit-section: buyer-intent -->

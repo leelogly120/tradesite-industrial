@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261031-crawler-line-low.webp"
 coverAlt: "A blue roll-forming bed sits low on red crawler lifting equipment outside a metal-clad building."
 coverCaption: "Keep the former, lift and external power source distinct in the production purchase."
 draft: false
+noindex: true
 ---
 
 **Choose temporary mains when the complete connection is ready before power is needed for readiness checks and production, its assessed supply covers the machine duty, and its programme cost is lower. Choose a qualified generator package when it meets the full duty and site conditions but the mains route misses that window or lacks the required available supply. Where both qualify, award the lower complete total over the same production period.** Obtain dated offers against one equipment-and-load schedule before releasing the power purchase.

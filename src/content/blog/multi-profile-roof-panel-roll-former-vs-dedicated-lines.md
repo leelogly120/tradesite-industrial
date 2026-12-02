@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-twin-lines.webp"
 coverAlt: "Two blue roll-forming lines with orange guarding stand side by side in a workshop."
 coverCaption: "Separate lines are one way to allocate different production duties; a shared machine needs a defined configuration for every required profile."
 draft: false
+noindex: true
 ---
 
 **Choose a shared multi-profile machine only when the supplier confirms every required profile and the changeover fits your order pattern. Compare dedicated lines when product families need concurrent production or switching repeatedly interrupts committed work. Buy infrequent profiles from another producer when their demand does not justify extra equipment.**

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-crawler-roof-side.webp"
 coverAlt: "A red articulated lifting structure supports a pale enclosure beside a building under construction."
 coverCaption: "Reserve a forming lift for the replacement sheets and roof positions in the accepted works package."
 draft: false
+noindex: true
 ---
 
 **Keep a standing-seam roof and price engineered reinforcement when the roof can remain in service and the engineer identifies a weakness addressed by a documented assembly-specific retrofit. Choose a replacement package when the accepted design calls for new roofing or the existing assembly cannot support the required result after reinforcement. Buy forming equipment against the scheduled new panels.** The area assessed for wind exposure is a poor substitute for the quantity of metal that will actually pass through a former.

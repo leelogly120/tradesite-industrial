@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-roller-bed-perspective.webp"
 coverAlt: "Rows of silver forming rollers extend along a blue machine frame inside a workshop."
 coverCaption: "Automation should be specified around the complete order route, rather than the former's motion alone."
 draft: false
+noindex: true
 ---
 
 Buy an integrated automated cell when its demonstrated input-to-output route serves the actual order mix and listed exceptions, competent support is available, and the same-order cost comparison favours that complete cell. Choose operator-assisted production when the proposed automation cannot serve those orders or its full operating cost exceeds the accepted assisted route. Compare accepted output and assigned tasks, rather than the former's motion alone.

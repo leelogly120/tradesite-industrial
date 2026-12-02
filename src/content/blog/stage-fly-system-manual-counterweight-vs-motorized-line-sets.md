@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red work deck stands raised beneath white overhead framing inside an unfinished industrial hall."
 coverCaption: "Draw technician positions for the theatre's actual overhead rigging and show the supporting equipment space below."
 draft: false
+noindex: true
 ---
 
 **Choose conventional manual counterweight line sets when the accepted stage layout has room for the system and trained staff can deliver the required cues. Choose motorized line sets when the rigging specialist accepts the design and its service positions remain reachable. That purchase makes sense when the cues require powered movement or the venue cannot accommodate the proposed conventional gallery. Ask the rigging designer for one representative line and its service faces. Compare installed cost and service over the same period. Reserve a separate isolated period for elevated work.**

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-wrapped-former.webp"
 coverAlt: "A blue and orange forming line rests on timber sheets with film around its striped front end."
 coverCaption: "Specify the support base, outer protection and preservation as separate packing components."
 draft: false
+noindex: true
 ---
 
 **Choose an engineered timber packing design for a one-way shipment when it meets the actual machine support, handling and destination wood requirements at the justified complete cost. Compare an engineered steel-base or processed-wood alternative when repeat use, receiving access or the destination packing requirements give that accepted design a measurable purchasing advantage.** Select from issued designs for the same machine and route. The material label alone settles neither structural suitability nor compliance of every packing component.

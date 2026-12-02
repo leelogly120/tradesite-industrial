@@ -8,6 +8,7 @@ coverImage: "/images/equipment/transport-real-cover.webp"
 coverAlt: "Folded crawler apparatus carried on a separate low-bed trailer"
 coverCaption: "Reference photograph of crawler equipment on a separate carrier. It does not verify truck-mounted architecture, an approved transport arrangement or a completed ARCLIFT delivery."
 draft: false
+noindex: true
 ---
 
 Choosing a roll-forming lift for several roofing projects means testing one proposed asset against several real tasks. Do not create a typical project by combining the easiest route, lowest roof and largest standing area from different sites. Keep each project's panel requirement, former, receiver and logistics together, then identify the constraint that most strongly affects a common purchase.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-crawler-roof-side.webp"
 coverAlt: "Red crawler lifting structure with a long enclosed unit beside the external steel frame of a building; base, supports and construction ground are visible."
 coverCaption: "Place the equipment, support footprint and complete site handover on a dated occupation drawing."
 draft: false
+noindex: true
 ---
 
 Reserve public street space for a roof-level former only when the authority's written occupation terms and the project's approved plan cover establishment, production, receiving work and clearance. Choose private-site production when the complete delivery route from that site can supply the roof more reliably at an acceptable cost.

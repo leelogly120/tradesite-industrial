@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-vertical-wall-access-frame.webp"
 coverAlt: "An orange upright access frame with mesh cages stands beside a metal-clad factory wall."
 coverCaption: "Keep the transport route and the machine’s working positions separate on the permanent site plan."
 draft: false
+noindex: true
 ---
 
 **Choose early construction of the permanent service road when its design is released, it serves a genuine long-term need, and the owner accepts construction traffic and the conditions of early handover. Hire an engineered temporary trackway when the façade work has a finite duration or the final road cannot be released in time.** For either choice obtain separate acceptance of the operating positions for the offered machine. A road that carries a travelling platform is only one part of the access purchase.

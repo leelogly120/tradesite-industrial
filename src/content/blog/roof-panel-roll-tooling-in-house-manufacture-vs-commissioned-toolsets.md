@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-roller-components.webp"
 coverAlt: "Upright machined roller shafts, blue bearing housings and loose cylindrical components stand beside gray machine frames."
 coverCaption: "Roller shafts and housings are physical tooling assets. Price the design, manufacture, measurement and production trial that deliver a working set."
 draft: false
+noindex: true
 ---
 
 Choose an internal roll-tool department when recurring new profiles and revisions can fund specialist design, machining, inspection and production trials as a complete capability. Commission complete toolsets when releases are occasional, the design capability is unavailable internally or an established toolmaker can bear the development work more economically.

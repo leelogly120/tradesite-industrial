@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Silver ribbed roofing adjoins an open strip of roof framing with loose sheet pieces in the foreground."
 coverCaption: "Place the accepted daylight openings on the roof setting-out drawing before counting the opaque metal panels."
 draft: false
+noindex: true
 ---
 
 Choose a rooflight scheme when the designer's daylight study supports openings in the roof and the roof package includes their complete interfaces. Choose high wall glazing when the accepted design meets the same occupied-space brief from the facades. For the panel producer, the purchase follows the resulting sheet schedule and contract boundary. Gross floor area is a poor basis for buying a roof former.

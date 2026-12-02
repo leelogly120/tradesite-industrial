@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-roof-edge-interface.webp"
 coverAlt: "Silver ribbed roof sheets end beside an area of open roof framing."
 coverCaption: "Locate changes in the roof assembly on the project layout before releasing panel production."
 draft: false
+noindex: true
 ---
 
 Buy a coordinated metal-panel and specialist rooflight package when the project combines profiled metal sheets with in-plane rooflights. Release the metal-panel tooling against the agreed interface drawings and matched samples. Keep rooflight manufacture with the identified specialist supplier. A roof-panel roll former is a metal-sheet production purchase, not a substitute for a translucent rooflight manufacturing system.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-deck-site-wide.webp"
 coverAlt: "A red raised work platform and other equipment occupy an unfinished white-framed industrial hall."
 coverCaption: "A site-wide rental package needs an asset and responsibility schedule across the whole work area."
 draft: false
+noindex: true
 ---
 
 Choose a consolidated site rental package when the main contractor can control equipment allocation, custody and cost recovery across the participating trades. Keep separate trade hire when subcontractors retain independent equipment obligations and the project cannot administer a common service reliably. Compare complete multi-asset packages; consolidation does not mean every crew shares one ceiling platform.

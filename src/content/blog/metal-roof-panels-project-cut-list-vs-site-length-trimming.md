@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-roof-panels.webp"
 coverAlt: "Long straight metal roof panels extend toward the building edge, with a green line and a partly visible worker at the right edge."
 coverCaption: "Dimension the roof runs by bay and identify which ends the fabricator can finish before delivery."
 draft: false
+noindex: true
 ---
 
 Release a cut-to-length kit for measured roof areas where the final geometry, panel marks and permitted cutting process are settled. Buy overlength or standard-length pieces for the specific areas whose final dimensions will arrive later, provided the roof system accepts field trimming and the installer has priced the complete finishing task.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-raised-yard.webp"
 coverAlt: "Red broad mesh deck raised above a crawler base and deployed ground supports in a yard"
 coverCaption: "A ground-supported deck brings a work surface to the task; its route and support area remain part of the package."
 draft: false
+noindex: true
 ---
 
 Shortlist a large-deck ceiling platform for sustained assembly that needs a supported work surface for the planned crew, tools and materials, provided the reviewed floor route and work positions fit. Consider a specialist rope-access contractor when its assessed method completes the specific task and the applicable access-selection rules support that method. A blocked floor alone is not a reason to select ropes. Compare accepted complete work methods before comparing prices.

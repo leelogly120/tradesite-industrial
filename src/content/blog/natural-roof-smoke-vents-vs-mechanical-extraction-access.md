@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-ceiling-interface.webp"
 coverAlt: "The underside of a red mesh deck is visible beneath white steel members and partial white panels."
 coverCaption: "Locate the personnel tasks below the roof separately from exterior opening and weathering work."
 draft: false
+noindex: true
 ---
 
 **For an accepted natural roof-vent scheme, buy the opening, support, weathering, actuator and completion work as a coordinated package. For an accepted mechanical extraction scheme, buy the specified fans, air paths, supports, power interfaces and completion work together.** Choose broad-deck personnel access where the retained adjacent overhead tasks and building arrangement support it. Price separate access for exterior roof work and isolated locations. The fire engineer determines which system alternatives satisfy the project brief.

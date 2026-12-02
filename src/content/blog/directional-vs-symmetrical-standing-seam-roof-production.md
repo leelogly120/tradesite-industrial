@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets cross the foreground with open roof framing beyond."
 coverCaption: "Map the roof areas that installers receive together before choosing the panel system and its tooling."
 draft: false
+noindex: true
 ---
 
 **Choose a directional standing-seam system when the contractor can follow its permitted laying sequence across every released roof area and the owner accepts its repair method. Shortlist a symmetrical system with documented independent panel replacement when work must start from separate fronts or the owner needs to change an interior panel without stripping a long run of sound roofing.** Take both scenarios to the roof-system provider before ordering a former.

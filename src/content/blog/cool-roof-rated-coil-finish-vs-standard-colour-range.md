@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-embossed-panel-outlet.webp"
 coverAlt: "A silver ribbed sheet projects from a blue and orange machine beside a grey control cabinet."
 coverCaption: "Keep the specified finish identified as coil becomes a formed panel."
 draft: false
+noindex: true
 ---
 
 Use an identified rated reflective finish when the roof specification requires its solar properties. Keep a conventional accepted finish for orders without that requirement. Do not transfer a cool-roof rating between colours, coating products or substrates because they look similar. Select the actual product first, then qualify its forming and supplied-panel condition. Match each quoted colour to its actual product record before the sales range is released.

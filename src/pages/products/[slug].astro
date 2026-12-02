@@ -6,6 +6,7 @@ import { EQUIPMENT_CATALOG, RELATED_FORMING_EQUIPMENT } from '../../lib/equipmen
 import { getProductGuides } from '../../lib/guide-navigation';
 import { catalogProductJsonLd } from '../../lib/catalog-product-jsonld';
 import GuideLinks from '../../components/GuideLinks.astro';
+import InquiryForm from '../../components/InquiryForm.astro';
 
 export async function getStaticPaths() {
   const products = await getCollection('products');
@@ -23,26 +24,14 @@ const productView = buildProductView(product);
 if (!productView) throw new Error(`Unknown product reference: ${product.id}`);
 const model = productView.model;
 const category = productView.family.name;
-const familyDetails = {
-  'crawler-roll-forming-lifts': { name: 'Crawler Roll Forming Lift' },
-  'truck-mounted-roll-forming-lifts': { name: 'Truck-Mounted Roll Forming Lift' },
-  'crawler-ceiling-platforms': { name: 'Crawler Ceiling Platform' },
-  'roll-forming-machines': { name: 'Roll Forming Line' },
-} as const;
-const familyDetail = familyDetails[productView.family.id];
 const equipment = EQUIPMENT_CATALOG.find(item => item.referenceFamilyId === productView.family.id) ?? RELATED_FORMING_EQUIPMENT;
-const metaTitle = product.id === 'arc-f20-crawler-ceiling-platform'
-  ? 'ARC-F20 Crawler Large-Deck Ceiling Work Platform (20m Class)'
-  : product.id === 'arc-t25hq-truck-mounted-roll-forming-lift-40hq'
-    ? 'ARC-T25HQ Vehicle-Mounted Lift — 40HQ Packing Route'
-    : data.title;
+const metaTitle = data.title;
 const productGuides = getProductGuides(productView.family.id, await getCollection('blog'));
-const quoteUrl = productView.catalogSpecs
-  ? `/contact/?model=${encodeURIComponent(model)}&product=${encodeURIComponent(model)}&request=quote`
-  : `/contact/?product=${encodeURIComponent(model)}&request=quote`;
+const quoteUrl = `/contact/?model=${encodeURIComponent(model)}&product=${encodeURIComponent(model)}&request=quote`;
+const datasheetUrl = `/contact/?model=${encodeURIComponent(model)}&product=${encodeURIComponent(model)}&request=datasheet`;
 const catalogSchema = catalogProductJsonLd(product.id);
-const referenceSectionLabel = productView.catalogSpecs ? 'Catalog reference' : 'Archive reference';
-const datasheetUrl = `/contact/?product=${encodeURIComponent(model)}&request=datasheet`;
+const primaryPhoto = productView.gallery[0];
+const extraPhotos = productView.gallery.slice(1);
 
 const allProducts = await getCollection('products');
 const relatedSlugs = getRelatedProductSlugs(product.id, data.relatedProducts);
@@ -51,47 +40,9 @@ const related = relatedSlugs.flatMap(slug => {
   return candidate ? [candidate] : [];
 });
 const { Content } = await render(product);
-
-const archiveReferenceRows = [
-  {
-    label: productView.orientation.label,
-    scope: productView.orientation.scope,
-    value: productView.orientation.value,
-  },
-];
-
-function visualAlt(url: string): string {
-  const labels: Array<[string, string]> = [
-    ['hero-2.webp', 'Editorial roof-level panel-forming workflow in an industrial building'],
-    ['truck-site-roll-forming-lift.webp', 'Editorial truck-mounted equipment arrangement at a project site'],
-    ['40hq-logistics-checkpoints.svg', 'Editorial diagram of container logistics review checkpoints'],
-    ['port-loading-logistics.webp', 'Editorial port handling and logistics planning scene'],
-    ['crawler-truck-selection-matrix.svg', 'Editorial crawler and truck configuration selection diagram'],
-    ['roof-level-workflow.svg', 'Editorial roof-level roll-forming workflow diagram'],
-    ['roll-forming-input-map.svg', 'Editorial roll-forming project input diagram'],
-    ['large-deck-steel-structure.webp', 'Editorial large-deck platform arrangement in a steel structure'],
-    ['ceiling-platform-underside.webp', 'Editorial underside work context for a large-deck platform'],
-    ['ceiling-platform-project-data.svg', 'Editorial ceiling-platform project data checklist'],
-  ];
-  return labels.find(([suffix]) => url.endsWith(suffix))?.[1]
-    || 'Representative editorial equipment-planning visual';
-}
-
-const pageSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'WebPage',
-  name: metaTitle,
-  description: data.description,
-  about: {
-    '@type': 'Thing',
-    name: `${model} ${productView.status}: ${productView.orientation.scope}`,
-    description: productView.scopeStatement,
-  },
-};
 ---
 
-<BaseLayout title={metaTitle} description={data.description} ogImage={data.images?.[0]} transparentNav={false}>
-  <script type="application/ld+json" set:html={JSON.stringify(pageSchema)} />
+<BaseLayout title={metaTitle} description={data.description} ogImage={primaryPhoto.src} transparentNav={false}>
   {catalogSchema && <script type="application/ld+json" set:html={JSON.stringify(catalogSchema)} />}
 
   {data.faq && data.faq.length > 0 && (
@@ -112,7 +63,7 @@ const pageSchema = {
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', Astro.site).href },
       { '@type': 'ListItem', position: 2, name: 'Products', item: new URL('/products/', Astro.site).href },
-      { '@type': 'ListItem', position: 3, name: data.title },
+      { '@type': 'ListItem', position: 3, name: data.title, item: new URL(`/products/${product.id}/`, Astro.site).href },
     ],
   })} />
 
@@ -123,71 +74,59 @@ const pageSchema = {
   <section class="product-intro">
     <div class="product-intro__copy">
       <div class="product-hero__tag">{category}</div>
-      <h1 class="product-hero__name">{productView.headline ?? `${model} ${familyDetail.name}`}</h1>
+      <h1 class="product-hero__name">{productView.headline}</h1>
       <div class="reference-status">
         <span>{productView.status}</span>
-        <a href="#archive-reference">View historical reference</a>
+        <strong>{productView.cardSummary}</strong>
       </div>
-      <p class="product-workflow" data-product-workflow>{equipment.description}</p>
+      <p class="product-workflow" data-product-workflow>{data.description}</p>
       <div class="product-hero__btns">
-        <a href={quoteUrl} class="btn btn--primary" data-product-primary-cta>Request a quote →</a>
-        <a href={datasheetUrl} class="btn btn--outline-blue">Request specifications</a>
+        <a href="#quick-rfq" class="btn btn--primary" data-product-primary-cta>Request a Quote →</a>
+        <a href={datasheetUrl} class="btn btn--outline-blue">Request Spec Sheet &amp; Drawings</a>
+        <a href="https://wa.me/8615515922444" class="btn btn--wa" target="_blank" rel="noopener">WhatsApp +86 15515922444</a>
       </div>
-      {productView.catalogSpecs && <p class="product-workflow">Request a quote — send the 8 inputs (height, profile, machine mass, coil, access, chassis yes/no, destination, timeline) via the contact form, WhatsApp +86 15515922444, or leelogly120@gmail.com.</p>}
+      <p class="product-sla">Factory-direct quotation from Xinxiang, China · Reply within 12–24 hours · Voltage &amp; chassis options customizable.</p>
     </div>
     <figure class="product-intro__photo" data-product-photo>
-      <img src={equipment.image.src} width={equipment.image.width} height={equipment.image.height} alt={equipment.image.alt} fetchpriority="high" />
-      <figcaption>{equipment.image.caption} Family reference photograph, not an image of this ARC model.</figcaption>
+      <img src={primaryPhoto.src} width={primaryPhoto.width} height={primaryPhoto.height} alt={primaryPhoto.alt} fetchpriority="high" />
+      <figcaption>{primaryPhoto.caption}</figcaption>
     </figure>
   </section>
-  <ul class="product-features" aria-label="Equipment features">{equipment.features.map(feature => <li>{feature}</li>)}</ul>
 
-  <nav class="decision-nav" aria-label="Product decision sections">
-    <a href="#selection-overview">Equipment background</a>
-    <a href="#archive-reference">{referenceSectionLabel}</a>
-    <a href="#project-inputs">Project inputs</a>
-    <a href="#workflows-to-assess">System interfaces</a>
-    <a href="#questions-and-documents">FAQs and documents</a>
-    <a href="#product-guides">Technical guides</a>
+  {data.features && data.features.length > 0 && (
+    <ul class="product-features" aria-label="Key equipment highlights">
+      {data.features.map((feature: string) => <li>{feature}</li>)}
+    </ul>
+  )}
+
+  <nav class="decision-nav" aria-label="Product sections">
+    <a href="#specifications">Specifications</a>
+    <a href="#photos">Equipment Photos</a>
+    <a href="#overview">Overview</a>
+    <a href="#faq">FAQs &amp; Documents</a>
+    <a href="#quick-rfq">Get a Quote</a>
+    <a href="#product-guides">Guides</a>
   </nav>
 
   <div class="decision-page">
-    <section id="archive-reference" class="decision-section decision-section--tint">
+    <section id="specifications" class="decision-section decision-section--tint">
       <div class="decision-section__heading">
-        <p>{referenceSectionLabel}</p>
-        <h2>{productView.catalogSpecs ? 'Catalog reference specifications' : 'Historical class and current specification'}</h2>
-        <p>{productView.scopeStatement} {productView.statusNote}. Current height, load, dimensions and options are established by the {productView.confirmationGate.toLowerCase()}.</p>
+        <p>Engineering Specifications</p>
+        <h2>{model} Technical Parameters</h2>
+        <p>{productView.scopeStatement}</p>
       </div>
-      {productView.catalogSpecs && (
-        <div class="specs-table-wrap">
-          <table class="specs-table">
-            <caption>Minimum catalog specification — confirm unknown values on RFQ</caption>
-            <thead>
-              <tr><th scope="col">Field</th><th scope="col">Catalog reference</th><th scope="col">Notes</th></tr>
-            </thead>
-            <tbody>
-              {productView.catalogSpecs.map(row => (
-                <tr>
-                  <th scope="row">{row.field}</th>
-                  <td>{row.value}</td>
-                  <td>{row.notes}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )}
       <div class="specs-table-wrap">
         <table class="specs-table">
-          <caption>{productView.catalogSpecs ? 'Published orientation' : 'Public archive orientation'}</caption>
+          <caption>{model} standard factory reference parameters</caption>
           <thead>
-            <tr><th scope="col">Reference field</th><th scope="col">Published orientation</th></tr>
+            <tr><th scope="col">Parameter</th><th scope="col">Specification</th><th scope="col">Engineering Notes</th></tr>
           </thead>
           <tbody>
-            {archiveReferenceRows.map(row => (
+            {productView.catalogSpecs.map(row => (
               <tr>
-                <th scope="row">{row.label}<small>{row.scope}</small></th>
-                <td>{row.value}</td>
+                <th scope="row">{row.field}</th>
+                <td><strong>{row.value}</strong></td>
+                <td>{row.notes}</td>
               </tr>
             ))}
           </tbody>
@@ -195,82 +134,114 @@ const pageSchema = {
       </div>
     </section>
 
-    <section id="selection-overview" class="decision-section decision-section--content">
-      <div class="decision-section__heading"><p>Equipment background</p><h2>{model} selection notes</h2></div>
+    <section id="photos" class="decision-section">
+      <div class="decision-section__heading">
+        <p>Equipment Gallery</p>
+        <h2>Workshop &amp; Field Photographs</h2>
+        <p>Real photographs of ARCLIFT-supplied lifting platforms, roll-forming assemblies, and export packing.</p>
+      </div>
+      <div class="real-photo-grid">
+        {productView.gallery.map(img => (
+          <figure class="real-photo-card">
+            <img src={img.src} width={img.width} height={img.height} alt={img.alt} loading="lazy" />
+            <figcaption>{img.caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+
+    <section id="overview" class="decision-section decision-section--content">
+      <div class="decision-section__heading"><p>Application &amp; Selection</p><h2>{model} Engineering Overview</h2></div>
       <div class="product-markdown"><Content /></div>
     </section>
 
-    <section id="project-inputs" class="decision-section">
+    <section id="project-inputs" class="decision-section decision-section--tint">
       <div class="decision-section__heading">
-        <p>Project inputs</p>
-        <h2>Tell us about your application</h2>
+        <p>Quotation Checklist</p>
+        <h2>What to Share for Accurate Pricing</h2>
       </div>
       <ul class="decision-list">
         {productView.family.projectInputs.map(input => <li>{input}</li>)}
       </ul>
-    </section>
-
-    <section id="workflows-to-assess" class="decision-section decision-section--tint">
-      <div class="decision-section__heading">
-        <p>Workflows to assess</p>
-        <h2>Match the system to the site</h2>
-      </div>
-      <div class="workflow-grid">
+      <div class="workflow-grid" style="margin-top:24px;">
         {productView.family.workflowsToAssess.map((workflow, index) => (
           <article>
-            <span>{String(index + 1).padStart(2, '0')}</span>
+            <span>Check 0{index + 1}</span>
             <h3>{workflow}</h3>
           </article>
         ))}
       </div>
     </section>
 
-    <section id="questions-and-documents" class="decision-section">
+    <section id="faq" class="decision-section">
       <div class="decision-section__heading">
-        <p>Questions and documents</p>
-        <h2>Questions and specification documents</h2>
+        <p>Buyer Questions &amp; Documents</p>
+        <h2>{model} FAQs &amp; Supply Documentation</h2>
       </div>
 
       {data.faq && data.faq.length > 0 && (
         <div class="faq-grid">
-          {data.faq.map(item => <article class="faq-item"><h3>{item.question}</h3><p>{item.answer}</p></article>)}
+          {data.faq.map((item: { question: string; answer: string }) => (
+            <article class="faq-item">
+              <h3>{item.question}</h3>
+              <p>{item.answer}</p>
+            </article>
+          ))}
         </div>
       )}
 
       <div class="documents-panel">
         <div>
-          <h3>Documents to request and validate</h3>
+          <h3>Included in Your Quotation Package</h3>
           <ul>
             {productView.family.requiredDocuments.map(document => <li>{document}</li>)}
           </ul>
-          <p>Request the available documents for the proposed configuration.</p>
+          <p>Request the matching technical datasheet, transport drawings, or 40HQ packing list using the form below.</p>
         </div>
         <div class="documents-panel__actions">
-          <a href={datasheetUrl} class="btn btn--primary">Request available reference documents</a>
-          <a href={quoteUrl} class="btn btn--outline-blue">Request a quote</a>
+          <a href="#quick-rfq" class="btn btn--primary">Request Quote Below ↓</a>
+          <a href={datasheetUrl} class="btn btn--outline-blue">Full Technical RFQ Form →</a>
         </div>
       </div>
     </section>
-    <GuideLinks id="product-guides" title="Technical guides for this equipment family" introduction="Practical guidance on the machine, worksite and transport questions." links={productGuides} />
+
+    <section id="quick-rfq" class="decision-section decision-section--tint">
+      <div class="rfq-inline-grid">
+        <div class="rfq-inline-copy">
+          <p class="eyebrow">Direct Factory Quotation</p>
+          <h2>Request {model} Price &amp; Specification Sheet</h2>
+          <p>Leave your email or WhatsApp and destination port. Our technical team replies within <strong>12–24 hours</strong> with model pricing (FOB / CIF), drawings, and shipping options.</p>
+          <div class="rfq-direct-box">
+            <p><strong>WhatsApp (Fastest):</strong> <a href="https://wa.me/8615515922444" target="_blank" rel="noopener">+86 15515922444</a></p>
+            <p><strong>Email:</strong> <a href="mailto:leelogly120@gmail.com">leelogly120@gmail.com</a></p>
+            <p><strong>Base:</strong> Xinxiang, Henan, China</p>
+          </div>
+        </div>
+        <div class="rfq-inline-form">
+          <InquiryForm variant="product" productName={model} productSlug={product.id} />
+        </div>
+      </div>
+    </section>
+
+    <GuideLinks id="product-guides" title="Technical guides for this equipment family" introduction="Practical engineering guidance on roof-level roll forming, site setup, and export shipping." links={productGuides} />
   </div>
 
   <section class="sec related-section">
     <div class="sec__header">
-      <div class="sec__overline">Related catalog models</div>
-      <h2 class="sec__title">Continue the selection review</h2>
-      <p class="catalog-disclaimer">Catalog references on this page support selection and RFQ. Final height, load, dimensions, options, and transport arrangement are confirmed by the quotation technical schedule, approved drawings, and applicable load chart for the ordered configuration.</p>
+      <div class="sec__overline">Compare Related Models</div>
+      <h2 class="sec__title">Other ARCLIFT Models to Consider</h2>
+      <p class="catalog-disclaimer">Standard factory reference specifications shown. Final configuration, approved drawings, and load chart are confirmed in your signed quotation package.</p>
     </div>
     <div class="related">
       {related.map(rp => {
         const relatedView = buildProductView(rp);
         if (!relatedView) return null;
-        const rModel = relatedView.model;
         return (
           <a href={`/products/${rp.id}/`} class="related-card">
             <div class="related-card__body">
-              <h3>{rModel}</h3>
-              <p>{relatedView.status} · {relatedView.statusNote}</p>
-              <span>View reference →</span>
+              <h3>{relatedView.model}</h3>
+              <p>{relatedView.cardSummary}</p>
+              <span>View {relatedView.model} specs →</span>
             </div>
           </a>
         );
@@ -278,352 +249,92 @@ const pageSchema = {
     </div>
   </section>
 
-  <details class="product-gallery-section">
-    <summary>Optional equipment planning illustrations</summary>
-    <p>These AI-assisted editorial visuals explain planning relationships and are not model-specific evidence.</p>
-    <div class="product-hero__gallery" aria-label={`${model} editorial planning gallery`}>
-      <div class="decision-gallery">
-        {data.images.map((img: string) => (
-          <figure class="decision-gallery__figure">
-            <img src={img} alt={visualAlt(img)} width="640" height="480" loading="lazy" />
-            <figcaption>AI-assisted editorial visual. {productView.imageDisclosure}</figcaption>
-          </figure>
-        ))}
-      </div>
-    </div>
-  </details>
-
   <style>
-    .product-intro,
-    .product-gallery-section {
+    .product-intro {
       max-width: var(--max-w);
       margin-inline: auto;
       padding-inline: var(--section-px);
-    }
-    .product-intro {
       display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-      gap: clamp(2rem, 5vw, 5rem);
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+      gap: clamp(2rem, 4.5vw, 4.5rem);
       align-items: center;
       padding-block: 24px 32px;
     }
-    .product-intro__copy {
-      min-width: 0;
-    }
-    .product-hero__name { margin-block: 10px 18px; color: #123b50; font-size: clamp(32px, 3.8vw, 50px); line-height: 1.08; letter-spacing: -.03em; }
-    .product-hero__tag { color: #a4411c; font-size: 13px; letter-spacing: .07em; }
-    .product-intro__photo { min-width: 0; margin: 0; background: #eaf0f3; }
-    .product-intro__photo img { display: block; width: 100%; height: auto; max-height: 430px; object-fit: contain; }
+    .product-intro__copy { min-width: 0; }
+    .product-hero__name { margin-block: 10px 14px; color: #123b50; font-size: clamp(30px, 3.5vw, 46px); line-height: 1.08; letter-spacing: -.03em; }
+    .product-hero__tag { color: #a4411c; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; }
+    .product-intro__photo { min-width: 0; margin: 0; background: #eaf0f3; border-bottom: 4px solid #dc681c; }
+    .product-intro__photo img { display: block; width: 100%; height: auto; max-height: 440px; object-fit: cover; }
     .product-intro__photo figcaption { padding: 12px 16px; color: #526570; font-size: 13px; line-height: 1.5; background: #f3f6f8; }
-    .product-features { max-width: var(--max-w); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 0 auto 32px; padding: 0 var(--section-px); list-style: none; }
-    .product-features li { padding: 16px 18px; background: #eaf0f3; border-top: 2px solid #b04b26; color: #123b50; font-size: 16px; font-weight: 600; line-height: 1.5; }
-    .reference-status a { color: #526570; font-size: 13px; min-height: 28px; display: inline-flex; align-items: center; }
-    .product-hero__btns { gap: 10px; }
-    .product-hero__btns .btn { padding-inline: 20px; }
-    .product-workflow {
-      margin: 1rem 0 1.5rem;
-      color: #526570;
-      font-size: 1.05rem;
-      line-height: 1.7;
-    }
-    .product-gallery-section {
-      padding-block: 18px 40px;
-      color: #526570;
-    }
-    .product-gallery-section summary { min-height: 48px; padding-block: 12px; color: #123b50; cursor: pointer; font-weight: 700; }
-    .product-gallery-section > p { font-size: 14px; line-height: 1.5; }
-    .product-gallery-heading {
-      max-width: 720px;
-      margin-bottom: 1.25rem;
-    }
-    .product-gallery-heading p {
-      margin: 0 0 .4rem;
-      color: #2563eb;
-      font-size: .78rem;
-      font-weight: 800;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-    }
-    .product-gallery-heading h2 {
-      margin: 0;
-      color: #0f172a;
-      font-size: clamp(1.45rem, 3vw, 2rem);
-      line-height: 1.2;
-    }
-    .decision-gallery {
-      display: grid;
-      grid-auto-flow: column;
-      grid-auto-columns: min(100%, 640px);
-      gap: 16px;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      padding: 0 0 8px;
-    }
-    .decision-gallery__figure {
-      scroll-snap-align: start;
-      margin: 0;
-      border: 1px solid #e2e8f0;
-      border-radius: 12px;
-      overflow: hidden;
-      background: #f8fafc;
-    }
-    .decision-gallery__figure img {
-      display: block;
-      width: 100%;
-      height: auto;
-      aspect-ratio: 4 / 3;
-      object-fit: contain;
-      background: #f8fafc;
-    }
-    .decision-gallery__figure figcaption {
-      padding: 10px 14px;
-      border-top: 1px solid #e2e8f0;
-      background: #f1f5f9;
-      color: #475569;
-      font-size: .82rem;
-      line-height: 1.5;
-    }
-    .reference-status {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 14px;
-      margin: 18px 0 8px;
-      color: #475569;
-    }
-    .reference-status span {
-      padding: 4px 9px;
-      border-radius: 999px;
-      background: #eaf0f3;
-      color: #123b50;
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .04em;
-    }
-    .scope-statement,
-    .spec-mini__scope {
-      color: #64748b;
-      line-height: 1.65;
-    }
-    .spec-mini__scope {
-      margin-top: 6px;
-      font-size: 12px;
-    }
-    .decision-nav {
-      position: sticky;
-      top: var(--nav-height);
-      z-index: 12;
-      display: flex;
-      gap: 8px;
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 12px var(--section-px);
-      overflow-x: auto;
-      background: rgba(255, 255, 255, .96);
-      border-block: 1px solid #e2e8f0;
-      backdrop-filter: blur(10px);
-    }
-    .decision-nav a {
-      flex: 0 0 auto;
-      padding: 8px 12px;
-      border-radius: 999px;
-      background: #f1f5f9;
-      color: #334155;
-      font-size: 14px;
-      font-weight: 650;
-      text-decoration: none;
-    }
-    .decision-page {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 0 var(--section-px);
-    }
-    .decision-section {
-      scroll-margin-top: calc(var(--nav-height) + 5rem);
-      padding: 40px 0;
-      border-bottom: 1px solid #e2e8f0;
-    }
-    .decision-section--tint {
-      margin-inline: calc(var(--section-px) * -1);
-      padding-inline: var(--section-px);
-      background: #f8fafc;
-    }
-    .decision-section__heading {
-      max-width: 780px;
-      margin-bottom: 28px;
-    }
-    .decision-section__heading > p:first-child {
-      margin: 0 0 8px;
-      color: #a4411c;
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-    }
-    .decision-section__heading h2 {
-      margin: 0 0 12px;
-      color: #123b50;
-      font-size: clamp(26px, 3vw, 34px);
-      line-height: 1.1;
-    }
-    .decision-section__heading p:last-child {
-      color: #475569;
-      font-size: 17px;
-      line-height: 1.7;
-    }
-    .product-markdown {
-      max-width: 860px;
-      color: #334155;
-      font-size: 16px;
-      line-height: 1.85;
-    }
-    .reference-summary {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-      margin-bottom: 24px;
-    }
-    .reference-summary > div,
-    .workflow-grid article,
-    .documents-panel {
-      padding: 22px;
-      border: 1px solid #dbe3ee;
-      border-radius: 14px;
-      background: #fff;
-    }
-    .reference-summary span,
-    .workflow-grid span {
-      color: #2563eb;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-    }
-    .reference-summary strong {
-      display: block;
-      margin: 8px 0;
-      color: #0f172a;
-      font-size: 19px;
-    }
-    .reference-summary p {
-      margin: 0;
-      color: #64748b;
-      line-height: 1.6;
-    }
-    .specs-table-wrap {
-      overflow-x: auto;
-    }
-    .specs-table caption {
-      padding: 0 0 12px;
-      color: #475569;
-      font-weight: 700;
-      text-align: left;
-    }
-    .specs-table th {
-      text-align: left;
-    }
-    .specs-table small {
-      display: block;
-      margin-top: 4px;
-      color: #64748b;
-      font-weight: 400;
-    }
-    .decision-list {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-    .decision-list li {
-      position: relative;
-      padding: 20px 20px 20px 48px;
-      border: 1px solid #dbe3ee;
-      border-radius: 12px;
-      color: #1e293b;
-      font-weight: 650;
-    }
-    .decision-list li::before {
-      position: absolute;
-      top: 20px;
-      left: 20px;
-      content: '✓';
-      color: #2563eb;
-      font-weight: 900;
-    }
-    .workflow-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-    }
-    .workflow-grid h3 {
-      margin: 12px 0 0;
-      color: #1e293b;
-      font-size: 18px;
-      line-height: 1.45;
-    }
-    .documents-panel {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: 32px;
-      margin-top: 30px;
-      background: #f8fafc;
-    }
-    .documents-panel h3 {
-      margin-top: 0;
-      color: #0f172a;
-    }
-    .documents-panel li,
-    .documents-panel p {
-      color: #475569;
-      line-height: 1.65;
-    }
-    .documents-panel__actions {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 10px;
-      min-width: 280px;
-    }
-    .catalog-disclaimer { max-width: 760px; margin: 0 0 18px; color: #64748b; font-size: 14px; line-height: 1.6; }
-    .related-card__body h3 {
-      margin: 0 0 8px;
-      color: #0f172a;
-      font-size: 20px;
-    }
-    .related-card__body span {
-      color: #2563eb;
-      font-size: 14px;
-      font-weight: 700;
+    .product-features { max-width: var(--max-w); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin: 0 auto 32px; padding: 0 var(--section-px); list-style: none; }
+    .product-features li { padding: 16px 18px; background: #eaf0f3; border-top: 2px solid #dc681c; color: #123b50; font-size: 15px; font-weight: 600; line-height: 1.5; }
+    .product-hero__btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .product-hero__btns .btn { padding-inline: 18px; }
+    .btn--wa { background: #16a34a; color: #fff; border: 1px solid #16a34a; }
+    .btn--wa:hover { background: #15803d; color: #fff; }
+    .product-sla { margin: 14px 0 0; font-size: 13px; color: #526570; font-weight: 600; }
+    .product-workflow { margin: 1rem 0 1.4rem; color: #475569; font-size: 1.04rem; line-height: 1.65; }
+    .reference-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 12px 0 6px; color: #123b50; font-size: 14px; }
+    .reference-status span { padding: 4px 10px; border-radius: 999px; background: #eaf0f3; color: #123b50; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+    .decision-nav { position: sticky; top: var(--nav-height); z-index: 12; display: flex; gap: 8px; max-width: var(--max-w); margin: 0 auto; padding: 12px var(--section-px); overflow-x: auto; background: rgba(255, 255, 255, .96); border-block: 1px solid #e2e8f0; backdrop-filter: blur(10px); }
+    .decision-nav a { flex: 0 0 auto; padding: 8px 14px; border-radius: 999px; background: #f1f5f9; color: #123b50; font-size: 14px; font-weight: 650; text-decoration: none; }
+    .decision-nav a:hover { background: #dce7ed; }
+    .decision-page { max-width: var(--max-w); margin: 0 auto; padding: 0 var(--section-px); }
+    .decision-section { scroll-margin-top: calc(var(--nav-height) + 5rem); padding: 42px 0; border-bottom: 1px solid #e2e8f0; }
+    .decision-section--tint { margin-inline: calc(var(--section-px) * -1); padding-inline: var(--section-px); background: #f8fafc; }
+    .decision-section__heading { max-width: 780px; margin-bottom: 26px; }
+    .decision-section__heading > p:first-child, .rfq-inline-copy .eyebrow { margin: 0 0 8px; color: #a4411c; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .decision-section__heading h2, .rfq-inline-copy h2 { margin: 0 0 12px; color: #123b50; font-size: clamp(26px, 3vw, 34px); line-height: 1.12; }
+    .decision-section__heading p:last-child { color: #475569; font-size: 16px; line-height: 1.65; }
+    .product-markdown { max-width: 860px; color: #334155; font-size: 16px; line-height: 1.85; }
+    .product-markdown :global(h2) { color: #123b50; font-size: 22px; margin: 28px 0 12px; }
+    .product-markdown :global(ul) { padding-left: 20px; margin: 12px 0 20px; }
+    .product-markdown :global(li) { margin-bottom: 8px; }
+    .specs-table-wrap { overflow-x: auto; }
+    .specs-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #dbe3ee; }
+    .specs-table caption { padding: 0 0 12px; color: #475569; font-weight: 700; text-align: left; }
+    .specs-table th, .specs-table td { padding: 13px 16px; border-bottom: 1px solid #e2e8f0; text-align: left; font-size: 15px; vertical-align: top; }
+    .specs-table thead th { background: #123b50; color: #fff; font-weight: 700; }
+    .specs-table tbody th { background: #f8fafc; color: #123b50; font-weight: 650; width: 28%; }
+    .specs-table tbody td strong { color: #0f172a; }
+    .real-photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .real-photo-card { margin: 0; border: 1px solid #dbe3ee; border-radius: 8px; overflow: hidden; background: #fff; }
+    .real-photo-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #eaf0f3; }
+    .real-photo-card figcaption { padding: 12px 14px; font-size: 13px; color: #475569; line-height: 1.5; background: #f8fafc; border-top: 1px solid #e2e8f0; }
+    .decision-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+    .decision-list li { position: relative; padding: 18px 18px 18px 44px; border: 1px solid #dbe3ee; border-radius: 10px; background: #fff; color: #1e293b; font-weight: 650; font-size: 15px; }
+    .decision-list li::before { position: absolute; top: 18px; left: 18px; content: '✓'; color: #dc681c; font-weight: 900; }
+    .workflow-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .workflow-grid article, .documents-panel { padding: 22px; border: 1px solid #dbe3ee; border-radius: 12px; background: #fff; }
+    .workflow-grid span { color: #a4411c; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+    .workflow-grid h3 { margin: 10px 0 0; color: #123b50; font-size: 17px; line-height: 1.45; }
+    .documents-panel { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; margin-top: 30px; background: #f8fafc; }
+    .documents-panel h3 { margin-top: 0; color: #123b50; }
+    .documents-panel li, .documents-panel p { color: #475569; line-height: 1.65; }
+    .documents-panel__actions { display: flex; flex-direction: column; justify-content: center; gap: 10px; min-width: 260px; }
+    .rfq-inline-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr); gap: 40px; align-items: start; }
+    .rfq-inline-copy p { color: #475569; font-size: 16px; line-height: 1.65; margin: 0 0 18px; }
+    .rfq-direct-box { background: #eaf0f3; border: 1px solid #c4d0d7; padding: 20px; border-radius: 6px; }
+    .rfq-direct-box p { margin: 0 0 8px; font-size: 15px; color: #123b50; }
+    .rfq-direct-box p:last-child { margin-bottom: 0; }
+    .rfq-direct-box a { color: #123b50; font-weight: 700; text-decoration: underline; }
+    .rfq-inline-form { background: #fff; border: 1px solid #d7e0e5; border-radius: 8px; padding: 26px; }
+    .catalog-disclaimer { max-width: 780px; margin: 0 0 18px; color: #64748b; font-size: 14px; line-height: 1.6; }
+    .related-card__body h3 { margin: 0 0 8px; color: #123b50; font-size: 20px; }
+    .related-card__body p { color: #475569; font-size: 14px; line-height: 1.5; margin: 0 0 12px; }
+    .related-card__body span { color: #dc681c; font-size: 14px; font-weight: 700; }
+    @media (max-width: 900px) {
+      .real-photo-grid, .rfq-inline-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 768px) {
-      .product-intro {
-        grid-template-columns: 1fr;
-        gap: 1.25rem;
-      }
-      .product-hero__name { font-size: 34px; }
-      .product-workflow { font-size: 16px; line-height: 1.6; margin-block: 12px 18px; }
-      .product-features { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-      .product-features li { padding: 12px; font-size: 14px; }
-      .product-intro__photo img { max-height: 320px; }
-      .product-hero__btns { flex-direction: row; flex-wrap: wrap; }
-      .product-hero__btns .btn { padding: 12px 14px; font-size: 14px; }
-      .reference-summary,
-      .decision-list,
-      .workflow-grid,
-      .documents-panel {
-        grid-template-columns: 1fr;
-      }
-      .decision-section {
-        padding-block: 32px;
-      }
-      .documents-panel__actions {
-        min-width: 0;
-      }
-      :global(#product-guides) {
-        scroll-margin-top: calc(var(--nav-height) + 5rem);
-      }
+      .product-intro { grid-template-columns: 1fr; gap: 1.25rem; }
+      .product-hero__name { font-size: 30px; }
+      .product-features { grid-template-columns: 1fr; gap: 10px; }
+      .product-intro__photo img { max-height: 300px; }
+      .decision-list, .workflow-grid, .documents-panel { grid-template-columns: 1fr; }
+      .decision-section { padding-block: 32px; }
+      .documents-panel__actions { min-width: 0; }
+      .rfq-inline-form { padding: 18px; }
     }
   </style>
 </BaseLayout>

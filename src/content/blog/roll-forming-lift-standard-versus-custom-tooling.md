@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify a custom-tooling service, current profile capability or active production."
 draft: false
+noindex: true
 ---
 
 An enquiry for tooling can ask for two quite different purchases. One provider may be asked to supply equipment against an identified design; another may be asked to develop a proposed profile whose details are still open. Comparing their prices as if they were the same tool set hides the work and decisions included in each. The useful output is a deliverable comparison that separates the existing design, requested development and eventual machine interface.

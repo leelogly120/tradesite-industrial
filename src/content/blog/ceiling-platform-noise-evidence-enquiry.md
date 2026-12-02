@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify a noise value, power configuration or indoor suitability."
 draft: false
+noindex: true
 ---
 
 A statement that a platform is quiet does not tell a purchaser what was measured or whether the information addresses the facility's requirement. Even a numerical noise statement is incomplete without its subject, quantity and conditions. The useful output is an evidence request that keeps the actual equipment record separate from the facility criterion and identifies what its appointed reviewer still needs to compare them.

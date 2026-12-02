@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-roller-row.webp"
 coverAlt: "Rows of silver forming rollers extend along a blue machine frame inside a workshop."
 coverCaption: "A production order must identify the correct physical line and tooling as well as the requested panel lengths."
 draft: false
+noindex: true
 ---
 
 Keep controlled manual cut-list entry when order volume is modest, revisions are infrequent and a documented check reliably catches transcription errors. Buy digital job transfer when repeated re-entry, mixed order lines or revision handling create a measurable production problem, and the proposed controller connection passes an end-to-end trial. Start with the released order and finish with accepted, identified panels; file transfer alone is an incomplete purchase.

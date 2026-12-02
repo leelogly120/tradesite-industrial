@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A low red deck and gray lifting structure stand on a crawler base inside a workshop."
 coverCaption: "Choose personnel access after identifying the tasks retained by the accepted wall assembly."
 draft: false
+noindex: true
 ---
 
 **Buy access for the accepted complete wall assembly. An insulated sandwich-panel installation and a rainscreen package can allocate backing-wall, support, cladding and joint work differently. Price those retained tasks and their handling interfaces before selecting equipment.** A facade area rate or a wall height alone cannot establish the complete installation package.

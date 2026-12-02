@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-roof-edge-interface.webp"
 coverAlt: "Parallel silver roof ribs run beside a narrow adjoining roof strip under an overcast sky."
 coverCaption: "Identify each roof run and its receiving boundary on the actual project drawing before selecting a production location."
 draft: false
+noindex: true
 ---
 
 Choose repeated elevated forming positions for a sawtooth roof only when the complete offered arrangement connects to every assigned receiver and its material supply route. Choose a central ground production yard with separately planned panel distribution when internal receivers cannot be served from those accepted positions. Where only some roof runs suit elevated production, price a defined mixed package rather than extending one lift's claimed coverage across the roof.

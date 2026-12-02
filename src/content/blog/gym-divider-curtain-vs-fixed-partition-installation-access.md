@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-low-deck-workshop.webp"
 coverAlt: "A long low red working deck sits on gray lifting equipment and a crawler base inside a workshop."
 coverCaption: "Price personnel access separately from the building product and its specialist installation equipment."
 draft: false
+noindex: true
 ---
 
 **Treat a retractable gym divider as an operable equipment system with its own supports, drive/control scope, commissioning and handover. Treat a fixed partition as a separate wall-construction package.** Buy personnel access after allocating those duties. A broad deck does not supply the divider's lifting mechanism or become a support for curtain components through a general fitout order.

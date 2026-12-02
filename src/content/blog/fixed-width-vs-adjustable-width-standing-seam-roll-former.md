@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines stand beside loose roller shafts inside a workshop."
 coverCaption: "Compare the width capability of the actual tooling configuration against released customer products."
 draft: false
+noindex: true
 ---
 
 **Choose fixed-width tooling when repeat accepted orders use one stable panel width and that product supports the investment. Buy an explicitly supported adjustable-width configuration when real eligible orders require different uniform widths and the complete stock, setup and inspection case justifies it. Purchase occasional exceptions externally when owning the extra capability is unsupported.** Adjustment capability does not give the producer authority to change a customer's roof product.

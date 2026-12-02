@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
 coverAlt: "A blue forming bed sits above a lowered red crawler lifting structure with support feet deployed in a factory yard."
 coverCaption: "Tie a replacement-pump purchase to the installed equipment record of the complete forming-lift asset."
 draft: false
+noindex: true
 ---
 
 Choose an OEM remanufactured exchange when the installed pump's exact application is eligible, the replacement and test basis are attributable, and its complete cost remains attractive after realistic core credit and return obligations. Buy a matched new unit when no supported exchange exists, the core terms erase the saving or the actual service requirement favors new. Compare both routes through the same competent repair and return-to-service scope.

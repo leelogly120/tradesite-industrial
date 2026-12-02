@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261031-port-handling.webp"
 coverAlt: "A green lifting assembly is seen between shipboard cranes at a quayside."
 coverCaption: "Keep port handling and the later workshop assembly scope distinct when asking for the imported equipment quotation."
 draft: false
+noindex: true
 ---
 
 **Choose a separately priced U.S. assembly scope when the lift will arrive in modules, a named crew will assemble it after import, and the buyer can substantiate what that work costs. If the seller offers one package price with no defensible service breakdown, compare it as a package and send the full terms to the customs broker before relying on a lower customs value. Keep the purchase comparison tied to the same assembled handover.**

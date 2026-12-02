@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-ceiling-interface.webp"
 coverAlt: "Red work platform viewed beneath the steel framing of an industrial roof"
 coverCaption: "Physical access belongs in the inspection scope when the required task includes hands-on work at the ceiling."
 draft: false
+noindex: true
 ---
 
 Choose a camera-only survey when the asset owner's accepted brief requires visible defect locations and images for planning. Choose supported physical access when the accepted inspection or repair method requires people to touch, open, sample or work on the ceiling. Shortlist a large-deck platform for sustained work across a suitable area; do not buy it solely to obtain photographs that an accepted remote survey can provide.

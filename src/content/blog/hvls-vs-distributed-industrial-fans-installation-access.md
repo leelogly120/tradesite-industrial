@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red broad work deck is raised beneath white roof framing above a crawler base and deployed supports."
 coverCaption: "The overhead workface and ground support arrangement must both fit the fan installer's actual task positions."
 draft: false
+noindex: true
 ---
 
 Choose a large HVLS fan layout when the appointed designer accepts its air-movement coverage, clearances and building interfaces for the required work zones. Choose distributed smaller fans when their accepted layout serves the actual targeted areas and fits the obstructions and operating plan. Where both satisfy the same brief, compare complete installed and maintained systems, including personnel access, separate component handling and recurring service visits. Fewer fan units alone do not establish a cheaper or more effective project.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Metal roof sheets in the foreground overlook uncovered steel framing and the construction area below."
 coverCaption: "Identify each open roof field and the date its protection is accepted before scheduling panel delivery."
 draft: false
+noindex: true
 ---
 
 Choose permanent roof safety mesh when the project’s competent team specifies it to prevent internal falls through the roof field and the owner will retain it for future work. Buy a temporary safety-net package when the assessment justifies fall arrest, higher-order controls have been addressed, and a specialist can cover every required bay through installation, rescue provision and removal. A lower hire price cannot turn a fall-arrest measure into a fall-prevention measure.

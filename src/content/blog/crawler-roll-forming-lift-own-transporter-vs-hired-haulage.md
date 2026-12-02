@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-transport.webp"
 coverAlt: "A folded red crawler machine is carried on a low-bed trailer outside a workshop."
 coverCaption: "Compare the complete machine movement, including the carrier's return and availability for the next booking."
 draft: false
+noindex: true
 ---
 
 Use qualified hired haulage as the starting point when crawler roll-forming lift movements are occasional, routes vary, or your business has no established transport operation. Compare an owned transporter when repeat movements and dependable staff can support the full transport duty. Count round trips, waiting and unavailable days before deciding. Buying a crawler machine and buying its carrier are two linked investments, not one automatic equipment package.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
 coverAlt: "Blue forming equipment on a low red crawler-supported structure with extended supports outside a workshop."
 coverCaption: "Define the complete forming-and-lifting package before dividing the ownership investment."
 draft: false
+noindex: true
 ---
 
 **Share the capital cost of one roll-forming lift only when the participating contractors need a compatible equipment package, accept an executable reservation priority and appoint one accountable equipment manager. Keep sole-company ownership when control of urgent work is essential or the partners cannot settle use, upkeep and exit arrangements before purchase.** Splitting the invoice does not divide one machine into two available production systems.

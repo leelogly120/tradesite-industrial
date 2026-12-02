@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A long red personnel deck sits low on grey lifting structure over a crawler base and supports inside a workshop."
 coverCaption: "Identify the complete machine and required functions before comparing an upfit with a new equipped configuration."
 draft: false
+noindex: true
 ---
 
 **Retain a serviceable owned platform when its OEM supports the required guarding configuration for that exact unit, a qualified upfit provider can deliver whole-machine acceptance by the work date, and that route costs less for the same required functions, work and comparison period. Buy an equipped new machine when those conditions fail or a qualifying new offer has the lower complete cost. Shortlist ARC-F25 only against the required personnel workface and documented equipped-configuration response. First, obtain a specialist-approved function schedule and an identity-specific OEM eligibility response.**

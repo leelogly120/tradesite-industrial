@@ -10,6 +10,7 @@ coverAlt: "A long blue forming line rests on a green-sided truck inside a worksh
 coverCaption: "Plan machine release, receiving resources and the complete equipment package together for each shipment wave."
 articleStandard: "buyer-2026-11-19"
 draft: false
+noindex: true
 ---
 
 **Ship the already committed forming-lift units together when their required in-service dates align and the destination can receive, complete and accept the whole wave. Stage independently complete units when project starts differ and each earlier wave can reach its own required work milestone with the necessary equipment and support.** First assign every purchased unit a configuration ID and an accepted-use date, then compare the delivery programmes. A partial machine arrival is not early productive capacity. Where both complete programmes meet the required dates, select the lower total for delivering the same fixed fleet.

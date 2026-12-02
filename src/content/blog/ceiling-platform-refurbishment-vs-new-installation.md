@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Red lifting apparatus with a broad work platform beneath steel roof framing inside a building"
 coverCaption: "Reference photograph of a broad platform beneath roof steelwork. It does not verify the proposed model, deck dimensions, permitted occupancy or task suitability."
 draft: false
+noindex: true
 ---
 
 A platform brief for a new ceiling installation should not be copied unchanged into a refurbishment purchase. Existing ceiling fabric, services, partitions, building use and removed material can change what the access proposal needs to address. Conversely, an open new-build workface still needs actual task, floor, route and material information; an unfinished building is not automatically unrestricted.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-panel-samples.webp"
 coverAlt: "Blue and orange forming lines stand in a workshop; short formed metal panel pieces lie beside the outlet."
 coverCaption: "Short formed pieces are suitable for discussing panel shape. Identify the full installed roof details required in the project mockup."
 draft: false
+noindex: true
 ---
 
 Order a separate installed roof mockup when the contract requires it, specified testing requires disturbing the assembly, or the owner needs a reference before the permanent roof is available. Use a retained first bay only when the contract permits that approach, it represents the required details and formal acceptance precedes repetitive production.

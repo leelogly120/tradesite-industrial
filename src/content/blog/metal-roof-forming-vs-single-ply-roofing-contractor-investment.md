@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-elevated-former-material-area.webp
 coverAlt: "An enclosed module is raised on red lifting structure beside a building, with metal coils on the ground."
 coverCaption: "A roof-level forming arrangement belongs to the metal-production scope; identify the roof contracts it will actually serve."
 draft: false
+noindex: true
 ---
 
 Invest in metal roof forming when supported contracts require compatible metal weather sheets and the complete production-and-delivery operation earns its cost. Invest in single-ply installation capability when accepted contracts require that membrane system and the business can staff and deliver its specialist installation scope. For a small secondary workload, buy panels or engage the relevant specialist instead of funding both capabilities at once.

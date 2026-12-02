@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-raised-yard.webp"
 coverAlt: "An unoccupied red broad mesh deck is raised on crawler equipment with support legs outside a metal-clad workshop."
 coverCaption: "Price the actual personnel work positions and the complete supporting footprint within the repair package."
 draft: false
+noindex: true
 ---
 
 **Choose workshop overhaul when the crane specialist requires off-site facilities or the complete removal, transport and return package beats its on-site alternative. Choose on-site repair when the defined work is deliverable at the facility and the owner can release the required work and access zones.** Compare the same repaired and accepted outcome. Keep component handling, personnel access and specialist repair as separately assigned resources in either route.

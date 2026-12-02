@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-vertical-wall-access-frame.webp"
 coverAlt: "An orange upright work-basket frame stands beside a metal-clad factory above its crawler base and supports."
 coverCaption: "Locate the actual wall-joint faces and supporting area before pricing installation or renewal access."
 draft: false
+noindex: true
 ---
 **Choose a designed sealant joint when the actual opening, substrates and required movement fit the selected product's accepted detail. Choose an engineered cover system when the specified movement or complete assembly requirement falls outside the accepted sealant route.** Have the facade and structural specialists release the joint schedule, then compare complete installed functions and future replacement access. A cover is not a cure for an unidentified moving gap, and a sealant rate per metre is not a complete joint design.
 

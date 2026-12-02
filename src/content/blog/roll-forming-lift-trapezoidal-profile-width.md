@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify profile dimensions, effective coverage or current tooling capability."
 draft: false
+noindex: true
 ---
 
 A trapezoidal-panel enquiry can contain several different dimensions all called width. The strip entering the former, the overall formed section and the effective coverage used by the roof requirement are different references. The buyer needs a drawing that labels each intended meaning. Comparing two quotations against an unqualified width can conceal a different panel product rather than a different price for the same machine.

@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Metal coils stand behind a blue processing frame with sheet pieces extending into the foreground."
 coverCaption: "Compare purchased stock, handling and accepted blank output within one complete preparation route."
 draft: false
+noindex: true
 ---
 
 Keep sheet stock and a guillotine when a varied, modest flashing order mix is served economically by purchased sheets and workable nesting. Buy a coil-fed cut-to-length cell when recurring compatible demand supports its complete stock, handling and changeover commitment while producing blanks the folder accepts. Compare cost per complete accepted order, including residual stock and delivery dates.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-container-rear.webp"
 coverAlt: "The rear doors of a container are open around folded red machinery and separate red frame sections."
 coverCaption: "The receiver needs an accepted machine-unloading plan and a complete empty-return arrangement."
 draft: false
+noindex: true
 ---
 
 **Book live unloading when the receiver has an accepted machine-unloading plan, the required people and handling equipment ready for the delivery appointment, and a realistic operation within the haulier's agreed waiting arrangement. Book a drop-and-collect service when the haulier accepts it, the facility can safely retain the container/chassis arrangement, and the complete cost of the extra visit and equipment use is justified.** If neither route has an accepted handling and empty-return plan, book an equipped receiving facility before dispatch.

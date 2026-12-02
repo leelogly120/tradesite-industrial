@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-elevated-former-coils.webp"
 coverAlt: "An enclosed forming module stands on red elevated equipment beside a building, with coils on the ground."
 coverCaption: "An elevated former serves the released panel fields, whose boundaries follow the coordinated building and roof-joint plan."
 draft: false
+noindex: true
 ---
 
 Divide metal roof fields at every building movement joint required by the issued structural and roof design. Retain continuous panels within fields where the accepted movement arrangement supports them. Before buying long-panel production, obtain the coordinated joint plan and release sheet lengths from its boundaries. A continuous-sheet machine does not decide whether a roof should bridge a structural separation. Keep the compulsory structural separation in the base purchase and compare production routes within its roof fields, rather than pricing omission of that joint as an option.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-yard.webp"
 coverAlt: "A green tracked platform stands outside with its broad deck raised above the base and extended supports."
 coverCaption: "The broad deck is a personnel workspace. Specify the ceiling tasks it must cover separately from warehouse stock movements."
 draft: false
+noindex: true
 ---
 
 Choose a high-level order picker for retrieving stock at rack faces and transferring the picked items to the truck's intended load arrangement. Choose a ceiling maintenance platform when a crew needs an accepted working position at overhead building assets. Combine those purchases only if the manufacturer supports both specific duties in the offered configuration and the warehouse can release the machine for maintenance without losing essential picking coverage.

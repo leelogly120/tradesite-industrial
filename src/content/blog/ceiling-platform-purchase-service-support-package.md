@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Red lifting apparatus with a broad work platform beneath steel roof framing inside a building"
 coverCaption: "Reference photograph of a broad platform beneath roof steelwork. It does not verify the proposed model, deck dimensions, permitted occupancy or task suitability."
 draft: false
+noindex: true
 ---
 
 “Local support” can mean a contact who receives questions, a separately appointed technician, help identifying parts or a defined attendance service. Those commitments have different value and different dependencies. Before ordering a ceiling platform, ask the quotation to describe which provider performs which service for the actual equipment and destination.

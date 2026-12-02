@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-former-entry.webp"
 coverAlt: "Silver-coloured strip positioned between rollers at the end of a blue forming line in a workshop."
 coverCaption: "The production proposal must address the specified material as well as the panel shape."
 draft: false
+noindex: true
 ---
 
 **Add aluminium production when repeat approved orders support the extra tooling, qualification, handling and stock commitments, and the offered line has demonstrated the required aluminium profile. Keep a qualified steel line focused on steel when those conditions are absent; buy the aluminium panels from a supplier with the required production capability.** Similar panel geometry or nominal sheet thickness is not a business case for treating the materials as interchangeable.

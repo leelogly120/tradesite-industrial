@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Silver ribbed roofing adjoins an open strip of roof framing with loose sheet pieces in the foreground."
 coverCaption: "Track roof outlets and the high-level collection pipe beneath them as separate access tasks."
 draft: false
+noindex: true
 ---
 
 **Choose siphonic roof drainage when a qualified drainage designer can deliver the required roof duty and a coordinated, supported collector route offers a material advantage inside the hall. Choose conventional gravity drainage when its graded routes and downpipes already fit the building and offer a better complete installation and maintenance price.** Compare accepted designs for the same roof, discharge points and overflow strategy before ordering a platform.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-profile-tooling-closeup.webp"
 coverAlt: "A shaped metal head sits over a ribbed silver sheet at the end of a blue and orange machine."
 coverCaption: "Establish the exact applicable part before paying to accelerate its transport."
 draft: false
+noindex: true
 ---
 
 **Buy an air-freight route when an identified, applicable part is available, the carrier accepts the packed cargo, and the earlier complete recovery justifies the additional transport cost. Use planned ocean replenishment when the required stock date allows its accepted whole route and no current repair depends on earlier receipt.** If diagnosis, part availability or qualified fitting controls recovery, resolve that constraint before paying for a faster main transport leg.

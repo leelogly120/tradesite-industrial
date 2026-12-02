@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A lowered red work deck and gray lift assembly stand on crawler tracks inside a workshop."
 coverCaption: "Internal duct-cleaning work starts with a defined opening and reinstatement scope as well as personnel access."
 draft: false
+noindex: true
 ---
 **Install accepted reusable service openings when the duct assembly permits them and the specified openings provide the required internal cleaning and inspection coverage. Buy sectional removal when openings cannot deliver that result or the accepted refurbishment scope already requires replacing the affected sections.** Have the cleaning and mechanical specialists mark the access locations and restored condition before ordering a cleaning campaign or platform. The comparison ends with clean, closed and accepted ductwork.
 

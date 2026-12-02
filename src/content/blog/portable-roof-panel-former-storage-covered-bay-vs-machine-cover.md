@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
 coverAlt: "A blue former sits on a low red crawler lift with visible support legs outside a workshop."
 coverCaption: "Survey the complete equipment footprint and identify the storage position specified for the offered machine."
 draft: false
+noindex: true
 ---
 
 Book a dry, ventilated bay when repeated wetting, salt spray or the expected idle period takes the parked former outside the maker's permitted conditions for covered outdoor storage. Buy a fitted cover for short outdoor holds when the manufacturer accepts the parked configuration, the actual exposure is within its storage limits and the crew can inspect the machine after adverse weather. If neither arrangement keeps the machine dry under the approved storage conditions, reserve another location. Start with the maker's storage requirements and a measured drawing of the parked equipment.

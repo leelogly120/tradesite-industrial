@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify coverage of several eave levels by one configuration."
 draft: false
+noindex: true
 ---
 
 A building with several eave levels needs a **zone-by-zone equipment question**, even when the buyer hopes to use one roof-forming lift. The lifted object is a compatible roll former, and the useful height concerns its panel outlet relative to a particular roof receiver. Different eaves can also have different approaches, ground levels and panel directions. The greatest roof-height figure does not contain those relationships.

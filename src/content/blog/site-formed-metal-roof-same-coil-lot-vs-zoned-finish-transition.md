@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "A pale profiled metal roof runs beside exposed edge framing and loose sheet pieces."
 coverCaption: "Draw the visible roof fields and their actual dividing details before allocating prepainted coil to the panel schedule."
 draft: false
+noindex: true
 ---
 
 **Reserve one accepted paint lot for a continuous visible roof field when the owner requires a consistent finish across that field. Allocate a different accepted lot to a separate zone only when the finish specification permits it and the project team accepts the formed samples and the boundary between zones.** Ask the coil supplier for a lot-level reservation, then match the accepted coils to the marked roof plan before the first production release.

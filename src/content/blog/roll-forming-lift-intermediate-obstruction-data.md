@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify clearance between a proposed apparatus and intermediate obstacles."
 draft: false
+noindex: true
 ---
 
 A roof-forming layout can show an unobstructed outlet near the roof while leaving a conflict **between the ground position and that outlet**. A canopy, projecting structure or nearby fixed equipment may occupy space relevant to the proposed lifting apparatus. The buyer needs to locate that object in the same plan and section as the actual equipment proposal, rather than recording only the final outlet height.

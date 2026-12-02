@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets overlook uncovered steel roof framing and construction areas."
 coverCaption: "Roof sheets above open framing need the designer-issued ridge and inlet details for the specified livestock building."
 draft: false
+noindex: true
 ---
 
 Buy a covered-open-ridge roof package when the agricultural building designer accepts natural ventilation for the actual site, stocking brief and geometry. Buy a mechanically controlled envelope when the husbandry and building design requires that environmental strategy, with its complete inlets, outlets, controls and operating arrangements. Obtain that decision before ordering sealed ridge details or roof sheets. Keep the designer-issued inlet and outlet arrangement in the base roofing purchase; price alternative envelope strategies only as complete accepted building options.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Two blue forming lines stand beside loose roller shafts in a workshop."
 coverCaption: "Define the factory process boundary behind any environmental data supplied with roof panels."
 draft: false
+noindex: true
 ---
 
 Enter EPD-backed project supply when accepted product declarations, traceable material and the required downstream process information support the roof panels your customer buys. Keep ordinary product claims within the available evidence when that documented route is outside your offer. Support each environmental deliverable with evidence covering the actual product and the required reporting boundary. Price the required declaration boundary and reporting service before promising the project deliverable.

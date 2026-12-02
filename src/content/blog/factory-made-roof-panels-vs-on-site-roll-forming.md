@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-forming-line.webp"
 coverAlt: "Blue roll-forming line with yellow guards inside a workshop."
 coverCaption: "Buying a forming line adds production equipment and its operating requirements to the contractor's supply package."
 draft: false
+noindex: true
 ---
 
 **Buy finished roof panels when you have occasional work, a reliable panel supplier and a practical delivery route. Investigate your own forming line when repeat orders justify managing coil, production and maintenance. Add a forming lift when the roof receiving arrangement makes elevated production useful.** These are three different purchases; a lift should follow a production decision, not create one.

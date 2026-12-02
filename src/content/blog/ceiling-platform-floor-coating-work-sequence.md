@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A low red deck, crawler base and grey lifting assembly stand inside a workshop."
 coverCaption: "Include the complete equipment route and support positions in the floor-finish programme."
 draft: false
+noindex: true
 ---
 
 Complete ceiling-platform work before the final floor coating when the ceiling design, materials and supporting floor are ready. This keeps heavy access movements out of the finished-floor handover period. Choose access after coating only when the programme requires it and the floor specialist has released the actual finish for the proposed traffic and protection arrangement. A dry-looking surface is not that release.

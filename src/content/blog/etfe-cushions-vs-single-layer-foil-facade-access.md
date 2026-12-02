@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-yard.webp"
 coverAlt: "A yellow crawler-mounted vertical work-basket assembly is extended outdoors, with its lifting arms, crawler base, support legs and side boom visible."
 coverCaption: "Draw the technician’s position at the foil perimeter before selecting a wall-access machine."
 draft: false
+noindex: true
 ---
 
 **Buy a pneumatic ETFE cushion system when its designed envelope performance is required and the owner accepts the inflation equipment and long-term service responsibilities. Choose a mechanically tensioned single-layer foil system when the designer confirms that one layer meets the actual enclosure requirement and its supporting geometry suits the façade.** Price how installers reach the perimeter, how replacement foil is handled and who restores the finished system. The appearance of the foil alone tells a buyer little about those costs.

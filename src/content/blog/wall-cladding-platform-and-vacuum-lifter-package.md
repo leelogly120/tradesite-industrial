@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-wall-access-frame.webp"
 coverAlt: "An orange crawler-mounted access frame provides vertical work positions beside a factory wall."
 coverCaption: "Separate the positions needed by people from the equipment required to present the panel."
 draft: false
+noindex: true
 ---
 
 **Buy a personnel platform alone when an accepted panel-handling arrangement is already identified and its interaction with access has been reviewed. Otherwise procure the access and specialist handling scopes together, with named providers and a shared layout.** A broad deck is not a substitute for a wall-panel lifter, and a vacuum lifter does not provide the workers' access positions.

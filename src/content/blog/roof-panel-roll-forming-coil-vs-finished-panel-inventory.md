@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-long-panel.webp"
 coverAlt: "A long profiled metal panel rests on roller support frames inside a workshop."
 coverCaption: "Forming and cutting assign material to a particular panel product and length, changing the choices left for later orders."
 draft: false
+noindex: true
 ---
 
 Keep material in coil form when panel lengths and project quantities frequently change, provided you have confirmed forming capacity and a suitable material-handling arrangement. Hold finished panels for genuinely repeated profiles and lengths with dependable demand and adequate protected storage. Choose a mixed policy when only part of the order book is predictable. Coil inventory preserves some production choices; finished-panel inventory removes some production waiting. Neither removes every delivery constraint.

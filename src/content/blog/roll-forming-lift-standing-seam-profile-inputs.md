@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify standing-seam compatibility, roof performance or active production."
 draft: false
+noindex: true
 ---
 
 A standing-seam roof enquiry should make two things clear: the panel the forming machine is asked to produce and the separate work needed to complete the specified roof connection. Calling a purchase a standing-seam line can leave both unclear. The buyer's useful output is a marked profile scope showing what leaves the former and which downstream equipment or services have actually been requested.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Metal strip coils and sheet offcuts surround blue processing machinery in a workshop."
 coverCaption: "Budget the material route and detail work behind a copper roof order."
 draft: false
+noindex: true
 ---
 
 Invest in copper standing-seam fabrication when repeat accepted copper orders fund the material, forming process, detail work and controlled handling route. Keep coated steel as the main range when copper orders remain occasional, and buy a specialist copper package for those projects. Evaluate copper as a distinct roof product and fabrication business, with the whole delivered material basket in the comparison. Prepare a copper order account that includes specialist pieces and the remaining metal stock.

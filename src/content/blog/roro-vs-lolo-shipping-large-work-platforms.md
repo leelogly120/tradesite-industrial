@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-port-handling.webp"
 coverAlt: "A crane hook and spreader arrangement are above green folded equipment on a cargo-vessel deck, with people and a truck in the port foreground."
 coverCaption: "Ask the carrier to accept the actual unit and handling arrangement at both ports."
 draft: false
+noindex: true
 ---
 
 **Book roll-on/roll-off (RoRo) when the carrier accepts the machine or its loaded rolling trailer, and both terminals can move that unit through the booked service. Book lift-on/lift-off (LoLo) when the carrier and terminals accept a documented crane-handling proposal for the packed unit and its transfer ashore.** Compare charges up to the same inland handover. A machine on tracks qualifies for neither route solely because it can move on a construction site.

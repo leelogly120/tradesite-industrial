@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red broad work deck stands raised beneath the steel roof framing inside an industrial hall."
 coverCaption: "Define the permanent support construction before pricing its overhead personnel-access workfaces."
 draft: false
+noindex: true
 ---
 
 Choose an engineered modular channel-and-connector support when its complete accepted arrangement carries the specified services and the project values its documented adjustment or alteration scope. Choose a designed fabricated welded-steel support when that accepted construction fits the required geometry and gives the lower complete installed cost. Compare both at the same assembly location and support duty. Deciding where a frame is assembled is a separate choice from deciding how its permanent members connect.

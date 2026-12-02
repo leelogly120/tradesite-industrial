@@ -10,6 +10,7 @@ coverAlt: "Silver roof sheets overlook open steel framing and an unfinished indu
 coverCaption: "Overlay the daylight and smoke-vent requirements on the roof grid before releasing surrounding metal panels."
 articleStandard: "buyer-2026-11-21"
 draft: false
+noindex: true
 ---
 
 Choose combined daylight and natural-smoke units when one accepted product and layout satisfy both functions, including controls and roof interfaces. Buy separate units when the required smoke positions, daylight distribution or envelope requirements cannot share that arrangement. When both complete packages qualify, choose the lower installed-and-maintained total. First overlay the accepted daylight and smoke designs; reducing the number of roof components is useful only after both outcomes are retained.

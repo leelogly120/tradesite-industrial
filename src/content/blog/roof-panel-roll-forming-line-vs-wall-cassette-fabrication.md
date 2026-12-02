@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-roller-bed-perspective.webp"
 coverAlt: "Shaped metal rollers run along a blue forming machine frame."
 coverCaption: "A continuous forming line serves a defined longitudinal section; start the business case with the ordered product."
 draft: false
+noindex: true
 ---
 
 Choose a roof-panel roll-forming line when repeat orders require long sheets with a controlled repeating section. Choose a dedicated cassette-fabrication route when the order book requires individually dimensioned facade units with folded edges, corners and fixing details. If cassette orders are occasional, purchase finished cassettes from a specialist and keep the roof-panel investment focused on the products it actually manufactures.

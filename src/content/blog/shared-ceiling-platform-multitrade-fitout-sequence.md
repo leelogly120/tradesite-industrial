@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-ceiling-side.webp"
 coverAlt: "A red elevated work deck stands below the steel roof structure of an unfinished building."
 coverCaption: "A shared deck needs a defined work zone and a clear handover between successive tasks."
 draft: false
+noindex: true
 ---
 
 Choose one shared large-deck platform when ceiling, services and wall tasks can follow a realistic sequence through released work zones and each task fits the reviewed platform configuration. Arrange separate access when crews must work at the same time in different zones, use incompatible work positions or cannot reliably release the deck to the next trade.

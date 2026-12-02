@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-roller-train-detail.webp"
 coverAlt: "Shaped silver rollers and a side chain run along a blue forming-machine bed."
 coverCaption: "Trace the transmission between forming shafts before comparing the complete drive packages."
 draft: false
+noindex: true
 ---
 
 Choose chain transmission for a stable repeat-panel program when the offered drive serves the complete material range and your workshop can maintain its chains and sprockets. Pay for geared transmission when its demonstrated shaft-adjustment or replaceable-module arrangement reduces the work in your required changes or repairs while serving the same material range. Compare complete accepted changes and identified replacement packages before award. Price panel tolerance and service support as explicit commitments in either offer.

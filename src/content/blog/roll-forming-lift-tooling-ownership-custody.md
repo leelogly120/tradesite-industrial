@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify tool ownership, custody, legal rights or current supply availability."
 draft: false
+noindex: true
 ---
 
 An invoice line called tooling does not tell a buyer which physical items it receives, which records accompany them or what happens when it needs another order later. A provider may propose to deliver an identified set, retain it at its premises or supply only a product made using it. The buyer needs an item-by-item custody and agreed-record matrix before treating those offers as the same purchase.

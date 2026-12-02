@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-stored-line-frames.webp"
 coverAlt: "Forming-line frames and shaped cutting heads stored in a workshop beside loose tooling."
 coverCaption: "Match the tooling investment to a defined roof-panel product family."
 draft: false
+noindex: true
 ---
 
 **Buy a standing-seam production package when approved repeat orders specify that roof system and the business can supply its required components and completion tools. Buy an exposed-fastener panel line when the committed product range uses that attachment system. When both markets are new, start with the better-supported order family and source the other externally; machine price alone is not a reason to change a designed roof.**

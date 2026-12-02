@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Silver ribbed roof sheets adjoin an open strip of steel framing, with loose sheet pieces in the foreground."
 coverCaption: "The new roof needs a complete accepted sheet-and-connection arrangement, whether its material comes from recovery or new production."
 draft: false
+noindex: true
 ---
 
 Choose reclaimed panels when the identified recovered material is accepted for the new roof, the usable quantity covers the planned zones, and recovery through installation costs less than the accepted new-sheet route. Choose new formed sheets when the recovered lot cannot meet those conditions. Buy forming equipment only for the new production workload that remains after this choice; reclaimed supply creates a recovery and integration task, not a coil-to-panel production order.

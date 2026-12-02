@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-panel-outlet.webp"
 coverAlt: "A profiled sheet extends from a blue forming line onto a separate workshop support."
 coverCaption: "The finished-panel route begins at the former outlet and continues through separate receiving equipment."
 draft: false
+noindex: true
 ---
 
 Keep a staffed runout arrangement when irregular panel orders fit a defined receiving method and the available team can complete them within the required work period. Choose an automatic stacker when repeat panel and bundle demand justifies the complete exit cell, including packing and bundle removal. If finished packs have nowhere to go, buying a stacker alone leaves the production problem in place.

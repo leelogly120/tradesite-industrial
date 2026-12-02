@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-stored-line-frames.webp"
 coverAlt: "Long forming frames are stacked beside loose metal tooling and storage boxes in a workshop."
 coverCaption: "Give each roofing product its own tooling and complete process footprint before committing factory capital."
 draft: false
+noindex: true
 ---
 
 Choose prepainted long-run metal-sheet production when committed orders require project-length sheets, the accepted finish survives the specified forming route and the complete factory layout accommodates their receiving and dispatch. Buy a stone-coated tile plant only when its own accepted tile orders support forming, coating, granule control, curing and finished-product release. If the specialist process and its operating team are unfunded, buy finished tiles while investing in the supported sheet business. Start by separating the two order books and obtaining a complete process layout for each.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot show a stop circuit."
 draft: false
+noindex: true
 ---
 
 Count stop buttons as separate until a drawing shows that one control stops both the lift and the former. Two red buttons on two machines are two scopes. A sentence that says "emergency stops are included" does not merge them. Electrical boundaries in general are in the [electrical interface guide](/blog/roll-forming-line-electrical-control-interfaces/). The machines themselves are still specified in the [line specification](/blog/roll-forming-line-specification-long-span-roof-panels/).

@@ -10,6 +10,7 @@ coverAlt: "A ribbed metal sheet projects from blue and orange machinery beside a
 coverCaption: "Identify metal-facing production within the complete core-processing and finished-panel investment."
 articleStandard: "buyer-2026-11-21"
 draft: false
+noindex: true
 ---
 
 Invest in mineral-wool production when committed accepted orders require that panel family and fund its board preparation, bonding, handling and product-release resources. Invest in PIR production when the supported orders justify its foaming and materials-service plant for a qualified panel range. When either qualified family serves the same committed orders, choose the lower complete cost of filling them over the owner's stated period, including purchased exceptions. First separate core-specific orders; one total for insulated panels cannot justify either factory indiscriminately.

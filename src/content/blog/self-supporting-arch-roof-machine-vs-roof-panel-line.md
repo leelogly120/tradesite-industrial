@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-roof-edge-interface.webp"
 coverAlt: "Long light-coloured roof panels extend beside an unfinished section of industrial roof framing."
 coverCaption: "Start the equipment decision with the roof product and its supporting building arrangement."
 draft: false
+noindex: true
 ---
 
 Choose a conventional roof-panel line when the project specifies cladding carried by a separate structural support system. Choose a specialist self-supporting arch-building package when the approved building design relies on the formed shell itself as a structural system. Settle that distinction with the project designer before comparing machine prices: a curved sheet and a self-supporting building are different purchases.

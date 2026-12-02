@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-top.webp"
 coverAlt: "Two orange booms extend over a red mesh working deck with perimeter guardrails."
 coverCaption: "Start with the actual working surface and the positions it must present to the task."
 draft: false
+noindex: true
 ---
 
 Commission a specialist overhead telescopic platform when a defined production bay needs repeated access from above, the building can carry the complete designed system and its moving envelope serves the work. Choose a floor-based large deck when accepted ground positions provide the required working surface and the asset must also serve other locations.

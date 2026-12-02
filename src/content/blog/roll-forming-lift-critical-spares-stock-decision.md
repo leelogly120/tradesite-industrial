@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-roller-components.webp"
 coverAlt: "Machined roller components and shafts stand beside workshop machine frames."
 coverCaption: "Identify parts against the actual equipment configuration before allocating money to a spare package."
 draft: false
+noindex: true
 ---
 
 Stock an identified spare locally when its absence stops a committed job, the documented replenishment route is longer than the available recovery window, and a competent maintenance arrangement can put the part into service. Order on demand when an applicable item has dependable local supply or no justified stocking case. Begin with the configuration-specific parts list and failure history, not a large mixed box described as essential spares.

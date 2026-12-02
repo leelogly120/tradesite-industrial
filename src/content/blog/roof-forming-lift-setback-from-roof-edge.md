@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify a measured base-to-outlet setback or fit at a roof edge."
 draft: false
+noindex: true
 ---
 
 A roof-forming lift enquiry needs to say **where the forming outlet must be, not just how high the roof is**. The system carries a compatible roof-panel roll former toward the intended receiving level. Its base, lifting structure, machine support and cutter occupy different positions. A distance from a truck bumper to a wall cannot stand in for the horizontal relationship between that machine outlet and the receiver.

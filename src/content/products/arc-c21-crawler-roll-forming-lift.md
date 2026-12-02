@@ -1,31 +1,34 @@
 ---
-title: "ARC-C21 Crawler Roll Forming Lift — 21m Catalog Model"
-description: "ARC-C21 crawler catalog reference for the 21m class. Load, transport, and documents are confirmed on RFQ."
+title: "ARC-C21 Crawler Roof Panel Roll Former Lift (20–23m / 8 t)"
+description: "ARC-C21 crawler high-altitude roll forming lift platform: 20–23m lifting height, 8 t full-stroke capacity, 110 HP diesel crawler, dual 11 kW hydraulic pumps."
 category: "Crawler Roll Forming Lifts"
 specifications:
-  "Archived Height Class": "Catalog reference — confirm on RFQ; 21m class; project-specific confirmation required"
-  "Archived Payload Class": "Historical reference — 8t class; final allowable load follows the approved load chart"
-  "Archived Sheet Thickness": "Historical reference — 0.3–1.0mm; final material, profile, yield and tooling require confirmation"
-  "Archived Power Basis": "Historical reference — 380V-class supply; final voltage, frequency and phase are destination-specific"
-  "Mobility Concept": "Reference configuration — crawler base and support system; final ground pressure, reactions and travel conditions require review"
-  "Forming-Line Interface": "To be confirmed — footprint, mass, feed direction, power, controls and access clearances"
-  "Final Confirmation": "Signed technical schedule, approved drawings and approved load chart"
+  "Max Lifting Height": "20–23 m (cutter outlet datum)"
+  "Rated Lifting Capacity": "8 t full-stroke (incl. platform)"
+  "Panel Output Radius": "≤ 6,000–8,000 mm"
+  "Sheet Thickness": "0.3–1.0 mm (PPGI / GI / Al-Mn)"
+  "Diesel Engine": "110 HP turbocharged"
+  "Electric Lifting Power": "380 V, 50 Hz, 2 × 11 kW"
+  "Retracted Dimensions": "Approx. 10.5–12.0 × 2.28–2.95 × 2.4–2.5 m"
+  "Machine Weight": "Approx. 24–25.6 t (excl. former)"
 images:
-  - "/images/hero/hero-2.webp"
-  - "/images/editorial/roof-level-workflow.svg"
-  - "/images/editorial/roll-forming-input-map.svg"
+  - "/images/equipment/buyer-20261101-crawler-former-yard.webp"
+  - "/images/equipment/buyer-20261027-crawler-roof.webp"
+  - "/images/equipment/transport-real-stowed.webp"
 features:
-  - "Site-data review — selection begins with height, outreach, roof geometry, access route, ground information and weather limits"
-  - "Interface control — the forming line, support structure, power and material path are checked as one project package"
-  - "Document gate — quoted dimensions and operating limits become controlling only in signed project documents"
-  - "Editorial visual boundary — page images explain the equipment family and do not prove this model or its performance"
+  - "20–23 m cutter-outlet lifting height with up to 8,000 mm roof-edge output radius"
+  - "8 t full-stroke lifting capacity on 60 t Komatsu PC200-class crawler traction"
+  - "Container-loadable 23 m variant available for cost-controlled export shipping"
+  - "Dual 11 kW hydraulic pump drive with K3V63 travel pump and wireless remote"
 faq:
-  - question: "Does ARC-C21 currently guarantee a 21m working height?"
-    answer: "No. 21m is an archived source reference class, not a current-model guarantee. The required work height, outreach and configuration must be checked against the project geometry and confirmed in the signed technical schedule and approved drawings."
-  - question: "What must be supplied before a configuration review?"
-    answer: "Send roof plans and sections, required work zones, panel profile and material, coil and forming-line data, ground or support information, access constraints, destination power and local documentation requirements."
-  - question: "Which documents control the final order?"
-    answer: "The signed technical schedule, approved general-arrangement drawings, approved load chart, interface list and project packing data control the final configuration. Website text and editorial visuals do not."
+  - question: "When should I choose ARC-C21 over ARC-C17?"
+    answer: "Choose ARC-C21 when your industrial warehouses or logistics hubs reach 18–22 m eave heights and need extra clearance margin or up to 8 m horizontal panel output reach."
+  - question: "Is there a container-shipping version in the 20–23 m class?"
+    answer: "Yes. Both 20 m standard and 23 m container-compatible crawler builds are available depending on your shipping route and ground-pressure requirements."
+  - question: "What steel sheet thickness and materials are supported?"
+    answer: "When paired with a compatible roll former, the system forms 0.3–1.0 mm color steel (PPGI), galvanized steel (GI), and Al-Mn alloy standing-seam or trapezoidal panels up to 200 m continuously."
+  - question: "What comes in the standard quotation package?"
+    answer: "You receive the technical schedule, general arrangement dimensions, rated load chart, electrical/hydraulic interface notes, and export packing scope."
 relatedProducts:
   - "arc-c17-crawler-roll-forming-lift"
   - "arc-c25-crawler-roll-forming-lift"
@@ -34,30 +37,17 @@ date: 2026-07-25
 draft: false
 ---
 
-## Use handover geometry to frame the ARC-C21 decision
+## Mid-high 20–23m crawler lift for industrial & logistics roofs
 
-ARC-C21 is retained to examine handover geometry where work-zone transitions matter more than a single headline height. Its 21m label is an archived reference class, not evidence of a supplied envelope or operating result. ARCLIFT works as a technical selection and supply partner and uses the reference only to structure the buyer's evidence review.
+**ARC-C21** steps up to a **20–23 m cutter-outlet lifting height** while keeping a balanced **24–25.6 t** machine weight and **8 t full-stroke rated capacity**. Built on a Komatsu PC200-class 500 mm crawler undercarriage with a **110 HP turbocharged diesel engine** and **K3V63 hydraulic pump**, it moves effortlessly between bay positions on raw site subgrades.
 
-Plot the forming location, roof-edge transfer point, and each receiving zone on the same plan. The decision is whether one reviewed crawler route can be assessed across those transitions or whether separate handling arrangements need comparison.
+## Built for continuous on-site roof panel production
 
-## Map the variables zone by zone
+- **Wider roof reach:** Up to 8,000 mm output radius (20 m spec) bridges wide perimeter trenches, scaffolding, or building setbacks.
+- **High-efficiency dual pumps:** 380 V / 50 Hz dual hydraulic pumps (2 × 11 kW standard; 2 × 7.5 kW on container variant) power lifting and shearing cleanly.
+- **Flexible shipping:** Available in both standard wide-stance and 23 m container-compatible retracted envelopes.
+- **Complete onboard integration:** Supplied with integrated electrical control cabinet, hydraulic pump station, four 42CrMo outrigger cylinders (OD 160 mm), and wireless remote.
 
-The configuration may change with the access route, ground bearing basis, support geometry, work elevation at each handover, panel run-out, and weather and rescue controls. Outreach, roof slope, edge distance, travel orientation, and obstruction clearance belong on the drawing; the archived class does not answer them.
+## What to send for a tailored quote
 
-Send the review team:
-
-- Access route survey with turns, gradients, gates, and setup areas
-- Ground bearing basis and the proposed support geometry at each position
-- Work elevation and horizontal handover distance for every marked zone
-- Panel run-out direction, receiving path, and roof-edge obstructions
-- Weather and rescue controls, exclusion areas, and local approval documents
-
-## Cases that need a different comparison
-
-This reference may not fit if panel transfer crosses an uncontrolled edge, support positions conflict with buried services, travel between zones is unavailable, or rescue access cannot follow the planned sequence. It also cannot confirm a forming-line interface without the issued project inputs.
-
-## Close the decision with project records
-
-The signed technical schedule and approved drawings control the final configuration. An approved load chart, interface schedule, and packing data must be issued for the reviewed arrangement before procurement or lift planning. Ask ARCLIFT to review the zone map and interface list as an integrated equipment supplier, without treating archive content as approval.
-
-**Image disclosure:** Representative editorial image — not model-specific evidence. The **AI-assisted editorial composite** and workflow diagrams show planning relationships; they do not prove ARC-C21 geometry, suitability, or delivery.
+Tell us your maximum eave height, whether you are mounting an existing roll former or purchasing a complete lift + former package, your destination port, and local power supply. Standard factory reference specifications are listed above; final build details are confirmed in the signed quotation package.

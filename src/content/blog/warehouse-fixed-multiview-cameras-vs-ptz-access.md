@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A broad red deck is raised beneath white roof steel inside an unfinished industrial hall."
 coverCaption: "Use the occupied warehouse plan to locate high-level camera service positions and their floor approaches."
 draft: false
+noindex: true
 ---
 
 **Choose fixed camera views when the warehouse must record several named areas at the same time. Choose a pan-tilt-zoom (PTZ) unit when the brief calls for selecting and verifying details and a single active view meets that duty. Buy a combined package where both results are required. Have the integrator mark the views and physical service positions on the final rack plan. Compare complete quotes for the layouts that produce the required recordings.**

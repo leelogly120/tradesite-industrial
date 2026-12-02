@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-top.webp"
 coverAlt: "A red mesh working deck with perimeter rails and orange equipment farther along the platform"
 coverCaption: "Mark each crew lane and tool position on the deck plan before choosing how tools receive power."
 draft: false
+noindex: true
 ---
 
 Choose **cordless tools** when a proven set covers the work between approved battery changes. Add a **factory deck outlet** when essential corded tools need it and the offered supply, cable route and permitted machine states work at every required position. If neither qualifies, change the tool or work plan. List the actual tool demand first.

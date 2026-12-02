@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-raised-deck-hall.webp"
 coverAlt: "A red broad deck stands raised beneath white roof framing above a crawler base in a hall."
 coverCaption: "Ceiling personnel access is a separate duty from supporting a roof-panel former."
 draft: false
+noindex: true
 ---
 
 **Choose dedicated forming and ceiling-access machines when the duties overlap or no documented conversion is offered for the proposed host. Compare an interchangeable arrangement only when its provider explicitly covers both duties, the complete conversion and the acceptance required before each assignment. Share one asset only when the realistic work calendar accommodates those events.** Similar lift structures and a broad deck in a photograph do not establish an interchangeable product.

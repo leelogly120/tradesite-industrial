@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261101-profiled-sheet.webp"
 coverAlt: "A profiled sheet lies across the shaped rollers of blue forming equipment in a workshop."
 coverCaption: "Record panel profile and face condition at the former so later handling observations can be traced to the correct stage."
 draft: false
+noindex: true
 ---
 
 **Accept a locally treated site-formed roof panel only when the panel or finish manufacturer permits that specific disposition and the project reviewer accepts its condition and appearance. Re-form the panel when the documented criteria reject its profile, protective layer or appearance.** Keep the piece out of installation while the reviewer classifies it. Record its panel ID, finish, damage location and profile revision before the crew moves it beyond the receiving point.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-raised-yard.webp"
 coverAlt: "A broad red mesh deck is raised above crawler equipment and deployed supports in an industrial yard."
 coverCaption: "Wireless installation access follows the accepted antenna and bracket positions, not a general ceiling-height allowance."
 draft: false
+noindex: true
 ---
 **Choose a directional wireless layout for aisle or targeted coverage where the RF design and site survey validate that arrangement. Choose an omnidirectional layout for open receiving or production cells where the same design process validates coverage and client service.** Issue the populated warehouse layout and actual client-use brief to the wireless specialist first. Purchase hardware, cabling and high-level access against the resulting mounting plan rather than an access-point count.
 

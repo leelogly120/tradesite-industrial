@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-roller-row.webp"
 coverAlt: "Rows of shaped rollers run along a blue and grey forming-machine frame."
 coverCaption: "Select the accepted soffit product before budgeting its tooling and additional operations."
 draft: false
+noindex: true
 ---
 
 Add a defined soffit production cell when repeated accepted orders justify its profile, ventilation features, mating edges and installation-component basket. Buy finished soffit for occasional work and retain the weather-sheet line for roof orders. Require the offered configuration to cover each finished soffit variant and its additional manufacturing operations. Price one complete solid-and-vented soffit order before selecting shared or dedicated machinery.

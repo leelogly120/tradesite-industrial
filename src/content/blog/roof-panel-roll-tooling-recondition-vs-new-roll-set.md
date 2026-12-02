@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roller-train-detail.webp"
 coverAlt: "Rows of shaped silver rollers and a side chain extend along a blue forming-machine bed."
 coverCaption: "Identify the complete forming sequence and its machine before ordering work on the rollers."
 draft: false
+noindex: true
 ---
 
 Choose recutting when the toolmaker can restore the existing roll set to the released roof section, the mill is fit to carry it, and orders can be covered while the rolls are away. Buy a new matched set when the original geometry cannot be recovered or when keeping the old set available through the change has greater value than the rework saving.

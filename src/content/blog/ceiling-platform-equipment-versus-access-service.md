@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify equipment availability, a rental offering or an access-service commitment."
 draft: false
+noindex: true
 ---
 
 A ceiling contractor can buy an equipment asset or investigate a separately offered service for a defined access task. Those are different purchases, even when both proposals show a large platform. The buyer needs **a common endpoint comparison**: what task is addressed, what the project must still provide, who owns the equipment and what happens when the ceiling work ends.

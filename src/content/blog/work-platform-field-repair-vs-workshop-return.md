@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A low red work deck and gray lifting assembly sit on a crawler base with extended supports inside a workshop, with workers and an overhead crane visible."
 coverCaption: "Separate the machine’s current condition from the configuration required for repair or transport."
 draft: false
+noindex: true
 ---
 
 **Buy a field repair when a competent service provider identifies a fault it can correct and test at the actual site, with the machine safely isolated and the required working area available. Return it to a workshop when the accepted repair needs facilities, specialist equipment or controlled tests that the site cannot provide.** If the defect is uncertain, purchase a bounded diagnostic visit first. Keep the machine out of service until the responsible party accepts its return to use.

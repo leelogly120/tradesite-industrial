@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-ceiling-interface.webp"
 coverAlt: "The underside of a broad red mesh deck is visible beside white steel roof members."
 coverCaption: "Coordinate the full insulated duct envelope and installer positions with the roof structure."
 draft: false
+noindex: true
 ---
 **Choose an accepted preinsulated panel duct system when its documented application fits the released HVAC duty and the contractor can deliver its complete fabricated assembly within the coordinated finished-envelope space. Choose metal ductwork with the specified insulation where the design or operating environment requires that construction.** Compare a finished insulated installation on both routes. Issue the same mechanical layout and completion brief before selecting the duct contractor or its ceiling-access package.
 

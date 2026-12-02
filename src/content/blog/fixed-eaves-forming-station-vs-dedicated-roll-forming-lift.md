@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-elevated-former-coils.webp"
 coverAlt: "A long enclosed unit rests on red elevated equipment beside a building with coils at ground level."
 coverCaption: "An elevated production purchase includes the former position and the recurring material supply below it."
 draft: false
+noindex: true
 ---
 
 **Choose a designed fixed elevated forming station for a long assignment at one stable outlet when its support, installation and removal package is accepted. Buy a dedicated roll-forming lift when repeat projects or several released setup positions justify a compatible mobile production package. Compare the complete supported station with the complete lift arrangement, including coil supply and the final removal.** A temporary station with no design or removal scope is an incomplete alternative.

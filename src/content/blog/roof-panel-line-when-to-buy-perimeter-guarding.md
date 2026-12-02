@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261102-wrapped-former.webp"
 coverAlt: "A long blue machine stands on a workshop floor, with a partly wrapped orange front assembly and rows of forming stations."
 coverCaption: "Workshop example. Mark the proposed former, feed, receiver and working aisles together on the guarding layout."
 draft: false
+noindex: true
 ---
 
 Buy a roof-panel line with machine-mounted guards where the qualified assessor finds that local protection controls access to hazardous machine parts during production, changeovers and service. Include perimeter guarding where the assessment calls for a shared protected zone, such as at a powered transfer between machines beside a working aisle. Ask the integrator to mark the material route, work positions and access tasks on one controlled layout, then name who will design and validate every interface.

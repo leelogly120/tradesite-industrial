@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-crawler-roof-side.webp"
 coverAlt: "Raised red crawler equipment beside a steel building with supports on construction ground"
 coverCaption: "The ground position, equipment supports and roof receiver form one production layout."
 draft: false
+noindex: true
 ---
 
 Choose engineered ground works for a roll-forming lift when the resulting production position is technically accepted, available before roofing starts and cheaper across the complete campaign than viable offsite panel supply. Choose offsite panels when their transport and receiving scheme is accepted and avoids enough production-area work to justify the delivered price. Price the ground needed by delivery and lifting equipment in both options; offsite manufacture does not remove that requirement.

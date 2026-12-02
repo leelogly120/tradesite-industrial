@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261031-crawler-line-low.webp"
 coverAlt: "A red crawler carries a blue roll former beside a workshop, with its track and support feet visible."
 coverCaption: "Ask for the crawler travel configuration drawings and separate them from the forming-position support drawings."
 draft: false
+noindex: true
 ---
 
 **Choose an engineered trench crossing when the utility owner accepts the work and a temporary-works designer qualifies the crossing for the actual crawler travel configuration. Choose a detour when its route has adequate geometry and ground support and it serves the forming schedule at a lower complete cost.** Issue both bidders the same marked service location, travel configuration and visit schedule. If neither route is released for the planned machine, revise the ground plan before dispatch.

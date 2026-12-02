@@ -1,29 +1,34 @@
 ---
-title: "ARC-T25 Vehicle-Mounted Roof Panel Roll Former Lift (25m Class)"
-description: "ARC-T25 truck-mounted roof panel roll former lift. 25m catalog height class for higher outlets. Confirm load and chassis on RFQ."
+title: "ARC-T25 Truck-Mounted Roof Panel Roll Former Lift (25m / 15 t)"
+description: "ARC-T25 25m truck-mounted high-altitude roll forming platform: 15 t rated capacity, 11.0×2.35×2.1m upper dimensions, 25 t upper module, 15 kW hydraulic pump."
 category: "Truck-Mounted Roll Forming Lifts"
 specifications:
-  "Archived Height Class": "Catalog reference — 25m class; platform load and transport confirm on RFQ"
-  "Platform load": "Confirm on RFQ"
-  "Transport size": "Confirm on RFQ"
-  "Chassis included": "Confirm on RFQ"
+  "Max Lifting Height": "25 m (cutter outlet datum)"
+  "Rated Lifting Capacity": "15 t (incl. machine platform)"
+  "Panel Output Radius": "≤ 5,000 mm"
+  "Sheet Thickness": "0.3–1.0 mm (PPGI / GI / Aluminum)"
+  "Electric Lifting Power": "380 V / 415 V, 50/60 Hz, 15 kW"
+  "Upper Dimensions (w/ former)": "11.0 × 2.35 × 2.1 m (L×W×H)"
+  "Upper Lift Weight": "Approx. 25 t (excl. truck & former)"
+  "Chassis Options": "Complete truck/trailer or local mount"
 images:
-  - "/images/editorial/truck-site-roll-forming-lift.webp"
-  - "/images/editorial/crawler-truck-selection-matrix.svg"
-  - "/images/editorial/roof-level-workflow.svg"
+  - "/images/equipment/buyer-20261027-truck-roof.webp"
+  - "/images/equipment/coil-real-cover.webp"
+  - "/images/equipment/buyer-20261028-truck-dispatch.webp"
 features:
-  - "Vehicle-mounted platform for higher roof-panel outlets"
-  - "25m catalog height class for RFQ screening"
-  - "Load, folded transport size, and chassis inclusion confirmed on RFQ"
+  - "25 m vertical cutter-outlet reach (4–25 m) for high-bay PEB warehouses & industrial plants"
+  - "15 t heavy-duty lifting capacity handles full-size standing-seam & twin-deck roll formers"
+  - "11.0 × 2.35 × 2.1 m folded upper envelope (approx. 25 t) built from high-strength structural steel"
+  - "OD 180 mm 42CrMo outrigger cylinders, SUNNY 15 kW pump, PLC & wireless remote"
 faq:
-  - question: "Is ARC-T25 a current 25m catalog model?"
-    answer: "Yes. 25m is the catalog height class published for ARC-T25. Road legality, axle distribution, work envelope, and allowable loads are confirmed per destination in the quotation package."
   - question: "How do I choose between ARC-T18 and ARC-T25?"
-    answer: "Start from the required outlet height, setup positions, and route limits. If the 18.5m class cannot cover the marked work zones with margin, enquire on ARC-T25 and share roof sections in the RFQ."
-  - question: "Can setup or travel time be promised from this page?"
-    answer: "No. Travel, permits, site entry, and setup sequence depend on the chassis, route, and local rules. Those items are reviewed after the RFQ inputs arrive."
-  - question: "What if 40HQ packing is a hard constraint?"
-    answer: "Discuss ARC-T25HQ as the packing-route variant. Packing confirmation remains project-specific and is not a promise that a unit fits a container."
+    answer: "ARC-T18 covers up to 18.5 m eaves at 8 t standard capacity (13.6 t upper weight). Step up to ARC-T25 when your projects reach 19–25 m eaves or your roll former requires 12–15 t lifting capacity."
+  - question: "What is the difference between ARC-T25 and ARC-T25HQ?"
+    answer: "ARC-T25 is our standard 25 m / 15 t vehicle-mounted configuration (shipped complete or Ro-Ro/flat-rack). ARC-T25HQ is modularized specifically for 40HQ shipping container export and local chassis mounting."
+  - question: "Does ARC-T25 include the electrical and hydraulic hookups for the roll former?"
+    answer: "Yes. The platform includes an integrated electrical control box and hydraulic pump station ready to connect compatible motor-reducer / hydraulic-shear roll formers."
+  - question: "Can voltage be customized for Australia, Middle East, or Americas?"
+    answer: "Yes. Beyond standard 380 V / 50 Hz, we configure 415 V / 50 Hz, 440 V / 60 Hz, or 480 V / 60 Hz electrical panels to match your jobsite grid."
 relatedProducts:
   - "arc-t18-truck-mounted-roll-forming-lift"
   - "arc-t31-truck-mounted-roll-forming-lift"
@@ -32,20 +37,17 @@ date: 2026-07-25
 draft: false
 ---
 
-## Use the 25m catalog height class when the outlet is higher
+## Heavy-duty 25m / 15 t truck-mounted high-altitude roll forming lift
 
-ARC-T25 is the taller truck-mounted catalog model for buyers comparing an 18.5m route with a 25m route. The lift is meant to carry a compatible roof-panel or standing-seam former toward a higher handover. Chassis supply, stabilisers, and machine layout stay inside the RFQ. This page does not state a payload or a working envelope.
+**ARC-T25** combines **25 m vertical roof-panel output height** with a heavy-duty **15 t rated lifting capacity** (including machine platform) on a road-mobile vehicle platform. It lets roofing contractors drive directly onto large PEB warehouse, cold-storage, and factory sites and form 1–200 m continuous standing-seam or trapezoidal panels straight onto the roof structure.
 
-## Quote inputs that differ from the shorter truck class
+## Engineered for high-eave performance & long service life
 
-Prepare destination road and chassis rules, travel and working envelopes, outriggers and ground data, the transport route, panel run-out toward the higher outlet, and approval documents. Say whether you want the chassis included, name the destination port, and note quantity and timing. If container packing dominates, open the ARC-T25HQ packing-route page as well.
+- **15 t lifting capacity:** Carries heavier 760, 820, 470, 840, and 900 series roll forming machines with generous structural margin.
+- **2.35 m narrow transport width:** Folded upper assembly measures **11.0 × 2.35 × 2.1 m** (approx. **25 t** excl. truck & former) for straightforward highway transit.
+- **Heavy-duty hydraulics:** Powered by a **15 kW SUNNY high-pressure internal gear pump**, four **OD 180 mm / 128 mm 42CrMo outrigger cylinders**, and imported Huntsman seals.
+- **Flexible chassis delivery:** Supplied complete on a heavy-duty truck/semi-trailer chassis or exported as an upper assembly for local chassis mounting. If 40HQ container sea freight is your top priority, also review [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/).
 
-The configuration may change when the taller travel envelope meets bridge, gate, or site-entry limits. The 25m catalog model may not fit if those limits remove the route even though the height class looks relevant.
+## Request an ARC-T25 quotation
 
-The signed technical schedule and approved drawings control the final configuration.
-
-ARCLIFT acts as an integrated equipment supplier. Ask ARCLIFT to review the working envelope and chassis envelope together before pricing.
-
-**Image disclosure:** Representative editorial image — not model-specific evidence. The **AI-assisted editorial composite** illustrates the truck-mounted family and does not identify a finished ARC-T25 chassis.
-
-Request an ARC-T25 quote from the contact form, WhatsApp +86 15515922444, or leelogly120@gmail.com.
+Share your target eave height, roll former model/weight, whether you want chassis included or local mounting, destination port, and grid voltage. Standard factory reference specifications are listed above; final configuration and load chart are confirmed in the signed quotation package.

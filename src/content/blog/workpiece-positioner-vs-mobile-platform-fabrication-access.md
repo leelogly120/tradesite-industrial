@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A red broad-deck platform is raised under open steel framing with its tracked base and support legs visible."
 coverCaption: "The working deck approaches the task from the floor. Price that approach for operations that remain on fixed assemblies."
 draft: false
+noindex: true
 ---
 
 Buy a purpose-designed workpiece positioner when your fabrication team can put a repeat family of assemblies on accepted fixtures and bring the required faces to suitable working positions. Buy mobile personnel access when the assembly remains fixed and the crew must reach several elevated tasks. If only the early stages of a build can be repositioned, price the fixture for those stages and the platform for the actual work left afterward.

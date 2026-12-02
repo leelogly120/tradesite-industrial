@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-roller-line-detail.webp"
 coverAlt: "A blue drive motor sits alongside an orange rail and a long row of polished forming rolls."
 coverCaption: "Start the monitoring brief at the drive and trace which components a failure would stop."
 draft: false
+noindex: true
 ---
 
 Choose portable vibration checks when trained staff can take repeatable measurements at approved points during production and the route leaves time to diagnose a change and schedule a repair. Buy fixed sensors only at critical points when the portable route misses the required sampling interval or production window, or when there is no approved in-service access. Require a usable signal in the relevant running state and a named responder. Start by marking each candidate assembly and its normal running state on the drive drawing, then have maintenance estimate the interruption a failure would cause.

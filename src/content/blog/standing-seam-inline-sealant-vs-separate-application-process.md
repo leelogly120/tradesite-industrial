@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-roller-bed-perspective.webp"
 coverAlt: "Rows of silver forming rollers and a side drive chain extend along a blue frame."
 coverCaption: "The roller train forms panel geometry; a specified seam-application operation needs its own production scope."
 draft: false
+noindex: true
 ---
 
 Choose inline sealant application only when the accepted standing-seam product permits that manufacturing route and a supported integrated package serves repeat orders. Retain a separately defined application process when it meets the same product requirements and better fits the actual workload. If neither offered process matches the specified system, buy the accepted finished panels while the production route is resolved.

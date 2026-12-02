@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
 coverAlt: "A blue forming line sits on a low red crawler structure with support feet deployed in a paved yard."
 coverCaption: "Inventory the carrier, forming equipment and auxiliaries as the actual proposed shipment."
 draft: false
+noindex: true
 ---
 
 Choose a diesel-equipped forming-lift package only when the importer has a valid applicable EPA entry basis for its actual engine and the required supporting records. Compare an actual engine-free offer when it meets the same machine duty with a complete, available site-power arrangement. If neither proposal reaches lawful entry and usable production, hold the purchase instead of ranking the two incomplete prices. Before paying, have the importer accept the engine-entry basis and the site electrical owner accept the alternative's utility basis. Both decisions must refer to the same shipped subsystem inventory and required forming duty.

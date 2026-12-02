@@ -10,6 +10,7 @@ coverAlt: "A blue forming bed sits above a lowered red crawler-mounted assembly 
 coverCaption: "Name the former, lift and separate vehicle scope before assigning an advance to the equipment order."
 articleStandard: "buyer-2026-11-21"
 draft: false
+noindex: true
 ---
 
 Choose an advance-payment guarantee when the supplier needs usable funds to build the identified forming-lift package and the accepted bank undertaking protects the agreed outstanding advance. Choose escrow when the supplier can fund the work while money is held, or the agreed releases fund each required stage. A cheaper arrangement has no value if it leaves the build unfunded or the advance outside the required protection. Before paying, obtain the actual bank or escrow terms and a dated manufacturing-funds plan. When both routes meet the same protection and funding requirements, compare their complete cost through the agreed endpoint.

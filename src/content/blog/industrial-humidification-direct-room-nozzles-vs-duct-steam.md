@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-deck-hall-low.webp"
 coverAlt: "A broad red deck is raised at low level beneath steel roof framing above crawler equipment and supports."
 coverCaption: "Humidification access follows actual nozzle, pipe, dispersion and service positions within the accepted design."
 draft: false
+noindex: true
 ---
 **Choose a direct-room high-pressure nozzle system when the hall needs direct moisture delivery and the designer accepts its absorption, water-treatment and maintenance arrangement. Choose duct steam when the accepted air system and humidity-control brief support that delivery route.** Obtain two complete qualifying humidity-control designs before comparing equipment and access. The next purchase should include water, energy, drainage, controls and the retained high-level work, not just a generator or pump.
 

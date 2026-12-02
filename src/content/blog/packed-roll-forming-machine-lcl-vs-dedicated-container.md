@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-port-handling.webp"
 coverAlt: "A crane hook and spreader stand above green equipment on a cargo-vessel deck, with a truck in the foreground."
 coverCaption: "Compare the accepted handling route and complete delivery cost for the equipment package."
 draft: false
+noindex: true
 ---
 
 **Choose LCL consolidation when the forwarder accepts every packed machine item for its warehouses, handling and shared-container service, and the complete route costs less at the same receiving boundary. Choose a dedicated FCL container when the cargo fits an approved loading plan and keeping its packages together or reducing consolidation handling justifies the complete cost.** Choose neither until the equipment packer and carrier accept the actual cargo. Spare space is not the only purchasing input.

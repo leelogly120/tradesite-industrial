@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Coils stand beside blue processing equipment and sheet offcuts in a workshop."
 coverCaption: "Qualify the actual aluminium material designation before releasing a replacement coil."
 draft: false
+noindex: true
 ---
 
 Purchase the aluminium alloy and temper qualified for the accepted roof profile and seam. Adopt another material only after the product owner accepts its evidence and a representative production and seam-completion trial succeeds. If that route is not funded or cannot meet the order date, retain the qualified material or buy the specified finished panels. Keep alloy, temper, finish and supplied condition alongside nominal thickness in every proposed replacement. Open a product-specific material-change case before placing the substitute coil order.

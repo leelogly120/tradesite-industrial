@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-vertical-wall-access-frame.webp"
 coverAlt: "An orange upright access frame with mesh cages stands beside a metal-clad factory wall."
 coverCaption: "Locate the ground-based working faces beside the actual wall before comparing them with a permanent building-access design."
 draft: false
+noindex: true
 ---
 
 Buy a purpose-designed permanent facade maintenance system when its accepted building interfaces and complete route serve the recurring tasks and its ownership case justifies installation and continuing care. Use ground-based personnel equipment when the actual industrial-wall work positions, approach and support areas fit the offered configuration at a better complete cost. If a ground arrangement cannot reach the task, remove it from the comparison; commission a suitable access design rather than assuming a larger deck solves the geometry.

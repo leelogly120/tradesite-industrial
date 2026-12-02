@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A red broad deck is raised above a crawler base and supports inside an unfinished white steel frame."
 coverCaption: "Locate the complete insulated pipe envelope and the crew's working faces against the proposed deck."
 draft: false
+noindex: true
 ---
 
 **Choose factory-preinsulated plastic chilled-water piping when the mechanical designer accepts its fluid, temperature, pressure and building application, and it has the lower complete installed cost among eligible offers. Keep specified steel with site insulation where the accepted service requires that construction. Shortlist ARC-F25 for repeated adjacent overhead joining and insulation tasks; compare local access for isolated points. First issue one cooling-loop schedule with joints, plant transitions and field insulation marked.**

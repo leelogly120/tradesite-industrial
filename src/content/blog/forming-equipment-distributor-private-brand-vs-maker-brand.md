@@ -10,6 +10,7 @@ coverAlt: "Two long blue forming-machine beds stand in a workshop with loose rol
 coverCaption: "Agree the responsible manufacturer and unit records before offering a branded equipment range."
 articleStandard: "buyer-2026-11-21"
 draft: false
+noindex: true
 ---
 
 Retain the manufacturer's name when your distribution business cannot support the manufacturer role behind an own-brand machine. Choose own-brand equipment only with an accepted upstream agreement, assured technical evidence and resources to discharge that role for every supplied configuration. Customer recognition alone does not justify the extra obligation. Before placing the order, compare both arrangements using the same equipment, destination and sales programme, with the responsible entity named beside each duty. If both are workable, choose own branding only when its supported benefit justifies the extra continuing cost; otherwise retain the manufacturer's identity.

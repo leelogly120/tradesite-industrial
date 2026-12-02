@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-former-truck-workshop.webp"
 coverAlt: "A long blue and orange machine assembly rests above a green-sided truck bed beneath workshop crane hooks."
 coverCaption: "Distinguish the machine's production drive from the vehicle or lifting equipment that moves it."
 draft: false
+noindex: true
 ---
 
 Choose a fixed drive when your portable roof former can produce every committed order at an accepted location with the required power. Pay for interchangeable power packs when a second, documented mode opens otherwise inaccessible production work and the same machine can reach those jobs without displacing more valuable orders.

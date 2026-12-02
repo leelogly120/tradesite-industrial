@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-truck-roof.webp"
 coverAlt: "A red vehicle-mounted lifting assembly stands beside a building with a long blue sheet extending alongside it."
 coverCaption: "The equipment enquiry must connect the panel outlet with the roof plane that the project will actually build."
 draft: false
+noindex: true
 ---
 
 Choose an overcladding equipment package only after the roof designer accepts retaining the existing roof within a defined new assembly. Choose the tear-off package when the accepted refurbishment scope requires removal before replacement. Then select the forming lift against that design's new panel receiver and material route. Keeping the old roof or removing it changes much more than the panel supply price.

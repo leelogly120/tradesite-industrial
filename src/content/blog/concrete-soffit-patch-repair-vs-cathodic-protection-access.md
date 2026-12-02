@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-deck-underside.webp"
 coverAlt: "The underside of a red mesh work deck, lifting members and workers above it are visible among white roof beams."
 coverCaption: "Locate the crew underneath each repair area, including later inspection and testing positions."
 draft: false
+noindex: true
 ---
 
 **Price a local patch-repair programme when the structural engineer's investigation identifies bounded concrete defects and accepts local repair as the required treatment. Price cathodic protection with its specified concrete repairs, commissioning and monitoring when the corrosion specialist calls for an area-wide protection system.** Choose personnel access against those accepted work packages. A photograph of a damaged soffit cannot decide which treatment the structure needs.

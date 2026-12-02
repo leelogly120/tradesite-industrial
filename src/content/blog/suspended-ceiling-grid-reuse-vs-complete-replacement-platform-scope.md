@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-raised-deck-hall.webp"
 coverAlt: "A red broad deck is raised beneath white steel roof framing inside an unfinished industrial hall."
 coverCaption: "The access package follows the ceiling work being retained, removed and installed in each released zone."
 draft: false
+noindex: true
 ---
 
 **Retain an identified ceiling grid when the responsible ceiling specialist accepts its condition and compatibility with the replacement panels, services and required performance. Purchase a complete replacement system where that acceptance is absent or the required layout changes beyond the retained system's accepted scope. Then buy access against the actual survey, removal, installation and inspection tasks in each zone.** A mixed package is sensible when some zones qualify for retention and others require renewal.

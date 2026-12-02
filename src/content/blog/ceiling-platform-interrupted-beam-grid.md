@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify coverage of an interrupted beam grid by one platform position."
 draft: false
+noindex: true
 ---
 
 A large deck beneath a beam grid can look capable of covering an entire ceiling area, while the required task is fragmented by structure. The buyer needs to know **which named task strips the actual proposal addresses and which gaps remain between them**. Deck area alone does not establish continuous coverage, and a drawing of one open bay cannot represent every interrupted bay around it.

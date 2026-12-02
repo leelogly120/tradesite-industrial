@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-former-truck-workshop.webp"
 coverAlt: "A long blue and orange forming machine rests on a road truck inside a workshop beneath overhead cranes."
 coverCaption: "Identify the transported assembly separately from the base supporting production."
 draft: false
+noindex: true
 ---
 
 **Choose a dedicated trailer package when its accepted working position and tow route qualify, and retaining it costs less than complete removal, separate support and reinstatement. Choose a demountable working-base package when its supported production arrangement and available transfer resources deliver the lower complete cost for the same mobilisation programme.** Select the qualifying package if only one meets the required working and transport conditions. Compare through first accepted production and final return; issue separate travelling-state and working-state drawings before ranking offers.

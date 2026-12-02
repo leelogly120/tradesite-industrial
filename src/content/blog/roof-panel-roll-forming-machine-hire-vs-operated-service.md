@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-panel-outlet.webp"
 coverAlt: "A formed metal sheet extends from a blue workshop line onto a separate support frame."
 coverCaption: "The forming outlet and receiving support make the equipment-to-panel boundary visible in a service comparison."
 draft: false
+noindex: true
 ---
 
 **Choose machine-only hire when your established production team can run the agreed package and control material and panel acceptance. Seek an operated forming service when the missing capability is the production team.** If the project needs a supplier to deliver accepted panels, ask for that output explicitly: when the attendance scope covers only machine operation, production planning and quality decisions remain with you.

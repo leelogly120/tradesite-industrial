@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261102-embossed-panel-outlet.webp"
 coverAlt: "A ribbed and embossed silver sheet extends from a blue and orange machine station beside a white enclosure."
 coverCaption: "Define the formed panel at the outlet before selecting its automatic stacking and transfer package."
 draft: false
+noindex: true
 ---
 
 Choose a qualified roller-drop package when required products fall outside the magnetic offer's accepted material envelope and its actual support, release and nesting trial meets the finish criteria. Shortlist magnetic handling when every assigned product is eligible and its demonstrated transport and release serve the same orders. When both qualify, select the lower complete installed and supported total for the same order mix, period and accepted removable-stack endpoint. Send the fixed product mix and stack endpoint to both providers before comparing machine cycles.

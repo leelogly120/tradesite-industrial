@@ -10,6 +10,7 @@ coverAlt: "A blue forming line rests on a low red crawler lifting structure with
 coverCaption: "Keep the lift, former and base identities separate when planning their fluid-care and service scope."
 articleStandard: "buyer-2026-11-19"
 draft: false
+noindex: true
 ---
 
 **Buy a matched offline fluid-conditioning programme when analysis identifies removable contamination, the fluid remains chemically serviceable for the equipment, and repeated fleet work justifies the complete unit and service resources. Replace incorrect or degraded fluid through the equipment-specific service plan. Correct the contamination source before funding either route.** Start with identified samples and the machine's applicable fluid requirements; buying a filter cart before that assessment risks buying the wrong treatment.

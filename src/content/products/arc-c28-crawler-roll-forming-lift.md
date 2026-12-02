@@ -1,31 +1,34 @@
 ---
-title: "ARC-C28 Crawler Roll Forming Lift — 28m Catalog Model"
-description: "ARC-C28 crawler catalog reference for the 28m class. Load, transport, and documents are confirmed on RFQ."
+title: "ARC-C28 Heavy-Duty Crawler Roll Former Lift (28m / 15 t)"
+description: "ARC-C28 heavy-duty crawler high-altitude roll forming platform: 28m lifting height, 15 t heavy lifting capacity, 150 HP diesel, 600mm tracks, dual 11 kW pumps."
 category: "Crawler Roll Forming Lifts"
 specifications:
-  "Archived Height Class": "Catalog reference — confirm on RFQ; 28m class; project-specific confirmation required"
-  "Archived Payload Class": "Historical reference — 8t class; final allowable load follows the approved load chart"
-  "Archived Sheet Thickness": "Historical reference — 0.3–1.0mm; final material, profile, yield and tooling require confirmation"
-  "Archived Power Basis": "Historical reference — 380V-class supply; final voltage, frequency and phase are destination-specific"
-  "Mobility Concept": "Reference configuration — crawler base and support system; final ground pressure, reactions and travel conditions require review"
-  "Forming-Line Interface": "To be confirmed — footprint, mass, feed direction, power, controls and access clearances"
-  "Final Confirmation": "Signed technical schedule, approved drawings and approved load chart"
+  "Max Lifting Height": "28 m (cutter blade to ground)"
+  "Rated Lifting Capacity": "15 t heavy-duty (incl. platform)"
+  "Panel Output Radius": "≤ 6,000–8,000 mm"
+  "Sheet Thickness": "0.3–1.0 mm (PPGI / GI / Al-Mn)"
+  "Diesel Engine": "150 HP turbocharged (Yuchai)"
+  "Electric Lifting Power": "380 V, 50 Hz, 2 × 11 kW"
+  "Retracted Dimensions": "12.0 × 2.95 × 2.7 m"
+  "Machine Weight": "Approx. 33–35 t (excl. former)"
 images:
-  - "/images/hero/hero-2.webp"
-  - "/images/editorial/roof-level-workflow.svg"
-  - "/images/editorial/roll-forming-input-map.svg"
+  - "/images/equipment/buyer-20261027-crawler-roof.webp"
+  - "/images/equipment/buyer-20261101-crawler-former-yard.webp"
+  - "/images/equipment/buyer-20261103-low-deck-workshop.webp"
 features:
-  - "Site-data review — selection begins with height, outreach, roof geometry, access route, ground information and weather limits"
-  - "Interface control — the forming line, support structure, power and material path are checked as one project package"
-  - "Document gate — quoted dimensions and operating limits become controlling only in signed project documents"
-  - "Editorial visual boundary — page images explain the equipment family and do not prove this model or its performance"
+  - "15 t heavy-duty lifting capacity at 28 m height for heavy or multi-profile roll forming lines"
+  - "600 mm heavy-duty steel crawler tracks with 150 HP turbocharged Yuchai diesel power"
+  - "Wide-voltage 380 V dual 11 kW electric lifting & hydraulic shear system"
+  - "OD 180 mm / 128 mm 42CrMo outrigger cylinders with PLC & wireless remote"
 faq:
-  - question: "Does ARC-C28 currently guarantee a 28m working height?"
-    answer: "No. 28m is an archived source reference class, not a current-model guarantee. The required work height, outreach and configuration must be checked against the project geometry and confirmed in the signed technical schedule and approved drawings."
-  - question: "What must be supplied before a configuration review?"
-    answer: "Send roof plans and sections, required work zones, panel profile and material, coil and forming-line data, ground or support information, access constraints, destination power and local documentation requirements."
-  - question: "Which documents control the final order?"
-    answer: "The signed technical schedule, approved general-arrangement drawings, approved load chart, interface list and project packing data control the final configuration. Website text and editorial visuals do not."
+  - question: "Why choose ARC-C28's 15 t heavy-duty rating?"
+    answer: "Heavy standing-seam lines, double-layer formers, or setups carrying both a heavy former and auxiliary coil rack easily exceed 8 t. ARC-C28 provides 15 t capacity up to 28 m."
+  - question: "What building types typically require ARC-C28?"
+    answer: "Mega logistics centers, steel mills, power plants, aviation hangars, and tall PEB warehouses with 22–28 m eave heights."
+  - question: "What ground preparation is needed for a 33–35 t crawler lift?"
+    answer: "Compacted subbase and engineered outrigger timber/steel spreader mats matched to the quoted outrigger pad reactions."
+  - question: "Can ARCLIFT supply the matching roll former too?"
+    answer: "Yes. We can supply ARC-C28 alone for your existing roll former or as an integrated package with an ARC-RF8 forming line."
 relatedProducts:
   - "arc-c25-crawler-roll-forming-lift"
   - "arc-c32-crawler-roll-forming-lift"
@@ -34,30 +37,17 @@ date: 2026-07-25
 draft: false
 ---
 
-## Decide whether added archive height changes the setup sequence
+## High-capacity 28m / 15 t crawler roll forming lift
 
-ARC-C28 is useful only for asking whether an added archive height class merits review against a defined setup sequence. The 28m reference is not proof of present reach, load, or stability. ARCLIFT works as a technical selection and supply partner, using project inputs to compare routes rather than ranking models by the number in their names.
+**ARC-C28** is engineered for contractors running heavier roof-panel roll forming lines on tall industrial buildings up to **28 m**. Unlike lighter 8 t platforms, its reinforced boom structure delivers a **15 t heavy-duty lifting capacity** (including platform weight), comfortably supporting larger standing-seam or double-deck machines.
 
-Start with the highest and most offset work zones, then trace how the crawler and panel path would move between them. The buyer decision is whether that sequence can be documented for review or whether another support and handling method should remain in the comparison.
+## Heavy-duty structure & drive specification
 
-## Resolve the variables around each move
+- **28 m cutter-blade elevation:** Reaches high PEB eaves, crane-bay factories, and aviation hangars directly from grade.
+- **150 HP diesel crawler mobility:** 600 mm wide heavy-duty tracks and 60 t Komatsu PC200-class traction move the 33–35 t machine safely between setup pads.
+- **Wide-voltage dual pump station:** 380 V / 50 Hz (2 × 11 kW) dual hydraulic pumps with wide-voltage motor protection handle unstable jobsite generator power.
+- **Precision hydraulic stability:** OD 180 mm 42CrMo outrigger cylinders with Huntsman seals, PLC interlocks, and wireless remote control.
 
-The configuration may change with the access route, ground bearing evidence, support geometry, work elevation, panel run-out, and weather and rescue controls. Add roof slope, edge clearances, setup orientation, drainage, buried services, and forming-line interfaces to the same marked drawing.
+## Request an ARC-C28 quotation
 
-Prepare:
-
-- Access route and setup sequence with restricted turns and crossing points
-- Ground bearing data, slopes, drainage, and support geometry assumptions
-- Work elevation, offset, and roof-edge relationship by setup
-- Panel run-out and handover path, including planned line interfaces
-- Weather and rescue controls and the owner of each local approval
-
-## Conditions that can rule out the sequence
-
-The reference may not fit if a setup relies on unverified ground, a travel path passes through an uncontrolled work area, roof handover clearances are missing, or weather and rescue limits cannot be enforced. No archive value authorizes the sequence.
-
-## Make the issued documents decisive
-
-The signed technical schedule and approved drawings control the final configuration. The applicable approved load chart, interface schedule, and packing data must refer to the same arrangement. Ask ARCLIFT to review the marked sequence as an integrated equipment supplier; competent site planners retain responsibility for local methods and approvals.
-
-**Image disclosure:** Representative editorial image — not model-specific evidence. The **AI-assisted editorial composite** and editorial diagrams explain a possible review workflow only and do not prove ARC-C28 capability or suitability.
+Share your required eave height, roll former mass and dimensions, site soil conditions, and destination port. Standard factory reference specifications are listed above; final build parameters and load chart are confirmed in the signed quotation package.

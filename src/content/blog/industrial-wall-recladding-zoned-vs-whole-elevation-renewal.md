@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-wide-deck-yard.webp"
 coverAlt: "An orange broad-deck crawler lift stands on extended supports outside a metal-clad factory."
 coverCaption: "The wall-renewal programme must reserve space for the complete access arrangement beside the building."
 draft: false
+noindex: true
 ---
 
 **Choose selected-bay wall renewal when the surveyed retained assembly and new-to-old interfaces have an accepted repair design. Buy whole-elevation renewal when the released design replaces the continuous wall assembly or a bounded repair cannot deliver the required result.** Include temporary enclosure, production-side release, handling and reopening in both prices. A smaller panel quantity is not automatically a cheaper completed project.

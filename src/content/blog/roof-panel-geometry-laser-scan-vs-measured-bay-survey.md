@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Silver ribbed roofing adjoins an open strip of roof framing with loose sheet pieces in the foreground."
 coverCaption: "Tie production dimensions to the actual finished supports and the roof detailer's chosen reference points."
 draft: false
+noindex: true
 ---
 
 Buy a three-dimensional survey and panel-detailing service when many roof pieces depend on the as-built shape of the same irregular structure. Choose a measured bay schedule when each run can be defined and checked independently from accessible references. In both cases, contract for dimensions that the panel producer can use.

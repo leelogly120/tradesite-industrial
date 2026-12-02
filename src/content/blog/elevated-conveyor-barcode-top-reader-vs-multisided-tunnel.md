@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-top.webp"
 coverAlt: "A red elevated work deck overlooks a factory yard below orange lifting booms."
 coverCaption: "Plan where service staff need to stand beside the station, then measure the route to those positions."
 draft: false
+noindex: true
 ---
 
 **Choose a top reader when the packing process requires top-facing labels and trials on the actual line meet the agreed reading and exception criteria. Choose multi-sided scanning when approved parcels arrive with labels on different faces and the proposed system proves those faces are visible and tied to the correct parcel. Give the integrator a labelled parcel set, the station section and agreed criteria for no-reads and competing labels.**

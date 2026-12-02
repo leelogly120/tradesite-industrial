@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red broad deck is raised beneath white roof framing above a crawler base and deployed supports."
 coverCaption: "Separate the complete personnel-access assignment from a machine performing one nominated installation task."
 draft: false
+noindex: true
 ---
 
 **Use complete personnel access as the base for a mixed ceiling-installation contract. Add a drilling robot only when released digital inputs, site acceptance and a representative trial support its task, and the complete combined package costs less for the same accepted output or meets a required date that the platform-only route cannot meet. Retain fixing, assembly, connections and finishing in the budget. For drilling-only awards, compare complete drilling packages at the same completed-hole endpoint.**

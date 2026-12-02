@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261103-roof-level-former-v2.webp"
 coverAlt: "An elevated red forming lift stands near a barrier-lined site road, seen from above."
 coverCaption: "Put the machine, yard routes and changing work boundaries on the same plan before pricing an on-site forming position."
 draft: false
+noindex: true
 ---
 
 **Choose a physically segregated setup when the lift, coil movements, emerging panels and crew remain separate from the live dock routes in every work phase. Reserve an exclusive work window for any forming phase that overlaps an active vehicle or pedestrian route.** Have the dock manager and contractor issue one measured plan and identify exactly when each route changes during the work. Replan the forming location if neither arrangement can be accepted.

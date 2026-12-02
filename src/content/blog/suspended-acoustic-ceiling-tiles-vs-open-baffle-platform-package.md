@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-raised-deck-hall.webp"
 coverAlt: "A red broad deck stands raised beneath white roof framing above a crawler base in an unfinished hall."
 coverCaption: "Map the ceiling supports and installation faces above the deck before pricing the access package."
 draft: false
+noindex: true
 ---
 
 **Buy the platform package against the ceiling system accepted by the architect and acoustic designer. For a tiled ceiling, price suspension-grid work, panel placement and service interfaces. For an open baffle ceiling, price support installation, repeated row alignment and the work retained in the exposed plenum. A large deck belongs on either shortlist when the task needs a shared work surface and the building accepts its route and support arrangement.** Choose localized access for isolated positions that the broad deck cannot serve.

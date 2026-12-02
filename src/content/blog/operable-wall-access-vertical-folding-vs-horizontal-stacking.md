@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red broad personnel deck is raised beneath white roof framing above a crawler base and extended supports."
 coverCaption: "Price overhead personnel work separately from wall machinery and component handling."
 draft: false
+noindex: true
 ---
 
 Choose vertical folding when the required room layouts cannot surrender side storage and the accepted ceiling pocket and machinery fit. Choose horizontal stacking when its tracks and parking arrangement serve the required panel layouts or the ceiling excludes a folding package. When both qualify, choose the lower complete cost of installation and later access over the same stated period. Shortlist ARC-F25 for repeated adjacent head, track and pocket workfaces that fit its actual configuration; retain separate access for exceptions. First mark the wall states and service faces on the measured room section, then price the wall and personnel-equipment packages.

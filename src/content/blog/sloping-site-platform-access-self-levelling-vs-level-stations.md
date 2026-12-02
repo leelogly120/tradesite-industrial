@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261110-broad-deck-yard.webp"
 coverAlt: "A long red broad deck is raised above lifting structure, a crawler base and extended supports outside a factory."
 coverCaption: "Preserve the required shared personnel workface when comparing each actual machine and its site works."
 draft: false
+noindex: true
 ---
 
 **Buy self-levelling access when the exact offered configuration is accepted for the surveyed working states, serves the actual personnel tasks, and replacing the identified station works gives the lower complete programme cost. Buy conventional access with prepared level stations when it provides the required shared workface at lower complete cost or the adaptive candidate leaves work unserved. Shortlist ARC-F25 for an accepted conventional personnel-access arrangement, without assuming self-levelling capability. Next, list the grade-correcting stations and repeated moves actually avoided; obtain separate machine-envelope and ground-support responses.**

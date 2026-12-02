@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261030-deck-site-wide.webp"
 coverAlt: "A red broad personnel deck is raised inside a long steel-framed hall above its crawler base and deployed supports."
 coverCaption: "Locate the approved support and junction tasks before pricing a shared personnel deck."
 draft: false
+noindex: true
 ---
 
 For an accepted overhead rail layout with repeated accessible support and junction work, price ARC-F25 as shared crew workspace and procure rail presentation separately. For an accepted cable layout, map its physical anchor, intermediate and tensioner tasks before retaining a broad deck; scattered points can justify another access package. Where specialists accept both complete systems, select the lower complete installation and inspection-access cost for the same protected duty. If only one system is accepted, buy access for that system. Obtain released component schedules and plot every hands-on position before awarding equipment.

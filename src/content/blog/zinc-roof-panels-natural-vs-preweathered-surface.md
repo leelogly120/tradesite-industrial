@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-panel-samples.webp"
 coverAlt: "Short formed sheets lie beside blue and orange forming lines in a workshop."
 coverCaption: "Agree the delivered surface on identified formed samples before purchasing zinc stock."
 draft: false
+noindex: true
 ---
 
 Buy a factory-preweathered zinc surface when the architect's accepted handover requires that agreed initial appearance. Choose bright-rolled zinc when the owner accepts a naturally developing surface and the purchase documents describe that changing appearance. In either case, agree samples, batch allocation and the condition of fabricated panels before ordering coil. Describe natural development using the selected material provider's actual surface guidance and the owner's accepted handover criteria. Approve the supplied appearance sample before allocating zinc lots to visible roof fields.

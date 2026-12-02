@@ -16,20 +16,21 @@ interface Props {
   author?: string;
   relatedGuides?: GuideLink[];
   guideTopic?: string;
-  buyerLead?: string;
+  isBuyerGuide?: boolean;
+  noindex?: boolean;
 }
 
 const {
   title, description, date, updated, tags = [], coverImage,
   coverAlt, coverCaption, readTime, author = 'ARCLIFT Team',
-  relatedGuides = [], guideTopic, buyerLead,
+  relatedGuides = [], guideTopic, isBuyerGuide = false, noindex = false,
 } = Astro.props;
 const formattedDate = new Date(date).toLocaleDateString('en-US', {
   year: 'numeric', month: 'long', day: 'numeric',
 });
 ---
 
-<BaseLayout title={title} description={description} ogImage={coverImage} ogType="article" transparentNav={false}>
+<BaseLayout title={title} description={description} ogImage={coverImage} ogType="article" noindex={noindex} follow={noindex} transparentNav={false}>
 
   <!-- ARTICLE SCHEMA -->
   <script type="application/ld+json" set:html={JSON.stringify({
@@ -61,10 +62,9 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', {
   })} />
 
   <!-- HERO BANNER -->
-  <section class:list={['hero-banner', { 'hero-banner--buyer': buyerLead }]}>
+  <section class:list={['hero-banner', { 'hero-banner--buyer': isBuyerGuide }]}>
     <div class="overline">{tags.length > 0 ? tags[0] : 'Blog'}</div>
     <h1>{title}</h1>
-    {buyerLead && <p class="article__buyer-lead">{buyerLead}</p>}
     <div class="meta">
       {tags.length > 0 && <span class="tag">{tags[0]}</span>}
       <time datetime={new Date(date).toISOString()}>Published {formattedDate}</time>
@@ -88,21 +88,11 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', {
   <!-- ARTICLE -->
   <article class="article">
     {coverImage && (
-      <figure class:list={['article__hero', { 'article__hero--buyer': buyerLead }]}>
+      <figure class:list={['article__hero', { 'article__hero--buyer': isBuyerGuide }]}>
         <img src={coverImage} alt={coverAlt} loading="eager" decoding="async" fetchpriority="high" />
         <figcaption>{coverCaption}</figcaption>
       </figure>
     )}
-
-    <!-- EDITORIAL NOTE -->
-    {!buyerLead && <div class="key-takeaways">
-      <h4>Editorial & Technical Note</h4>
-      <ul>
-        <li>Application guidance is educational and does not replace a site-specific lift plan or local regulatory review.</li>
-        <li>Product values are reference configurations; request the signed technical schedule for the quoted machine.</li>
-        <li>Performance comparisons depend on crew, site, weather, access and the selected conventional method.</li>
-      </ul>
-    </div>}
 
     <!-- CONTENT -->
     <div class="article-content">
@@ -116,7 +106,7 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', {
       <div class="author-box__avatar">AR</div>
       <div class="author-box__info">
         <h4>{author}</h4>
-        <p>Our editorial team organizes evidence files, project requirements and buyer questions into practical guidance. Technical claims are checked against available evidence and identified as project-specific where needed.</p>
+        <p>ARCLIFT engineering and export sales team in Xinxiang, Henan, China — specializing in high-altitude roof-panel roll forming lifts and large-deck reverse ceiling platforms.</p>
       </div>
     </div>
 
@@ -124,9 +114,9 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', {
 
   <!-- CTA -->
   <section class="cta">
-    <h2>{buyerLead ? 'REQUEST AN EQUIPMENT SHORTLIST' : 'READY TO REVIEW YOUR PROJECT DATA?'}</h2>
-    <p>{buyerLead ? 'Send your project brief for a scoped equipment quotation. Include the required work position, material, access route and destination.' : 'Send the working height, panel profile, access and ground conditions, transport limits and destination market. ARCLIFT will identify the configuration questions that need confirmation before a project-specific quotation.'}</p>
-    <a href="/contact/" class="btn btn--white">{buyerLead ? 'Request a Scoped Quotation →' : 'Send Project Data →'}</a>
+    <h2>REQUEST A MODEL SHORTLIST &amp; QUOTATION</h2>
+    <p>Send your building eave height, roof panel profile, and destination port. Our team replies within 12–24 hours with FOB/CIF pricing and technical drawings.</p>
+    <a href="/contact/?request=quote" class="btn btn--white">Request a Quote →</a>
   </section>
 
 </BaseLayout>

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-profiled-sheet.webp"
 coverAlt: "A profiled metal sheet lies across rollers on a blue forming line inside a workshop."
 coverCaption: "A formed metal facing is a different saleable product from a bonded insulated panel."
 draft: false
+noindex: true
 ---
 
 Choose a roof-sheet roll former when your accepted orders are for single-skin metal profiles. Choose a complete sandwich-panel production project when customers require bonded insulated panels and committed demand supports the factory, materials, quality system and distribution scope. For occasional insulated-panel orders, buy finished panels from a qualified producer instead of treating a sheet former as a complete composite-panel line.

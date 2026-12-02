@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-profiled-sheet.webp"
 coverAlt: "A silver corrugated sheet rests across shaped rollers on a blue forming-machine bed."
 coverCaption: "Count the released metal-sheet schedule, rather than treating every building module as a complete roof order."
 draft: false
+noindex: true
 ---
 
 **Buy factory-finished module roofing where the accepted building system delivers its final weathering roof through the modules and specified site joints. Buy a separate site overroof where joined modules require a further continuous roof assembly.** Invest in metal forming only for the sheets actually retained by your factory or site contract. A roof-shaped module top can be a structural deck, an intermediate layer or the final weathering surface; those are different production orders.

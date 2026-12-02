@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets in the foreground overlook uncovered steel roof framing."
 coverCaption: "Impact-specified roof supply starts with the accepted assembly and its production inputs."
 draft: false
+noindex: true
 ---
 
 Target hail-specified orders with the exact accepted roof assembly and a funded qualification route. Choose heavier coil only when that accepted product requires it and the complete production package supports the change. Keep established panels for their documented duties when the business has no accepted route into the new market. Thicker sheet alone is not an impact-performance qualification. Set the accepted impact-product and specimen schedule before purchasing another gauge.

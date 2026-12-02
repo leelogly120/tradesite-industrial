@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines stand beside loose roller shafts in a workshop."
 coverCaption: "Compare the complete production package and identify which tooling belongs in each offer."
 draft: false
+noindex: true
 ---
 
 **Choose a used roof-panel roll former when the identified machine produces your required product in an agreed trial, its included equipment is clear, and priced restoration and installation work fit your launch plan. Choose a new specified line when the used machine needs unresolved tooling, control or ancillary changes to serve the first orders.** A low purchase price is useful only after both alternatives reach the same endpoint: accepted panels produced at your premises.

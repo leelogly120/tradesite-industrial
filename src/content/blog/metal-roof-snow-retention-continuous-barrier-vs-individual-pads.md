@@ -10,6 +10,7 @@ coverAlt: "Long ribbed metal roof panels extend toward a building, with a green 
 coverCaption: "Keep the permanent retention system tied to the actual roof-panel product and its accepted assembly."
 articleStandard: "buyer-2026-11-21"
 draft: false
+noindex: true
 ---
 
 Choose a continuous barrier when the accepted snow-management design requires that barricade function and the roof supports the specified assembly. Choose individual friction pads only where the designer accepts their distributed action for the same protected boundary and design conditions. When both complete systems qualify, buy the lower complete installed-and-maintained offer over the same period that meets the completion programme. Start from the engineered system schedule: a cheap pad and a short rail are component prices, not equivalent roof outcomes.

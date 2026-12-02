@@ -3,55 +3,241 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { EQUIPMENT_CATALOG } from '../lib/equipment-catalog';
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
 ---
-<BaseLayout title="Vehicle-Mounted & Crawler Roof Panel Roll Former Lift Platforms"
-  description="Truck-mounted and crawler lifts that raise compatible roof-panel and standing-seam roll formers to roof level, plus large-deck ceiling platforms. Catalog models from Xinxiang, China — request a quote with height class and site data."
-  ogImage="/images/equipment/coil-real-handling.webp" transparentNav={false}>
+<BaseLayout
+  title="High-Altitude Roof Panel Roll Former Lift Platforms | ARCLIFT"
+  description="Truck-mounted & crawler high-altitude roof panel roll former lifts (12–32m, 8–15 t) and crawler 12×8m reverse ceiling work platforms (20–35m). Factory export from Xinxiang, China."
+  ogImage="/images/equipment/buyer-20261101-crawler-former-yard.webp"
+  transparentNav={false}
+>
   <script type="application/ld+json" set:html={JSON.stringify({
-    '@context':'https://schema.org','@type':'Organization',name:'ARCLIFT Equipment Co., Ltd.',url:siteUrl,logo:`${siteUrl}/images/logo.png`,
-    description:'Integrated equipment supplier and technical selection and supply partner for vehicle-mounted and crawler roof-panel roll former lifts and large-deck platforms.',
-    email:'leelogly120@gmail.com',
-    contactPoint:{'@type':'ContactPoint',telephone:'+86 15515922444',email:'leelogly120@gmail.com',contactType:'sales',availableLanguage:['English','Chinese']},
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'ARCLIFT Equipment Co., Ltd.',
+    url: siteUrl,
+    logo: `${siteUrl}/images/logo.png`,
+    description: 'Technical selection and export supply of truck-mounted and crawler high-altitude roof-panel roll forming lifts and crawler large-deck reverse ceiling platforms from Xinxiang, Henan, China.',
+    email: 'leelogly120@gmail.com',
+    telephone: '+86 15515922444',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Xinxiang',
+      addressRegion: 'Henan',
+      addressCountry: 'CN',
+    },
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: '+86 15515922444',
+      email: 'leelogly120@gmail.com',
+      contactType: 'sales',
+      availableLanguage: ['English', 'Chinese'],
+    },
   })} />
+
   <section class="home-hero a2-shell" aria-labelledby="hero-title">
-    <div class="home-hero-title"><p class="a2-eyebrow">Roof-panel roll former lifts &amp; large-deck platforms · Xinxiang, Henan, China</p><h1 id="hero-title">Vehicle-mounted and crawler lifts for roof-panel roll forming.</h1><p class="hero-lead">Truck-mounted and crawler systems that raise compatible roof-panel roll formers, including standing-seam machines, toward roof level — so long panels form closer to the handover point. Large-deck platforms cover ceiling and wall installation.</p></div>
-    <figure class="hero-photo" data-equipment-hero><img src="/images/equipment/coil-real-handling.webp" width="593" height="411" alt="Elevated red roof-panel forming equipment beside a steel-frame building, with a long panel at the roof edge" fetchpriority="high" /><figcaption>Elevated roof-panel forming equipment beside a steel-frame building.</figcaption></figure>
-    <div class="hero-actions"><div class="a2-actions"><a class="a2-button" href="/products/">Compare catalog models <span aria-hidden="true">↗</span></a><a class="a2-button quote-outline" href="/contact/">Request a quote</a></div><p>Equipment selection &amp; supply · Xinxiang, Henan, China</p></div>
+    <div class="home-hero-title">
+      <p class="a2-eyebrow">High-Altitude Roll Forming Lifts &amp; Ceiling Platforms · Xinxiang, China</p>
+      <h1 id="hero-title">Truck-mounted &amp; crawler lifts for roof-panel roll forming.</h1>
+      <p class="hero-lead">Elevate your standing-seam or trapezoidal roof-panel roll former directly to eave height (12–32 m, 8–15 t capacity) — eliminating crane lifts and sheet damage on long PEB roofs. Plus 12×8 m crawler reverse ceiling work platforms up to 35 m.</p>
+    </div>
+    <div class="hero-actions">
+      <div class="a2-actions">
+        <a class="a2-button a2-button--orange" href="/contact/?request=quote">Get a Quote (24h Reply)</a>
+        <a class="a2-button quote-outline" href="/products/">Compare 15 Models ↗</a>
+      </div>
+      <p>Direct WhatsApp: <a href="https://wa.me/8615515922444" target="_blank" rel="noopener">+86 15515922444</a> · 40HQ export &amp; local chassis options</p>
+    </div>
+    <figure class="hero-photo" data-equipment-hero>
+      <img src="/images/equipment/buyer-20261101-crawler-former-yard.webp" width="1600" height="1200" alt="ARCLIFT crawler high-altitude roof panel roll former lift carrying a blue standing-seam roll forming machine with four hydraulic outriggers deployed" fetchpriority="high" />
+      <figcaption>Crawler hydraulic lifting platform carrying a roof-panel roll former with four outriggers deployed.</figcaption>
+    </figure>
   </section>
-  <section class="a2-shell home-section" id="equipment-series" aria-labelledby="series-title">
-    <div class="home-section-head"><div><p class="a2-eyebrow">Product series</p><h2 id="series-title">Choose the lift<br />around the roof job.</h2></div><p>Roof-panel forming lifts carry the machine. Large work platforms provide access for ceiling and wall installation. Start with height class, site access, and whether you need a truck-mounted or crawler base.</p></div>
-    <div class="series-grid">{EQUIPMENT_CATALOG.map((family,index)=>(<article class="series-card">
-      <a class="series-photo" href={`/products/#${family.id}`} aria-label={`Explore ${family.name}`}><img src={family.image.src} width={family.image.width} height={family.image.height} alt={family.image.alt} loading="lazy" /></a>
-      <p class="series-number">0{index+1} / {index<2?'Roof-panel forming':'Ceiling & wall access'}</p><h3><a href={`/products/#${family.id}`}>{family.name}</a></h3><p>{family.description}</p><ul>{family.features.slice(0,3).map(feature=><li>{feature}</li>)}</ul><a class="a2-text-link" href={`/products/#${family.id}`}>Explore series <span aria-hidden="true">→</span></a>
-    </article>))}</div>
-    <p class="related-equipment">Planning the complete forming arrangement? See <a href="/products/#roll-forming-machines">forming-machine integration</a> and the <a href="/compare/">reference comparison</a>.</p>
-  </section>
-  <section class="application-band" id="matching" aria-labelledby="application-title"><div class="a2-shell application-grid">
-    <figure><img src="/images/equipment/coil-real-module.webp" width="607" height="563" alt="Blue forming-machine module suspended beside a red crawler lifting structure" loading="lazy" /><figcaption>A forming-machine module beside crawler lifting equipment.</figcaption></figure>
-    <div><p class="a2-eyebrow">How the equipment fits the job</p><h2 id="application-title">Bring the forming machine closer to the panel handover.</h2><p>The lift positions a compatible roll former near the planned roof-level outlet. We treat the forming machine, its mounting interface and the panel receiving area as one supply conversation.</p><dl><div><dt>Machine &amp; lift</dt><dd>Machine mass, mounting layout, power and controls.</dd></div><div><dt>Roof &amp; panel</dt><dd>Outlet position, panel path and the receiving work area.</dd></div><div><dt>Site &amp; delivery</dt><dd>Access, setup space, support conditions and destination.</dd></div></dl><a class="a2-text-link" href="/blog/roof-level-roll-forming-long-panels/">Explore roof-level roll forming →</a></div>
-  </div></section>
-  <section class="a2-shell home-section company-grid" aria-labelledby="company-title">
-    <div><p class="a2-eyebrow">About ARCLIFT</p><h2 id="company-title">A clear path from your project to an equipment quote.</h2><p>ARCLIFT Equipment Co., Ltd. is an integrated equipment supplier and technical selection and supply partner based in Xinxiang, Henan, China.</p><p>We help contractors, distributors and importers turn roof height, panel profile, and transport constraints into a priced supply scope. Catalog height classes are for orientation; the signed technical schedule confirms the final configuration.</p><ol><li><strong>Describe the job</strong><span>Roof-panel forming, ceiling installation or wall access, and the target height class.</span></li><li><strong>Match the arrangement</strong><span>Truck or crawler lift, forming machine or work deck, and the site interfaces.</span></li><li><strong>Define the supply</strong><span>Equipment, options, documents and transport — then quote.</span></li></ol><a class="a2-text-link" href="/about/">Meet ARCLIFT →</a></div>
-    <figure><img src="/images/equipment/transport-real-cover.webp" width="744" height="419" alt="Folded red crawler equipment on a low-bed carrier beside a building" loading="lazy" /><figcaption>Crawler equipment on a low-bed carrier. Transport dimensions and the supply scope are part of equipment selection.</figcaption></figure>
-  </section>
-  <section class="a2-reading a2-shell" aria-labelledby="reading-title">
-    <div class="home-section-head"><div><p class="a2-eyebrow">Technical guides</p><h2 id="reading-title">Practical answers before you buy.</h2></div><a class="a2-text-link" href="/blog/">All guides →</a></div>
-    <div class="a2-reading-links">
-      <a href="/blog/crawler-vs-truck-mounted-roll-forming-system/"><span>Choose a base</span><h3>Crawler or truck-mounted?</h3><p>Compare site positioning, setup and transport needs.</p><span aria-hidden="true">↗</span></a>
-      <a href="/blog/elevated-roll-forming-roof-panel-handover-zones/"><span>Plan the output</span><h3>Where does the panel go next?</h3><p>Connect the machine outlet to the roof receiving area.</p><span aria-hidden="true">↗</span></a>
-      <a href="/blog/40hq-shipping-truck-mounted-roll-forming-lift/"><span>Define delivery</span><h3>What is included in shipment?</h3><p>Compare the packed equipment, chassis and assembly scope.</p><span aria-hidden="true">↗</span></a>
+
+  <section class="proof-strip" aria-label="Core equipment capabilities">
+    <div class="a2-shell proof-grid">
+      <div><strong>12–32 m</strong><span>Roof-panel forming lift heights</span></div>
+      <div><strong>8–15 t</strong><span>Rated hydraulic lifting capacity</span></div>
+      <div><strong>12 × 8 m</strong><span>Expanded ceiling work deck (96 m²)</span></div>
+      <div><strong>40HQ Ready</strong><span>Modular export &amp; local truck mounting</span></div>
+      <div><strong>12–24 h</strong><span>Technical quote &amp; drawing response</span></div>
     </div>
   </section>
-  <section class="a2-inquiry" aria-labelledby="inquiry-title"><div class="a2-shell a2-inquiry-inner"><h2 id="inquiry-title">Let's find the right<br />equipment arrangement.</h2><div><p>Send WhatsApp or the RFQ form with the eight inputs on the contact page. Catalog height classes are for orientation.</p><a class="a2-button a2-button--orange" href="/contact/">Request a quote</a><div class="a2-contact-links"><a href="https://wa.me/8615515922444">WhatsApp: +86 15515922444</a><a href="mailto:leelogly120@gmail.com">leelogly120@gmail.com</a></div></div></div></section>
+
+  <section class="a2-shell home-section" id="equipment-series" aria-labelledby="series-title">
+    <div class="home-section-head">
+      <div>
+        <p class="a2-eyebrow">Equipment Catalog</p>
+        <h2 id="series-title">Four product lines built for PEB &amp; metal roofing.</h2>
+      </div>
+      <p>Compare standard lifting heights, rated tonnages, retracted transport sizes, and 40HQ container-export configurations across our complete range.</p>
+    </div>
+    <div class="series-grid">
+      {EQUIPMENT_CATALOG.map((family, index) => (
+        <article class="series-card">
+          <a class="series-photo" href={`/products/#${family.id}`} aria-label={`Explore ${family.name}`}>
+            <img src={family.image.src} width={family.image.width} height={family.image.height} alt={family.image.alt} loading="lazy" />
+          </a>
+          <p class="series-number">0{index + 1} / {index < 2 ? 'Roof-panel forming' : index === 2 ? 'Reverse ceiling access' : 'Forming machine'}</p>
+          <h3><a href={`/products/#${family.id}`}>{family.name}</a></h3>
+          <p>{family.description}</p>
+          <ul>{family.features.slice(0, 3).map(feature => <li>{feature}</li>)}</ul>
+          <a class="a2-text-link" href={`/products/#${family.id}`}>View models &amp; specs <span aria-hidden="true">→</span></a>
+        </article>
+      ))}
+    </div>
+    <p class="related-equipment">Need to weigh models side by side? Open the <a href="/compare/">ARCLIFT model comparison table</a>, or ask about <a href="/products/#truck-mounted-work-platforms">custom truck-mounted work decks</a>.</p>
+  </section>
+
+  <section class="application-band" id="matching" aria-labelledby="application-title">
+    <div class="a2-shell application-grid">
+      <figure>
+        <img src="/images/equipment/buyer-20261103-raised-deck-hall.webp" width="1600" height="1067" alt="Crawler large-deck reverse ceiling lifting platform working beneath steel roof trusses inside a factory hall" loading="lazy" />
+        <figcaption>Large-deck crawler platform operating beneath PEB roof steelwork with optional auxiliary crane.</figcaption>
+      </figure>
+      <div>
+        <p class="a2-eyebrow">Why Elevated Roll Forming</p>
+        <h2 id="application-title">Form continuous 1–200m roof sheets right at the eaves.</h2>
+        <p>Traditional ground-level roll forming forces roofing crews to hoist fragile 30–100 m sheets with heavy cranes — adding crane rental cost, wind delays, and panel creasing. ARCLIFT high-altitude lifting platforms raise the forming machine straight to roof level.</p>
+        <dl>
+          <div><dt>Compatible Formers</dt><dd>760 / 820 / 470 standing-seam &amp; 840 / 900 ribbed machines (0.3–1.0 mm PPGI, GI, Al-Mn).</dd></div>
+          <div><dt>Export Shipping</dt><dd>Standard 40HQ container modular packing (ARC-T25HQ &amp; 2.28 m crawler options) or flat-rack / Ro-Ro.</dd></div>
+          <div><dt>Local Chassis</dt><dd>Import the upper lift module and bolt onto your locally registered 8×4 truck or semi-trailer.</dd></div>
+        </dl>
+        <a class="a2-text-link" href="/blog/roof-level-roll-forming-long-panels/">Read the roof-level roll forming guide →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="a2-shell home-section company-grid" aria-labelledby="company-title">
+    <div>
+      <p class="a2-eyebrow">About ARCLIFT · Henan Hub</p>
+      <h2 id="company-title">Factory-backed selection, export packing &amp; technical support.</h2>
+      <p>Based in Xinxiang, Henan — China's lifting and steel-structure equipment hub — ARCLIFT Equipment Co., Ltd. partners with overseas PEB contractors, roofing specialists, and equipment distributors to specify, test, and ship high-altitude roll forming lifts and ceiling platforms.</p>
+      <ol>
+        <li><strong>Share your jobsite specs</strong><span>Target eave height (12–35 m), panel profile or former weight, and destination port.</span></li>
+        <li><strong>Receive model specs &amp; drawings</strong><span>We match truck vs. crawler chassis, load chart, voltage (380V/415V/440V), and 40HQ packing.</span></li>
+        <li><strong>Factory test &amp; export delivery</strong><span>Workshop load testing, pre-shipment inspection video, chassis drawings, and remote commissioning support.</span></li>
+      </ol>
+      <a class="a2-text-link" href="/about/">See our workshop &amp; process →</a>
+    </div>
+    <figure>
+      <img src="/images/equipment/buyer-20261103-low-deck-workshop.webp" width="1600" height="1200" alt="Crawler hydraulic lift boom and undercarriage in heavy fabrication workshop under overhead crane" loading="lazy" />
+      <figcaption>Heavy steel boom and crawler undercarriage assembly inside the fabrication workshop.</figcaption>
+    </figure>
+  </section>
+
+  <section class="a2-reading a2-shell" aria-labelledby="reading-title">
+    <div class="home-section-head">
+      <div>
+        <p class="a2-eyebrow">Engineering &amp; Buying Guides</p>
+        <h2 id="reading-title">Practical answers before you buy.</h2>
+      </div>
+      <a class="a2-text-link" href="/blog/">All technical guides →</a>
+    </div>
+    <div class="a2-reading-links">
+      <a href="/blog/crawler-vs-truck-mounted-roll-forming-system/"><span>Choose a base</span><h3>Crawler vs. Truck-Mounted Lift?</h3><p>Compare rough-ground jobsite mobility, highway transit, and local chassis rules.</p><span aria-hidden="true">↗</span></a>
+      <a href="/blog/40hq-shipping-truck-mounted-roll-forming-lift/"><span>Export shipping</span><h3>40HQ Container Shipping Guide</h3><p>How modular upper-lift packing cuts sea freight and simplifies local truck mounting.</p><span aria-hidden="true">↗</span></a>
+      <a href="/blog/crawler-under-ceiling-platform-buyers-guide/"><span>Ceiling access</span><h3>Reverse Ceiling Platform Guide</h3><p>Main-deck vs. extension loads, indoor doorway entry, and slab bearing checks.</p><span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="a2-inquiry" aria-labelledby="inquiry-title">
+    <div class="a2-shell a2-inquiry-inner">
+      <h2 id="inquiry-title">Get specifications &amp; FOB/CIF pricing within 24 hours.</h2>
+      <div>
+        <p>Send your building height, roll former model, or destination port via our quick form or WhatsApp.</p>
+        <a class="a2-button a2-button--orange" href="/contact/?request=quote">Request a Quote →</a>
+        <div class="a2-contact-links">
+          <a href="https://wa.me/8615515922444" target="_blank" rel="noopener">WhatsApp: +86 15515922444</a>
+          <a href="mailto:leelogly120@gmail.com">leelogly120@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <style>
-    img{object-fit:contain}
-    .home-hero{padding-block:calc(var(--nav-height) + 46px) 58px;display:grid;grid-template-columns:1fr 1.02fr;gap:0 50px;align-items:center}.home-hero-title{grid-column:1;grid-row:1}.home-hero h1{font-size:clamp(40px,4.1vw,60px);max-width:620px;margin:0;color:#123b50;line-height:1.05}.hero-lead{font-size:21px;line-height:1.5;margin:24px 0 0;max-width:45ch}
-    .hero-photo{grid-column:2;grid-row:1/3;margin:0;background:#eaf0f3;padding:16px;align-self:stretch;display:flex;flex-direction:column;justify-content:center;border-bottom:4px solid #dc681c}.hero-photo img{width:100%;height:auto;display:block}.hero-photo figcaption{font-size:13px;padding:12px 2px 0;line-height:1.5;color:#526570}.hero-actions{grid-column:1;grid-row:2;align-self:start}.hero-actions>p{font-size:14px;color:#526570;margin:20px 0 0}.quote-outline{background:transparent;color:#123b50;border:1px solid #123b50}.quote-outline:hover{color:#fff}
-    .home-section{padding-block:60px;border-top:1px solid #c4d0d7}.home-section-head{display:flex;align-items:end;justify-content:space-between;gap:36px;margin-bottom:34px}.home-section-head h2,.application-grid h2,.company-grid h2{font-size:40px;color:#123b50;margin:0;max-width:19ch}.home-section-head>p{max-width:42ch;font-size:18px;line-height:1.6;margin:0}
-    .series-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}.series-card{min-width:0;display:flex;flex-direction:column}.series-photo{display:flex;height:202px;background:#eaf0f3;padding:12px;align-items:center;justify-content:center}.series-photo img{width:100%;height:100%;object-fit:contain}.series-number{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#526570;margin:18px 0 10px}.series-card h3{font-size:26px;line-height:1.13;margin:0 0 14px;color:#123b50}.series-card h3 a{color:inherit}.series-card h3 a:hover{text-decoration:underline}.series-card>p:not(.series-number){font-size:16px;line-height:1.6;margin:0 0 18px}.series-card ul{list-style:none;padding:0;margin:0 0 20px;font-size:15px;line-height:1.5}.series-card li{padding:8px 0;border-top:1px solid #dbe3e7}.series-card>.a2-text-link{margin-top:auto;font-size:16px}.related-equipment{border-top:1px solid #c4d0d7;margin:32px 0 0;padding-top:20px;font-size:16px}.related-equipment a{color:#123b50;text-decoration:underline;text-underline-offset:3px}
-    .application-band{background:#eaf0f3;padding-block:60px}.application-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}.application-grid figure,.company-grid figure{margin:0}.application-grid figure img{display:block;width:100%;height:auto;max-height:460px;object-fit:contain}.application-grid figcaption,.company-grid figcaption{font-size:13px;color:#526570;line-height:1.5;padding-top:12px}.application-grid p{margin:20px 0}.application-grid dl{margin:28px 0}.application-grid dl>div{display:grid;grid-template-columns:140px 1fr;gap:16px;border-top:1px solid #c4d0d7;padding-block:12px}.application-grid dt{font-weight:600}.application-grid dd{font-size:16px;margin:0}
-    .company-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.company-grid p{margin:20px 0}.company-grid ol{list-style:none;counter-reset:steps;padding:0;margin:26px 0}.company-grid li{counter-increment:steps;display:grid;grid-template-columns:35px 1fr;gap:3px 10px;padding:12px 0;border-top:1px solid #dbe3e7}.company-grid li:before{content:'0' counter(steps);grid-row:1/3;font-size:14px;color:#a94808}.company-grid li span{font-size:16px;grid-column:2}.company-grid img{width:100%;height:auto;display:block}.a2-reading{padding-top:20px}.a2-reading h2{max-width:20ch}.a2-inquiry h2{font-size:42px}
-    @media(max-width:1100px){.home-hero{gap:0 30px}.series-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 28px}.series-photo{height:260px}.application-grid,.company-grid{gap:36px}}
-    @media(max-width:768px){.home-hero{padding-top:calc(var(--nav-height) + 30px);gap:24px;grid-template-columns:1fr}.home-hero-title,.hero-photo,.hero-actions{grid-column:1;grid-row:auto}.home-hero h1{font-size:43px;max-width:16ch}.hero-lead{font-size:19px}.hero-photo{padding:12px}.hero-actions .a2-actions{margin-top:0}.home-section,.application-band{padding-block:42px}.home-section-head{display:block}.home-section-head>p{margin-top:20px}.home-section-head h2,.application-grid h2,.company-grid h2{font-size:34px}.application-grid,.company-grid{grid-template-columns:1fr;gap:30px}.application-grid figure,.company-grid figure{order:2}.application-grid dl>div{grid-template-columns:120px 1fr}.series-card h3{font-size:25px}.a2-inquiry h2{font-size:34px}}
-    @media(max-width:520px){.series-grid{grid-template-columns:1fr;gap:38px}.series-photo{height:auto;min-height:200px}.series-photo img{max-height:280px}.series-card h3{max-width:18ch}.hero-actions .a2-actions{gap:10px}.home-hero h1{font-size:39px}.application-grid dl>div{grid-template-columns:1fr;gap:4px}}
+    img{object-fit:cover}
+    .home-hero{padding-block:calc(var(--nav-height) + 42px) 52px;display:grid;grid-template-columns:1.05fr 1fr;gap:0 48px;align-items:center}
+    .home-hero-title{grid-column:1;grid-row:1}
+    .home-hero h1{font-size:clamp(36px,4vw,56px);max-width:620px;margin:0;color:#123b50;line-height:1.06}
+    .hero-lead{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:48ch;color:#334e5c}
+    .hero-photo{grid-column:2;grid-row:1/3;margin:0;background:#eaf0f3;padding:12px;align-self:stretch;display:flex;flex-direction:column;justify-content:center;border-bottom:4px solid #dc681c}
+    .hero-photo img{width:100%;height:auto;display:block;border-radius:2px}
+    .hero-photo figcaption{font-size:13px;padding:10px 2px 0;line-height:1.5;color:#526570}
+    .hero-actions{grid-column:1;grid-row:2;align-self:start;margin-top:24px}
+    .hero-actions>p{font-size:14px;color:#526570;margin:14px 0 0}
+    .hero-actions>p a{color:#123b50;font-weight:700;text-decoration:underline}
+    .quote-outline{background:transparent;color:#123b50;border:1px solid #123b50}
+    .quote-outline:hover{background:#123b50;color:#fff}
+    .proof-strip{background:#123b50;color:#fff;padding-block:24px}
+    .proof-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+    .proof-grid>div{border-left:2px solid #dc681c;padding-left:14px}
+    .proof-grid strong{display:block;font-size:24px;line-height:1.15;color:#fff}
+    .proof-grid span{display:block;font-size:13px;color:#cbdce5;margin-top:4px;line-height:1.4}
+    .home-section{padding-block:58px;border-top:1px solid #c4d0d7}
+    .home-section-head{display:flex;align-items:end;justify-content:space-between;gap:36px;margin-bottom:34px}
+    .home-section-head h2,.application-grid h2,.company-grid h2{font-size:38px;color:#123b50;margin:0;max-width:20ch}
+    .home-section-head>p{max-width:44ch;font-size:17px;line-height:1.6;margin:0}
+    .series-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+    .series-card{min-width:0;display:flex;flex-direction:column}
+    .series-photo{display:flex;height:210px;background:#eaf0f3;overflow:hidden;border-radius:4px}
+    .series-photo img{width:100%;height:100%;object-fit:cover}
+    .series-number{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#a4411c;font-weight:700;margin:16px 0 8px}
+    .series-card h3{font-size:23px;line-height:1.16;margin:0 0 12px;color:#123b50}
+    .series-card h3 a{color:inherit;text-decoration:none}
+    .series-card h3 a:hover{text-decoration:underline}
+    .series-card>p:not(.series-number){font-size:15px;line-height:1.6;margin:0 0 16px;color:#475569}
+    .series-card ul{list-style:none;padding:0;margin:0 0 18px;font-size:14px;line-height:1.5;color:#123b50}
+    .series-card li{padding:7px 0;border-top:1px solid #dbe3e7}
+    .series-card>.a2-text-link{margin-top:auto;font-size:15px}
+    .related-equipment{border-top:1px solid #c4d0d7;margin:30px 0 0;padding-top:18px;font-size:15px;color:#475569}
+    .related-equipment a{color:#123b50;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+    .application-band{background:#eaf0f3;padding-block:58px}
+    .application-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+    .application-grid figure,.company-grid figure{margin:0}
+    .application-grid figure img,.company-grid figure img{display:block;width:100%;height:auto;max-height:460px;object-fit:cover;border-radius:4px}
+    .application-grid figcaption,.company-grid figcaption{font-size:13px;color:#526570;line-height:1.5;padding-top:10px}
+    .application-grid p{margin:18px 0;line-height:1.65;color:#334e5c}
+    .application-grid dl{margin:24px 0}
+    .application-grid dl>div{display:grid;grid-template-columns:150px 1fr;gap:14px;border-top:1px solid #c4d0d7;padding-block:12px}
+    .application-grid dt{font-weight:700;color:#123b50}
+    .application-grid dd{font-size:15px;margin:0;color:#334e5c}
+    .company-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+    .company-grid p{margin:18px 0;line-height:1.65;color:#334e5c}
+    .company-grid ol{list-style:none;counter-reset:steps;padding:0;margin:24px 0}
+    .company-grid li{counter-increment:steps;display:grid;grid-template-columns:35px 1fr;gap:3px 10px;padding:12px 0;border-top:1px solid #dbe3e7}
+    .company-grid li:before{content:'0' counter(steps);grid-row:1/3;font-size:14px;font-weight:700;color:#dc681c}
+    .company-grid li strong{color:#123b50}
+    .company-grid li span{font-size:15px;grid-column:2;color:#475569}
+    .a2-reading{padding-top:20px}
+    .a2-reading h2{max-width:20ch}
+    .a2-inquiry h2{font-size:38px}
+    @media(max-width:1100px){
+      .home-hero{gap:0 28px}
+      .series-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 24px}
+      .proof-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .application-grid,.company-grid{gap:36px}
+    }
+    @media(max-width:768px){
+      .home-hero{padding-top:calc(var(--nav-height) + 24px);padding-bottom:36px;gap:20px;grid-template-columns:1fr}
+      .home-hero-title{grid-column:1;grid-row:1}
+      .hero-actions{grid-column:1;grid-row:2;margin-top:0}
+      .hero-photo{grid-column:1;grid-row:3;padding:10px}
+      .home-hero h1{font-size:36px;max-width:18ch}
+      .hero-lead{font-size:17px}
+      .proof-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+      .home-section,.application-band{padding-block:40px}
+      .home-section-head{display:block}
+      .home-section-head>p{margin-top:14px}
+      .home-section-head h2,.application-grid h2,.company-grid h2{font-size:30px}
+      .application-grid,.company-grid{grid-template-columns:1fr;gap:28px}
+      .application-grid figure,.company-grid figure{order:2}
+      .application-grid dl>div{grid-template-columns:1fr;gap:4px}
+      .a2-inquiry h2{font-size:30px}
+    }
+    @media(max-width:520px){
+      .series-grid{grid-template-columns:1fr;gap:32px}
+      .hero-actions .a2-actions{display:grid;grid-template-columns:1fr;gap:10px}
+      .home-hero h1{font-size:32px}
+    }
   </style>
 </BaseLayout>

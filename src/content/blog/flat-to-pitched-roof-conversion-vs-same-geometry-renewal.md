@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-profiled-sheet.webp"
 coverAlt: "A silver profiled metal sheet rests across the rollers of a blue forming line in a workshop."
 coverCaption: "The required sheet comes from the accepted roof design. Agree the new planes and panel schedule before selecting tooling."
 draft: false
+noindex: true
 ---
 
 Choose a flat-to-pitched metal conversion when the owner wants a different roof form or drainage arrangement and the design team has a viable support, discharge and building-services solution. Renew on the existing geometry when it can meet the owner's brief with the specified repairs and covering. Buy forming equipment against the metal panels you will actually supply on the selected route.

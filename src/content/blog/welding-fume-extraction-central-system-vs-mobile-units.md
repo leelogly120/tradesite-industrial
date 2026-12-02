@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A red broad-deck platform is raised inside an open steel-framed hall, with its lifting arm, tracked base, support legs and surrounding construction materials visible."
 coverCaption: "Use the installed high-level route to allocate personnel access for a fixed extraction system."
 draft: false
+noindex: true
 ---
 
 **Buy a central extraction system when the welding layout is stable, the ventilation specialist can demonstrate effective source capture at the simultaneous workstations and the permanent duct route is serviceable. Buy suitable mobile source-extraction units for changing positions when trial evidence shows effective control for the actual welds and the units can follow the work.** If neither proposal controls exposure as required, have the responsible specialist redesign the control package before comparing access costs.

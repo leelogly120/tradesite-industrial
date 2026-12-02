@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
 coverAlt: "A crawler roll-forming lift rests beside a workshop with tracks and deployed support legs visible."
 coverCaption: "Draw the crawler travel envelope and the working support positions separately on the ground plan for a roof-forming lift."
 draft: false
+noindex: true
 ---
 
 **Choose removable mats when the temporary-works designer approves the working supports and the complete travel sequence, and the contractor can move the mats without interrupting the forming schedule. Choose a designed granular working platform when repeated moves need a continuously supported corridor and working areas which the project can build, maintain and remove.** Issue both bidders one machine configuration, one roof production sequence and one marked ground plan. Require a complete move from unloading to exit in each price.

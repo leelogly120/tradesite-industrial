@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Metal coils on separate stands sit beside blue machinery, motors, offcuts and a control cabinet."
 coverCaption: "The incoming material and the finished-panel handover belong on the same process drawing before a finishing investment is priced."
 draft: false
+noindex: true
 ---
 
 Buy prepainted coil when the accepted coating-and-material combination suits the required forming process and delivers the specified finished panel. Choose post-form powder finishing when the project requires that accepted route and a complete treatment, curing, handling and inspection process serves the formed product. Own the finishing cell only when recurring qualifying work supports it; buy specialist finishing for a smaller eligible workload.

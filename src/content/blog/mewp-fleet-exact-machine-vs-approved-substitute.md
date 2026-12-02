@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A broad red work deck on a tracked platform is raised under white framing in an industrial hall."
 coverCaption: "Use the controlling work position under the structure to decide whether a fleet substitute requires a new site review."
 draft: false
+noindex: true
 ---
 
 **Reserve the named machine when its deck, delivery route, fitted accessories or rescue arrangement has been accepted for a narrow work window and the proposed alternatives lack the same evidence. Allow a substitute when the fleet can supply another identified unit that meets the same measured job limits and the site reviewer can release it before dispatch. Put the actual unit identification and the replacement deadline on the hire schedule.**

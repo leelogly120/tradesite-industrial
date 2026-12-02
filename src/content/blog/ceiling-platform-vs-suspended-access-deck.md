@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-deck-site-wide.webp"
 coverAlt: "Red ground-supported work platform raised beneath the steel roof of a hall under construction."
 coverCaption: "The mobile platform occupies a ground position as well as an overhead work area."
 draft: false
+noindex: true
 ---
 
 **Choose a large-deck ceiling platform when the floor supports the offered configuration and the crew can reach successive work zones from an available route. Choose a specialist suspended access deck when a sustained overhead work area is needed, ground occupation blocks the job, and the building engineer approves the proposed suspension loads. Price design, installation and removal before comparing either package.**

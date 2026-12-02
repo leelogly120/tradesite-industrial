@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-hall-construction.webp"
 coverAlt: "An unfinished steel hall has rough construction ground, a foreground basket machine and a red raised broad-deck platform farther inside."
 coverCaption: "Distinguish a route on the authorised railway from a machine position on a released depot floor."
 draft: false
+noindex: true
 ---
 
 **Procure accepted rail-mounted or road-rail access plant when the workface must be approached along a track and the infrastructure operator can grant the required track access. Choose a floor-based personnel platform for building work beside the track when the depot can release a continuous floor route and verified support positions clear of pits and railway operations.** If the only plan puts an ordinary crawler on the track, obtain a different engineered access proposal.

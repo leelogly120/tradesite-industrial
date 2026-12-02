@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Metal coils stand beside blue processing machinery and sheet offcuts inside a workshop."
 coverCaption: "Choose the finish specification before buying coil for a roof-panel product range."
 draft: false
+noindex: true
 ---
 
 Choose PVDF-coated coil when the accepted roof specification requires that finish and its documented weathering and appearance performance. Choose an SMP finish when the actual coating system meets the project's requirements and gives the better complete cost per accepted delivered panel. Qualify the selected coil through the proposed forming and handling route before ordering production tooling. A shared colour name is insufficient grounds for exchanging the finishes. Put the specified base finish and any permitted alternative on separate quote lines.

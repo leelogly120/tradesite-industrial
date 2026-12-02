@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-profiled-sheet-machine-outlet.webp
 coverAlt: "A ribbed silver sheet with repeated indentations projects from blue and orange machinery inside a workshop."
 coverCaption: "Separate the quoted sheet-forming stage from the complete bonded-panel factory investment."
 draft: false
+noindex: true
 ---
 
 **Choose an eligible continuous process when its complete cost is lower than the accepted press route for the same orders, or it meets a required dispatch programme the press route cannot serve. Choose eligible discontinuous press production when it wins that same complete comparison.** Buy exceptional panels externally when neither supported internal route is justified. Both proposals must serve the accepted facing, core and format requirements. Product eligibility and a successful sample are prerequisites; the investment also needs a funded operating case.

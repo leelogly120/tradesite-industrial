@@ -10,6 +10,7 @@ coverAlt: "A broad red mesh deck stands raised beneath white roof members above 
 coverCaption: "Compare purchased cover and retained repair exposure for the same platform and ownership period."
 articleStandard: "buyer-2026-11-21"
 draft: false
+noindex: true
 ---
 
 Buy an actual written warranty extension when it transfers repair exposure your business cannot comfortably retain, covers the intended platform and destination, and has a workable claim route. Keep a funded repair reserve when major costs remain excluded or your business can carry the defined exposure more economically. In both cases, fund maintenance, inspection and operational disruption separately. Before ordering, place the priced extension beside the same ownership-period repair scenarios and retained costs. An attractive premium is irrelevant if the machine or intended use is ineligible.

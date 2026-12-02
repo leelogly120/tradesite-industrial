@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-ceiling-interface.webp"
 coverAlt: "The underside of a red mesh work deck appears beside white panels and steel roof members."
 coverCaption: "The platform purchase should follow the overhead tasks remaining after the project's assembly strategy is chosen."
 draft: false
+noindex: true
 ---
 
 **Choose ground or offsite preassembly for repeat components with released dimensions and a designed route to their installed position. Retain individual overhead assembly where the geometry is site-specific or a larger assembly cannot reach its position through the planned route.** Buy personnel access for the work left overhead, and purchase module handling as a separate function. A broad ceiling deck is not a substitute for a module-lifting proposal.

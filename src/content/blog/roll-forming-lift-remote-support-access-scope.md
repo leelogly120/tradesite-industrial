@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot show a support login."
 draft: false
+noindex: true
 ---
 
 Remote support is advice until the offer names the access, the owner's consent, and the physical work it excludes. A login is not a repair, and a phone call is not a person on the roof. Screen the height class while those lines are blank. Spares and who holds them are in the [maintenance spares guide](/blog/roll-forming-lift-maintenance-spares-supply/). The machine boundary is in the [electrical interface guide](/blog/roll-forming-line-electrical-control-interfaces/).

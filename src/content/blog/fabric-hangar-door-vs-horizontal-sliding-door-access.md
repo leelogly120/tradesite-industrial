@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-vehicle-lift-building-interface.we
 coverAlt: "A red vehicle-mounted lifting structure rises beside a white industrial building with a blue stripe."
 coverCaption: "Building-side equipment positions and the ground route belong in the installation layout before an access package is ordered."
 draft: false
+noindex: true
 ---
 
 Choose a vertical fabric-lifting hangar door when the accepted design meets the required clear opening and operating duty and accommodates its upper storage, supports and service positions. Choose a horizontal sliding door when its accepted design accommodates the lateral travel and storage arrangement without conflicting with hangar operations. When both qualify, compare complete installed and commissioned openings, including personnel access and separate component handling. Select the lower complete cost that meets the required operating brief and handover date.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-raised-yard.webp"
 coverAlt: "A raised red mesh deck and its complete crawler lifting structure stand with ground supports in an industrial yard. A yellow side boom is visible."
 coverCaption: "Tie each fleet record to a specific machine, dispatch event and service action."
 draft: false
+noindex: true
 ---
 
 **Buy fleet telematics when compatible equipment can supply the specific readings needed for recurring dispatch or maintenance decisions, and a trial shows that acting on those readings pays for the system. Keep disciplined dispatch and meter records when the fleet is small, movements are known, or the supplier cannot provide reliable data for the machines and locations in question.** Test the missed collection, unnecessary visit or late service you intend to eliminate before buying subscriptions for an entire fleet.

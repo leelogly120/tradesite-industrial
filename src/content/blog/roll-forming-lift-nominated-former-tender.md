@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify nominated-machine suitability, tender compliance or active production."
 draft: false
+noindex: true
 ---
 
 A project-nominated former is a requirement to answer, not simply a suggestion for the bidder's catalogue search. If a supplier proposes another machine, procurement needs a separate alternative response showing what changes. The useful output is a comparison against the buyer's actual brief, with equipment, material and local integration assumptions kept visible. A lower price for another former should not silently replace the nominated purchase.

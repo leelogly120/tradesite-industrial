@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261101-deck-hall-low.webp"
 coverAlt: "A broad red deck is raised beneath white roof purlins beside a yellow arm in an unfinished hall."
 coverCaption: "Mark the wall-side and overhead terminal positions on sections through the hall."
 draft: false
+noindex: true
 ---
 
 **Choose high-wall jet nozzles when the mechanical designer accepts the throw, occupied-zone conditions and sound, and the perimeter positions remain accessible in the finished hall. Choose distributed ceiling diffusers when the accepted design needs supply points across the interior and the site can release those positions. If both layouts qualify, choose the lower complete installation, commissioning and service cost for the same duty. Overlay the terminal service faces and post-fit-out floor routes before booking access. Compare ARC-F25 for adjacent personnel positions and a local access quote for isolated outlets.**

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roller-train-detail.webp"
 coverAlt: "Rows of shaped silver rolls and adjustment posts line a blue forming-machine bed."
 coverCaption: "Exposed tooling and mixed equipment surfaces need a supplier-approved preservation scope."
 draft: false
+noindex: true
 ---
 
 **Choose a supplier-approved VCI package when corrosion inhibition around the actual metal assemblies fits their material compatibility and enclosure requirements. Choose a designed desiccant-and-barrier package when controlled humidity is the specified protection approach and the route can maintain its sealed enclosure, monitoring and resealing requirements.** Use an approved combined system when the actual preservation design calls for both. Obtain the machine and preservation suppliers' acceptance of the complete system; never size a chemical or desiccant dose from a photograph.

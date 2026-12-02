@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-yard.webp"
 coverAlt: "A green work platform is raised above a dark crawler track on a paved workshop apron."
 coverCaption: "Put the track and the separately supported base on the service file, then ask for the parts view for the identified undercarriage."
 draft: false
+noindex: true
 ---
 
 **Buy a pad kit when the serial-specific parts list shows individually replaceable pads and service inspection clears the rest of the track. Buy the matched complete track when the tread is integral or the affected track exceeds the manufacturer’s pad-only repair scope. If supporting components also fail inspection, price their repair before ordering either part.**

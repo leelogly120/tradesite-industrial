@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-low-deck-workshop.webp"
 coverAlt: "A long red deck and gray lifting structure stand on a crawler base inside an industrial workshop."
 coverCaption: "A ground-based access purchase needs a continuous accepted route and supporting positions beneath the task."
 draft: false
+noindex: true
 ---
 
 **Choose a released-floor package when its entire equipment route and supporting positions are accepted and its complete closure cost beats the accepted specialist alternative. Buy specialist access when the retained pool condition or building geometry requires that arrangement.** Price both routes through reopening. Draining a pool leaves its basin geometry and support requirements for engineering review; a crawler platform is not a pool-spanning system.

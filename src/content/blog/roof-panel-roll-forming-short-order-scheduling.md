@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-profiled-sheet.webp"
 coverAlt: "A long profiled metal sheet rests across the rollers of a blue workshop line."
 coverCaption: "A formed sheet must remain connected to its customer, revision and delivery sequence when several short orders share a run."
 draft: false
+noindex: true
 ---
 
 Group short roof-panel orders into compatible production runs when their approved profile, material, finish and delivery windows allow it. Keep an order separate when grouping delays its required installation sequence, mixes incompatible inputs or creates finished panels without a usable receiving plan. Choose the schedule that completes accepted customer orders on time, rather than the schedule that gives the former its longest uninterrupted run.

@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261030-deck-site-wide.webp"
 coverAlt: "A red broad personnel deck is raised beneath light steel framing above a crawler base and extended supports."
 coverCaption: "Locate the people and the actual stock separately before specifying the complete installation package."
 draft: false
+noindex: true
 ---
 
 **Choose an OEM-approved platform-rack package when its documented combination accommodates the actual stock, people and tools throughout the installation. Buy separate material lifting when the object, height or lifting/holding duty falls outside that carrying arrangement. Shortlist ARC-F25 for the personnel workface when its offered configuration fits the located tasks and site. Mark where each object changes support. When both packages meet the same finished-installation requirement and dates, choose the lower complete cost.**

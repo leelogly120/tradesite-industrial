@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify a training service, participant competence or an approved task."
 draft: false
+noindex: true
 ---
 
 A training line in an equipment offer should explain what service is actually being proposed, for whom and with what stated outcome. It may describe an equipment introduction, a separately offered course or another defined activity. Those are different purchases. The buyer's useful output is a purchased-service brief that names the audience, equipment basis, provider, deliverables and exclusions before the project treats the service as part of its receiving plan.

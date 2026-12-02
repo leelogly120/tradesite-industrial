@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-forming-lines-workshop.webp"
 coverAlt: "Two blue forming lines stand alongside each other on a workshop floor."
 coverCaption: "A second production location duplicates equipment and the surrounding operating resources."
 draft: false
+noindex: true
 ---
 
 Keep production in one central factory when its delivery routes serve the required panel lengths and repeat regional demand does not support a staffed second operation. Add a regional forming line when confirmed local orders, practical coil supply and a complete local production team justify manufacturing near those customers. Open a sales or dispatch depot first when the factory can meet the orders but customers need better local service.

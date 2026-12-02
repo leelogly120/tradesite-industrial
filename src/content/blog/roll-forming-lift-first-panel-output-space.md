@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify the space or support needed for a first emerging panel."
 draft: false
+noindex: true
 ---
 
 A roof-forming lift layout needs to represent more than the machine beside the building. **The first panel begins to occupy space beyond the former before the layout can be described as a finished-panel route.** The buyer should therefore identify the requested emerging-panel corridor, its relationship to the roof receiver and the boundary where external support remains to be defined.

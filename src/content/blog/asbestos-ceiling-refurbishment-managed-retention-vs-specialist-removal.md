@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-deck-site-wide.webp"
 coverAlt: "A red broad-deck crawler platform stands beneath steel roof framing in an unfinished industrial hall."
 coverCaption: "Allocate ordinary ceiling-access equipment to the work area released by the building's responsible specialists."
 draft: false
+noindex: true
 ---
 
 **Retain identified asbestos-containing material only where the appointed asbestos specialist accepts its condition and the complete planned works avoid disturbing it under a site-specific management arrangement. Fund the specialist intervention and released handover first where the refurbishment affects that material. Order an ordinary ceiling platform for the separately accepted installation work after that boundary is established.** A cheaper access quotation cannot decide how the building's asbestos is managed.

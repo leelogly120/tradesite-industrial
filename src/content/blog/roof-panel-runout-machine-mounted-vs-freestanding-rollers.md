@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261028-panel-outlet.webp"
 coverAlt: "A profiled panel projects from a blue workshop line onto a steel roller stand in front of the cutter."
 coverCaption: "Locate the first sheet contact relative to the cutter and show where the rest of the panel will be supported."
 draft: false
+noindex: true
 ---
 
 Choose a machine-mounted runout table when the former builder approves its connection and the table retains the specified outlet alignment after each setup. Choose freestanding rollers when the receiver needs its own support points or the former has no approved attachment for the offered table. Require a floor or receiving-structure layout that keeps those stands stable and aligned throughout the panel path. If neither proposal keeps the shortest and longest planned panels supported through handover, revise the receiving layout before placing the order.

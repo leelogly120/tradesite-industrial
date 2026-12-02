@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-former-truck-workshop.webp"
 coverAlt: "A long blue and orange forming machine sits on a flatbed truck beneath overhead cranes in a workshop."
 coverCaption: "List the vehicle, lift and forming machine as separate supply scopes before comparing completed chassis proposals."
 draft: false
+noindex: true
 ---
 
 Choose a road-oriented chassis when the accepted completed forming-lift vehicle serves the committed roads and site approaches at the lower complete ownership cost. Choose an actually offered all-wheel-drive build when the road build fails a committed approach and the accepted AWD package provides the lowest-cost qualifying supply route, or when AWD meets the same jobs at a lower complete total. Compare exact integrated vehicles over the same job calendar and ownership period before ordering.

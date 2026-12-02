@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A broad red work deck is raised inside a white steel frame with the roof structure exposed."
 coverCaption: "The open steel bays show the approach to a high workface. Mark the air barrier junctions and their last accessible dates on the project sections."
 draft: false
+noindex: true
 ---
 
 Buy targeted early air-leak diagnostics alongside the required final enclosure test when critical roof-to-wall junctions will be buried before the building can be tested. Keep the final test and specified inspections when the contract permits that scope, the critical junctions remain accessible for correction and the schedule allows a retest. Have the enclosure designer mark the junctions and their concealment dates before comparing prices.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Metal strip coils on separate stands sit beside blue processing machinery, motors and sheet offcuts."
 coverCaption: "Mark how the coil arrives and how the actual feed station accepts it before pricing a change in orientation."
 draft: false
+noindex: true
 ---
 
 Buy coils delivered in the required orientation when the steel supplier and carrier can consistently present accepted packs to your receiving equipment at a competitive landed price. Buy an engineered coil upender when a recurring share of eligible roof-panel orders arrives in a different orientation and the full turning station costs less than changing supply. Begin at the truck and finish at the forming-line feed point.

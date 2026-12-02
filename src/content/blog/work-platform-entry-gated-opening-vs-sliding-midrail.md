@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-yard.webp"
 coverAlt: "Yellow railed work positions stand at different levels above a tracked base on a paved apron."
 coverCaption: "Hold the proposed ground boarding point fixed and ask the supplier to show the actual entry on the stowed equipment drawing."
 draft: false
+noindex: true
 ---
 
 **Choose the manufacturer-approved gated opening when the gate's full movement fits at the designated ground boarding position and the crew can pass through and reach the closure as specified. Choose the approved sliding midrail when its fully raised position fits below local obstructions and its measured opening and reach satisfy the same crew requirements. If neither fits, change the boarding position or the equipment offer before buying. Send a measured ground-position drawing to both bidders.**

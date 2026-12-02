@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A lowered red work deck sits over a grey crawler structure and controls in a workshop."
 coverCaption: "Record the exact offered functions and maintenance access points before comparing indoor equipment."
 draft: false
+noindex: true
 ---
 
 **Choose electric lift actuation when the approved indoor brief excludes hydraulic fluid from the lift function and an offered machine meets the work and support requirements. Choose hydraulic lifting when the brief permits the identified fluid systems and the offered machine meets the task, leak-control and service requirements. Obtain a function and fluid inventory for the exact configuration first. Where the rule covers the whole machine, qualify every affected system before selecting either option.**

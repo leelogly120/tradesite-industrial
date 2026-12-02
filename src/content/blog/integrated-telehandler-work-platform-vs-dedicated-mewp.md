@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-broad-deck-yard.webp"
 coverAlt: "An orange broad-deck crawler lift with extended supports stands outside a metal-clad factory."
 coverCaption: "Quote the personnel-access machine for its own approved working configuration and support positions."
 draft: false
+noindex: true
 ---
 
 **Choose an integrated telehandler personnel platform when the machine manufacturer documents the exact carrier, attachment, controls and operating configuration, and the carrier is free through the required work periods. Buy or hire a dedicated mobile elevating work platform (MEWP) when routine personnel work overlaps material handling or the proposed combination lacks an accepted personnel-lifting configuration.** An inexpensive cage priced without the rest of the system is a poor starting point for a production schedule.

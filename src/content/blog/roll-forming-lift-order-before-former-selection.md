@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot freeze a former that is not chosen."
 draft: false
+noindex: true
 ---
 
 You can screen a height class before the former is final. You cannot freeze mass, feed side, or power until the former is named. Send the screen with the blanks still blank. Delivery dependencies are in the [purchase-dependency guide](/blog/roll-forming-lift-procurement-delivery-dependencies/). The former and the lift together are specified in the [line specification](/blog/roll-forming-line-specification-long-span-roof-panels/).

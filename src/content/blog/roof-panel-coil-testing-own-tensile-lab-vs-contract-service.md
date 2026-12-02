@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261109-panel-edge-sample.webp"
 coverAlt: "A hand holds a white shaped strip against a blue profiled metal sheet on a green floor."
 coverCaption: "The defined roof product and its incoming material records must stay connected."
 draft: false
+noindex: true
 ---
 
 Use contracted tensile testing when its accepted reports meet the coil-release programme and recurring work does not fund a staffed complete laboratory. Own the laboratory when internal reports meet the same evidence requirements, repeat work funds the complete operation, and it costs less or a budgeted production benefit pays for the faster release. First have the quality lead give both bidders one lot-to-report schedule, name the release authorizer and identify the production deadline the evidence must serve.

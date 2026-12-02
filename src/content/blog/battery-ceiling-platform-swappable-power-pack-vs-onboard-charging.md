@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261109-low-deck-workshop.webp"
 coverAlt: "A wide red work deck and crawler assembly stand low inside a steel workshop"
 coverCaption: "Use the approved parked configuration to plan access to the machine and price a bay that fits the equipment on offer."
 draft: false
+noindex: true
 ---
 
 Choose **onboard charging** when the machine can recharge during scheduled breaks. Buy an **exchangeable power pack** when breaks are too short and the manufacturer approves the spare pack, exchange station and charging arrangement. If neither covers the work, change the shift or platform. Compare one full shift first.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-former-truck-workshop.webp"
 coverAlt: "A long blue and orange machine rests on a green-sided truck beneath workshop crane hooks."
 coverCaption: "Tie the payment documents to the equipment and shipment actually included in the purchase."
 draft: false
+noindex: true
 ---
 
 **Choose a documentary letter of credit when the seller requires an acceptable bank payment commitment for a new or less-established equipment transaction and the parties can produce its specified complying documents. Choose documentary collection when an established trading relationship, the seller's accepted credit risk and an effective cargo-document release arrangement support bank collection without that payment undertaking. Keep technical acceptance in the equipment contract under either route.** Have both banks approve the actual transaction and wording before commitment; bank document handling does not accept the machinery.

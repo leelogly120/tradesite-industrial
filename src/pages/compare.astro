@@ -7,40 +7,39 @@ import {
   buildCompareView,
 } from '../lib/product-selection';
 import { renderCompareRegion } from '../lib/product-compare';
-import EquipmentDiagram from '../components/EquipmentDiagram.astro';
 
 const familyOrientations = [
   {
     family: 'crawler',
-    heading: 'Crawler raised forming line',
-    description: 'Frame the review around the site route and the raised forming-line workflow.',
-    input: 'Bring the roof plan, route constraints and work-zone information.',
+    heading: 'Crawler Roll Forming Lifts (17–32m)',
+    description: 'Self-propelled tracked platforms for unpaved PEB jobsites and repositioning along long steel buildings.',
+    input: '8–15 t rated capacity · 110–160 HP diesel + 380V electric lifting.',
     href: '/products/#crawler-roll-forming-lifts',
-    link: 'Crawler lift family',
+    link: 'Explore crawler lifts',
   },
   {
     family: 'truck',
-    heading: 'Truck-mounted raised forming line',
-    description: 'Frame the review around the chassis, road access, setup area and outrigger interface.',
-    input: 'Bring route, site-access, chassis and support-condition information.',
+    heading: 'Truck-Mounted Lifts (12–31m)',
+    description: 'Road-mobile vehicle-mounted lifts and 40HQ container-export upper modules for local truck mounting.',
+    input: '8–15 t rated capacity · ARC-T25HQ engineered for 40HQ sea freight.',
     href: '/products/#truck-mounted-roll-forming-lifts',
-    link: 'Truck-mounted lift family',
+    link: 'Explore truck-mounted lifts',
   },
   {
     family: 'ceiling',
-    heading: 'Separate ceiling work-deck concept',
-    description: 'Treat this as a separate work-deck concept for the workface, not as a forming-line variant.',
-    input: 'Bring the workface geometry and documented load-approval inputs.',
+    heading: 'Crawler Ceiling Platforms (20–35m)',
+    description: 'Tracked reverse ceiling lifting platforms with a 12×3 m main deck expanding to 12×8 m (96 m²).',
+    input: 'Up to 3.0–4.0 t main-deck SWL · 6–10 crew capacity.',
     href: '/products/#crawler-ceiling-platforms',
-    link: 'Ceiling platform family',
+    link: 'Explore ceiling platforms',
   },
   {
     family: 'former',
-    heading: 'Panel-forming line',
-    description: 'Frame the review around panel shaping and the profile, material and interface requirements.',
-    input: 'Bring the target profile, material definition and line-interface information.',
+    heading: 'Roll Forming Lines (0.3–1.0mm)',
+    description: 'Profile-matched standing-seam (760/820/470) and trapezoidal (840/900) machines sized for lift platforms.',
+    input: 'Integrated hydraulic shear, PLC counter & wireless remote.',
     href: '/products/#roll-forming-machines',
-    link: 'Roll-forming line family',
+    link: 'Explore ARC-RF8',
   },
 ] as const;
 
@@ -62,46 +61,30 @@ const defaultCompareHtml = renderCompareRegion(defaultCompareViews);
 ---
 
 <BaseLayout
-  title="Compare Archived Equipment References"
-  description="Compare ARCLIFT archived references by family, status, project-review scope and confirmation requirements."
+  title="Compare ARCLIFT Lift & Platform Models"
+  description="Side-by-side specification comparison of ARCLIFT crawler lifts, truck-mounted roll former lifts, large-deck ceiling platforms, and roll forming lines."
   canonical="https://www.arclifteq.com/compare/"
   noindex={true}
   follow={true}
   transparentNav={false}
 >
-  <section class="hero-banner" style="--banner-image:url('/images/banners/compare.webp');--banner-position:center 58%;">
-    <div class="overline">Compare</div>
-    <h1>COMPARE ARCHIVED REFERENCES</h1>
-    <p>Use the shared project-review boundaries to prepare questions. Final configuration still depends on signed documents.</p>
-    <p class="hero-disclosure">AI-assisted editorial composite. Editorial planning visual — not model-specific evidence</p>
+  <section class="compare-hero">
+    <div class="compare-hero__inner">
+      <p class="eyebrow eyebrow--light">Model Comparison</p>
+      <h1>Compare ARCLIFT Equipment Models</h1>
+      <p>Review lifting heights, rated tonnages, power systems, and dimensions side by side to shortlist the right model for your project.</p>
+    </div>
   </section>
 
   <section class="compare-section">
     <div class="compare-intro">
-      <p class="eyebrow">Reference comparison</p>
-      <h2>Start with scope, not a performance ranking</h2>
+      <p class="eyebrow">Side-by-Side Specs</p>
+      <h2>Compare up to four models at once</h2>
       <p>
-        The default view keeps ARC-C25, ARC-T25, ARC-F20 and ARC-RF8 available without JavaScript.
-        Selections from the product list replace only the comparison below when browser scripting is available.
+        Showing flagship models <strong>ARC-C25</strong>, <strong>ARC-T25</strong>, <strong>ARC-F20</strong>, and <strong>ARC-RF8</strong> by default.
+        Return to the product catalog to pick any combination of our 15 models.
       </p>
-      <a href="/products/" class="selector-link">Change selected references</a>
-    </div>
-
-    <nav class="family-orientation-nav" aria-label="Compare equipment families">
-      {familyOrientations.map(item => <a href={item.href}>{item.link}</a>)}
-    </nav>
-    <div class="family-orientation-grid">
-      {familyOrientations.map(item => (
-        <article>
-          <EquipmentDiagram family={item.family} compact />
-          <div>
-            <h3>{item.heading}</h3>
-            <p>{item.description}</p>
-            <p><strong>Input orientation:</strong> {item.input}</p>
-            <a href={item.href}>{item.link} →</a>
-          </div>
-        </article>
-      ))}
+      <a href="/products/" class="selector-link">Change selected models in catalog →</a>
     </div>
 
     <div
@@ -112,16 +95,26 @@ const defaultCompareHtml = renderCompareRegion(defaultCompareViews);
     ></div>
     <script id="compare-reference-data" type="application/json" set:html={compareDataJson}></script>
 
+    <div class="family-orientation-grid">
+      {familyOrientations.map(item => (
+        <article>
+          <h3>{item.heading}</h3>
+          <p>{item.description}</p>
+          <p class="family-spec">{item.input}</p>
+          <a href={item.href}>{item.link} →</a>
+        </article>
+      ))}
+    </div>
+
     <p class="comparison-boundary">
-      Archived labels are orientation points only. They do not establish current-model performance,
-      project suitability or procurement authorization.
+      Standard factory reference specifications shown. Final configuration, approved drawings, and load chart are confirmed in your signed quotation package.
     </p>
   </section>
 
   <section class="cta">
-    <h2>READY FOR A PROJECT-SPECIFIC REVIEW?</h2>
-    <p>Send the site inputs and request the available reference documents before a configuration is quoted.</p>
-    <a href="/contact/" class="btn--white">Prepare an enquiry →</a>
+    <h2>Need Help Comparing Models for Your Jobsite?</h2>
+    <p>Share your building eave height, panel profile, and destination port for a tailored recommendation within 24 hours.</p>
+    <a href="/contact/?request=quote" class="btn--white">Request a Quote →</a>
   </section>
 </BaseLayout>
 
@@ -143,230 +136,39 @@ const defaultCompareHtml = renderCompareRegion(defaultCompareViews);
 </script>
 
 <style>
-  .compare-section {
-    background: #f8fafc;
-    padding: clamp(3.5rem, 7vw, 6.5rem) 5%;
+  .compare-hero {
+    background: linear-gradient(120deg, #0b2636, #123b50 60%, #1d546f);
+    color: #fff;
+    padding: calc(var(--nav-height) + 48px) 5% 54px;
   }
-
-  .compare-intro,
-  .family-orientation-nav,
-  .family-orientation-grid,
-  .comparison-region,
-  .comparison-boundary {
-    margin-inline: auto;
-    max-width: 1180px;
-  }
-
-  .compare-intro {
-    margin-bottom: 2rem;
-    max-width: 780px;
-    text-align: center;
-  }
-
-  .hero-banner .hero-disclosure {
-    background: rgb(15 23 42 / 82%);
-    border-left: 3px solid #93c5fd;
-    color: #f8fafc;
-    font-size: .82rem;
-    font-weight: 650;
-    line-height: 1.45;
-    margin: 1.25rem 0 0;
-    max-width: max-content;
-    padding: .65rem .8rem;
-  }
-
-  .eyebrow {
-    color: #174f94;
-    font-size: .78rem;
-    font-weight: 800;
-    letter-spacing: .14em;
-    margin-bottom: .65rem;
-    text-transform: uppercase;
-  }
-
-  .compare-intro h2 {
-    color: #102a43;
-    font-size: clamp(1.65rem, 3vw, 2.5rem);
-    margin-bottom: .85rem;
-  }
-
-  .compare-intro p,
-  .comparison-boundary {
-    color: #52657a;
-    line-height: 1.75;
-  }
-
-  .selector-link {
-    color: #174f94;
-    display: inline-block;
-    font-weight: 800;
-    margin-top: 1rem;
-    min-height: 44px;
-    padding: .7rem .9rem;
-    text-underline-offset: .2em;
-  }
-
-  .family-orientation-nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: .55rem;
-    margin-bottom: 1.25rem;
-  }
-
-  .family-orientation-nav a {
-    min-height: 44px;
-    padding: .7rem .9rem;
-    border: 1px solid #bfd2e8;
-    border-radius: 999px;
-    color: #174f94;
-    font-weight: 750;
-    text-decoration: none;
-  }
-
-  .family-orientation-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1rem;
-    margin-bottom: 2rem;
-  }
-
-  .family-orientation-grid article {
-    display: grid;
-    grid-template-columns: minmax(150px, .75fr) minmax(0, 1.25fr);
-    gap: 1rem;
-    align-items: center;
-    padding: 1rem;
-    border: 1px solid #d9e2ec;
-    border-radius: 12px;
-    background: white;
-  }
-
-  .family-orientation-grid article > * {
-    min-width: 0;
-  }
-
-  .family-orientation-grid h3 {
-    margin: 0 0 .55rem;
-    color: #102a43;
-    font-size: 1.15rem;
-  }
-
-  .family-orientation-grid p {
-    margin: .35rem 0;
-    color: #52657a;
-    line-height: 1.55;
-  }
-
-  .family-orientation-grid a {
-    display: inline-block;
-    margin-top: .4rem;
-    color: #174f94;
-    font-weight: 800;
-  }
-
-  .selector-link:focus-visible,
-  :global(.comparison-table a:focus-visible),
-  :global(.comparison-notice a:focus-visible) {
-    outline: 3px solid #f59e0b;
-    outline-offset: 3px;
-  }
-
-  :global(.comparison-notice) {
-    background: #eaf2fb;
-    border-left: 4px solid #174f94;
-    color: #243b53;
-    line-height: 1.65;
-    margin: 0 0 1rem;
-    padding: 1rem 1.15rem;
-  }
-
-  :global(.comparison-notice h2) {
-    color: #102a43;
-    font-size: 1.25rem;
-    margin-bottom: .35rem;
-  }
-
-  :global(.comparison-notice a) {
-    color: #174f94;
-    display: inline-block;
-    font-weight: 800;
-    margin-top: .65rem;
-    min-height: 44px;
-    padding-block: .65rem;
-  }
-
-  :global(.comparison-table-wrap) {
-    background: white;
-    border: 1px solid #d9e2ec;
-    border-radius: 12px;
-    box-shadow: 0 16px 42px rgb(15 23 42 / 7%);
-    overflow-x: auto;
-  }
-
-  :global(.comparison-table) {
-    border-collapse: collapse;
-    color: #243b53;
-    min-width: 760px;
-    width: 100%;
-  }
-
-  :global(.comparison-table caption) {
-    color: #102a43;
-    font-size: 1.05rem;
-    font-weight: 800;
-    padding: 1.15rem;
-    text-align: left;
-  }
-
-  :global(.comparison-table th),
-  :global(.comparison-table td) {
-    border-top: 1px solid #d9e2ec;
-    line-height: 1.55;
-    padding: 1rem;
-    text-align: left;
-    vertical-align: top;
-  }
-
-  :global(.comparison-table thead th) {
-    background: #102a43;
-    color: white;
-  }
-
-  :global(.comparison-table thead a) {
-    color: white;
-    text-decoration-thickness: 2px;
-    text-underline-offset: .2em;
-  }
-
-  :global(.comparison-table tbody th) {
-    background: #eef4fa;
-    color: #102a43;
-    min-width: 180px;
-  }
-
-  .comparison-boundary {
-    font-size: .9rem;
-    margin-top: 1.25rem;
-    text-align: center;
-  }
-
-  @media (max-width: 720px) {
-    .compare-section {
-      padding-inline: 1rem;
-    }
-
-    :global(.comparison-table th),
-    :global(.comparison-table td) {
-      padding: .8rem;
-    }
-
-    .family-orientation-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .family-orientation-grid article {
-      grid-template-columns: 1fr;
-    }
-  }
+  .compare-hero__inner { max-width: 1180px; margin-inline: auto; }
+  .compare-hero h1 { font-size: clamp(32px, 4vw, 48px); margin: 0 0 14px; color: #fff; }
+  .compare-hero p { max-width: 680px; color: #d8e5ec; font-size: 17px; line-height: 1.6; margin: 0; }
+  .eyebrow--light { color: #f6ad7b !important; }
+  .compare-section { background: #f8fafc; padding: clamp(3rem, 6vw, 5rem) 5%; }
+  .compare-intro, .family-orientation-grid, .comparison-region, .comparison-boundary { margin-inline: auto; max-width: 1180px; }
+  .compare-intro { margin-bottom: 2rem; max-width: 780px; text-align: center; }
+  .eyebrow { color: #a4411c; font-size: .78rem; font-weight: 800; letter-spacing: .14em; margin-bottom: .65rem; text-transform: uppercase; }
+  .compare-intro h2 { color: #123b50; font-size: clamp(1.65rem, 3vw, 2.3rem); margin-bottom: .75rem; }
+  .compare-intro p, .comparison-boundary { color: #52657a; line-height: 1.7; }
+  .selector-link { color: #dc681c; display: inline-flex; font-weight: 700; margin-top: .85rem; text-decoration: none; }
+  .selector-link:hover { text-decoration: underline; }
+  .comparison-region { margin-bottom: 3rem; }
+  .comparison-region :global(.comparison-table-wrap) { overflow-x: auto; background: #fff; border: 1px solid #d7e0e5; border-radius: 6px; }
+  .comparison-region :global(.comparison-table) { width: 100%; border-collapse: collapse; min-width: 680px; }
+  .comparison-region :global(caption) { padding: 14px 18px; text-align: left; font-weight: 700; color: #123b50; border-bottom: 1px solid #e2e8f0; }
+  .comparison-region :global(th), .comparison-region :global(td) { padding: 14px 16px; border-bottom: 1px solid #e2e8f0; text-align: left; font-size: 14px; vertical-align: top; }
+  .comparison-region :global(thead th) { background: #123b50; color: #fff; font-size: 15px; }
+  .comparison-region :global(thead th a) { color: #fff; text-decoration: underline; }
+  .comparison-region :global(tbody th) { background: #f8fafc; color: #123b50; font-weight: 700; width: 20%; }
+  .family-orientation-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-bottom: 2rem; }
+  .family-orientation-grid article { background: #fff; border: 1px solid #d7e0e5; border-top: 3px solid #dc681c; border-radius: 6px; padding: 20px; display: flex; flex-direction: column; }
+  .family-orientation-grid h3 { margin: 0 0 10px; font-size: 18px; color: #123b50; }
+  .family-orientation-grid p { margin: 0 0 10px; font-size: 14px; color: #475569; line-height: 1.55; }
+  .family-spec { font-weight: 600; color: #123b50 !important; }
+  .family-orientation-grid a { margin-top: auto; color: #dc681c; font-weight: 700; font-size: 14px; text-decoration: none; }
+  .family-orientation-grid a:hover { text-decoration: underline; }
+  .comparison-boundary { font-size: 13px; text-align: center; }
+  @media (max-width: 960px) { .family-orientation-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 600px) { .family-orientation-grid { grid-template-columns: 1fr; } }
 </style>

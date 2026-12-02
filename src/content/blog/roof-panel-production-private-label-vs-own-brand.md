@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-panel-edge-sample.webp"
 coverAlt: "A hand holds a white shaped component against the edge of a blue profiled sheet sample."
 coverCaption: "The supplied product needs a controlled section and component identity, whichever name appears on the order."
 draft: false
+noindex: true
 ---
 
 Choose private-label production when identified trade customers provide repeat orders under a controlled product release and the agreed manufacturing scope fits your line. Develop an own-brand roof-panel range when your business owns the product definition, customer support and complete supply route needed to sell that range. Buy tooling against the accepted products in either model; a new brand name does not make one machine suitable for an undefined catalogue.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A lowered red work deck and gray lifting assembly sit on a crawler base under a workshop crane."
 coverCaption: "Access equipment needs an accepted building route before its working surface enters the cost comparison."
 draft: false
+noindex: true
 ---
 
 **Buy seat removal and reinstatement when the complete released-floor method is accepted and its total cost is lower than a complete retained-seat access package. Retain seating only with a separately accepted arrangement serving every required ceiling position, including protection, material handling and final reopening.** Removing seats releases objects from the room; it does not flatten a stepped floor or establish machine support.

@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-folded.webp"
 coverAlt: "A lowered green crawler access machine sits outside an industrial workshop entrance"
 coverCaption: "Compare the full lowered outline with the opening. The deck and the track base both belong in the travel dimensions."
 draft: false
+noindex: true
 ---
 
 Choose a **fixed-width crawler base** when its approved travel state clears the entire route. Choose **adjustable tracks** when narrowing the base clears an identified restriction and the complete machine passes in that approved state. If another part still blocks passage, change the route or platform. Get the complete travel drawings first.

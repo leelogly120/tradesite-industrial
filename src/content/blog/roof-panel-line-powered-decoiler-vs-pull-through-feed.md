@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-elevated-former-coils.webp"
 coverAlt: "Red elevated equipment stands beside a building above ground-level coils and wet ground."
 coverCaption: "Coil support, material entry and elevated forming are separate objects to connect in the proposed package."
 draft: false
+noindex: true
 ---
 
 **Use a supported non-powered pull-through entry arrangement when the actual coil/former combination and complete production trial meet the required duty. Buy powered entry when the nominated input and production requirement justify an integrated offered system with defined controls, support and acceptance. Compare both against the same panel order and coil data.** Adding a motor to an unidentified decoiler is not a complete production upgrade.

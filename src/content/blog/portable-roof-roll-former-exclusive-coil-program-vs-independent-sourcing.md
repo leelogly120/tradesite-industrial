@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-wrapped-former.webp"
 coverAlt: "A blue and orange forming line stands on timber sheets with protective film around its striped end."
 coverCaption: "The machine purchase and its continuing material obligations belong in the same investment calculation."
 draft: false
+noindex: true
 ---
 
 **Buy a portable roll former tied to one material supplier when enough signed or repeatable work accepts that supplier’s coil and accessories, and its complete delivered basket leaves the margin your business requires. Choose independently sourced equipment when important customers nominate other eligible materials and your team can qualify, buy and support those inputs.** Make this choice before agreeing a machine price or promising a customer that you can form its coil.

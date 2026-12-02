@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-installation.webp"
 coverAlt: "A yellow upright guarded work arrangement stands beside white wall panels and exposed building steelwork."
 coverCaption: "Map the treatment surfaces and access positions from the acoustic specialist's accepted control design."
 draft: false
+noindex: true
 ---
 
 Choose a machine-enclosure package when a competent noise assessment identifies a dominant direct source and the enclosure can be engineered around the machine's process, ventilation and service access. Choose room absorption when reflected sound is the part of the problem the assessment needs to reduce, with a defined post-installation acceptance method. Purchase a combined package when both paths require control. Do not buy wall or ceiling panels to solve a direct-source problem simply because the room has a large empty surface.

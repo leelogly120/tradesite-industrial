@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-installation.webp"
 coverAlt: "A yellow vertical personnel-access frame stands beside tall steel wall framing, with workers at several levels and rough ground below."
 coverCaption: "Use the actual wall geometry and retained human tasks to choose the personnel workspace."
 draft: false
+noindex: true
 ---
 
 Keep a crewed platform package when its complete painted-zone cost is lower after pricing the robot route's preparation, edge work and return visits. Buy robotic application when demonstrated open fields and its fully priced preparation, edges and return visits give a lower complete cost for the same accepted painted zones, or meet a required handover the crewed route cannot. Shortlist ARC-F25 for repeated shared crew workfaces only when the configuration and coating environment fit; use point access for isolated details. Trial a complete wall, not an uninterrupted patch of spray work.

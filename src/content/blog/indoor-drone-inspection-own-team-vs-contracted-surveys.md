@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-deck-hall-low.webp"
 coverAlt: "A red broad-deck crawler platform stands low beneath industrial steel roof framing."
 coverCaption: "Keep physical maintenance access as a separate budget when selecting the operating model for drone surveys."
 draft: false
+noindex: true
 ---
 
 Build an internal indoor-drone inspection capability when the facility can resource qualified personnel, an accepted sensor-and-report workflow and enough real recurring work to justify its complete cost. Contract accepted survey deliverables when demand is intermittent or the business cannot maintain that complete capability. In this comparison both options already use an accepted drone inspection method. Choose who operates and delivers it, then budget the physical testing or repair tasks outside that method separately.

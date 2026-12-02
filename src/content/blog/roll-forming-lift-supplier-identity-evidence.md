@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify seller identity, equipment ownership or a current supply commitment."
 draft: false
+noindex: true
 ---
 
 When choosing a roll-forming lift supplier, a buyer needs to know **who is making each statement and which equipment or service that statement covers**. A seller, a source-information issuer and a local integration provider can be different parties. A factory photograph or a technical-looking brochure does not, by itself, explain their relationship or identify the package that the buyer will receive.

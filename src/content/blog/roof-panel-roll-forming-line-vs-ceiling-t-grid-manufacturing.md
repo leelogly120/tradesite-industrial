@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming beds and stored tooling occupy an open workshop aisle."
 coverCaption: "A manufacturing investment includes the complete machine, tooling and dispatch area."
 draft: false
+noindex: true
 ---
 
 Choose a roof-panel roll-forming line when committed roof orders fund its complete route; keep buying grids if roofing is your only supported demand. Choose T-grid manufacturing only with independent accepted grid orders and funded component production through packed dispatch. If both businesses qualify, choose the higher supported contribution after complete installed and continuing costs over the same period, within your cash, space and delivery calendar. First build each business's delivery bill of products and components.

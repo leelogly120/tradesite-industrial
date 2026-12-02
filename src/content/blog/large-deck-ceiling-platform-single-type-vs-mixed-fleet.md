@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-raised-yard.webp"
 coverAlt: "A broad red deck is raised above a crawler base with deployed supports in a factory yard."
 coverCaption: "Standardize a fleet around a repeatable, accepted task configuration, rather than a shared advertised height."
 draft: false
+noindex: true
 ---
 
 Buy a uniform large-deck fleet when your committed contracts repeatedly require broad, continuous ceiling work and the offered configuration covers their actual positions, loads and sites. Buy a mixed fleet when recurring, paid work also requires a distinctly different access geometry, and that second equipment class earns its complete ownership, delivery and support cost. One occasional awkward position is a reason to obtain a separate access offer, not a reason to own every machine type.

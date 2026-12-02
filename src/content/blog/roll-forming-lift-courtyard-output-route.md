@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify a courtyard entry route or an approved forming position."
 draft: false
+noindex: true
 ---
 
 An equipment access route can reach the middle of a courtyard while the proposed **panel output route remains trapped inside it**. A roof-forming lift raises a compatible roof-panel roll former toward the intended receiving level. The machine's presence at that position does not establish that the emerging panel has a connected destination, or that the equipment can later leave through the space remaining around it.

@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261109-low-deck-workshop.webp"
 coverAlt: "A lowered red work deck rests on a tracked base inside a workshop beneath a red overhead beam."
 coverCaption: "Include enclosed workshops when you measure the time from a machine stoppage to a service decision."
 draft: false
+noindex: true
 ---
 
 **Buy a connected MEWP fault portal when the offered machine sends the needed fault information from the actual work areas and an assigned responder uses it to meet your triage target. Choose an offline service record and an assigned dispatch contact when connectivity is restricted or the local record gets the same decision made within the target. Give both bids identical fault examples and measure elapsed time to the first responsible service assignment. If both routes meet the same target at the required sites, buy the lower whole-cost option.**

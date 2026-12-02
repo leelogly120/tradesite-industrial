@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming beds stand side by side with loose shaped roller shafts on a workshop floor."
 coverCaption: "Allocate the actual gauge programme after pricing complete production routes and the resources they share."
 draft: false
+noindex: true
 ---
 
 Buy one gauge-range line when its accepted complete configuration produces every ordered thickness and its real changes leave enough capacity for the dated programme. Buy separately qualified gauge-dedicated lines when endpoint requirements or recurring change work prevents that supported single-line route from meeting the same orders, and the full parallel operation is funded. When both alternatives qualify, choose the lower complete cost over the same buyer-approved period. Begin with a dated order schedule by thickness before requesting either machinery package.

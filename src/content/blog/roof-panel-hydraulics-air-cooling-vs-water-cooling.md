@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261030-panel-samples.webp"
 coverAlt: "Two blue and orange forming lines stand in a workshop, with a blue ancillary unit and dark hoses beside the nearer machine."
 coverCaption: "Workshop example. Locate the offered power unit, cooler and utility connection on the installation drawing."
 draft: false
+noindex: true
 ---
 
 Quote an air cooler first when the workshop can carry away its exhaust heat and the supplier can hold the oil within the specified temperature range through the longest sustained roof-panel order. Buy oil-to-water cooling when the plant can supply the required water conditions during that shift and the water-cooled package passes the same oil limits, while the air-cooled package either misses those limits or costs more. Give the machine supplier and facilities engineer one duty schedule and workshop layout, then price the installed utilities with each cooler.

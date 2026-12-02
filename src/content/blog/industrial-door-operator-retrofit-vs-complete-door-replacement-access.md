@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-wall-access-frame.webp"
 coverAlt: "An orange crawler-mounted access frame provides vertical personnel positions beside a metal-clad factory wall."
 coverCaption: "The accepted door-renewal scope determines the personnel positions beside the building opening."
 draft: false
+noindex: true
 ---
 
 **Buy a compatible operator retrofit when the appointed door specialist accepts the retained door assembly and the nominated upgrade. Purchase complete door renewal when assessed condition, required duty or opening geometry calls for replacement.** Price the installation, separate material handling and accepted loading-bay reopening together. Personnel-access equipment does not replace the specialist door contractor or become a door-support device through a general purchase order.

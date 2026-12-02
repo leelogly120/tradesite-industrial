@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils at ground level"
 coverCaption: "Reference photograph of elevated apparatus, building steelwork and ground-level coils. It does not verify active production, current performance or the complete equipment arrangement being offered."
 draft: false
+noindex: true
 ---
 
 Comparing the cost scope of ground and roof-level roll forming requires the same finished-panel task on both sides. A ground line produces panels at its outlet before their onward transfer. A lifted compatible former changes where the panel emerges and the interfaces that must be supplied. Neither equipment price describes the complete route to the intended roof receiver by itself.

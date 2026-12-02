@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-coil-feed.webp"
 coverAlt: "Metal coil and strip at the entry of blue processing equipment in a workshop."
 coverCaption: "Purchased coil is the input to the downstream sheet-forming business."
 draft: false
+noindex: true
 ---
 
 **Buy prepainted coil when the business is focused on forming and selling roof panels. Add an industrial coil-coating line only when committed coating demand, a funded process team, suitable facilities and a project-specific environmental and operating plan support a separate manufacturing business. Compare complete accepted-coil costs; a roof-panel former does not replace pretreatment, coating and curing equipment.**

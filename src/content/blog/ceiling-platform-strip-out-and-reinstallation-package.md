@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-deck-hall-low.webp"
 coverAlt: "A broad red deck and crawler assembly stand low inside an unfinished industrial hall."
 coverCaption: "Define the platform's occupied period through removal, intervening work and replacement installation."
 draft: false
+noindex: true
 ---
 
 Keep one ceiling platform through removal and reinstallation when the approved access arrangement suits both tasks, the gap between them is short enough to justify retaining the equipment, and cleaning and inspection fit the programme. Use separate access phases when the tasks require different arrangements or an extended intervening period ties up the platform without useful work. Compare the completed replacement project, including both mobilisations and the gap between trades.

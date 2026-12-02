@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-profiled-sheet.webp"
 coverAlt: "A ribbed silver sheet lies across polished forming rolls on a blue bed beside a grey cabinet."
 coverCaption: "Compare length-control packages against the same accepted finished panel, surface condition and production programme."
 draft: false
+noindex: true
 ---
 
 Retain a contacting measuring-wheel package when it delivers the required finished cuts and appearance on the actual material programme at the lower complete supported cost. Buy an integrated non-contact laser package when the wheel package fails that acceptance and the optical chain qualifies, or when the qualifying optical package has the lower total for the same order mix and period. Test feedback, controller and cutter together before ranking either quotation.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-installation.webp"
 coverAlt: "A yellow upright work-basket assembly stands beside white wall panels and open factory framing."
 coverCaption: "Map the entrance head and wall-side installation positions before pricing personnel access."
 draft: false
+noindex: true
 ---
 **Choose an air curtain when an accepted project selection provides the required separation across the operating entrance and the agreed traffic flow benefits from a clear passage without an added enclosed lobby. Choose a physical vestibule when the brief requires an enclosed transition space or the proposed air curtain cannot meet the accepted entrance conditions.** First issue the opening survey, operating traffic and environmental brief to the entrance designer; then compare the complete installed alternatives, including header access and future cleaning.
 

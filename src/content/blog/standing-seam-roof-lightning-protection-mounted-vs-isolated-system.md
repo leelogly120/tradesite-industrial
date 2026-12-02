@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-elevated-former-coils.webp"
 coverAlt: "Red elevated equipment supports an enclosed forming unit beside a steel building, with coils below."
 coverCaption: "An elevated forming arrangement supplies the selected roof panels; specialist protection and attachment interfaces remain separately coordinated."
 draft: false
+noindex: true
 ---
 
 Buy roof-mounted lightning-protection components only within a qualified specialist's accepted whole-building concept and the roof provider's compatible attachment details. Buy an isolated protection package when that concept requires separation. Release standing-seam tooling after the roof product and relevant interfaces are coordinated. A metal covering alone is not a completed lightning-protection system. Keep the specialist-selected protection concept in the base purchase; compare attachment products only within its accepted roof and building interfaces.

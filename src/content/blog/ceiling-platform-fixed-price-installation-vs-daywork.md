@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-ceiling-interface.webp"
 coverAlt: "Underside of a red broad work platform beneath white panels and steel roof framing."
 coverCaption: "Price the completed installation and its interfaces, not simply the time a platform occupies the building."
 draft: false
+noindex: true
 ---
 
 **Use a fixed-price installation package when the ceiling output, access conditions, materials and programme are defined. Use agreed daywork for bounded exploratory or changing work, with recorded resources and an explicit spending decision at each stage. Choose the charging basis separately from platform ownership: owning the equipment does not turn an undefined installation into a fixed-price job.**

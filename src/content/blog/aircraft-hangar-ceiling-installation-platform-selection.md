@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-ceiling-wide.webp"
 coverAlt: "A red large-deck crawler platform stands beneath the roof frame of a steel building."
 coverCaption: "The broad deck and its ground footprint need to be matched to the same work zone."
 draft: false
+noindex: true
 ---
 
 A large-deck ceiling platform belongs on a hangar-installation shortlist when a crew needs a shared work face for repeated ceiling or wall tasks across a cleared bay. For isolated fittings, narrow gaps between services or work around an aircraft that remains in place, compare more localized access equipment before choosing a broad deck.

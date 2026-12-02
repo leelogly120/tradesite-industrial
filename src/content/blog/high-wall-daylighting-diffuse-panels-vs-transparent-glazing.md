@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-installation.webp"
 coverAlt: "A yellow upright guarded work assembly stands beside white wall panels and open industrial framing."
 coverCaption: "The daylight-wall specification determines the panel interfaces and personnel workfaces to price."
 draft: false
+noindex: true
 ---
 **Choose diffuse wall panels when the accepted room design needs distributed daylight without a clear outside view. Choose transparent glazing when a clear view is a required room function and the accepted solar and glare design supports it.** Have the daylight and facade designers compare complete assemblies in the already-selected high wall openings. Then buy installation and replacement access for the chosen panel and frame arrangement.
 

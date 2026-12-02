@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-vertical-wall-access-frame.webp"
 coverAlt: "An orange upright access frame with mesh cages stands beside a metal-clad factory wall."
 coverCaption: "Locate the personnel workface on the selected side of the wall and price the pane-handling system separately."
 draft: false
+noindex: true
 ---
 
 Choose an inside-glazed curtain wall for bays where the selected system supports the required replacement from inside and a replacement pane can reach the bay after fit-out. Choose the outside-glazed alternative where the facade specialist can deliver the glass and crew externally over the building's service life. Decide bay by bay before awarding a single access allowance for the whole elevation.

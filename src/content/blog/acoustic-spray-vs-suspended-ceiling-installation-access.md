@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-broad-deck-yard.webp"
 coverAlt: "An orange broad-deck crawler platform stands with its supports extended beside a metal-clad factory."
 coverCaption: "Choose personnel access after the acoustic finish and its complete installation duties have been specified."
 draft: false
+noindex: true
 ---
 
 **Buy a direct-substrate acoustic treatment when the appointed designers accept that finish for the room, substrate and service arrangement. Buy the specified suspended assembly when the accepted design requires a separate ceiling system. Compare both only where the designers accept both complete outcomes, then purchase the access and specialist work each retains.** A lower material quotation is not a reason to substitute one acoustic design for another.

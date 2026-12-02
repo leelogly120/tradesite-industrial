@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261030-line-frame.webp"
 coverAlt: "Polished forming rolls and blue bearing blocks run between grey frame plates along workshop machine beds."
 coverCaption: "Choose a maintenance model that supports the complete identified production line."
 draft: false
+noindex: true
 ---
 
 **Choose supplier-managed automation when its complete contracted restoration route meets the production calendar at a lower cost than a competent local engineering package over the same ownership period. Choose owner-maintainable automation when supplied projects and rights, compatible licensed tools and an authorised qualified team meet that same handback requirement at the lower complete cost.** If only one model qualifies, select it. Start with the required restored-production endpoint and name the responsible resource chain.

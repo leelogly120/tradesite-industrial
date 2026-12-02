@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red broad deck is raised beneath white roof framing above a crawler base and deployed supports."
 coverCaption: "Reserve a personnel working position at the actual overhead connection and service locations."
 draft: false
+noindex: true
 ---
 
 **Choose portable basketball backstops when the venue needs flexible court layouts and can provide an accepted playing position, clear movement route and usable storage for every unit. Choose ceiling-suspended backstops when the court positions are stable, the building can support the selected design and the operator can maintain its overhead components.** Compare the cost of a complete court changeover and one planned service intervention before ordering either system.

@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify a recurring attendance service, coil capacity or approved feed arrangement."
 draft: false
+noindex: true
 ---
 
 Buying a handling appliance does not answer who attends when the next coil is needed. A forming-lift project can have an identified equipment package yet no commercial provision for recurring material-service attendance. The buyer's task is to describe the replacement-coil demand that a real provider is being asked to cover, including the period, object boundary and assumptions about project resources.

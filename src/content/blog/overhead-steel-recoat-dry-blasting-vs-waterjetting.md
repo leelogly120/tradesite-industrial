@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-yard.webp"
 coverAlt: "A green personnel deck stands raised above a crawler in a factory yard."
 coverCaption: "Define the preparation environment and personnel workfaces before selecting access equipment for a coating campaign."
 draft: false
+noindex: true
 ---
 
 Choose dry abrasive preparation when the accepted coating specification requires a new metal roughness profile and the facility can accept the complete containment and shutdown arrangement. Choose water-only jetting when the coating specialist accepts the retained profile and the contractor can deliver the required capture, disposal and surface acceptance. Compare the complete qualifying methods through inspected preparation and facility handback, before assigning personnel access.

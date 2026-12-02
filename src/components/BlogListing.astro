@@ -14,7 +14,7 @@ interface Props {
 }
 
 const { posts, pageNum, totalPages, totalPosts, prev, next } = Astro.props;
-const allGuides = pageNum === 1 ? await getCollection('blog') : [];
+const allGuides = pageNum === 1 ? (await getCollection('blog')).filter(post => !post.data.draft && !post.data.noindex) : [];
 const starterGuides = pageNum === 1 ? getGuideLinks(STARTER_GUIDES, allGuides) : [];
 const guideDirectory = pageNum === 1
   ? GUIDE_TOPICS.map(topic => ({

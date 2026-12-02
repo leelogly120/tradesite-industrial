@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets overlook uncovered steel roof framing and construction areas."
 coverCaption: "The weathering sheet and roof framing are separate products; identify the supporting inner construction before selecting its supply package."
 draft: false
+noindex: true
 ---
 
 Buy structural liner trays when the engineer selects their load-bearing arrangement and the complete roof build-up suits the building. Buy purlins with specified liner sheets when the accepted secondary-steel design uses that architecture. Compare structure, roof layers, installation and building interfaces together. Release the weather-sheet profile only after the supporting roof arrangement is fixed. If the main-frame and purlin design is already released, price a tray substitution as a complete revised structural roof package before removing the purlins from the order.

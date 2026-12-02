@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify material identity, accepted strength range or current forming capability."
 draft: false
+noindex: true
 ---
 
 A familiar coil grade name can conceal an unresolved material question. The order may use one description, the certificate another and a sample label a third. Before asking whether a roll former is suitable, connect those records to the actual proposed input. The buyer's output is a material-identity request that keeps the supplier's stated evidence separate from an assumption of equivalence.

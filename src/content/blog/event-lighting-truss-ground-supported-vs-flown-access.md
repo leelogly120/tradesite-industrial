@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-deck-site-wide.webp"
 coverAlt: "A complete red elevated deck and tracked lifting structure stand in an unfinished steel hall with an open ground area."
 coverCaption: "Reserve the floor-based personnel position as well as the space occupied by the proposed event structure."
 draft: false
+noindex: true
 ---
 
 **Buy a flown lighting truss when the venue accepts the proposed overhead points, the appointed rigging service can deliver the required show geometry, and retaining the floor space is worth the full rigging cost. Buy ground support when the approved floor footprint and reactions fit the exhibition layout and the venue accepts the complete temporary structure.** If neither arrangement preserves egress and access for the show crew, revise the exhibit before placing the rigging order.

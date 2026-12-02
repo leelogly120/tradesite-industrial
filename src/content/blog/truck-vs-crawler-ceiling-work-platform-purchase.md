@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Red lifting apparatus with a broad work platform beneath steel roof framing inside a building"
 coverCaption: "Reference photograph of a broad platform beneath roof steelwork. It does not verify the proposed model, deck dimensions, permitted occupancy or task suitability."
 draft: false
+noindex: true
 ---
 
 A truck-mounted working deck and a crawler ceiling platform are different supply routes to investigate for an installation task. The useful comparison begins with what arrives, what vehicle or carrier is included, and what work remains before the proposed equipment can be assessed at the site. A truck label does not mean an identified complete vehicle is supplied, and tracks do not establish that a crawler suits the building.

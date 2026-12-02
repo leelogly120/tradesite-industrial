@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines with silver rollers stand beside loose roller shafts inside a workshop."
 coverCaption: "Compare complete process functions and production calendars rather than counting machine frames."
 draft: false
+noindex: true
 ---
 
 **Choose integrated forming and curving when its accepted product range serves committed orders and a complete trial/programme meets the required dates at lower whole-cell cost. Choose fully resourced separate stages when the integrated offer cannot serve the required input range or overlapping straight/curved schedule, or the separate cell costs less for the same accepted output. Compare finished panels through handling and release.** Two machine frames still need separately available people, handling and working space.

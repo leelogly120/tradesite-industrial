@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-deck-hall-low.webp"
 coverAlt: "A low red broad-deck platform and crawler base stand on unfinished ground inside a steel hall."
 coverCaption: "A short work window must include the complete access cycle as well as time at the ceiling."
 draft: false
+noindex: true
 ---
 
 Choose a continuous shutdown when the ceiling task needs an uninterrupted work stage or repeated setup and restoration consume the available short windows. Choose repeated outages when each window accommodates a complete accepted work package, equipment clearance and return of the area to operations. Compare completed work and released production space, not just platform hire days or nominal hours on site.

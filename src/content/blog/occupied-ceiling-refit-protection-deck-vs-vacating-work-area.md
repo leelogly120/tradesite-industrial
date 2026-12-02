@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-ceiling-interface.webp"
 coverAlt: "The underside of a broad red mesh platform sits below white roof members and partly installed pale panels."
 coverCaption: "Map the overhead work and the activities below it before pricing the access and protection packages."
 draft: false
+noindex: true
 ---
 
 **Buy an engineered overhead protection package when the project team accepts a design that keeps specific activities operating beneath the defined works and the value of retaining them justifies the full installation. Choose to vacate the area when the work requires exclusion, the protection would disable the activity anyway, or relocation delivers the same business output at lower total cost.** Price personnel access for the accepted work sequence under each option.

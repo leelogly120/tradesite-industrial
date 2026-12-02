@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "Red crawler platform with its deck lowered inside a workshop beneath an overhead crane"
 coverCaption: "The lowered assembly, supports and adjacent workshop space belong on the parking-envelope drawing."
 draft: false
+noindex: true
 ---
 
 <!-- audit-section: buyer-intent -->

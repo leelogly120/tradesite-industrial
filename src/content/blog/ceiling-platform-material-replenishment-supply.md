@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Red lifting apparatus with a broad work platform beneath steel roof framing inside a building"
 coverCaption: "Reference photograph of a broad platform beneath roof steelwork. It does not verify the proposed model, deck dimensions, permitted occupancy or task suitability."
 draft: false
+noindex: true
 ---
 
 A ceiling-platform proposal can address personnel access while leaving the arrival of installation materials unresolved. Before choosing a broad deck, ask how the purchase describes material provision: what is supplied to the task, who provides the separate handling or delivery service, and where each party's responsibility ends. The visible space on a platform does not answer those questions.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-broad-deck-yard.webp"
 coverAlt: "An orange broad-deck crawler machine stands in a workshop yard with its support legs extended."
 coverCaption: "Price personnel installation access separately from the factory's production-load handling system."
 draft: false
+noindex: true
 ---
 
 **Choose a bay-wide overhead crane package when the process needs the accepted load routes across that bay and the complete runway and supporting structure can be delivered. Choose freestanding workstation cranes when the required lifts remain within defined cells and their columns, foundations and transfer interfaces fit the production layout. Buy personnel access for the installation and service positions in the selected package.** A larger ceiling platform does not replace either material-handling system.

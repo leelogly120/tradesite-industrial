@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A red large-deck platform stands inside an open steel-framed industrial hall."
 coverCaption: "An open construction phase lets the buyer compare the ceiling task before permanent storage equipment occupies the floor."
 draft: false
+noindex: true
 ---
 
 **Choose overhead work before racking in a new warehouse when drawings, materials and the preceding work are released for the zone. Keep the floor open through the required completion checks. Choose racking first only when early handover has a defined project benefit and a complete later overhead-access arrangement is included in the cost comparison.** The purchase decision is the construction sequence and its equipment cost.

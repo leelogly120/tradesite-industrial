@@ -9,6 +9,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad elevated work deck beneath steel roof members inside a building"
 coverCaption: "Reference photograph of a broad deck under roof steel. It cannot set the building's work hours."
 draft: false
+noindex: true
 ---
 
 Write the hours the building will actually give you before you shortlist a deck. A 31m catalog class does not buy a night shift, and an empty-hall photo does not mean the airport, mall, or plant will clear the floor at 07:00. Put the clock on the same sketch as the height class. Phasing for a live terminal is discussed in the [airport access guide](/blog/airport-terminal-maintenance-access-planning/). The deck choice itself stays in the [under-ceiling buyers guide](/blog/crawler-under-ceiling-platform-buyers-guide/).

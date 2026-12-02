@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-crawler-forming-site.webp"
 coverAlt: "A raised red crawler-mounted assembly stands beside a construction area; a long enclosed upper unit and base are visible."
 coverCaption: "An elevated assembly occupies more space than its ground support footprint. Give the competent project team a drawing of the complete proposed duty."
 draft: false
+noindex: true
 ---
 
 Use a forming position affected by overhead lines only under the network owner's agreed arrangements and a competent project plan covering the entire work period. Choose a different production and delivery route when isolation, diversion or another owner-accepted intervention cannot serve the required sequence. Reserve the alternative before committing the lift.

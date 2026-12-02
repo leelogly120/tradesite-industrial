@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Several coils stand behind blue sheet-processing equipment with an orange head in a workshop."
 coverCaption: "Follow each coil from its identified reel through the cut station to the accepted panel and scrap records."
 draft: false
+noindex: true
 ---
 
 Buy automatic last-piece control when short coil tails repeatedly leave accepted orders unfinished and a trial proves that the offered controller releases more usable panels with the correct count. Keep the maker-approved measured crop rule when operators reliably release the last full-length piece and the tail log shows little usable metal going to scrap. Price the option against those measured losses. If either method lets a short or damaged panel count as a saleable piece, reject its release logic. Give both bidders matched coil-end examples and the same order that has to be finished.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-coil-workshop-context.webp"
 coverAlt: "Metal coils on separate stands share a workshop area with a blue machine and loose sheet offcuts."
 coverCaption: "Compare the material route reaching the production floor, including identified stock and replenishment."
 draft: false
+noindex: true
 ---
 
 Choose local coil when it meets the released product specification and order dates at a complete route cost no higher than the accepted import alternative. Import when its representative material passes the product trial, the transport and stock plan serves the order dates, and it supplies required material unavailable locally or a documented complete-cost advantage. Include inspection and replacement responsibilities before comparing the two routes.

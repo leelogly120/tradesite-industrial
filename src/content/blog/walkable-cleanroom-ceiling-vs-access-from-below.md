@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red broad work deck stands raised beneath white roof framing above a crawler base and deployed supports."
 coverCaption: "Construction access remains a separate purchase from the cleanroom ceiling system's eventual maintenance arrangement."
 draft: false
+noindex: true
 ---
 
 **Buy a designed walkable cleanroom ceiling when its issued scope accepts the actual above-ceiling duties and the complete access arrangement justifies the additional system investment. Choose a nonwalkable ceiling with service access from below when that accepted route meets the facility's maintenance and room-release needs.** In either case, retain separate installation access and any service tasks outside the ceiling system's defined duty.

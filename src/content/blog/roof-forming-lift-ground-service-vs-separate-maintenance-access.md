@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261101-roller-line-detail.webp"
 coverAlt: "A blue motor and repeated polished roller stations run along an orange-sided forming machine."
 coverCaption: "Start at the service point. Identify where the technician stands and where the part or tool has to travel in the approved service state."
 draft: false
+noindex: true
 ---
 
 Choose ground-level maintenance for a roof-forming lift when the responsible manufacturer identifies an approved service state and the technician can complete each specified task from approved ground-level standing space. Price separate access equipment only for the necessary tasks that cannot be done there, with a defined route, approved working position and responsible provider. If the manufacturer offers neither an approved ground service state nor an acceptable task-specific access arrangement, remove that configuration from the shortlist. Ask each bidder to return the same task-by-task access schedule.

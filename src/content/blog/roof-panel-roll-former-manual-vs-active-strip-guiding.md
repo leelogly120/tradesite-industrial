@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261030-feed-entry.webp"
 coverAlt: "A blue feed entrance leads toward polished rolls along a workshop forming line."
 coverCaption: "Set the strip-position requirement at the first forming pass and measure it on the offered line."
 draft: false
+noindex: true
 ---
 
 Choose adjustable entry guides when conforming strip stays within the first-pass lateral tolerance and cut panels meet the drawing across representative runs. Add active strip steering when conforming strip still wanders beyond that tolerance after the entry is aligned, and a trial proves the added stage brings the position and panel dimensions into tolerance. First ask the line supplier to mark the first-pass datum on the layout and quote a trial covering the order conditions most likely to expose wander.

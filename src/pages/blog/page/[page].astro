@@ -7,7 +7,7 @@ import BlogListing from '../../../components/BlogListing.astro';
 export const getStaticPaths: GetStaticPaths = async () => {
   const pageSize = 20;
   const allPosts = (await getCollection('blog'))
-    .filter(post => !post.data.draft)
+    .filter(post => !post.data.draft && !post.data.noindex)
     .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
   const totalPages = Math.ceil(allPosts.length / pageSize);
 
@@ -32,8 +32,8 @@ const next = pageNum < totalPages ? `/blog/page/${pageNum + 1}/` : undefined;
 ---
 
 <BaseLayout
-  title={`Project Guides — Page ${pageNum}`}
-  description={`Browse page ${pageNum} of ${totalPages} in the ARCLIFT guide library: roll-forming lift selection, line interfaces, transport and large-deck platform planning.`}
+  title={`Engineering Guides — Page ${pageNum}`}
+  description={`Browse page ${pageNum} of ${totalPages} in the ARCLIFT guide library: roll-forming lift selection, line interfaces, 40HQ shipping, and large-deck ceiling platforms.`}
   canonical={`https://www.arclifteq.com/blog/page/${pageNum}/`}
   noindex={true}
   follow={true}

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets overlook uncovered steel roof framing and construction areas."
 coverCaption: "Locate the owner's retained service route against the panel system and roof geometry rather than the construction-stage access alone."
 draft: false
+noindex: true
 ---
 
 Install a permanent compatible roof walkway when repeated maintenance follows a stable route and the complete access and protection design suits the roof. Buy a planned temporary-access service when visits are infrequent or work locations change and its complete package fits those tasks better. Map the real service destinations before ordering walkway components or roof-panel tooling. For a stable route to frequently serviced plant, start with the installed walkway proposal; for occasional changing destinations, start with the quoted task-based access service.

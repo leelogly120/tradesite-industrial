@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-long-panel.webp"
 coverAlt: "A long metal roof-panel section extends across several workshop roller supports."
 coverCaption: "Finished-panel length affects the production outlet, receiving space and onward delivery package."
 draft: false
+noindex: true
 ---
 
 Keep full-length production when the issued roof design requires uninterrupted panel runs. Compare shorter sections only when the roof designer has specified an allowable end-lap system and released its component schedule. Then choose between complete production, delivery and installation packages: shorter transport lengths do not eliminate the additional joint work, and longer panels do not automatically require an elevated former.

@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red broad personnel deck stands raised beneath white steel framing above a crawler base and extended supports."
 coverCaption: "Map the remaining member faces and crew positions before buying a full coating-access campaign."
 draft: false
+noindex: true
 ---
 
 Choose offsite application when the accepted coating system, fabrication release and protected delivery route make coated new steel ready for erection; buy personnel access for its remaining connections, repairs and inspections. Choose full site application when final site work or the accepted preservation route prevents that arrangement. Shortlist ARC-F25 for repeated shared crew workfaces only when its proposed configuration, floor route and actual coating environment are accepted. Obtain both prices through erected, coated and inspected steel. When both meet the required date, choose the lower complete cost and buy its retained personnel access.

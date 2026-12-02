@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A wide red deck is raised above tracks beneath the white steel framing of an open industrial hall."
 coverCaption: "Group jobs by the work points a crew can serve from an accepted setup position."
 draft: false
+noindex: true
 ---
 
 **Choose a compact vertical mast lift when each service point is reachable from a measured floor position and its basket fits the assigned person and tools. Choose a broad crawler ceiling platform when several adjoining tasks need a shared deck and the approved route and setup areas support it. Ask both bidders to mark the work points each setup serves. Add a separate approved access method for any outlier before comparing the totals.**

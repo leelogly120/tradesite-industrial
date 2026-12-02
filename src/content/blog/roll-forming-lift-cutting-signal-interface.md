@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-profile-cutter.webp"
 coverAlt: "Profile-shaped metal cutting tooling mounted in a blue and orange machine frame"
 coverCaption: "The shaped cutting tooling makes the panel profile part of the cutter specification."
 draft: false
+noindex: true
 ---
 
 <!-- audit-section: buyer-intent -->

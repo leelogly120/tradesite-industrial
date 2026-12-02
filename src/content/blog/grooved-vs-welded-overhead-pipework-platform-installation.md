@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A low red work deck and its lifting structure stand over a crawler base and deployed supports in a workshop."
 coverCaption: "Price the personnel-access package separately from pipe lifting, support and the chosen joining system."
 draft: false
+noindex: true
 ---
 
 Choose the accepted grooved offer when its specified components complete every field interface and the competing welded offer requires site hot work outside the released work window. Keep welded prefabrication in the comparison when the accepted spools fit the delivery and separate lifting plan and their remaining field connections fit the released installation window. If both routes qualify, award the lower complete cost through testing and release of the same run. The responsible pipework designer must accept the exact material, joint and service combination for either route.

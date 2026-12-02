@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines stand beside loose roller shafts inside a workshop."
 coverCaption: "Roof-panel production needs a defined roller line and the workshop resources surrounding it."
 draft: false
+noindex: true
 ---
 
 Choose roof-panel roll forming when repeat accepted sheet orders support the line, material stock and delivery operation. Choose a separately specified gutter business when customers repeatedly buy its defined profiles and completion items, and your team can supply that whole order. If only one product family has a supported order book, manufacture that family and buy the other products from an identified supplier.

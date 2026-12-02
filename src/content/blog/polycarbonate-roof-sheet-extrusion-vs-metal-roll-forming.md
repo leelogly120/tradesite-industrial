@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines share a workshop with loose and upright roller shafts."
 coverCaption: "Choose the sold roofing product before buying its production equipment; metal forming is one defined manufacturing route."
 draft: false
+noindex: true
 ---
 
 Choose a polycarbonate-sheet extrusion business when supported customers require that defined translucent product and the complete polymer-processing, quality and delivery operation is funded. Choose metal roll forming when the supported orders specify compatible metal sheets and the complete coil-to-panel business earns its cost. Buy occasional complementary rooflights from a specialist rather than treating one production line as a route to both materials.

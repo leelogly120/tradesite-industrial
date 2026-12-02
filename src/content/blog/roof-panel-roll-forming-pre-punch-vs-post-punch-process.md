@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261102-wrapped-former.webp"
 coverAlt: "A wrapped blue and orange forming line with a striped cutting area occupies a factory aisle."
 coverCaption: "Place every feature operation on the complete forming-and-cutting proposal."
 draft: false
+noindex: true
 ---
 
 Choose flat-strip pre-punching when its features retain accepted finished geometry through the rolls and the formed section prevents accepted punch-and-die access. Choose post-punching when forming distorts the required feature and a supported post-form tool reaches the finished face and passes the trial. Where both qualify, buy the lower-cost complete route for the same orders and ownership period. First issue the finished-feature drawing and map its geometry and tool access to the proposed line.

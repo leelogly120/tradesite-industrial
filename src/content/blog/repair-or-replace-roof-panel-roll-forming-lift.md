@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-crawler-base.webp"
 coverAlt: "A tracked base, extended supports and red lifting structure stand within an unfinished steel-framed building."
 coverCaption: "Assess the lift, forming equipment and future project duties as one purchasing decision."
 draft: false
+noindex: true
 ---
 
 Compare a defined repair proposal when your existing roll-forming lift still fits the future work and competent assessment can establish its condition, repair scope and supported return to service. Shortlist replacement when the required work geometry or equipment interfaces have changed, or when an adequately supported repair cannot be established. Choose between those complete outcomes, not between a spare-part price and a new machine price. Suspected safety-critical defects require withdrawal from use until the competent assessment and required corrective work establish readiness for service.

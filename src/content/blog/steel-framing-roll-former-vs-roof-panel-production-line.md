@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines and loose roller shafts occupy a workshop."
 coverCaption: "The production frame and its tooling take separate workshop space; budget the complete business around the output you sell."
 draft: false
+noindex: true
 ---
 
 Build a roof-panel roll-forming business when your committed customers buy defined roofing profiles and you can deliver accepted panels in their required order lengths. Build a light-gauge steel-framing business when customers buy identified framing components or assembled frames, and your funded offer includes the design-to-production information, feature tooling and assembly responsibility that those orders require. Without a defined framing customer and that complete delivery chain, keep the first investment on the roof-panel side and buy framing from an established source.

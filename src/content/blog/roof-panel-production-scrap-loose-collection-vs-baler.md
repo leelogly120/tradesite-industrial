@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Metal coils, motors and sheet offcuts surround blue processing equipment in a workshop."
 coverCaption: "Measure the actual metal waste stream before buying separate scrap-processing equipment."
 draft: false
+noindex: true
 ---
 
 Keep segregated loose scrap collection when its contracted service, occupied space and full handling cost fit the factory's waste stream. Buy a suitable metal baling system only when measured eligible volumes, the recycler's acceptance and the complete cell cost justify ownership. Select the collection route for actual offcuts and rejected panels, not for an assumed waste volume derived from the former's maximum speed. Obtain loose and baled receiving offers for the measured waste stream before valuing the investment.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines stand beside loose roller shafts on a workshop floor."
 coverCaption: "The main former is one part of a complete production cell and its acceptance scope."
 draft: false
+noindex: true
 ---
 
 Buy a complete production-cell package with one named integration lead when your team cannot engineer and manage the interfaces between separate machines. Buy separate modules when a competent owner team controls the common product definition, interfaces, installation and complete-cell acceptance. Compare both routes against accepted roof-panel output at your premises, rather than comparing one former with a fully equipped workshop.

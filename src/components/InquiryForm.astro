@@ -33,23 +33,9 @@ const defaultModel =
 const families = [
   ['truck-mounted-roll-forming-lifts', 'Truck-Mounted Roll Forming Lifts'],
   ['crawler-roll-forming-lifts', 'Crawler Roll Forming Lifts'],
-  ['crawler-ceiling-platforms', 'Crawler Ceiling & Wall Platforms'],
-  ['truck-mounted-work-platforms', 'Truck-Mounted Work Platforms'],
-];
-const countries = [
-  'Select...',
-  'United States',
-  'Canada',
-  'United Kingdom',
-  'Germany',
-  'France',
-  'Australia',
-  'UAE',
-  'Saudi Arabia',
-  'Singapore',
-  'Malaysia',
-  'India',
-  'Other',
+  ['crawler-ceiling-platforms', 'Crawler Large-Deck Ceiling Platforms'],
+  ['roll-forming-machines', 'Roof Panel Roll Forming Lines'],
+  ['truck-mounted-work-platforms', 'Custom Truck-Mounted Work Platforms'],
 ];
 ---
 
@@ -73,11 +59,11 @@ const countries = [
   <div class:list={variant === 'contact' ? ['fg'] : ['form-group']}>
     <label for="requestType">I need</label>
     <select id="requestType" name="requestType" aria-describedby="request-help">
-      <option value="quote">A quote</option>
-      <option value="datasheet">Technical documents</option>
-      <option value="advice">Help choosing equipment</option>
+      <option value="quote">A factory quotation (FOB / CIF)</option>
+      <option value="datasheet">Specification sheet &amp; drawings</option>
+      <option value="advice">Help choosing the right model</option>
     </select>
-    <p id="request-help" class="field-help" data-request-help>Start with the equipment or application you have in mind.</p>
+    <p id="request-help" class="field-help" data-request-help>We reply within 12–24 hours with model recommendations and specifications.</p>
     <span class="field-error" data-error-for="requestType"></span>
   </div>
 
@@ -91,134 +77,139 @@ const countries = [
             <optgroup label="Equipment families">
               {families.map(([value, name]) => <option value={value}>{name}</option>)}
             </optgroup>
-            <optgroup label="Model references">
+            <optgroup label="ARCLIFT models">
               {models.filter(model => model !== 'Not sure').map(model => <option value={model}>{model}</option>)}
             </optgroup>
           </select>
         </div>
-        <div class="fg">
-          <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
-          <input id="name" name="name" maxlength="120" autocomplete="name" placeholder="Your full name" required />
-          <span class="field-error" data-error-for="name"></span>
-        </div>
-        <div class="fg">
-          <p id="contact-help" class="field-help contact-help">Provide an email address or a WhatsApp / phone number so we can reply.</p>
-          <label for="email">Email</label>
-          <input
-            id="email"
-            name="email"
-            type="email"
-            maxlength="254"
-            autocomplete="email"
-            placeholder="your@email.com"
-            aria-describedby="contact-help"
-          />
-          <span class="field-error" data-error-for="email"></span>
-        </div>
-        <div class="fg">
-          <label for="phone">
-            WhatsApp / Phone
-          </label>
-          <input
-            id="phone"
-            name="phone"
-            type="tel"
-            maxlength="50"
-            autocomplete="tel"
-            placeholder="Include country code"
-            aria-describedby="contact-help"
-          />
-          <span class="field-error" data-error-for="phone"></span>
-        </div>
-        <p class="field-error contact-error" data-error-for="contact"></p>
-        <div class="fg">
-          <label for="company">Company</label>
-          <input id="company" name="company" maxlength="160" autocomplete="organization" placeholder="Your company name" />
-          <span class="field-error" data-error-for="company"></span>
-        </div>
-        <fieldset class="rfq-fields">
-          <legend>Eight RFQ inputs</legend>
+
+        <div class="fg-grid">
           <div class="fg">
-            <label for="work_height_m">Building / work height &amp; roof outlet datum</label>
-            <input id="work_height_m" name="work_height_m" maxlength="200" placeholder="Eave height, outlet height, or datum" />
-          </div>
-          <div class="fg">
-            <label for="panel_profile">Panel profile &amp; former (if known)</label>
-            <input id="panel_profile" name="panel_profile" maxlength="200" placeholder="Standing seam, trapezoidal, or drawing ref" />
-          </div>
-          <div class="fg">
-            <label for="machine_mass">Machine mass &amp; mounting preference</label>
-            <input id="machine_mass" name="machine_mass" maxlength="200" placeholder="Tons or kg if known; otherwise unknown" />
-          </div>
-          <div class="fg">
-            <label for="coil_data">Coil weight / width (if needed)</label>
-            <input id="coil_data" name="coil_data" maxlength="200" placeholder="Skip if no coil handling" />
-          </div>
-          <div class="fg">
-            <label for="site_access">Site access (gate, turning, setup space)</label>
-            <textarea id="site_access" name="site_access" maxlength="2000" placeholder="Gate height, turning, and setup space"></textarea>
-          </div>
-          <div class="fg">
-            <label for="chassis_included">Chassis / carrier included?</label>
-            <select id="chassis_included" name="chassis_included">
-              <option value="">Select...</option>
-              <option value="yes">Yes</option>
-              <option value="no">No</option>
-              <option value="unsure">Unsure</option>
-            </select>
-          </div>
-          <div class="fg">
-            <label for="destination">Destination country / port</label>
-            <input id="destination" name="destination" maxlength="200" placeholder="Country and port" />
-          </div>
-          <div class="fg">
-            <label for="timeline_qty">Timeline &amp; quantity</label>
-            <input id="timeline_qty" name="timeline_qty" maxlength="200" placeholder="When and how many" />
-          </div>
-        </fieldset>
-        <div class="fg">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" maxlength="5000" placeholder="Anything else that should travel with the eight inputs."></textarea>
-          <span class="field-error" data-error-for="message"></span>
-        </div>
-      </div>
-    ) : (
-      <>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4">
-          <div class="form-group">
-            <label for="name">
-              Full Name <span class="required" aria-hidden="true">*</span>
-            </label>
-            <input id="name" name="name" maxlength="120" autocomplete="name" required />
+            <label for="name">Your Name <span class="req" aria-hidden="true">*</span></label>
+            <input id="name" name="name" maxlength="120" autocomplete="name" placeholder="Full name" required />
             <span class="field-error" data-error-for="name"></span>
           </div>
-          <div class="form-group">
-            <label for="company">
-              Company <span class="required" aria-hidden="true">*</span>
-            </label>
-            <input
-              id="company"
-              name="company"
-              maxlength="160"
-              autocomplete="organization"
-              required
-            />
+          <div class="fg">
+            <label for="company">Company / Destination</label>
+            <input id="company" name="company" maxlength="160" autocomplete="organization" placeholder="Company name or country" />
             <span class="field-error" data-error-for="company"></span>
           </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4">
+        <p id="contact-help" class="field-help contact-help">Provide <strong>either Email or WhatsApp / Phone</strong> <span class="req">*</span> so we can send your quote and drawings.</p>
+        <div class="fg-grid">
+          <div class="fg">
+            <label for="email">Work Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              maxlength="254"
+              autocomplete="email"
+              placeholder="name@company.com"
+              aria-describedby="contact-help"
+            />
+            <span class="field-error" data-error-for="email"></span>
+          </div>
+          <div class="fg">
+            <label for="phone">WhatsApp / Phone</label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              maxlength="50"
+              autocomplete="tel"
+              placeholder="e.g. +65 / +971 / +61..."
+              aria-describedby="contact-help"
+            />
+            <span class="field-error" data-error-for="phone"></span>
+          </div>
+        </div>
+        <p class="field-error contact-error" data-error-for="contact"></p>
+
+        <div class="fg">
+          <label for="message">Project Brief</label>
+          <textarea id="message" name="message" maxlength="5000" placeholder="Target lifting height (e.g. 25m), panel profile, destination port, or any questions."></textarea>
+          <span class="field-error" data-error-for="message"></span>
+        </div>
+
+        <details class="rfq-details">
+          <summary>Optional: Add detailed technical specs for a faster quote (8 inputs)</summary>
+          <fieldset class="rfq-fields">
+            <legend class="sr-only">Optional technical RFQ inputs</legend>
+            <div class="fg-grid">
+              <div class="fg">
+                <label for="work_height_m">Building / eave height (m)</label>
+                <input id="work_height_m" name="work_height_m" maxlength="200" placeholder="e.g. 18.5m, 25m, 31m" />
+              </div>
+              <div class="fg">
+                <label for="panel_profile">Roof panel profile &amp; former</label>
+                <input id="panel_profile" name="panel_profile" maxlength="200" placeholder="e.g. 760 standing seam, 840 ribbed" />
+              </div>
+              <div class="fg">
+                <label for="machine_mass">Roll former mass (if existing)</label>
+                <input id="machine_mass" name="machine_mass" maxlength="200" placeholder="e.g. 6.5 tons, or need new former" />
+              </div>
+              <div class="fg">
+                <label for="coil_data">Coil weight / width</label>
+                <input id="coil_data" name="coil_data" maxlength="200" placeholder="e.g. 5 ton coil, 1000mm width" />
+              </div>
+              <div class="fg">
+                <label for="chassis_included">Truck chassis included?</label>
+                <select id="chassis_included" name="chassis_included">
+                  <option value="">Select...</option>
+                  <option value="yes">Yes — complete unit</option>
+                  <option value="no">No — upper module for local truck / 40HQ</option>
+                  <option value="unsure">Unsure — compare both options</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label for="destination">Destination country / port</label>
+                <input id="destination" name="destination" maxlength="200" placeholder="e.g. Jebel Ali, Port Klang, Sydney" />
+              </div>
+            </div>
+            <div class="fg">
+              <label for="timeline_qty">Quantity &amp; target delivery window</label>
+              <input id="timeline_qty" name="timeline_qty" maxlength="200" placeholder="e.g. 1 unit, Q1 delivery" />
+            </div>
+            <div class="fg">
+              <label for="site_access">Site access notes (gates, ground, power)</label>
+              <textarea id="site_access" name="site_access" maxlength="2000" placeholder="Unpaved site, doorway clearances, or local grid voltage (e.g. 415V/50Hz)"></textarea>
+            </div>
+          </fieldset>
+        </details>
+      </div>
+    ) : (
+      <div class="product-inline-fields">
+        <div class="fg-grid">
           <div class="form-group">
-            <label for="country">
-              Country / Region <span class="required" aria-hidden="true">*</span>
-            </label>
-            <select id="country" name="country" required>
-              {countries.map((country) => <option value={country}>{country}</option>)}
-            </select>
-            <span class="field-error" data-error-for="country"></span>
+            <label for="name">Your Name <span class="required" aria-hidden="true">*</span></label>
+            <input id="name" name="name" maxlength="120" autocomplete="name" placeholder="Full name" required />
+            <span class="field-error" data-error-for="name"></span>
           </div>
           <div class="form-group">
-            <label for="model">Product / Model</label>
+            <label for="destination">Destination Country / Port</label>
+            <input id="destination" name="destination" maxlength="200" placeholder="e.g. UAE, Malaysia, Australia" />
+          </div>
+        </div>
+
+        <div class="fg-grid">
+          <div class="form-group">
+            <label for="email">Work Email <span class="required" aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" maxlength="254" autocomplete="email" placeholder="name@company.com" />
+            <span class="field-error" data-error-for="email"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">WhatsApp / Phone (or Email)</label>
+            <input id="phone" name="phone" type="tel" maxlength="50" autocomplete="tel" placeholder="Include country code" />
+            <span class="field-error" data-error-for="phone"></span>
+          </div>
+        </div>
+        <p class="field-error contact-error" data-error-for="contact"></p>
+
+        <div class="fg-grid">
+          <div class="form-group">
+            <label for="model">Model</label>
             <select id="model" name="model">
               {models.map((model) => (
                 <option value={model} selected={model === defaultModel}>
@@ -227,58 +218,36 @@ const countries = [
               ))}
             </select>
           </div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4">
           <div class="form-group">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" maxlength="254" autocomplete="email" />
-            <span class="field-error" data-error-for="email"></span>
+            <label for="company">Company (Optional)</label>
+            <input id="company" name="company" maxlength="160" autocomplete="organization" placeholder="Company name" />
           </div>
-          <div class="form-group">
-            <label for="phone">WhatsApp / Phone</label>
-            <input id="phone" name="phone" type="tel" maxlength="50" autocomplete="tel" />
-            <span class="field-error" data-error-for="phone"></span>
-          </div>
-        </div>
-        <p class="field-error contact-error" data-error-for="contact"></p>
-
-        <div class="form-group">
-          <label for="application">Application</label>
-          <input
-            id="application"
-            name="application"
-            maxlength="160"
-            placeholder="Roofing, ceiling, warehouse, airport..."
-          />
         </div>
 
         <div class="form-group">
-          <label for="message">
-            Project Requirements <span class="required" aria-hidden="true">*</span>
-          </label>
+          <label for="message">Project Details / Questions</label>
           <textarea
             id="message"
             name="message"
             maxlength="5000"
-            required
-            placeholder="Share the working height, panel profile, material, site conditions, destination and transport constraints."></textarea>
+            placeholder="Share your target eave height, panel profile, whether you need chassis included, or ask for the PDF specification sheet."></textarea>
           <span class="field-error" data-error-for="message"></span>
         </div>
-      </>
+      </div>
     )
   }
 
   <button
     type="submit"
-    class:list={variant === 'contact' ? ['submit'] : ['btn', 'btn-primary', 'w-full']}
+    class:list={variant === 'contact' ? ['submit'] : ['submit', 'submit--inline']}
     style="width:100%;"
   >
     <span data-submit-label>
-      {variant === 'contact' ? 'Send Request →' : 'Submit Inquiry'}
+      {variant === 'contact' ? 'Request Quote & Specifications →' : `Get ${defaultModel !== 'Not sure' ? defaultModel : 'Equipment'} Quote & Specs →`}
     </span>
     <span data-submit-progress hidden>Submitting…</span>
   </button>
+  <p class="form-note">Reply within 12–24 hours via Email or WhatsApp (+86 15515922444). No spam.</p>
   <p class="form-status" data-form-status aria-live="polite"></p>
 </form>
 
@@ -319,10 +288,10 @@ const countries = [
   const updateRequestHelp = () => {
     const help = form?.querySelector<HTMLElement>('[data-request-help]');
     if (help) help.textContent = requestType?.value === 'datasheet'
-      ? 'Tell us which equipment interests you. We will confirm the available technical documents for that configuration.'
+      ? 'We will send the full technical specification sheet and transport drawings by email or WhatsApp within 12–24 hours.'
       : requestType?.value === 'advice'
-        ? 'Tell us what you need to do. We can help narrow down the equipment and the next details to check.'
-        : 'Start with the equipment or application you have in mind.';
+        ? 'Share your building height and site access — our engineers will recommend the best truck or crawler model.'
+        : 'We reply within 12–24 hours with a tailored FOB/CIF quotation and specification sheet.';
   };
   requestType?.addEventListener('change', updateRequestHelp);
   updateRequestHelp();
@@ -338,33 +307,18 @@ const countries = [
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     const phonePattern = /^[+()\d\s.-]{7,50}$/;
 
-    if (formVariant === 'contact') {
-      if (!value('name')) errors.name = 'Please enter your name.';
-      if (!value('email') && !value('phone')) errors.contact = 'Enter an email address or WhatsApp/phone number.';
-      if (value('email') && !emailPattern.test(value('email'))) errors.email = 'Enter a valid email address.';
-      if (value('phone') && (!phonePattern.test(value('phone')) || value('phone').replace(/\D/g, '').length < 7)) {
-        errors.phone = 'Enter a valid WhatsApp/phone number.';
-      }
-    } else {
-      if (!value('name')) errors.name = 'Please enter your full name.';
-      if (!value('company')) errors.company = 'Please enter your company name.';
-      if (!value('country') || value('country') === 'Select...') {
-        errors.country = 'Please select your country.';
-      }
-      if (!value('message')) errors.message = 'Please describe your project requirements.';
-      if (!value('email') && !value('phone')) {
-        errors.contact = 'Enter an email address or WhatsApp/phone number.';
-      }
-      if (value('email') && !emailPattern.test(value('email'))) {
-        errors.email = 'Enter a valid email address.';
-      }
+    if (!value('name')) errors.name = 'Please enter your name.';
+    if (!value('email') && !value('phone')) errors.contact = 'Enter an email address or WhatsApp/phone number so we can reply.';
+    if (value('email') && !emailPattern.test(value('email'))) errors.email = 'Enter a valid email address.';
+    if (value('phone') && (!phonePattern.test(value('phone')) || value('phone').replace(/\D/g, '').length < 7)) {
+      errors.phone = 'Enter a valid WhatsApp/phone number (at least 7 digits).';
     }
 
     if (Object.keys(errors).length) {
       Object.entries(errors).forEach(([field, message]) => showError(field, message));
       if (status) {
         status.setAttribute('role', 'alert');
-        status.textContent = 'Please correct the highlighted fields.';
+        status.textContent = 'Please check the highlighted fields above.';
       }
       return;
     }
@@ -406,7 +360,7 @@ const countries = [
       updateRequestHelp();
       if (status) {
         status.setAttribute('role', 'status');
-        status.textContent = 'Thanks — we received your RFQ. We reply on WhatsApp or email with the next document checklist. Final specifications are confirmed in the quotation package.';
+        status.textContent = 'Thank you — your inquiry has been received. Our team will reply within 12–24 hours with specifications and pricing. For urgent projects, WhatsApp +86 15515922444.';
         const leadModel = String(payload.model || payload.product || '');
         const analyticsWindow = window as Window & { dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void };
         analyticsWindow.dataLayer = analyticsWindow.dataLayer || [];
@@ -417,7 +371,7 @@ const countries = [
       if (status) {
         status.setAttribute('role', 'alert');
         status.textContent =
-          'Your inquiry could not be sent. Please try again, or email leelogly120@gmail.com or WhatsApp +86 15515922444.';
+          'Your inquiry could not be sent right now. Please WhatsApp +86 15515922444 or email leelogly120@gmail.com directly.';
       }
     } finally {
       if (submit) submit.disabled = false;
@@ -436,36 +390,52 @@ const countries = [
     overflow: hidden !important;
   }
 
-  form[data-form-variant='contact'] {
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  #inquiry-form {
     width: 100%;
     max-width: 100%;
   }
 
-  form[data-form-variant='contact'] .fg {
-    margin-bottom: 20px;
+  .fg,
+  .form-group {
+    margin-bottom: 18px;
   }
 
-  form[data-form-variant='contact'] input,
-  form[data-form-variant='contact'] select {
-    height: 54px;
+  .fg-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 16px;
+  }
+
+  #inquiry-form input,
+  #inquiry-form select {
+    height: 50px;
     box-sizing: border-box;
     width: 100%;
     min-width: 0;
     border: 1px solid #c4d0d7;
-    border-radius: 3px;
+    border-radius: 4px;
     background: #fff;
     color: #273c47;
     padding: 0 14px;
     font: inherit;
   }
 
-  form[data-form-variant='contact'] textarea {
+  #inquiry-form textarea {
     width: 100%;
-    height: 120px;
-    min-height: 100px;
+    height: 108px;
+    min-height: 92px;
     box-sizing: border-box;
     border: 1px solid #c4d0d7;
-    border-radius: 3px;
+    border-radius: 4px;
     padding: 12px 14px;
     background: #fff;
     color: #273c47;
@@ -473,32 +443,85 @@ const countries = [
     resize: vertical;
   }
 
-  form[data-form-variant='contact'] .submit {
-    height: 58px;
-    box-sizing: border-box;
-    padding: 0 16px;
+  #inquiry-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 650;
+    font-size: 0.94rem;
+    color: #123b50;
+  }
+
+  #inquiry-form .req,
+  #inquiry-form .required {
+    color: #c2410c;
+  }
+
+  .rfq-details {
+    margin: 4px 0 22px;
+    border: 1px solid #c4d0d7;
+    border-radius: 4px;
+    background: #f6f9fb;
+  }
+
+  .rfq-details summary {
+    padding: 14px 16px;
+    font-weight: 700;
+    color: #123b50;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .rfq-details summary::after {
+    content: '+';
+    font-size: 1.25rem;
+    line-height: 1;
+    color: #dc681c;
+  }
+
+  .rfq-details[open] summary::after {
+    content: '−';
+  }
+
+  .rfq-fields {
+    margin: 0;
+    padding: 4px 16px 8px;
     border: 0;
-    border-radius: 3px;
-    background: #123b50;
+  }
+
+  .submit {
+    height: 54px;
+    box-sizing: border-box;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 4px;
+    background: #dc681c;
     color: #fff;
     font-size: 1rem;
     font-weight: 700;
     cursor: pointer;
   }
 
-  form[data-form-variant='contact'] .submit:hover { background: #20566f; }
-  form[data-form-variant='contact'] .submit:disabled { opacity: .65; cursor: wait; }
-  form[data-form-variant='contact'] .rfq-fields { margin: 8px 0 20px; padding: 16px 16px 4px; border: 1px solid #c4d0d7; }
-  form[data-form-variant='contact'] .rfq-fields legend { padding: 0 6px; color: #123b50; font-weight: 700; }
-  form[data-form-variant='contact'] label { display: block; margin-bottom: 6px; font-weight: 650; color: #273c47; }
-  form[data-form-variant='contact'] .req { color: #123b50; }
-  .field-help { margin: 7px 0 0; color: #526570; font-size: .9rem; line-height: 1.5; }
+  .submit:hover { background: #be5412; }
+  .submit:disabled { opacity: .65; cursor: wait; }
+
+  .form-note {
+    margin: 10px 0 0;
+    font-size: 0.85rem;
+    color: #526570;
+    text-align: center;
+  }
+
+  .field-help { margin: 7px 0 0; color: #526570; font-size: .88rem; line-height: 1.5; }
   .contact-help { margin: 0 0 12px; }
 
   .field-error {
     display: block;
-    min-height: 1.25rem;
-    margin-top: 0.35rem;
+    min-height: 1.2rem;
+    margin-top: 0.3rem;
     color: #b91c1c;
     font-size: 0.8125rem;
   }
@@ -516,8 +539,9 @@ const countries = [
 
   .form-status {
     min-height: 1.5rem;
-    margin-top: 0.75rem;
+    margin-top: 0.85rem;
     text-align: center;
+    font-weight: 600;
   }
 
   .form-status[role='status'] {
@@ -528,9 +552,9 @@ const countries = [
     color: #b91c1c;
   }
 
-  @media (max-width: 480px) {
-    form[data-form-variant='contact'] {
-      max-width: 100%;
+  @media (max-width: 640px) {
+    .fg-grid {
+      grid-template-columns: 1fr;
     }
   }
 </style>

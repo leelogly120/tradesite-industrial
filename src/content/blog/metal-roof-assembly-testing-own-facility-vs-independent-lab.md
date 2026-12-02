@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-embossed-sheet-sample.webp"
 coverAlt: "Wide silver profiled sheet samples with raised longitudinal ribs and repeated embossed marks lie on a green workshop floor."
 coverCaption: "Workshop samples identify the panel. Assembly performance evidence depends on a representative system and an accepted test program."
 draft: false
+noindex: true
 ---
 
 Choose a qualified outside laboratory when a specific roof assembly needs recognized evidence and your business has few repeat programs. Consider an internal facility when sustained development pays for the equipment, trained personnel and quality system, and the parties relying on each result accept that facility and the applicable witness arrangements.

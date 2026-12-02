@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-feed-entry.webp"
 coverAlt: "An open blue guide table leads into rows of shaped rollers on a workshop forming line."
 coverCaption: "The entry table and first forming stations make sheet feeding a visible part of the line purchase."
 draft: false
+noindex: true
 ---
 
 Choose a pre-cut roof-panel line when its sheet-feeding arrangement handles the complete order-length range and the accepted panels meet your end-quality requirements. Choose post-cut when the production brief requires cutting after the profile has formed, including short parts that the proposed pre-cut line cannot process. Compare both against actual orders before paying for a faster cutting system. Cut location and production speed are separate purchasing decisions.

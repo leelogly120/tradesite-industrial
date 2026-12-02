@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
 coverAlt: "A blue forming bed sits on a low red crawler-mounted assembly with support feet in a factory yard."
 coverCaption: "Define the lift and former as named equipment within the complete hydraulic configuration order."
 draft: false
+noindex: true
 ---
 
 Choose the machine provider's accepted mineral-fluid configuration when it meets the project's environmental requirements and working duty. Choose a documented biodegradable-fluid configuration when the project requires that outcome and the provider accepts the complete machine, initial fill and service arrangements for the same duty. If neither proposed configuration meets those conditions, source another compliant equipment package. Send the environmental requirement and machine duty together before prices are requested, so the proposed fluid becomes part of the factory-accepted equipment order.

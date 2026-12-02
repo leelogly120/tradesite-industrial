@@ -1,62 +1,118 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
 ---
 
 <BaseLayout
   title="PEB Warehouse, Stadium & Airport Roof Panel Lift Applications"
-  description="Match truck or crawler roof-panel roll former lifts and under-ceiling platforms to warehouse, stadium and airport jobs. Start with height, access and panel profile."
+  description="Match ARCLIFT truck-mounted & crawler roof-panel roll former lifts (12–32m) and 12×8m reverse ceiling work platforms (20–35m) to PEB warehouses, stadiums, and airport terminals."
+  ogImage="/images/equipment/buyer-20261101-crawler-former-yard.webp"
   transparentNav={false}
 >
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'PEB Warehouse, Stadium & Airport Lift Applications',
+    url: `${siteUrl}/applications/`,
+    description: 'High-altitude roof-panel roll forming and under-ceiling platform solutions for industrial warehouses, stadiums, and airport terminals.',
+  })} />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: 'Applications', item: `${siteUrl}/applications/` },
+    ],
+  })} />
+
   <section class="a2-page-head a2-shell">
-    <p class="a2-eyebrow">Applications / Start with the work</p>
-    <h1>Roof-level panel forming and under-ceiling access for PEB sites.</h1>
-    <p class="a2-lead">Two different tasks, two different equipment conversations. Define what moves, where it works and which interfaces need review.</p>
+    <p class="a2-eyebrow">Applications · PEB &amp; Large-Span Buildings</p>
+    <h1>Roof-level roll forming &amp; under-ceiling access for steel structures.</h1>
+    <p class="a2-lead">Whether you are forming 80 m continuous standing-seam roof panels at eave level or installing interior acoustic ceilings 31 m overhead, pick the right lifting platform for your building geometry.</p>
   </section>
+
   <section class="a2-band" data-application-route="roof-forming">
     <div class="a2-shell a2-split">
       <figure class="a2-application-photo">
-        <img src="/images/equipment/elevated-roll-forming-platform.jpg" width="349" height="405" alt="Raised equipment platform above a crawler-mounted lifting structure in a yard" fetchpriority="high" />
-        <figcaption class="a2-caption">Raised equipment reference in a yard—not evidence of roof-panel production or project suitability.</figcaption>
+        <img src="/images/equipment/buyer-20261101-crawler-former-yard.webp" width="1600" height="1200" alt="Crawler high-altitude roof panel roll former lift with forming machine mounted" fetchpriority="high" />
+        <figcaption class="a2-caption">Crawler lifting platform configured for 17–32 m roof-level panel forming.</figcaption>
       </figure>
       <div class="a2-split-copy">
-        <p class="a2-eyebrow">Primary application / Roof-level roll forming</p>
-        <h2>Position the forming machine.<br />Plan the panel's next move.</h2>
-        <p>The brief connects the roll former, its mounting arrangement, the required outlet position and the roof receiving area. Crawler and truck-mounted systems are different equipment routes—not interchangeable site approvals.</p>
-        <dl class="application-inputs"><div><dt>Machine</dt><dd>Weight, dimensions, mounting and feed direction.</dd></div><div><dt>Workface</dt><dd>Output datum, roof edge and panel handover.</dd></div><div><dt>Site</dt><dd>Access route, setup space, support and transport.</dd></div></dl>
-        <div class="a2-actions"><a href="/applications/warehouse/" class="a2-button">Warehouse & industrial roofs</a><a href="/blog/roof-level-roll-forming-long-panels/" class="a2-text-link">Read the planning guide →</a></div>
+        <p class="a2-eyebrow">Primary Application · Roof-Level Roll Forming</p>
+        <h2>Form long roof sheets straight onto the purlins.</h2>
+        <p>Truck-mounted (<strong>ARC-T12 to ARC-T31</strong>) and crawler (<strong>ARC-C17 to ARC-C32</strong>) lifts elevate compatible 760/820/470 standing-seam and 840/900 trapezoidal formers to eave height (12–32 m, 8–15 t capacity), eliminating costly ground-to-roof crane picks and long-sheet bending damage.</p>
+        <dl class="application-inputs">
+          <div><dt>Heights</dt><dd>12 m to 32 m cutter-outlet elevation (custom builds up to 40 m).</dd></div>
+          <div><dt>Capacity</dt><dd>8 t to 15 t rated hydraulic lifting capacity with 360° slewing.</dd></div>
+          <div><dt>Mobility</dt><dd>Truck-mounted for highway transit; crawler tracks for unpaved PEB yards.</dd></div>
+        </dl>
+        <div class="a2-actions">
+          <a href="/applications/warehouse/" class="a2-button">Warehouse &amp; PEB Roofs →</a>
+          <a href="/blog/roof-level-roll-forming-long-panels/" class="a2-text-link">Read the planning guide →</a>
+        </div>
       </div>
     </div>
   </section>
+
   <section class="a2-shell a2-section" id="ceiling-access">
     <div class="a2-split">
       <div class="a2-split-copy">
-        <p class="a2-eyebrow">Separate application / Under-ceiling access</p>
-        <h2>A larger work area.<br />A different set of inputs.</h2>
-        <p>Large-deck platforms bring deck layout, overhead clearance and the building-entry route into focus. Main-deck and extension-zone load conditions need separate confirmation.</p>
-        <p>A room or building type does not establish equipment suitability. Keep floor information, access constraints and the work-zone plan with the proposed configuration.</p>
+        <p class="a2-eyebrow">Second Product Line · Reverse Ceiling Platforms</p>
+        <h2>96 m² elevated work deck for ceiling &amp; MEP installation.</h2>
+        <p>Our tracked <strong>ARC-F20 to ARC-F35</strong> reverse ceiling lifting platforms raise a <strong>12.0 × 3.0 m</strong> main deck (expanding hydraulically to <strong>12.0 × 8.0 m</strong>) up to <strong>36.7 m working height</strong> — supporting 6–10 crew and 1.2–4.0 t of panels, insulation, lighting, and HVAC ducts per setup.</p>
+        <p>Electric 380 V / 18 kW lifting keeps indoor halls low-emission, while the 110–120 kW diesel crawler base handles site entry and rapid repositioning between bays.</p>
       </div>
-      <figure class="a2-ceiling-photo"><img src="/images/equipment/under-ceiling-large-deck.jpg" width="611" height="452" alt="Large-deck platform beneath a building's steel roof structure" loading="lazy" /><figcaption class="a2-caption">Under-ceiling equipment reference—not a claimed ARCLIFT project or a capacity statement.</figcaption></figure>
+      <figure class="a2-ceiling-photo">
+        <img src="/images/equipment/buyer-20261103-raised-deck-hall.webp" width="1600" height="1067" alt="Crawler large-deck reverse ceiling lifting platform working beneath industrial steel roof trusses" loading="lazy" />
+        <figcaption class="a2-caption">Crawler 12×8 m large-deck ceiling platform raised beneath PEB steel trusses.</figcaption>
+      </figure>
     </div>
+
     <div class="application-destinations">
-      <article data-application-route="stadium-access"><p class="a2-eyebrow">Large-span interiors</p><h3>Stadium & arena</h3><p>Review changing work zones, bearing information, overhead services and recovery arrangements.</p><a href="/applications/stadium/" class="a2-text-link">Review stadium access →</a><a href="/blog/stadium-ceiling-access-platform-planning/" class="a2-text-link">Planning guide →</a></article>
-      <article data-application-route="airport-access"><p class="a2-eyebrow">Occupied-building interfaces</p><h3>Airport terminal</h3><p>Review entry clearances, floor information, power requirements and constrained work windows.</p><a href="/applications/airport/" class="a2-text-link">Review airport access →</a><a href="/blog/airport-terminal-maintenance-access-planning/" class="a2-text-link">Planning guide →</a></article>
+      <article data-application-route="warehouse-access">
+        <p class="a2-eyebrow">12m – 26m Eaves</p>
+        <h3>PEB Warehouse &amp; Factory</h3>
+        <p>Combine high-altitude roof-panel forming (ARC-T18 / T25 / C25) with 20–25 m interior ceiling cladding (ARC-F20 / F25).</p>
+        <a href="/applications/warehouse/" class="a2-text-link">Explore warehouse setups →</a>
+      </article>
+      <article data-application-route="stadium-access">
+        <p class="a2-eyebrow">25m – 36.7m Spans</p>
+        <h3>Stadium &amp; Arena</h3>
+        <p>Install acoustic panels, catwalks, and lighting grids across massive trusses with ARC-F31 (32.7 m) and ARC-F35 (36.7 m).</p>
+        <a href="/applications/stadium/" class="a2-text-link">Explore stadium access →</a>
+      </article>
+      <article data-application-route="airport-access">
+        <p class="a2-eyebrow">20m – 32.7m Terminals</p>
+        <h3>Airport Terminal &amp; Hangar</h3>
+        <p>Plan tight doorway entry, slab point-load distribution, and low-emission electric lifting with ARC-F25 and ARC-F31.</p>
+        <a href="/applications/airport/" class="a2-text-link">Explore airport setups →</a>
+      </article>
     </div>
   </section>
+
   <section class="a2-inquiry">
-    <div class="a2-shell a2-inquiry-inner"><h2>Bring the machine<br />and site into one brief.</h2><div><p>ARCLIFT is an integrated equipment supplier and technical selection and supply partner. Start with non-sensitive project inputs; configuration and site approvals remain separate review steps.</p><a class="a2-button a2-button--orange" href="/contact/">Discuss your application</a></div></div>
+    <div class="a2-shell a2-inquiry-inner">
+      <h2>Tell us your building height &amp; span.</h2>
+      <div>
+        <p>Send your project eave height, roof profile, or ceiling clearance. We'll recommend the best ARCLIFT model and send FOB/CIF pricing within 24 hours.</p>
+        <a class="a2-button a2-button--orange" href="/contact/?request=quote">Discuss Your Application →</a>
+      </div>
+    </div>
   </section>
+
   <style>
-    .a2-application-photo { background: #fff; padding: 28px; }
-    .a2-application-photo img { max-width: 320px; width: 100%; height: auto; margin-inline: auto; object-fit: contain; }
-    .application-inputs { margin-top: 24px; }
-    .application-inputs>div { display: grid; grid-template-columns: 95px minmax(0,1fr); gap: 20px; padding: 12px 0; border-top: 1px solid #c4d0d7; }
-    .application-inputs dt { color: #123b50; font-weight: 600; }
-    .application-inputs dd { margin: 0; color: #526570; font-size: 17px; }
-    .application-destinations { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 48px; margin-top: 52px; }
-    .application-destinations article { border-top: 1px solid #c4d0d7; padding-top: 24px; }
-    .application-destinations h3 { color: #123b50; font-size: 32px; }
-    .application-destinations article>p:not(.a2-eyebrow) { margin: 16px 0; color: #526570; max-width: 52ch; }
-    .application-destinations .a2-text-link { margin-right: 24px; }
-    @media(max-width:600px) { .application-destinations { grid-template-columns: 1fr; gap: 32px; margin-top: 36px; } .a2-band .a2-split-copy { order: -1; } .application-inputs>div { grid-template-columns: 75px minmax(0,1fr); gap: 16px; } }
+    .a2-application-photo, .a2-ceiling-photo { margin: 0; background: #fff; padding: 12px; border-bottom: 4px solid #dc681c; }
+    .a2-application-photo img, .a2-ceiling-photo img { width: 100%; height: auto; display: block; object-fit: cover; border-radius: 2px; }
+    .application-inputs { margin-top: 22px; }
+    .application-inputs > div { display: grid; grid-template-columns: 95px minmax(0,1fr); gap: 18px; padding: 12px 0; border-top: 1px solid #c4d0d7; }
+    .application-inputs dt { color: #123b50; font-weight: 700; }
+    .application-inputs dd { margin: 0; color: #334e5c; font-size: 16px; }
+    .application-destinations { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 32px; margin-top: 48px; }
+    .application-destinations article { border-top: 2px solid #dc681c; padding-top: 20px; }
+    .application-destinations h3 { color: #123b50; font-size: 26px; margin: 8px 0 12px; }
+    .application-destinations article > p:not(.a2-eyebrow) { margin: 0 0 16px; color: #475569; line-height: 1.6; }
+    @media(max-width:850px) { .application-destinations { grid-template-columns: 1fr; gap: 28px; margin-top: 34px; } }
+    @media(max-width:600px) { .a2-band .a2-split-copy { order: -1; } .application-inputs > div { grid-template-columns: 80px minmax(0,1fr); gap: 12px; } }
   </style>
 </BaseLayout>

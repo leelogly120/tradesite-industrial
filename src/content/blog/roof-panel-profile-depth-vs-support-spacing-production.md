@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-embossed-panel-outlet.webp"
 coverAlt: "A broad silver ribbed sheet extends from blue and orange equipment beside a grey cabinet."
 coverCaption: "Keep profile geometry and the accepted support layout in the same production investment."
 draft: false
+noindex: true
 ---
 
 Tool the designer-accepted roof profile whose complete package best serves repeated orders. Where both arrangements qualify, compare a deeper profile with its accepted support layout against a shallower profile with its accepted support layout, including all covering, support, attachment and installation costs. Choose the lower complete cost that meets the required duty and dates. Use the designer's accepted span and support details for the particular section and material. Compare the issued support schedules and covered areas before choosing a new toolset.

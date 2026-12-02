@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines stand beside loose silver roller shafts in a workshop."
 coverCaption: "Choose the saleable product business before selecting the production cell and its tooling."
 draft: false
+noindex: true
 ---
 
 **Build a cut-to-length flat-sheet business when committed customers require accepted blanks and your complete cutting, levelling, inspection and packing proposal serves those orders. Build a roof-panel business when supported orders justify the controlled profiles, tooling and finished-panel delivery package. Start with the stronger complete case and buy the other products externally.** Owning coil stock does not make the two markets interchangeable.

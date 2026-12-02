@@ -10,6 +10,7 @@ coverAlt: "Metal strip enters rollers along a blue forming line beside a control
 coverCaption: "Define the connected equipment and its electrical approval boundary before ordering the line."
 articleStandard: "buyer-2026-11-21"
 draft: false
+noindex: true
 ---
 
 Choose recognized complete-equipment certification when it genuinely covers the offered forming line and its actual configuration. For an eligible low-volume or one-off line, engage a recognized agency for an accepted field-evaluation scope early enough to complete required alterations before use or sale in Ontario. A component mark or PANEL ONLY label does not approve the connected machine. Before ordering, give the agency the full equipment boundary and drawing revisions, then allocate review, alterations and final release to named parties. Without a workable complete-equipment route, the purchase is not electrically ready.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-port-handling.webp"
 coverAlt: "Green equipment sits on a cargo-vessel deck below a spreader, with cranes, people and a truck around it."
 coverCaption: "Ask the forwarder to identify every accepted leg and connection for the supplied equipment."
 draft: false
+noindex: true
 ---
 
 **Choose a direct ocean service when it accepts the cargo at its actual packing-ready date and offers the better complete arrival plan at the required receiving facility. Choose an accepted transshipment route when it reaches the required ports unavailable by direct service, or when its actual booking and inland chain give the project the justified complete delivery plan.** Compare priced, cargo-accepted offers from the same cargo-ready event. A shorter advertised passage is irrelevant when the equipment misses that sailing or the receiver cannot accept delivery.

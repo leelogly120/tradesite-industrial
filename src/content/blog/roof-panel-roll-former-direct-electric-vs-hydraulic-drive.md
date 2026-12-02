@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-roller-line-detail.webp"
 coverAlt: "A blue motor sits beside an orange side cover and successive silver rollers on a blue forming-machine bed."
 coverCaption: "Follow the prime drive and shaft connections on the actual offered arrangement drawing."
 draft: false
+noindex: true
 ---
 
 Choose a direct-electric roof former when its complete motor-to-roller package fulfils the required panel and production cycle at lower ownership cost over the same stated period. Buy an accepted electric-hydraulic package when the actual direct-electric offer lacks a required duty or function, or the hydraulic package has lower complete qualified ownership cost. Keep the external electrical source fixed, then obtain separate power-path and function schedules before comparing prices.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines with silver rollers stand beside loose roller shafts on a workshop floor."
 coverCaption: "Panel-production equipment supports a defined manufactured product; an installation contract adds a separate site delivery business."
 draft: false
+noindex: true
 ---
 
 **Remain supply-only when your strength is controlled roof-panel production and dispatch. Expand to supply and install when repeat awarded work supports competent installation supervision, a complete site-resource plan and the funding to carry the job through its accepted completion. Buy equipment for that added work only after identifying which resources the business must own and which it will purchase as defined services.**

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-ceiling-interface.webp"
 coverAlt: "The red mesh underside of a broad platform is visible beneath white panels and steel roof framing, with people and cables visible through the mesh."
 coverCaption: "Map the underside crew positions to the accepted support schedule for each service run."
 draft: false
+noindex: true
 ---
 
 **Order cast-in channels where the services designer can release support zones before the concrete pour and the structural designer accepts the proposed system. Choose designed post-installed anchors for released fixing positions that must be set after the structure exists.** A mixed schedule works when repeat runs are stable but specialist equipment layouts remain open. Buy access against the actual fixings left to install, inspect and correct beneath the slab.

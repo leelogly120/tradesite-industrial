@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-roller-line-detail.webp"
 coverAlt: "Shaped rollers run along a blue production bed beside an orange cover and a blue motor."
 coverCaption: "Keep repeat roof-panel production and the separately specified flashing workshop distinct in the investment."
 draft: false
+noindex: true
 ---
 
 **Choose a long folder when its demonstrated process serves the actual long-edge flashing family and the workshop can support and present those blanks. Choose a press brake when the proposed punch-and-die arrangement serves the released part programme with the required handling.** If each machine serves different retained parts, price the mixed production route and bought-in exceptions before purchasing both. Compare completed flashings from the same drawings, material and finish requirements.

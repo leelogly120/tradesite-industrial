@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261110-vertical-wall-access-frame.webp"
 coverAlt: "An orange upright wall-access frame with several mesh work positions stands outside a factory on tracks and extended supports."
 coverCaption: "Match the offered working positions to the actual wall construction and finish sequence."
 draft: false
+noindex: true
 ---
 
 **For a full-height non-loadbearing partition with both wall systems already accepted by the designer, buy masonry access when its unit supply, construction-stage restrictions and finishing campaign give the lower complete cost. Choose metal-stud drywall when its complete framing, board-presentation, closure and finish package costs less through the same accepted finished wall and meets the required dates. Shortlist ARC-F25 only for the actual elevated personnel tasks its offered configuration serves. Next, mark both wall faces and every required return before ordering access.**

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-folded.webp"
 coverAlt: "A green folded crawler assembly with deployed supports and a separate side boom stands outside a factory."
 coverCaption: "Identify the exact machine and supplied assemblies before comparing its purchase and delivery scope."
 draft: false
+noindex: true
 ---
 
 **Buy a used large-deck ceiling platform only when its identified configuration, complete records, competent condition assessment and funded repairs support the first job, and its complete handover cost is lower than a comparable new offer or it meets a required date that the new offer cannot meet. Choose the new configuration when the used route lacks those entry conditions or advantages. Compare the same task and handover boundary before placing either order.**

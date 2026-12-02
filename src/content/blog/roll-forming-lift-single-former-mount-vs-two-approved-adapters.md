@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
 coverAlt: "A blue forming assembly sits on a red crawler-mounted lift in a paved industrial yard."
 coverCaption: "Request the installed drawing for each former and adapter pair. Start with this reference view to mark where the forming assembly meets the lift."
 draft: false
+noindex: true
 ---
 
 Buy one approved former mount when that machine can make the recurring panel schedule and a qualified outside source covers the remaining profiles. Buy two adapter sets for the same roof-forming lift only when demand justifies running a second former and the responsible engineering parties accept both complete installed layouts independently. Ask for two dated configuration drawings and a quoted switch trial before awarding the second mount. Plan on one former working on the lift at any given time.

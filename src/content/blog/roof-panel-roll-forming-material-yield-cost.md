@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-rollers.webp"
 coverAlt: "Shaped metal rollers are arranged along the stations of a roll-forming line."
 coverCaption: "Compare the tooling proposal against the approved profile and the material used in the acceptance trial."
 draft: false
+noindex: true
 ---
 
 Choose a roll-forming offer by comparing the cost of accepted roof-panel output alongside the machine price. A lower-priced line can become the more expensive purchase if start-up waste, rejected panels, surface damage or repeated adjustment consumes the saving. The better offer is the one whose agreed material trial supports your profile, quality standard and production pattern at a credible whole-package cost.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Pale profiled metal roof sheets sit beside exposed steel framing above an industrial construction site."
 coverCaption: "Use the roof sheets and open framing to orient the project section. Draw the refrigerated boundary at its specified elevation on that section."
 draft: false
+noindex: true
 ---
 
 Choose a coordinated insulated weather roof for a new building when the refrigerated zone follows the outside walls and the designer can continue the air, vapor and thermal layers through the roof-to-wall junctions. Buy a separate insulated ceiling and wall enclosure for a cold zone inside an otherwise ambient building when the weather roof can be retained and the ceiling fits the clear-height, support and void requirements. Request comparable sections on the same drawing grid before bidding.

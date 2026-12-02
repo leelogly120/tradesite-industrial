@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building framing with coils visible at ground level"
 coverCaption: "Reference photograph of elevated forming apparatus beside building steelwork. It does not verify height, lifting capacity, an approved feed route or active production."
 draft: false
+noindex: true
 ---
 
 A coil-handling option and a separate handling service can appear to solve the same purchase problem while covering different work. Before comparing prices, identify the exact task each proposal includes: which object is handled, between which agreed boundaries, and which equipment and services belong to the offer. A picture of a suspended coil does not establish that handling is included with every forming lift.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-deck-raised-yard.webp"
 coverAlt: "A red broad mesh platform stands elevated above a crawler base and extended supports in a yard."
 coverCaption: "Compare the working surface and the full support arrangement, rather than the crawler label alone."
 draft: false
+noindex: true
 ---
 
 Start with a wheeled rough-terrain scissor for repeated short workfaces reached through usable site corridors when its offered deck covers each task. Choose a crawler large-deck proposal for a continuous shared workface that the scissor offer cannot serve as one accepted working area, provided the crawler's complete support footprint is available. When both cover the work, compare complete task cost.

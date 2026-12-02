@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-embossed-panel-outlet.webp"
 coverAlt: "A silver sheet with raised ribs and indentations lies at the front of a blue forming machine."
 coverCaption: "Use the roof’s released standing-seam drawing and zinc specification when requesting a tooling trial for its field pans."
 draft: false
+noindex: true
 ---
 
 Choose a ventilated standing-seam zinc assembly when the designer and roofing system supplier accept the proposed build-up and can trace a continuous ventilation route through the actual roof geometry. Price an unventilated warm assembly when they accept that complete system, including its substrate, continuous control layers and junctions. If the offers use different assemblies, compare the cost of completing each roof before awarding the sheet package.

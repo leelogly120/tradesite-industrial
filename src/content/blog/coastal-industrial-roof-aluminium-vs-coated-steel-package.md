@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-elevated-former-coils.webp"
 coverAlt: "Red elevated equipment holds an enclosed forming unit beside a steel building, with metal coils below."
 coverCaption: "Coils beneath an elevated forming arrangement connect material delivery to roof-panel production; preserve the selected exposure specification along that route."
 draft: false
+noindex: true
 ---
 
 Choose aluminium for a coastal industrial roof when the specified alloy, finish and complete assembly have written acceptance for the actual exposure and the production route can deliver them. Choose coated steel when its identified coating system and accessories satisfy the same project brief. Start with an exposure-based roof specification, then price the complete accepted material package and its manufacture. If only one offered material system has project-specific exposure acceptance, retain that eligible specification while resolving the other offer rather than awarding an unevaluated cheaper metal.

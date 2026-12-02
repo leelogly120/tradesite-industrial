@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-crawler-roof.webp"
 coverAlt: "Crawler-mounted red lifting equipment holding an enclosed forming module beside a steel building."
 coverCaption: "Elevated sheet forming addresses the outer-sheet production stage of a wider roof package."
 draft: false
+noindex: true
 ---
 
 **Buy a complete built-up roof supply package when the project needs one coordinated component specification and your team lacks a dedicated roof-system integration function. Form the outer metal sheets in-house when repeat orders justify the line and an appointed designer accepts those sheets within the complete assembly. Keep liners, spacers, insulation, fixings and junction details in the cost comparison; a formed outer sheet is only one part of the roof.**

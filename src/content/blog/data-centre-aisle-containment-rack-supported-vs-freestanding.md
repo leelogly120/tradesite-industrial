@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A low red work deck and gray lifting assembly sit on a crawler base with extended supports inside a workshop, with workers and an overhead crane visible."
 coverCaption: "Separate the floor occupied by installation equipment from the rack footprint that will exist at handover."
 draft: false
+noindex: true
 ---
 
 **Buy rack-supported aisle containment for a stable row when the cabinet and containment suppliers accept the actual rack mix, attachments and future change procedure. Buy a freestanding frame when the enclosure must exist before cabinets arrive or individual cabinets must leave without carrying the enclosure with them.** In both cases, make the cooling designer identify the accepted airflow boundary. An independent frame solves a support problem. It still needs an access and maintenance plan.

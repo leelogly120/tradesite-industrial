@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-forming-lines-workshop.webp"
 coverAlt: "Two blue forming lines with horizontal rollers occupy a workshop beside loose shafts."
 coverCaption: "The startup purchase needs competent production and quality roles as well as the equipment."
 draft: false
+noindex: true
 ---
 
 Use competent experienced startup support when accepted customer orders must be served before a new internal team can independently perform its assigned duties. Train the named permanent team against the actual line, materials and products before handing over independent production. Choose a combined transition when experienced supervision and a structured competence handover provide the complete funded route. Do not buy a machine on the assumption that delivery alone creates an operating team.

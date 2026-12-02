@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-wide-deck-yard.webp"
 coverAlt: "An orange broad-deck crawler lift with extended supports stands outside a metal-clad industrial building."
 coverCaption: "Price the proposed deck, base and support footprint against the steelwork tasks in the accepted protection package."
 draft: false
+noindex: true
 ---
 
 **Purchase personnel access for the fire-protection system specified by the appointed specialists. For board encasement, price component delivery, fixing access and joint work. For a site-applied spray system, price access alongside separately supplied application equipment, the specialist's environmental controls and inspection visits. Shortlist a large-deck ceiling platform for repeated accessible work faces when its proposed configuration fits the building and task.** Use a separately defined access arrangement for faces that the deck cannot serve.

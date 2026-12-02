@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Silver ribbed roofing adjoins an open strip of roof framing with loose sheet pieces in the foreground."
 coverCaption: "Connect the roof product and receiving boundary to the released longitudinal geometry before specifying production equipment."
 draft: false
+noindex: true
 ---
 
 **Retain straight-panel production when the roof designer and system provider accept natural curving for the exact panel, material, support geometry and finish. Include a defined mechanical pre-curving route when the released roof product requires it. Establish that product decision before buying a curver or pricing curved-panel supply.** Changing the panel or roof assembly to avoid a machine purchase is a separate design decision.

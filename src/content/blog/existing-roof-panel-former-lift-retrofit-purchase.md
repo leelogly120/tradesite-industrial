@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils at ground level"
 coverCaption: "Reference photograph of elevated apparatus, building steelwork and ground-level coils. It does not verify active production, current performance or the complete equipment arrangement being offered."
 draft: false
+noindex: true
 ---
 
 Adding a lift to an existing roof-panel roll former is a purchase decision about which assets can be retained and what still needs to be supplied. The former's ability to make the desired panel is one starting fact. It does not establish that the machine can be raised on a proposed lift, that its records describe the current arrangement or that integration services are included.

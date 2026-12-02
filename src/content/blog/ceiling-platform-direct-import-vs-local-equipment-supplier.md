@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-port-handling.webp"
 coverAlt: "A folded green crawler machine hangs from lifting lines between shipboard cranes with vehicles below."
 coverCaption: "Ship-side handling is one handover within the complete route from equipment purchase to the buyer's site."
 draft: false
+noindex: true
 ---
 
 **Choose direct import when your business has named import, transport, receiving and qualified support resources for the proposed ceiling platform. Choose a local supplier when its actual offer provides the work your organisation lacks at an acceptable complete cost.** Compare the same equipment and destination condition. A lower machine price and a nearby seller address each leave important parts of that comparison unanswered.

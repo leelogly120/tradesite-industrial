@@ -8,6 +8,7 @@ coverImage: "/images/equipment/transport-real-cover.webp"
 coverAlt: "Folded crawler apparatus carried on a separate low-bed trailer"
 coverCaption: "Reference photograph of crawler equipment on a separate carrier. It does not verify truck-mounted architecture, an approved transport arrangement or a completed ARCLIFT delivery."
 draft: false
+noindex: true
 ---
 
 A roll-forming lift purchase can contain several equipment boundaries with different parts and information providers: the forming machine, lifting assembly, base or chassis, feed equipment and agreed options. Compare support at those boundaries before relying on a general after-sales promise. The buyer needs to know who identifies an item, who supplies applicable information and which services remain to be arranged locally.

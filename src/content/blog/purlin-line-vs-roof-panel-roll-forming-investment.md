@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines with silver rollers stand beside loose roller shafts in a workshop."
 coverCaption: "A workshop investment starts with the exact product drawing and complete production route."
 draft: false
+noindex: true
 ---
 
 **Choose roof-panel roll forming when repeat accepted orders require weathering sheets and your business can supply the specified panel product. Enter purlin manufacture only when structural product engineering, section and hole schedules, acceptance responsibilities and a complete production route support that separate business. Buy purlins externally when those resources are absent.** A roof-sheet line is not a general-purpose machine for every metal component in a building.

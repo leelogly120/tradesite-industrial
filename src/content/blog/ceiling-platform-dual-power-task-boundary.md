@@ -9,6 +9,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad elevated work deck beneath steel roof members inside a building"
 coverCaption: "Reference photograph of a broad deck under roof steel. It cannot choose a power mode."
 draft: false
+noindex: true
 ---
 
 Decide the one task the second power mode must finish, and treat every other mode as a named fallback. A dual-power label does not finish a bay. Screen ARC-F20, ARC-F25, ARC-F31, or ARC-F35 only after the hall, the hours, and the charger are written down. Wider energy choices are in the [dual-power selection guide](/blog/dual-power-crawler-platform-selection/).

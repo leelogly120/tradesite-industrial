@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-coil-workshop-context.webp"
 coverAlt: "Several metal strip coils stand on separate supports beside blue workshop machinery."
 coverCaption: "Include the separate material positions and access space in the entry-system survey."
 draft: false
+noindex: true
 ---
 
 Keep a single decoiler when its complete change sequence fits the order schedule and the material-handling team can serve it reliably. Buy a coordinated coil-change system when repeated changes cause a measured delivery shortfall and a complete proposed entry system removes that loss. Compare the whole change from the last accepted panel of one coil to the first accepted panel of the next.

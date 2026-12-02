@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify the working envelope of a quoted roll-forming lift."
 draft: false
+noindex: true
 ---
 
 A folded-machine outline cannot describe every space question in a roll-forming lift purchase. The equipment on a separate carrier, the arrangement proposed for site movement, the supported position and the forming arrangement can contain different objects and boundaries. The buyer needs **a four-state envelope comparison for one actual offer**, not one convenient footprint copied across the whole project.

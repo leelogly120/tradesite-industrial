@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261030-vertical-deck.webp"
 coverAlt: "A tall red mesh work frame stands upright above a crawler base in a workshop yard."
 coverCaption: "Describe the wall working envelope separately from the floor landings required for transport."
 draft: false
+noindex: true
 ---
 
 Buy a construction hoist when the required result is delivering people or materials between designated building landings. Buy a ceiling or wall work platform when the crew needs an elevated working surface beside the installation task. Specify both packages when the job needs both results; one large deck does not combine them by default.

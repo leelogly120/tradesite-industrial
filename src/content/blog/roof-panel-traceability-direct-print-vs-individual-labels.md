@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261102-embossed-sheet-sample.webp"
 coverAlt: "Formed silver sheet samples with flat lanes and embossed ribs lie on a workshop floor."
 coverCaption: "Identify the flat, accessible faces on the real section before asking a marking supplier for samples."
 draft: false
+noindex: true
 ---
 
 Choose direct print when the project allows a retained mark and the chosen ink, panel finish and location pass the actual pack-to-receiving trial. Choose individual removable labels when the project requires a clean finish after identification and a label survives the handling route and peels cleanly from the agreed surface. If neither candidate passes, agree a different permitted location or marking system before buying equipment. Start with one representative lot and prove that the correct ID stays with each panel after the bundle is split.

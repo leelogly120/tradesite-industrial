@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets overlook uncovered steel roof framing and construction areas."
 coverCaption: "Use the metal fields and framing grid to coordinate distributed rooflight units or an accepted continuous daylight arrangement."
 draft: false
+noindex: true
 ---
 
 Choose distributed rooflight units when the daylight design demonstrates the required distribution at the actual work planes. Choose continuous strips when they serve the accepted aisle or building layout and the selected rooflight system permits that arrangement. Release metal-panel marks after the daylight layout and roof interfaces are coordinated. Equal translucent area is not proof of equal useful light. For work spread throughout the hall, evaluate distribution over that whole working layout; an aisle-oriented daylight band needs its own accepted result outside the aisle.

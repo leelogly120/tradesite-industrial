@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-coil-workshop-context.webp"
 coverAlt: "Metal coils on separate stands sit beside blue processing equipment and sheet offcuts in a workshop."
 coverCaption: "Coil preparation needs its own material, handling and identification scope before the former receives stock."
 draft: false
+noindex: true
 ---
 
 Buy accepted job-sized coils when mobile production is intermittent or your business lacks a supported preparation operation. Add a separately specified recoiling process when repeat requirements justify its equipment, people, handling and material-control costs. In both cases, obtain output coils within the actual receiving and feed equipment's approved envelope; a convenient order quantity alone does not define a compatible coil.

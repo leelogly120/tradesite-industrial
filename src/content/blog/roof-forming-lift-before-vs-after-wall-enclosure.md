@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-crawler-roof.webp"
 coverAlt: "A crawler lifting assembly stands beside an industrial building with exposed wall framing above partial cladding."
 coverCaption: "Exposed framing and completed cladding show two different building stages around the forming position."
 draft: false
+noindex: true
 ---
 
 Choose an internal or through-opening forming arrangement only when the main contractor commits to keeping its production, replenishment and removal routes available until the package is released. Choose an external forming or delivered-panel package when the building must close before that work finishes. Set this boundary before ordering the lift: a convenient opening during the survey is not a construction commitment.

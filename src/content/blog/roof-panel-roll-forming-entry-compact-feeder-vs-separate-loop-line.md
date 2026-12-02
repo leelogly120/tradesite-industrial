@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261103-sheet-roller-bed.webp"
 coverAlt: "Smooth silver rollers sit in a blue processing frame beside a side drive and workshop equipment."
 coverCaption: "Compare the complete entry footprint, material path and access space before selecting a compact or separate package."
 draft: false
+noindex: true
 ---
 
 Choose an actually offered compact feeder-straightener when it meets the accepted intermittent roof-panel feed duty and surface requirements at the lower complete installed and supported total. Choose separate straightening, buffering and feeding when the compact offer fails the required cycle or finish, or the qualifying separate package costs less over the same period. Give both bidders the same pre-punch/feed sequence, material programme, finished-panel acceptance and ownership period.

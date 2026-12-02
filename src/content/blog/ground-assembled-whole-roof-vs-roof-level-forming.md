@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-crawler-line-low.webp"
 coverAlt: "A blue forming line sits on a low red crawler structure with supports extended outside a workshop."
 coverCaption: "Locate sheet production within the accepted roof erection sequence before selecting its equipment."
 draft: false
+noindex: true
 ---
 
 **Choose ground assembly and a specialist whole-roof lift when the accepted erection design includes that route and the site can accommodate its complete assembly operation. Buy roof-level panel forming when the erected structure leaves a defined sheet-installation programme at height.** If the roof is lifted as a bare frame, retain the later cladding equipment in the budget. Moving structural assembly to ground level only removes the roofing tasks actually completed before the lift.

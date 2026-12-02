@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify operator sightlines or a safe control position."
 draft: false
+noindex: true
 ---
 
 A roll-forming lift purchase can leave an important question unanswered: **which task objects must the proposed control arrangement account for, and where are those objects obscured?** The machine raises a compatible roof-panel roll former. Its inlet, cutter, lifting assembly and roof receiver are different locations. A photograph of the whole system does not establish what a person can see from the position contemplated in an actual offer.

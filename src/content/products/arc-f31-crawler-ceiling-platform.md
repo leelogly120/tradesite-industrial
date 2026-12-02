@@ -1,63 +1,52 @@
 ---
-title: "ARC-F31 Crawler Large-Deck Ceiling Work Platform (31m Class)"
-description: "ARC-F31 large-deck catalog reference for the 31m class. Deck load and documents are confirmed on RFQ."
+title: "ARC-F31 Crawler Large-Deck Ceiling Platform (31m / 12×8m Deck)"
+description: "ARC-F31 31m crawler reverse ceiling work platform: 32.7m working height (31m platform), 12×8m expanded deck (96 m²), 2.2–3 t main SWL, 32–41.6 t deadweight."
 category: "Crawler Ceiling Platforms"
 specifications:
-  "Archived Height Class": "Catalog reference — confirm on RFQ; 31m class; project-specific confirmation required"
-  "Platform Envelope": "Historical reference — large-deck concept; final deck dimensions, extension and guard arrangement require review"
-  "Load Basis": "To be confirmed — crew, tools, materials, point loads and allowable distribution follow the approved load chart"
-  "Travel Mode": "Reference configuration — crawler travel concept; floor route, slope and movement restrictions require approval"
-  "Archived Power Basis": "Historical reference — electric or diesel options were recorded; final supply and controls are destination-specific"
-  "Floor Interface": "To be confirmed — wheel or track loads, support reactions, slab capacity and protection method"
-  "Final Confirmation": "Signed technical schedule, approved drawings and approved load chart"
+  "Max Working Height": "32.7 m (31.0 m platform height)"
+  "Main Deck Size": "12.0 × 3.0 m"
+  "Expanded Deck Size": "12.0 × 8.0 m (96 m²)"
+  "Main Deck SWL": "2.2–3.0 t"
+  "Extension Deck SWL": "0.3–0.5 t"
+  "Crew Capacity": "6–10 workers"
+  "Machine Deadweight": "Approx. 32–41.6 t"
+  "Power System": "380 V / 18 kW lift + 110 kW diesel"
 images:
-  - "/images/editorial/large-deck-steel-structure.webp"
-  - "/images/editorial/ceiling-platform-underside.webp"
-  - "/images/editorial/ceiling-platform-project-data.svg"
+  - "/images/equipment/buyer-20261103-raised-deck-hall.webp"
+  - "/images/equipment/buyer-20261029-deck-hall.webp"
+  - "/images/equipment/buyer-20261103-low-deck-workshop.webp"
 features:
-  - "Zone-by-zone review — height, outreach, underside geometry and task are mapped for every work area"
-  - "Load planning — people, tools, materials and point loads are listed before platform size is selected"
-  - "Floor-route control — slab capacity, joints, openings, slopes, clearances and protection method require review"
-  - "Editorial visual boundary — page images explain work context and do not prove a model-specific platform"
+  - "32.7 m max working height (31.0 m platform height) for stadiums, hangars & mega-halls"
+  - "12.0 × 8.0 m expanded hydraulic work deck (96 m²) for 6–10 workers and ceiling panels"
+  - "2.2–3.0 t main-deck safe working load (0.3–0.5 t extension SWL)"
+  - "Four heavy-duty hydraulic outriggers, tilt alarm, PLC & wireless remote control"
 faq:
-  - question: "Is ARC-F31 verified for a 31m working height?"
-    answer: "No. 31m is an archived source reference class. The actual platform height, outreach, deck, load distribution and movement limits require project-specific confirmation."
-  - question: "What project data is needed for a large-deck platform review?"
-    answer: "Send reflected ceiling plans, sections, work-zone heights, obstructions, floor route and slab data, openings and joints, task sequence, crew, tools, material loads, power and local access requirements."
-  - question: "Which documents define the final platform?"
-    answer: "The signed technical schedule, approved drawings, approved load chart, floor-route review and transport or packing data define the final configuration. Website visuals are not model evidence."
+  - question: "What venues require the 31 m ARC-F31 platform?"
+    answer: "Sports stadiums, aviation maintenance hangars, convention halls, and heavy power/industrial plants with 27–32 m ceiling truss heights."
+  - question: "What is the safe working load at 31 m platform height?"
+    answer: "Main deck (12×3 m) safe working load is 2.2–3.0 t, with side extensions (expanding to 12×8 m) rated separately at 0.3–0.5 t."
+  - question: "What safety features are included for 30 m+ overhead work?"
+    answer: "Heavy-duty four-point hydraulic outriggers, perimeter guardrails, tilt alarm, emergency lowering valve, and synchronized PLC / wireless remote controls."
+  - question: "How is ARC-F31 delivered to international sites?"
+    answer: "Shipped via break-bulk or flat-rack container with full stowed dimension drawings, unloading lifting points, and commissioning support."
 relatedProducts:
   - "arc-f25-crawler-ceiling-platform"
   - "arc-f35-crawler-ceiling-platform"
-  - "arc-c28-crawler-roll-forming-lift"
+  - "arc-c32-crawler-roll-forming-lift"
 date: 2026-07-25
 draft: false
 ---
 
-## Screen the 31m reference concept around obstructions and offset
+## 31m crawler large-deck ceiling platform for stadiums & mega-halls
 
-ARC-F31 is a 31m reference concept for an early question: do the higher work zones also introduce horizontal offset, structural obstructions, or access conflicts that change the route? It is not evidence of an exact platform. ARCLIFT acts as an integrated equipment supplier and limits its role to technical selection and supply coordination.
+**ARC-F31** reaches **32.7 m working height** (**31.0 m platform height**) with a full **12.0 × 8.0 m (96 m²)** expanding work deck, enabling large crews to install acoustic ceilings, catwalks, stadium lighting rigs, and steel roof liners safely without multi-week suspended scaffolding.
 
-Prepare sections through the most difficult zones instead of selecting from maximum clear height. Trusses, ducts, cranes, wall lines, and temporary works can control the discussion before any configuration is proposed.
+## Engineered for 30m+ indoor reach
 
-## Join geometry, floor, and task inputs
+- **Generous multi-crew capacity:** **12.0 × 3.0 m** main deck rated for **2.2–3.0 t** plus hydraulic side extensions (**0.3–0.5 t SWL**) accommodating **6–10 workers** and full panel stacks.
+- **High-rigidity crawler base:** Approx. **32–41.6 t** deadweight on heavy-duty crawler tracks with **110 kW diesel travel** and **380 V / 18 kW electric hydraulic lifting**.
+- **Comprehensive operator controls:** Four hydraulic outriggers, tilt alarm, emergency lowering, and wireless remote operation.
 
-The ARC-F31 configuration review changes with surveyed floor or ground bearing, indoor access to offset zones, clear height below trusses, mapped obstructions, the deck, crew, and tool basis, and rescue and local rules. Show horizontal demand, approach direction, travel corridor, slab transitions, work sequence, materials, and exclusion areas for each difficult zone.
+## Request an ARC-F31 quotation
 
-Send for screening:
-
-- Floor or ground bearing records across travel and setup positions
-- Indoor access route, staging area, turns, ramps, and temporary restrictions
-- Clear height, horizontal offset, underside structure, and obstructions
-- Deck, crew, and tool basis with materials and distribution assumptions
-- Rescue and local rules, isolation needs, task sequence, and competent reviewers
-
-## Do not infer reach around an obstruction
-
-The reference concept may not fit if an obstruction has no surveyed clearance, floor transitions cannot be reviewed, the approach direction is blocked, or rescue coverage is incomplete. Neither the visual nor the 31m label establishes reach, load, or movement.
-
-## Ask for an evidence-gap review
-
-The signed technical schedule and approved drawings control the final configuration. A configuration-specific approved load chart, floor-route review, and packing data would be required later. Ask ARCLIFT to review the surveyed sections and evidence gaps as a technical selection and supply partner.
-
-**Image disclosure:** Representative editorial image — not model-specific evidence. Each raster is an **AI-assisted editorial composite** depicting work context, and the diagram lists inputs; none proves ARC-F31 configuration or capability.
+Share your ceiling geometry, venue entry clearance, floor slab bearing data, and destination port. Standard factory reference specifications are listed above; final drawings and load chart are confirmed in your signed quotation package.

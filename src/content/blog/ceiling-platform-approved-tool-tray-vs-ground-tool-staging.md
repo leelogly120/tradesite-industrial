@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261030-deck-site-wide.webp"
 coverAlt: "A raised red deck sits beneath white framing in an industrial hall with a broad concrete work area in the foreground."
 coverCaption: "Map the ceiling task and the approved ground staging position before comparing interruptions for each work method."
 draft: false
+noindex: true
 ---
 
 **Buy a manufacturer-approved tool tray when frequent small-tool returns interrupt ceiling work and the exact accessory fits the offered platform, usable standing space and documented load limits. Choose ground tool staging when planned tool exchanges fit the work schedule or the tray conflicts with loading or clear access. Time one representative job and attach the actual tool list to both quotes. Apply identical workface restrictions and site controls to the two recorded sequences.**

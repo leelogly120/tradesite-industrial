@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-coil-workshop-context.webp"
 coverAlt: "Metal strip coils stand beside blue processing machinery, motors and sheet offcuts in a workshop."
 coverCaption: "Specify the incoming material condition separately from the forming-line and handling equipment."
 draft: false
+noindex: true
 ---
 
 **Buy input material meeting an agreed preparation requirement when demand is intermittent or the business lacks a supported internal preparation capability. Add an entry-leveling process only when investigation and representative trials show that it addresses the actual repeat production requirement, and the complete owned operation is justified. Keep the existing route when accepted output already meets the order.** A leveler is not a universal cure for roof-panel appearance complaints.

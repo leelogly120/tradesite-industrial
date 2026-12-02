@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-profiled-sheet-machine-outlet.webp
 coverAlt: "A ribbed silver sheet with repeated indentations extends from blue and orange machinery."
 coverCaption: "The visible formed section belongs in the product drawing; the roof assembly defines whether the sold sheet is a liner or a weather face."
 draft: false
+noindex: true
 ---
 
 Choose external weather-sheet production when your customers buy the outer panels of an approved roof assembly and your proposed line produces that defined product. Choose perforated acoustic liner production only when customers have specified the inner liner and its complete acoustic assembly, and supported liner orders pay for the additional material-processing, inspection and handling scope. When liner demand does not fund that separate business, buy the specified liner and keep the weather-sheet investment focused on its own orders.

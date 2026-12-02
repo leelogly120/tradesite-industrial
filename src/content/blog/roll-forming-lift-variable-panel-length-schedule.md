@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify mixed-length capability, automated sequences or production performance."
 draft: false
+noindex: true
 ---
 
 A maximum panel length does not describe a roof that needs several different products. The buyer needs a schedule showing which length belongs to which roof zone and which changes are still provisional. The useful output is a task-to-length requirement schedule that preserves the product differences without pretending to program the former or decide a production sequence.

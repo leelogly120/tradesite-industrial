@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-transport.webp"
 coverAlt: "Folded crawler lifting equipment carried on a low-bed trailer."
 coverCaption: "A shared machine's calendar includes transport between projects, as well as the periods when it produces panels."
 draft: false
+noindex: true
 ---
 
 **Share one forming package when the projects can use it sequentially and the transfer period fits between their committed windows. Investigate a second complete package when both sites need production at the same time. Buy a second lift alone only if the missing resource is the lift and the remaining production equipment is genuinely available.**

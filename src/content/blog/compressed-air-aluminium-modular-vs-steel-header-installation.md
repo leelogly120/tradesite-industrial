@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A lowered red work deck and gray lifting assembly stand on crawler tracks in a workshop."
 coverCaption: "Separate the pipe network and its support equipment from personnel access beneath the header."
 draft: false
+noindex: true
 ---
 **Choose a named modular aluminium compressed-air system when its documented service envelope fits the factory and the owner has committed drop changes that the offered connector system can complete within the released modification windows. Keep a specified steel system when the accepted service or plant standard requires it.** Where both qualify, compare the same installed, tested network with its actual supports, interfaces and future modification scope. Release the pipe-system selection before buying overhead access.
 

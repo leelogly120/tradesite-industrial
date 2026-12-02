@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled metal sheets overlook uncovered steel roof framing and construction areas."
 coverCaption: "Open framing and adjacent sheets provide the roof grid on which service zones and individual openings must be coordinated."
 draft: false
+noindex: true
 ---
 
 Group compatible roof services into designed zones when their actual routes, maintenance positions and drainage details support that arrangement. Keep distributed openings where the equipment functions or building layout require them. Commission coordinated alternatives before releasing metal panels, then buy the complete service and roof interfaces belonging to the selected layout. Choose the grouped option only after its service routes and working access are included; retain a justified distributed opening rather than forcing an incompatible service into the group.

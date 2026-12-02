@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Ribbed metal roof sheeting runs beside exposed framing, with loose sheet pieces in the foreground."
 coverCaption: "An existing-roof assessment defines retained and replaced zones before the buyer prices restoration or new-sheet production."
 draft: false
+noindex: true
 ---
 
 Choose a restoration coating when the responsible roof specialist accepts the existing roof for retention and defines a complete repair, detail-treatment and coating system for it. Choose panel replacement when that assessment requires renewal or the accepted project brief selects a new roof. Compare complete accepted solutions only where both qualify. A lower coating-material price cannot make an unsuitable retained roof into a restoration candidate.

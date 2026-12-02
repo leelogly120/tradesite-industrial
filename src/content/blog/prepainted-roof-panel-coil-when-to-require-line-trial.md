@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261102-wrapped-former.webp"
 coverAlt: "Protective wrapping covers part of a blue forming machine with orange housings."
 coverCaption: "Book the relevant material and tool set in the production trial before committing a bulk order."
 draft: false
+noindex: true
 ---
 
 Release repeat prepainted roof-panel coil through the agreed incoming checks when the received lot meets the material specification and the coil, panel section and tooling are covered by an existing production approval. Require a trial on the intended line and tooling before committing to a bulk order when the combination falls outside that approval or the prior production record is missing. First have the quality lead mark the changes against the previous approval and identify what traceable trial material the supplier must provide.

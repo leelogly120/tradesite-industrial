@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Metal strip coils on separate stands sit beside blue processing machinery, motors and sheet offcuts."
 coverCaption: "The coil-to-panel operation also needs a funded route for its finished sheets to reach the customer."
 draft: false
+noindex: true
 ---
 
 Buy a fleet of returnable racks for roof-panel deliveries when the customer can release empties on a predictable date, a carrier will bring them back and the proposed rack protects the panels through the actual delivery. Buy order-specific packaging for one-off sites or routes where the cost of recovering empties exceeds the value of reuse.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-wrapped-former.webp"
 coverAlt: "A blue forming line has a film-wrapped machine head and a long row of metal side plates."
 coverCaption: "Compare the complete production package against the finished roofing product, including each additional shaping stage."
 draft: false
+noindex: true
 ---
 
 **Buy a tile-effect production package when recurring orders support a defined roof product and the offer includes every process needed to make that product. Keep a conventional roof-panel line for its established sheet range and buy finished tile products when the additional market is occasional. Before ordering equipment, select the finished panel geometry and delivery format; a longitudinal roll former alone is not a complete answer to every tile-effect design.**

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-installation.webp"
 coverAlt: "A yellow upright work-basket assembly stands beside white wall panels and exposed factory framing."
 coverCaption: "Place the louvre opening and inside/outside work positions on the same wall elevation."
 draft: false
+noindex: true
 ---
 **Choose stationary louvres when the accepted normal-ventilation design requires a continuously open air path and the selected product meets its weather-exposure requirement. Choose an operable arrangement when the design requires closure or modulation and the offered complete assembly satisfies that duty.** Issue the airflow, exposure and operating sequence to the ventilation designer, then compare complete wall assemblies and their installation access. A larger nominal opening is not a substitute for the selected product's performance.
 

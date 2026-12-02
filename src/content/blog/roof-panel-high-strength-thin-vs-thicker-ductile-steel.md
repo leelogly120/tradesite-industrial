@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Metal coils sit on individual stands beside blue processing machinery."
 coverCaption: "Compare grade and thickness as a complete roof-product input rather than a metal-mass saving alone."
 draft: false
+noindex: true
 ---
 
 Choose only a designer-accepted profile, material and support combination. When both alternatives qualify, compare thin high-strength steel and a thicker ductile grade through forming, seam and detail work, accepted roof coverage and full installed cost. Buy the combination that meets the order and gives the better complete result. Establish product equivalence through the designer's accepted assembly and material schedule. Obtain the two accepted roof schedules before assigning a material-cost saving.

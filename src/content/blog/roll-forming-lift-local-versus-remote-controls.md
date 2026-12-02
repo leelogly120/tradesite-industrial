@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot list control functions."
 draft: false
+noindex: true
 ---
 
 Count stations before you count functions. A local station and a remote station are two scopes until a sheet says which functions exist at each. "Full remote" is not a function list. Screen the height class while the list is blank. The wider control boundary is in the [electrical interface guide](/blog/roll-forming-line-electrical-control-interfaces/). Where a person may stand is discussed in the [remote-control safety guide](/blog/remote-control-aerial-platform-safety-planning/).

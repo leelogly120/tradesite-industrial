@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-wall-access-frame.webp"
 coverAlt: "An orange crawler-mounted access frame provides vertically arranged work positions beside a factory wall."
 coverCaption: "The wall system determines which support, panel and finishing positions need personnel access."
 draft: false
+noindex: true
 ---
 
 **Price directly mounted acoustic panels when the accepted product and assessed existing wall support that route. Buy a complete framed lining when the released design requires its support geometry, cavity or finished wall arrangement.** Compare substrate work, new construction and room handback together. An access platform is purchased for the retained installation tasks, not as a substitute for the wall-system decision.

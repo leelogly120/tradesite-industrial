@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-low-deck-workshop.webp"
 coverAlt: "A lowered red deck and gray lift assembly stand beneath a dark workshop roof lining and crane."
 coverCaption: "Price access against the lighting work actually retained by the accepted renewal design."
 draft: false
+noindex: true
 ---
 
 **Choose a documented compatible retrofit when the assessed retained lighting assets can deliver the accepted design with the nominated upgrade. Buy complete renewal when the required layout, controls or equipment condition calls for a different system.** Compare the complete elevated campaign, including installation, specialist checks, removal and building handback. Fitting counts alone do not determine the access investment.

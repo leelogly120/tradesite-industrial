@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-long-roof-panels.webp"
 coverAlt: "Long parallel metal roof ribs extend toward distant workers beneath a grey sky."
 coverCaption: "Plan panel supply around complete accepted roof runs and their actual handover boundaries."
 draft: false
+noindex: true
 ---
 
 Choose one concentrated re-roofing campaign when the owner can release the required areas and the contractor has the complete resources to finish the accepted roof scope within that shutdown. Choose phased forming only when each phase has a defined roof-completion boundary, a supported supply route and fully priced recurring mobilisation. Keep delivered panels available as a separately quoted option where a phase cannot support its own site-production package.

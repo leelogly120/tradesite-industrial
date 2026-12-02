@@ -9,6 +9,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad elevated work deck beneath steel roof members inside a building"
 coverCaption: "Reference photograph of a broad deck under roof steel. It cannot show an inspection report."
 draft: false
+noindex: true
 ---
 
 An inspection is in this purchase only when the offer names who examines the deck, what the report contains, and what is excluded. A catalog class is not an inspection, and a handover photo is not a report. Screen ARC-F20, ARC-F25, or ARC-F31 while those three lines are open. What the site records at acceptance is in the [site acceptance guide](/blog/crawler-ceiling-platform-site-acceptance-records/). The deck choice itself stays in the [under-ceiling buyers guide](/blog/crawler-under-ceiling-platform-buyers-guide/).

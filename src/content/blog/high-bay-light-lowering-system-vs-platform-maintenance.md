@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A red broad work deck is raised beneath white roof framing above its crawler base and supports."
 coverCaption: "The retained overhead tasks determine which personnel-access resources remain after a lighting-maintenance redesign."
 draft: false
+noindex: true
 ---
 
 **Buy a light-lowering system when the actual fixture and building arrangement accept it, the floor retains a usable lowering/service zone, and recurring fixture work justifies the complete installation and support cost. Retain fixed fittings with platform-based maintenance when an accepted platform route serves the tasks more effectively.** Include access to the lowering mechanism and other overhead assets in either decision. Moving the light does not move every maintenance task to the floor.

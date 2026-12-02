@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-raised-deck-hall.webp"
 coverAlt: "A raised red broad deck stands beneath white steel roof members above a crawler base and supports."
 coverCaption: "Allocate access to the actual installation, connection and acceptance stages of the ceiling package."
 draft: false
+noindex: true
 ---
 
 **For a heated or chilled ceiling, buy the coordinated panel, connection, inspection and commissioning package specified by the responsible designers. For a passive ceiling, price the accepted support and finish work without importing an active system's duties.** Allocate platform occupation to those actual stages. A ceiling-area rate that stops at visible panel placement is incomplete when the contract also requires an operating building-services system.

@@ -1,29 +1,34 @@
 ---
-title: "ARC-T18 Vehicle-Mounted Roof Panel Roll Former Lift (18.5m Class)"
-description: "ARC-T18 truck-mounted lift for roof-panel and standing-seam formers. 18.5m catalog height class. Confirm chassis and site data on RFQ."
+title: "ARC-T18 Truck-Mounted Roof Panel Roll Former Lift (18.5m / 8 t)"
+description: "ARC-T18 18.5m truck-mounted high-altitude roll forming lift: 8 t load (15 t option), 9.5×2.3×1.7m upper module, 13.6 t weight, fits 9.6m 8×4 truck chassis."
 category: "Truck-Mounted Roll Forming Lifts"
 specifications:
-  "Archived Height Class": "Catalog reference — 18.5m class; platform load and transport confirm on RFQ"
-  "Platform load": "Confirm on RFQ"
-  "Transport size": "Confirm on RFQ"
-  "Chassis included": "Confirm on RFQ"
+  "Max Lifting Height": "18.5 m (cutter outlet datum)"
+  "Rated Lifting Capacity": "8 t standard (up to 15 t option)"
+  "Panel Output Radius": "≤ 5,000 mm"
+  "Sheet Thickness": "0.3–1.0 mm (PPGI / GI / Aluminum)"
+  "Electric Lifting Power": "380 V, 50 Hz, 15 kW (SUNNY pump)"
+  "Upper Dimensions (w/ former)": "9.5 × 2.3 × 1.7 m (L×W×H)"
+  "Upper Lift Weight": "Approx. 13.6 t (excl. truck & former)"
+  "Recommended Chassis": "9.6 m 8×4 truck chassis"
 images:
-  - "/images/editorial/truck-site-roll-forming-lift.webp"
-  - "/images/editorial/crawler-truck-selection-matrix.svg"
-  - "/images/editorial/roof-level-workflow.svg"
+  - "/images/equipment/buyer-20261027-truck-roof.webp"
+  - "/images/equipment/coil-real-cover.webp"
+  - "/images/equipment/buyer-20261031-container-rear.webp"
 features:
-  - "Vehicle-mounted equipment layout for a compatible roof-panel roll former"
-  - "18.5m catalog height class for RFQ screening"
-  - "Chassis inclusion, transport size, and platform load confirmed on RFQ"
+  - "18.5 m vertical cutter-outlet height covering 4–18.5 m roof eave installations"
+  - "8 t standard capacity (15 t heavy-duty option) with 15 kW SUNNY internal gear pump"
+  - "Compact 9.5 × 2.3 × 1.7 m upper module (approx. 13.6 t) fits standard 9.6 m 8×4 trucks"
+  - "OD 160 mm 42CrMo outrigger cylinders, Huntsman seals, PLC & wireless remote"
 faq:
-  - question: "Is ARC-T18 an 18.5m catalog model I can enquire on?"
-    answer: "Yes. 18.5m is the published catalog height class for ARC-T18. Exact working height, outreach, and allowable loads are confirmed in the quotation package."
-  - question: "Does truck-mounted mean the unit is road-legal in my country?"
-    answer: "Not automatically. The phrase describes a vehicle-mounted equipment arrangement. Chassis selection, axle distribution, registration, and permits depend on the destination and are reviewed with your RFQ data."
-  - question: "Can you include the truck chassis?"
-    answer: "Sometimes the lift module ships for a destination chassis, and sometimes a chassis can be included. Say chassis included yes, no, or unsure in the RFQ so the supply scope is clear before pricing."
-  - question: "What documents come with a serious quote?"
-    answer: "Typically a technical schedule, general-arrangement drawings, and load or interface information matched to the proposed configuration. Ask for the document list when you submit the RFQ."
+  - question: "What truck chassis fits the ARC-T18 upper lift module?"
+    answer: "ARC-T18 is engineered for a standard 9.6 m 8×4 commercial truck chassis (both high- and low-rail frames compatible). We supply mounting drawings for local installation or complete truck builds."
+  - question: "How much does the upper lifting platform weigh?"
+    answer: "The hydraulic lifting platform weighs approximately 13.6 t excluding the truck chassis and roll forming machine."
+  - question: "Can ARC-T18 ship without the truck chassis?"
+    answer: "Yes. Shipping only the 9.5 × 2.3 × 1.7 m upper lift assembly saves substantial sea freight and avoids vehicle import/emission homologation issues in your destination country."
+  - question: "Which roof panel roll formers are compatible?"
+    answer: "Compatible with 760, 820, 470 standing-seam and 840/900 trapezoidal formers (0.3–1.0 mm sheet) using motor-reducer drive and hydraulic shear."
 relatedProducts:
   - "arc-t12-truck-mounted-roll-forming-lift"
   - "arc-t25-truck-mounted-roll-forming-lift"
@@ -32,20 +37,17 @@ date: 2026-07-25
 draft: false
 ---
 
-## Enquire on the 18.5m catalog height class
+## Industry-standard 18.5m truck-mounted high-altitude roll forming lift
 
-ARC-T18 is a vehicle-mounted catalog model for contractors and importers who need to raise a compatible roof-panel or standing-seam roll former toward an 18.5m-class roof outlet. Start here when the site favors a truck route. This catalog reference supports selection. It does not publish an axle load, a registration outcome, or a working envelope.
+**ARC-T18** is the proven workhorse of vehicle-mounted roof-panel roll forming lifts. Delivering **4–18.5 m vertical cutter-outlet reach** and **8 t standard lifting capacity** (with heavy-duty options up to 15 t), it fits cleanly on a **9.6 m 8×4 truck chassis** so roofing contractors can move rapidly between PEB factories, warehouses, and commercial buildings.
 
-## Chassis-and-route inputs for the quote
+## Core specifications & engineering details
 
-Send destination road and chassis rules, travel and working envelopes, outriggers and ground bearing, the transport route, panel run-out, and approval documents. Add building height, panel profile, machine mass, coil data if a coil is handled, whether the chassis is included, the destination port, and the timeline.
+- **Compact road-ready envelope:** Upper assembly measures **9.5 × 2.3 × 1.7 m** (after roll former mounting) with an approximate **13.6 t** deadweight (excl. truck & former).
+- **Reliable hydraulic heart:** Powered by a **380 V / 15 kW SUNNY internal gear pump** (voltage customizable to 415 V / 440 V / 60 Hz) with onboard electrical control box.
+- **Durable outrigger stability:** OD 160 mm outrigger cylinders featuring quenched 42CrMo piston rods (115 mm) and imported Huntsman seals.
+- **Complete or upper-module export:** Buy as a ready-to-drive unit or import the upper hydraulic module to mount onto your local 8×4 truck.
 
-The configuration may change after those road-route constraints are reviewed. This arrangement may not fit if the route, setup ground, or site entry cannot be established for the marked work zones.
+## Request an ARC-T18 quotation
 
-The signed technical schedule and approved drawings control the final configuration.
-
-ARCLIFT acts as an integrated equipment supplier. Ask ARCLIFT to review the chassis-and-route assumptions before anyone treats this page as permission to travel or work.
-
-**Image disclosure:** Representative editorial image — not model-specific evidence. The **AI-assisted editorial composite** shows the truck-mounted equipment family, not a specific ARC-T18 vehicle.
-
-Request a quote for ARC-T18 with the eight inputs on the contact form, WhatsApp +86 15515922444, or leelogly120@gmail.com.
+Tell us whether you need the complete vehicle or upper lift module only, your roll former weight/profile, destination port, and local power supply. Standard factory reference specifications are listed above; final build drawings and load chart are confirmed in your signed quotation package.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-roof-panels.webp"
 coverAlt: "Long straight roof panels extend across a building beside a worker near the roof edge."
 coverCaption: "Keep the specified roof-panel identity connected to the future attachment design."
 draft: false
+noindex: true
 ---
 
 **Choose the standing-seam roof system and its documented attachment combination before ordering the roll-forming tooling for a solar project. Keep the specified seam geometry, material and closure condition through production. Accept a different profile only when the roof and solar designers approve a complete revised solution.** A cheaper tool set is not a saving if it breaks the mounting design on which the project depends.

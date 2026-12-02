@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261030-line-frame.webp"
 coverAlt: "Rows of roller shafts pass between upright gray frame plates on a workshop machine bed."
 coverCaption: "Read the shaft-support arrangement together with the forming features across the panel."
 draft: false
+noindex: true
 ---
 
 Shortlist two-sided shaft support for wide, centrally ribbed panel work requiring forming across the sheet. Consider a cantilever proposal for the lighter edge-forming duty and width range its designer supports; on a dual-head line, identify each head's actual shaft support. Mark the left-edge, central and right-edge features on the section drawing first, then select the stand arrangement and reserve its complete tool-removal space. An open side is useful access only when the machine still makes the whole required section.

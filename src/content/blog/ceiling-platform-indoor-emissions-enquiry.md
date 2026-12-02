@@ -9,6 +9,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad elevated work deck beneath steel roof members inside a building"
 coverCaption: "Reference photograph of a broad deck under roof steel. It cannot show the hall's air rule."
 draft: false
+noindex: true
 ---
 
 If the hall cannot take exhaust, do not shortlist a combustion mode. Record the air rule before you read a dual-power label. The rule is a building fact. The mode is a line on an offer. The [dual-power selection guide](/blog/dual-power-crawler-platform-selection/) compares energy sources. This page is only the air row you attach before that comparison, and the deck shortlist still belongs in the [under-ceiling buyers guide](/blog/crawler-under-ceiling-platform-buyers-guide/).

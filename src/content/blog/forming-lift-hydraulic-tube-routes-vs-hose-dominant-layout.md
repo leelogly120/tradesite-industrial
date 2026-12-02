@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
 coverAlt: "A long blue forming machine rests on a low red crawler lifting structure with deployed support feet in a factory yard."
 coverCaption: "Name the lift and former separately before comparing the hydraulic routing supplied with the complete equipment."
 draft: false
+noindex: true
 ---
 
 Choose a provider-designed tube-dominant hydraulic package for stable fixed runs when its supported installation and formed-tube replacement route fit your fleet. Choose an accepted hose-dominant package when real movement, vibration isolation or constrained routing makes flexibility valuable and the complete protected route remains inspectable and replaceable. Keep the flexible transitions required by the machine design in either offer. Give both bidders the same forming-lift duty, ownership period and delivery condition. Choose the lower complete supported total among layouts that meet those requirements.

@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify the scope or price of any tendered equipment package."
 draft: false
+noindex: true
 ---
 
 A roll-forming lift tender can invite useful alternatives and still require a comparable base offer. The difficulty begins when a bidder's attractive option quietly replaces the task used by everyone else. The buyer needs **a response sheet that separates the required task, base proposal and changed alternative**, including what the project would have to provide if the alternative were adopted.

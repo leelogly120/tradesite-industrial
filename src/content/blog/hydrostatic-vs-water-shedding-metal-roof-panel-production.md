@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Silver ribbed roofing adjoins an open strip of roof framing with loose sheet pieces in the foreground."
 coverCaption: "Roof covering meets open framing. Use the complete roof design and its water-management duty to qualify the panel order."
 draft: false
+noindex: true
 ---
 
 Buy tooling for a water-barrier roof panel only when the designer's specified exposure and accepted assembly evidence cover the exact product your line will make. Choose a water-shedding panel package for roofs designed to drain under that system's conditions. Select on the roof's duty before comparing seam styles or forming machinery.

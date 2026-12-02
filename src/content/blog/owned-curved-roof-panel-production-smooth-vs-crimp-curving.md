@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Long blue forming-machine beds stand in a workshop with loose roller shafts beside them."
 coverCaption: "Keep the section-forming equipment and the purchased longitudinal-curving process as separate production stages."
 draft: false
+noindex: true
 ---
 
 Choose smooth curving when the accepted roof product requires a smooth finished appearance and the proposed cell supports its actual material and longitudinal geometry. Choose crimp curving when the product authority accepts the crimped appearance and the machine supports the specified product and curve. If both cells pass the specified panel trial and dispatch requirements for the same accepted dated workload, choose the lower complete cost over the owner's fixed comparison period. Where their eligible order books differ, allocate demand by accepted process before funding capacity.

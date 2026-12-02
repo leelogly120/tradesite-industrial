@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-wrapped-former.webp"
 coverAlt: "A blue and orange forming line has protective wrapping around its cutting head in a workshop."
 coverCaption: "Metal forming is one complete production route to price beside the separate fibre-cement plant proposal."
 draft: false
+noindex: true
 ---
 
 Choose metal roll forming when accepted metal-panel orders and a complete coil-to-delivery plan justify the investment. Fund a fibre-cement roofing-sheet plant only when its own accepted orders support qualified local raw materials and the site can house wet sheet production, process-water facilities, curing stock and cured-product release. Buy finished fibre-cement sheets when that operating organisation is absent. Commission raw-material and pilot-sheet work before fixing the cement-plant proposal.

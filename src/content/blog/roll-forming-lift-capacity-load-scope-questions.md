@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building framing with coils visible at ground level"
 coverCaption: "Reference photograph of elevated forming apparatus beside building steelwork. It does not verify height, lifting capacity, an approved feed route or active production."
 draft: false
+noindex: true
 ---
 
 A forming-lift capacity statement needs to identify the load it describes. The forming machine, connecting equipment and any proposed accessories can belong to different commercial lines while forming one physical assembly for review. Before comparing a headline load label, ask what the quoted statement includes and which configuration, position and height conditions it covers.

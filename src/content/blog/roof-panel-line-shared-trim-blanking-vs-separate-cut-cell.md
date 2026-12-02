@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261102-embossed-panel-outlet.webp"
 coverAlt: "Formed silver sheet with deep parallel ribs projects from blue and orange shop equipment."
 coverCaption: "Reserve production time for accepted roof panels before offering any of the line's available coil and machine time to trim blanks."
 draft: false
+noindex: true
 ---
 
 Choose shared trim blanking when the roof-panel schedule has a dependable window for making compatible blanks and the folder accepts the shared output. Buy a separate cut-to-length cell when stock differs or trim orders compete with protected panel time. Send both bidders the same dated roof and trim schedules, with the latest release time for each.

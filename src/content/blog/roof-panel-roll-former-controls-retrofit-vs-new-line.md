@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-forming-line-truck.webp"
 coverAlt: "Long forming equipment sits above a truck inside a workshop beneath overhead cranes."
 coverCaption: "Renewal decisions cover the complete existing line and its operating arrangement."
 draft: false
+noindex: true
 ---
 
 Choose a defined controls retrofit when the existing line produces the required panels, its mechanical condition supports continued use, and a competent provider offers an integrated renewal with documented acceptance. Choose a replacement line when the required product, mechanical condition or complete renewal cost makes retaining the old equipment unattractive. If the problem is not yet diagnosed, commission a documented assessment before ordering either option.

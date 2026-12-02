@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-folded.webp"
 coverAlt: "A green crawler-mounted machine has its broad deck folded low and a separate side boom extended, with tracks and support legs visible outside a building."
 coverCaption: "Request separate documented dimensions for transport, entry and the supported work positions inside the building."
 draft: false
+noindex: true
 ---
 
 Choose a compact doorway-entry platform when it can traverse the complete occupied-building route and serve the actual overhead tasks. Buy a specialist crane-in package only when the proposed machine is suitable for transfer, the building can receive it, and the price covers a feasible exit as well as entry. Compare the completed work and restored building on both routes.

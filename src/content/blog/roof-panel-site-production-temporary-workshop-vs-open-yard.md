@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines and loose roller shafts occupy a metal-clad workshop."
 coverCaption: "A production enclosure must accommodate the complete material and equipment route, including space beyond the forming frame."
 draft: false
+noindex: true
 ---
 
 **Buy or rent a temporary production workshop when a finite project's accepted forming, stock and transfer arrangements need that enclosure and the complete enclosed route beats the accepted alternatives. Retain an open-yard arrangement when its documented environmental scope and available work windows serve the project. Buy finished panels when neither site-production route earns its full establishment and removal cost.** A shelter purchase does not make the receiving roof available in all conditions.

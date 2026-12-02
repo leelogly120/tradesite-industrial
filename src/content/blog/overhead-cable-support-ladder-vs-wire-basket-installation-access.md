@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-ceiling-interface.webp"
 coverAlt: "A red mesh platform is viewed from below beside white steel roof members, with people visible through the mesh."
 coverCaption: "Locate the crew beside each accepted cable-support work point, including the roof members restricting approach."
 draft: false
+noindex: true
 ---
 
 Choose the named cable ladder on a route segment when it alone meets the actual cable load at the available support positions. Choose a named wire basket in a branch-intensive area when its rated package also meets the cable and environmental requirements and its actual bends, drops, supports and installation positions give the lower complete cost. If both packages qualify on a straight run, compare their complete installed offers for that segment. Use both types where different segments justify them; neither category name replaces the product's load and span data.

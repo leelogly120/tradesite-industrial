@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-profiled-sheet.webp"
 coverAlt: "Long silver-coloured profiled sheet spanning rollers in a blue workshop forming line."
 coverCaption: "Define the product features and release criteria before choosing measurement equipment."
 draft: false
+noindex: true
 ---
 
 **Use traceable batch inspection when the agreed quality plan permits sampling, the process is stable, and suspect production can be contained before dispatch. Add validated inline measurement when repeated measurable defects and the cost of detecting them late justify the complete installed system. Retain the inspections that the inline equipment does not cover.** A live measurement screen is not a substitute for a defined product-release decision.

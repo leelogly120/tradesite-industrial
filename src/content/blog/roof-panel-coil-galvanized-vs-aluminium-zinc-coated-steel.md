@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Coils on separate stands sit behind blue processing equipment in a workshop."
 coverCaption: "The coil purchase defines the metallic-coated substrate entering the panel process."
 draft: false
+noindex: true
 ---
 
 Buy the metallic-coated steel specified for the accepted roof system and exposure. Compare galvanized and aluminium-zinc alloy-coated alternatives only after the roof designer and material supplier accept both for the intended duty. Then choose a qualified forming route at the better complete accepted-panel cost. Keep the exact metallic coating in the purchase description even when the roof receives a coloured topcoat. Release a complete substrate-and-accessory schedule before committing the coil lot.

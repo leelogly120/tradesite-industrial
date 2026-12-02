@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
 coverAlt: "A blue forming line sits above a low red crawler base with extended supports beside an industrial building."
 coverCaption: "Identify the forming line and its carrier separately. The carrier pictured here is a crawler."
 draft: false
+noindex: true
 ---
 
 Buy a containerized roof-panel plant when repeated contracts require the forming equipment to work inside a purpose-designed enclosure and the bidder can show how coil, personnel, spares and panels pass through it. Buy an open trailer roll former when the offered machine suits the site's operating conditions, the crew can reach its service points and a compatible towing arrangement is available. Compare a complete production day at the destination before deciding which package to tow or deliver.

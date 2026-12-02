@@ -1,78 +1,96 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import EquipmentDiagram from '../../components/EquipmentDiagram.astro';
 import { getCollection } from 'astro:content';
 import GuideLinks from '../../components/GuideLinks.astro';
 import { getGuideLinks } from '../../lib/guide-navigation';
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
 const stadiumGuides = getGuideLinks(['stadium-ceiling-access-platform-planning', 'ceiling-platform-overhead-clearance-survey', 'large-deck-crawler-platform-work-zone-layout'], await getCollection('blog'));
 ---
 
 <BaseLayout
-  title="Stadium Ceiling Access & Roof Panel Lift Platforms"
-  description="Plan stadium ceiling access and roof-panel lift work around zones, bearing, route, clearance, and recovery evidence before reviewing a crawler platform."
+  title="Stadium Ceiling Access & High-Reach Roof Lift Platforms"
+  description="31m–36.7m crawler large-deck ceiling platforms (ARC-F31 / ARC-F35, 12×8m deck) and 32m roof-forming lifts (ARC-C32) for stadiums, sports arenas, and convention halls."
+  ogImage="/images/equipment/buyer-20261029-deck-hall.webp"
   transparentNav={false}
 >
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: 'Applications', item: `${siteUrl}/applications/` },
+      { '@type': 'ListItem', position: 3, name: 'Stadium & Arena', item: `${siteUrl}/applications/stadium/` },
+    ],
+  })} />
+
   <section class="hero-banner application-hero">
-    <div class="overline">Stadium & arena task</div>
-    <h1>Stadium roof and under-ceiling access platforms</h1>
-    <p>Map the ceiling task, event window, route, support conditions and recovery method before discussing a large-deck crawler platform concept.</p>
+    <div class="overline">Stadiums · Sports Arenas · Exhibition Centers</div>
+    <h1>Stadium Roof Forming &amp; 31m–36.7m Under-Ceiling Access</h1>
+    <p>Span wide overhead trusses with a 12×8 m (96 m²) tracked work deck for acoustic ceilings, lighting rigs, and catwalk installation — plus 31–32 m roof-level panel forming.</p>
   </section>
 
   <section class="sec">
     <div class="application-intro">
       <div>
-        <h2>Screen the venue before the equipment reference</h2>
-        <p>Stadium work may involve acoustic panels, lighting grids, services and periodic inspection across a large plan area. The route, field or concourse bearing, roof geometry, event calendar and safe recovery method determine whether a crawler platform concept deserves further review.</p>
-        <p>ARCLIFT is a technical selection and supply partner, not the venue designer or work-method approver. The project team must confirm reachable work zones, proposed deck task and load, stabilising approach, floor protection, exclusion zones and local work-at-height requirements.</p>
+        <h2>Eliminate weeks of suspended birdcage scaffolding</h2>
+        <p>Large-span stadiums and convention halls typically require overhead work at <strong>25 m to 36 m</strong> beneath curved steel trusses — installing acoustic baffles, fire suppression, broadcast lighting, and roof liners. Conventional scaffolding blocks the arena floor for weeks and multiplies labor hours.</p>
+        <p>ARCLIFT's <strong>ARC-F31 (32.7 m working height)</strong> and <strong>ARC-F35 (36.7 m working height)</strong> elevate a <strong>12.0 × 3.0 m</strong> main deck expanding hydraulically to <strong>12.0 × 8.0 m</strong>, enabling 6–10 installers to complete entire truss bays per setup with electric 380 V / 18 kW lifting and diesel crawler mobility.</p>
+        <p>For exterior long-span curved or standing-seam roof sheets up to 32 m eave height, pair your project with <strong>ARC-C32</strong> (31–32 m crawler roll forming lift) or <strong>ARC-T31</strong> (31 m truck-mounted lift).</p>
       </div>
-      <div class="application-diagram">
-        <EquipmentDiagram family="ceiling" compact />
-      </div>
+      <figure class="application-photo">
+        <img src="/images/equipment/buyer-20261029-deck-hall.webp" width="1600" height="1067" alt="Crawler large-deck ceiling platform raised to steel roof trusses inside a large-span hall" loading="eager" />
+        <figcaption>Tracked 12×8 m large-deck ceiling platform positioned directly beneath wide-span roof trusses.</figcaption>
+      </figure>
     </div>
   </section>
 
   <section class="sec sec--gray">
-    <div class="sec__header reveal">
-      <div class="sec__overline">Reference concepts</div>
-      <h2 class="sec__title">REVIEW THE WORK ZONES AND EVIDENCE</h2>
+    <div class="sec__header">
+      <div class="sec__overline">Recommended High-Reach Models</div>
+      <h2 class="sec__title">Models Engineered for 30m+ Stadium Venues</h2>
     </div>
     <div class="application-reference-grid">
       <div class="reference-card">
-        <h3>ARC-F35 — Reference concept</h3>
-        <p>Review the recorded evidence limits before discussing a configuration. The concept does not demonstrate stadium suitability, reach, platform geometry or transport capability.</p>
-        <a href="/products/arc-f35-crawler-ceiling-platform/" class="btn btn--outline-blue">View reference →</a>
+        <h3>ARC-F31 — 32.7 m Working Height</h3>
+        <p><strong>31.0 m platform height · 12×8 m deck · 2.2–3.0 t main SWL.</strong> Ideal for mid-to-large sports arenas, exhibition centers, and indoor stadiums (32–41.6 t deadweight).</p>
+        <a href="/products/arc-f31-crawler-ceiling-platform/" class="btn btn--outline-blue">View ARC-F31 specs →</a>
       </div>
       <div class="reference-card">
-        <h3>ARC-F31 — Reference concept</h3>
-        <p>This is a separate reference entry, not a proven smaller substitute for another concept. Compare configuration-specific documents before making an access or support decision.</p>
-        <a href="/products/arc-f31-crawler-ceiling-platform/" class="btn btn--outline-blue">View reference →</a>
+        <h3>ARC-F35 — 36.7 m Working Height</h3>
+        <p><strong>35.0 m platform height · 12×8 m deck · 1.2–3.0 t height-segmented SWL.</strong> Ultra-high reach with 120 kW diesel crawler undercarriage and cylinder-expanded deck.</p>
+        <a href="/products/arc-f35-crawler-ceiling-platform/" class="btn btn--outline-blue">View ARC-F35 specs →</a>
+      </div>
+      <div class="reference-card">
+        <h3>ARC-C32 — 31–32 m Roof Forming Lift</h3>
+        <p><strong>8 t full-stroke capacity · 2×15 kW pumps · Optional 5 t crane.</strong> Forms continuous standing-seam roof sheets straight at high stadium perimeter eaves.</p>
+        <a href="/products/arc-c32-crawler-roll-forming-lift/" class="btn btn--outline-blue">View ARC-C32 specs →</a>
       </div>
     </div>
   </section>
 
-  <div class="application-guides"><GuideLinks id="stadium-guides" title="Connect the event window to the work area" introduction="Start with stadium access planning, then examine overhead clearance and the proposed work-zone layout." links={stadiumGuides} /></div>
+  <div class="application-guides"><GuideLinks id="stadium-guides" title="Stadium access & work-zone planning guides" introduction="Review venue entry clearance, floor slab spreader mats, and overhead truss work-zone layouts." links={stadiumGuides} /></div>
 
   <section class="cta">
-    <h2>PREPARE A STADIUM WORK-ZONE BRIEF</h2>
-    <p>Share a non-sensitive outline of the ceiling task, work windows and access constraints for a configuration evidence review.</p>
-    <a href="/contact/" class="btn--white">Send project inputs →</a>
+    <h2>Request Stadium Platform Drawings &amp; Floor Reactions</h2>
+    <p>Send your venue truss height, gate dimensions, and slab bearing requirements. We provide stowed dimensions, load charts, and outrigger reactions within 24 hours.</p>
+    <a href="/contact/?request=quote" class="btn--white">Request Technical Package →</a>
   </section>
+
   <style>
-    .application-hero { background-image: radial-gradient(circle at 82% 25%, rgba(37,99,235,.34), transparent 32%), linear-gradient(120deg,#071426,#0f2b52 58%,#164a8a); }
-    .application-intro { display:grid; grid-template-columns:minmax(0,1fr) minmax(320px,.85fr); gap:clamp(32px,5vw,72px); max-width:1200px; margin:0 auto; align-items:center; }
-    .application-intro > *, .application-diagram { min-width:0; }
-    .application-intro h2 { margin:0 0 20px; font-size:clamp(28px,3vw,38px); line-height:1.15; }
-    .application-intro p, .reference-card p { color:#475569; font-size:16px; line-height:1.8; }
+    .application-hero { background-image: linear-gradient(120deg,#0b2636,#123b50 58%,#1d546f); }
+    .application-intro { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(300px,.95fr); gap:clamp(32px,5vw,64px); max-width:1200px; margin:0 auto; align-items:center; }
+    .application-intro h2 { margin:0 0 18px; font-size:clamp(26px,3vw,36px); line-height:1.15; color:#123b50; }
+    .application-intro p, .reference-card p { color:#475569; font-size:16px; line-height:1.75; }
     .application-intro p { margin:0 0 16px; }
-    .application-reference-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; max-width:1000px; margin:0 auto; }
-    .reference-card { padding:32px; background:#fff; border-radius:16px; border:1px solid #e2e8f0; }
-    .reference-card h3 { margin:0 0 12px; font-size:20px; }
+    .application-photo { margin:0; background:#eaf0f3; border-bottom:4px solid #dc681c; }
+    .application-photo img { width:100%; height:auto; display:block; object-fit:cover; }
+    .application-photo figcaption { padding:10px 14px; font-size:13px; color:#526570; }
+    .application-reference-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; max-width:1200px; margin:0 auto; }
+    .reference-card { padding:26px; background:#fff; border-radius:8px; border:1px solid #d7e0e5; border-top:3px solid #dc681c; display:flex; flex-direction:column; }
+    .reference-card h3 { margin:0 0 12px; font-size:20px; color:#123b50; }
     .reference-card p { margin:0 0 20px; font-size:15px; }
-    .application-guides { max-width:1000px; margin:0 auto; padding:1rem 24px; }
-    @media (max-width:768px) {
-      .application-hero { padding-top:124px; }
-      .application-intro, .application-reference-grid { grid-template-columns:minmax(0,1fr); }
-      .application-intro > *, .reference-card { min-width:0; }
-    }
+    .reference-card .btn { margin-top:auto; align-self:flex-start; }
+    .application-guides { max-width:1200px; margin:0 auto; padding:1rem 24px; }
+    @media (max-width:850px) { .application-intro, .application-reference-grid { grid-template-columns:1fr; } }
   </style>
 </BaseLayout>

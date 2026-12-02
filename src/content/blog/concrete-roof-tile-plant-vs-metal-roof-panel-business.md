@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Two long blue forming lines and loose roller shafts occupy a workshop."
 coverCaption: "The forming frame and its tooling are parts of a coil-based production business; choose the sold roofing product before buying the plant."
 draft: false
+noindex: true
 ---
 
 Choose metal roof-panel production when supported orders specify formed sheets and the complete coil-to-delivery business earns its investment. Choose a concrete roof-tile plant when customers require that tile product and the funded proposal includes material preparation, tile forming, mould circulation, curing, inspection and dispatch. Start with purchased supply when neither complete business has supported demand and a viable operating plan. A similar roof appearance does not make the factories interchangeable.

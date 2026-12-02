@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-corridor.webp"
 coverAlt: "A red vertical assembly of guarded work baskets stands in the passage between two buildings, beside exposed wall rails, stacked components and covered materials."
 coverCaption: "Mark the obstruction and the intended working face on one section before comparing boom offers."
 draft: false
+noindex: true
 ---
 
 **Choose an articulating boom when the accepted route to the work position needs a jointed arm to reach up and over an obstruction. Choose a telescopic boom when the workface has a clear approach from an available stand-off position and the manufacturer's working envelope covers it.** Compare a floor-supported large deck separately for continuous work by adjacent technicians where the floor directly below can be released. Select the machine that reaches, works and withdraws within the accepted configuration.

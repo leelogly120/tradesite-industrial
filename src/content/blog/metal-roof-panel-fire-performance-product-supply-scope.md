@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-roof-framing.webp"
 coverAlt: "Profiled sheets in the foreground overlook open steel roof framing."
 coverCaption: "A fire-specified roof order needs the complete accepted assembly as well as its outer sheet."
 draft: false
+noindex: true
 ---
 
 Supply sheets within a clearly allocated component scope when the roof-system owner carries the accepted assembly evidence. Sell a complete fire-specified roof assembly only when the offer includes its defined construction, applicable evidence and supported component and production routes. Keep those two commercial endpoints distinct. A bare sheet's material statement does not describe every fire-performance requirement of the completed roof. Name the assembly evidence owner and the supplied component boundary on the quotation.

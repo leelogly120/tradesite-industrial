@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-roof-edge-interface.webp"
 coverAlt: "Profiled metal roofing stops beside an exposed edge assembly and framing."
 coverCaption: "Use a coordinated roof-edge section to relate an overflow opening to the surveyed basin and finished wall."
 draft: false
+noindex: true
 ---
 
 **Choose parapet scuppers when the drainage designer approves a clear path to the edge, the parapet opening and a safe visible discharge zone below. Choose separate emergency roof drains when an internal low point needs direct overflow collection and an independent pipe route reaches an approved visible outlet.** Send both bidders the same revision of the accepted primary drainage layout and the designer’s blocked-primary design case. Require a section from each basin to its proposed visible outlet before a package is selected.

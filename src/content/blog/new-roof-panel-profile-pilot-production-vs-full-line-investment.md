@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-panel-edge-sample.webp"
 coverAlt: "A hand holds a white shaped component against the profiled edge of a blue sheet sample."
 coverCaption: "A sample answers defined product questions when its geometry, material and intended interface are recorded."
 draft: false
+noindex: true
 ---
 
 Buy a bounded prototype or pre-series programme while the new roof product or production route still has a decision-critical question. Release full line capital when the responsible product parties have accepted the required definition, representative production evidence supports the proposed process and actual demand justifies the complete operation. If those gates fail, revise the product, buy an accepted alternative or stop the investment.

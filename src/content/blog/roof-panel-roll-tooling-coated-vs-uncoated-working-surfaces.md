@@ -10,6 +10,7 @@ coverAlt: "Rows of shaped silver rollers and black crossbars extend along a blue
 coverCaption: "Identify the working surfaces that need a treatment before paying to coat a complete forming sequence."
 articleStandard: "buyer-2026-11-19"
 draft: false
+noindex: true
 ---
 
 Keep suitable uncoated tool steel when it meets the required roof-panel finish and service duty. Buy a specified working-surface treatment when the specialist has identified a material-contact or wear problem and the treated parts deliver the required panel in a representative trial. Price selected surfaces, a complete treated set and their future rework separately. Start with a marked contact problem or a defined new-product requirement, rather than ordering a premium finish for every roll.

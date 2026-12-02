@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261109-panel-edge-sample.webp"
 coverAlt: "A hand holds a formed silver piece against the edge of a blue ribbed metal panel."
 coverCaption: "Use a matched metal sample to show where the required end shape meets its mating component."
 draft: false
+noindex: true
 ---
 
 Buy a combined finishing cell when your recurring standing-seam panel ends fit its documented tooling and support system. Buy separate notching and hemming tools when unusual end angles, profiles or panel lengths need distinct fixtures and both operations pass the assembled sample. Give each supplier the same handed eave and valley drawings and the same formed panels. Reject either offer when its finished end fails to fit the approved mating strip.

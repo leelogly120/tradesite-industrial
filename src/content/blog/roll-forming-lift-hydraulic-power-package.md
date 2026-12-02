@@ -9,6 +9,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel building frames and ground level coils"
 coverCaption: "Reference photograph of elevated forming gear beside coils. It cannot show who owns the hydraulic pack."
 draft: false
+noindex: true
 ---
 
 Ask whether the hydraulic power unit is on the lift, on the former, or not in this purchase. One pack does not automatically serve both machines. Screen the height class while that question is open, and freeze nothing about oil, duty, or who owns the hoses. Mounting and mass questions sit in the [mounting interface review](/blog/lifted-roll-forming-line-mounting-interface-review/). The combined line still belongs in the [line specification](/blog/roll-forming-line-specification-long-span-roof-panels/).

@@ -8,6 +8,7 @@ coverImage: "/images/equipment/entry-real-cover.webp"
 coverAlt: "Broad red working deck beneath an industrial steel roof frame"
 coverCaption: "Reference photograph showing a broad working deck beneath steel roof framing. It does not verify access across a wall-to-roof junction or an approved platform arrangement."
 draft: false
+noindex: true
 ---
 
 A task at the meeting of a wall and roof can involve a vertical face, an overhead face and a return between them. Calling all of it wall-panel access can conceal the work that the proposed platform has not addressed. The buyer needs **a junction task drawing with separately named faces and a clear material boundary**, so an answer for one plane does not silently become coverage of the whole detail.

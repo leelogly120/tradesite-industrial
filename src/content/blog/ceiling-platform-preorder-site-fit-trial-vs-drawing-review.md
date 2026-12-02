@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-wall-corridor.webp"
 coverAlt: "A tall red personnel platform structure occupies a narrow gap between two industrial buildings."
 coverCaption: "Measure the actual pinch point in plan and section, including the route back out."
 draft: false
+noindex: true
 ---
 
 **Choose a measured drawing review when competent site survey and configuration-specific drawings resolve every fixed entry, setup and workface limit. Specify a witnessed site fit trial when a critical clearance or sequence still needs physical evidence and the responsible team accepts the trial method. Record the required evidence and who can release the order. Where the competent team cannot approve a trial, change the geometry, equipment or work scope before buying.**

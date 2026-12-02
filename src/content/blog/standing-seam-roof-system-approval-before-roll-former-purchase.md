@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-long-roof-panels.webp"
 coverAlt: "Long parallel roof-panel ribs extend across an industrial roof with distant workers."
 coverCaption: "The finished roof product, its specified components and the promised supply scope determine the tooling brief."
 draft: false
+noindex: true
 ---
 
 **Buy standing-seam tooling against a controlled product definition and a documented route for the sales claims your customers require. If an order specifies a named roof system or warranty route that does not cover your proposed production, source the required panels instead of buying a lookalike former.** Invest in your own production only when the product owner, customer requirements and equipment acceptance plan support that route.

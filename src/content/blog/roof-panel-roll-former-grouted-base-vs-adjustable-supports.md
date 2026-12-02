@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-forming-lines-workshop.webp"
 coverAlt: "Several long blue forming lines stand next to each other on a workshop floor."
 coverCaption: "Give each fixed line a mounting drawing that locates the support points and the panel outlet in the building."
 draft: false
+noindex: true
 ---
 
 Choose permanent adjustable supports without a grout bed when the machine builder approves that support layout and the structural designer accepts the actual slab, point reactions and restraint. Specify a designed grouted base when the agreed installation calls for continuous bearing or a grouted interface to meet the prescribed stiffness and load-transfer requirements. If neither detail is accepted against the surveyed floor, keep the machine order separate from the mounting release. Send both reviewers the same base drawing and survey before comparing the installed cost.

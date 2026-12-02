@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-vertical-wall-access-frame.webp"
 coverAlt: "An orange upright access frame with mesh cages stands beside a metal-clad factory wall."
 coverCaption: "Choose the service side of the shading system before specifying exterior personnel access."
 draft: false
+noindex: true
 ---
 
 **Specify exterior shading when the building design needs solar energy intercepted outside the glass and the owner can install and maintain the selected equipment on the outside face. Choose interior blinds when the accepted daylight, glare and thermal brief can be met from inside and tenant access is practical.** Obtain a priced access route for replacement as well as installation. A façade screen can solve the daylight problem yet leave the owner unable to reach its headbox.

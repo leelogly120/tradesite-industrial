@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-roller-row.webp"
 coverAlt: "Rows of shaped silver rollers and black crossbars extend along a blue and gray forming-machine frame in a workshop."
 coverCaption: "Count the qualifying runs that reach the forming stands without a planned product change."
 draft: false
+noindex: true
 ---
 
 Fund a continuous strip entry only when recurring orders allow adjacent coils to be joined, the line can consume the stored strip during entry work, and the downstream operation can sell the extra good panels. Retain planned stops between coils when grade, finish, profile, traceability or order changes already interrupt the runs.

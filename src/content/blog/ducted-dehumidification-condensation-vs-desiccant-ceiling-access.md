@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261101-deck-hall-low.webp"
 coverAlt: "A red broad deck is raised inside a steel hall above crawler tracks and deployed supports."
 coverCaption: "The installed air-distribution route determines the repeated ceiling work retained beside the dryer purchase."
 draft: false
+noindex: true
 ---
 
 **Choose condensation dehumidification when the offered equipment meets the required moisture removal at the actual inlet conditions and its condensate and service arrangements fit. Choose desiccant equipment when the accepted cold or low-dew-point duty calls for it and regeneration utilities and air paths are deliverable. Shortlist ARC-F25 for sustained overhead distribution work. Keep an accessible ground-level cabinet exchange outside that order; buy local access only for retained elevated points. When both qualify, choose the lower complete installed and operating cost over the same period. Start with the coldest operating condition and an air-path drawing.**

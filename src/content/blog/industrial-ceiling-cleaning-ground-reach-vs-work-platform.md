@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A low red working deck and gray lifting assembly stand on a crawler base inside a workshop."
 coverCaption: "Buy elevated access for the direct physical tasks retained by the accepted cleaning method."
 draft: false
+noindex: true
 ---
 
 **Choose a demonstrated, accepted ground-reach cleaning method when it completes the specified task on the actual surface. Buy elevated personnel access when the required physical work cannot be delivered by that ground method.** Compare the complete accepted cleaning campaign, including preparation, waste management and area handback. A ceiling-height figure alone does not decide the equipment purchase.

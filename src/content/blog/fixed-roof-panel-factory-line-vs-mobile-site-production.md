@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261028-wrapped-line.webp"
 coverAlt: "A blue and yellow forming line with clear wrapping around its front assembly stands in a workshop."
 coverCaption: "A permanent production base brings the line, material preparation and inspection work into one location."
 draft: false
+noindex: true
 ---
 
 **Choose a fixed workshop when repeat customers can receive the finished panel lengths and your business can support a central production team. Choose mobile site production when confirmed projects need panels formed near the building and each site can support the production operation.** If most orders suit a workshop but a few need site forming, keep the main line productive at its base and compare a separate mobile service for those exceptions.

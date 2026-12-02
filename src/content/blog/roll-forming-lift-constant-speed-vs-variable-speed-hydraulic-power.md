@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261102-elevated-former-coils.webp"
 coverAlt: "A raised red lifting structure supports a long light enclosure beside an industrial building, with coils at ground level."
 coverCaption: "Allocate the lift and upper production assembly to their own power and duty records."
 draft: false
+noindex: true
 ---
 
 Choose a constant-speed hydraulic package when it fulfils the required forming-lift duty and the variable-speed alternative adds at least as much ownership cost as it removes. Buy a documented variable-speed package when actual partial-load or idle periods produce a demonstrated saving exceeding its complete extra cost while preserving required motion and response. Send the machine provider a representative work calendar and function sequence before comparing power-unit prices.

@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-long-roof-panels.webp"
 coverAlt: "Long silver panel ribs lead toward people working in the distance on an industrial roof."
 coverCaption: "Parallel ribs extend across the roof field. Mark the seam IDs and witness locations before the installers extend the run."
 draft: false
+noindex: true
 ---
 
 Buy independent witnessing alongside installer checks when the contract requires it or when unobserved defects in a new detail or setup would be expensive to expose and correct. Use documented installer checks for a repeat installation when the contract permits them, the same approved combination has a record of accepted work and the release authority is clear. Ask the roof designer to mark the details that must remain visible until the check is complete.

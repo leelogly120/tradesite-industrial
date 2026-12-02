@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-ceiling-wide.webp"
 coverAlt: "A large red working deck and its crawler base occupy an open industrial hall beneath steel roof framing."
 coverCaption: "Mobile access needs a usable floor route and support area each time the overhead task is performed."
 draft: false
+noindex: true
 ---
 
 **Commission a permanent-access design for frequent work at stable overhead locations when the building can support the infrastructure and its route serves the tasks. Choose a mobile platform for changing work locations where the factory retains a usable floor route and approved support positions.** Use permanent access for the repeat points and a separate mobile arrangement for exceptions when neither route covers the whole maintenance programme.

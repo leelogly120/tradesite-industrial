@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Coils of metal strip stand beside blue processing machinery and loose sheet offcuts."
 coverCaption: "Identify the coil, its owner and the job authorised to draw it before releasing strip to the former."
 draft: false
+noindex: true
 ---
 
 Choose consigned coil when the metal supplier offers the exact roofing material your shop repeatedly consumes, lets you draw it against actual jobs and sets an acceptable price for the unused balance. Buy a lot outright when it belongs to a specific awarded roof, or when owning it gives you more useful freedom over timing and allocation than the proposed release agreement.

@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261030-wall-site.webp"
 coverAlt: "A tall yellow access structure stands next to high wall bays in an unfinished industrial hall."
 coverCaption: "Use an opening-by-opening survey to specify the window work and identify separate personnel and glass-handling routes."
 draft: false
+noindex: true
 ---
 
 **Add interior secondary glazing when the existing outer unit passes the condition survey and the full assembly meets the required performance, moisture and operating brief. Replace the whole unit when a fault in the retained frame, weathering or operation prevents it from meeting that brief and the replacement design resolves the fault. Have the surveyor issue a numbered keep, repair or renew schedule before soliciting prices.**

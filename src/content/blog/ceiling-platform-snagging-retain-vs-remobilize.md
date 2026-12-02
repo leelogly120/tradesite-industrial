@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-raised-deck-hall.webp"
 coverAlt: "A broad red crawler platform stands beneath white steel framing inside a hall."
 coverCaption: "Reassess the remaining tasks when the broad installation workface becomes a short closeout list."
 draft: false
+noindex: true
 ---
 
 **Keep the main ceiling platform when a short, ready and concentrated punch list still requires its working area. Book a defined closeout return when replacement materials or inspection parties are unavailable and a suitable later access route remains open. For scattered small tasks, compare a separately assessed point-access package before keeping the large deck on site.** The right choice follows the work that remains, not the machine that happened to install most of the ceiling.

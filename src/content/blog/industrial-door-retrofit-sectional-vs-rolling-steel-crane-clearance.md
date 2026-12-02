@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261109-low-deck-workshop.webp"
 coverAlt: "A lowered red platform stands under the roof and a red crane beam in a workshop."
 coverCaption: "Put measured crane travel, proposed door hardware and the personnel workfaces on the bay section."
 draft: false
+noindex: true
 ---
 
 **Choose rolling steel when no offered sectional track clears the crane's full operating envelope and the accepted rolling assembly fits the header, jambs and service approach. Choose sectional when its track and operator stay clear throughout crane travel and the door meets the required duty. If both qualify, choose the lower combined quote for removal, installation and one future service visit. Issue a measured bay section with the crane's full operating envelope to both bidders. Shortlist ARC-F25 for adjacent crew positions only where the reviewed bay and floor allow it.**

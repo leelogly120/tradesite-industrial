@@ -1,31 +1,34 @@
 ---
-title: "ARC-F20 Crawler Large-Deck Ceiling Work Platform (20m Class)"
-description: "ARC-F20 large-deck catalog reference for the 20m class. Deck load and documents are confirmed on RFQ."
+title: "ARC-F20 Crawler Large-Deck Ceiling Platform (20m / 12×8m Deck)"
+description: "ARC-F20 crawler reverse ceiling lifting platform: 21.7m working height (20m platform), 12×8m expanded deck (96 m²), 3–4 t main SWL, 6–10 crew, 380V/18kW + diesel."
 category: "Crawler Ceiling Platforms"
 specifications:
-  "Archived Height Class": "Catalog reference — confirm on RFQ; 20m class; project-specific confirmation required"
-  "Platform Envelope": "Historical reference — large-deck concept; final deck dimensions, extension and guard arrangement require review"
-  "Load Basis": "To be confirmed — crew, tools, materials, point loads and allowable distribution follow the approved load chart"
-  "Travel Mode": "Reference configuration — crawler travel concept; floor route, slope and movement restrictions require approval"
-  "Archived Power Basis": "Historical reference — electric or diesel options were recorded; final supply and controls are destination-specific"
-  "Floor Interface": "To be confirmed — wheel or track loads, support reactions, slab capacity and protection method"
-  "Final Confirmation": "Signed technical schedule, approved drawings and approved load chart"
+  "Max Working Height": "21.7 m (20.0 m platform height)"
+  "Main Deck Size": "12.0 × 3.0 m"
+  "Expanded Deck Size": "12.0 × 8.0 m (96 m²)"
+  "Main Deck SWL": "3.0–4.0 t"
+  "Extension Deck SWL": "0.3–0.5 t"
+  "Crew Capacity": "6–10 workers"
+  "Machine Deadweight": "Approx. 25.5–30 t"
+  "Power System": "380 V / 18 kW lift + 110 kW diesel"
 images:
-  - "/images/editorial/large-deck-steel-structure.webp"
-  - "/images/editorial/ceiling-platform-underside.webp"
-  - "/images/editorial/ceiling-platform-project-data.svg"
+  - "/images/equipment/buyer-20261103-raised-deck-hall.webp"
+  - "/images/equipment/buyer-20261103-wide-deck-yard.webp"
+  - "/images/equipment/buyer-20261029-deck-hall.webp"
 features:
-  - "Zone-by-zone review — height, outreach, underside geometry and task are mapped for every work area"
-  - "Load planning — people, tools, materials and point loads are listed before platform size is selected"
-  - "Floor-route control — slab capacity, joints, openings, slopes, clearances and protection method require review"
-  - "Editorial visual boundary — page images explain work context and do not prove a model-specific platform"
+  - "21.7 m max working height (20.0 m platform height) for PEB factory & warehouse ceilings"
+  - "12.0 × 3.0 m main steel work deck hydraulically expanding to 12.0 × 8.0 m (96 m²)"
+  - "3.0–4.0 t main-deck safe working load (0.3–0.5 t extension SWL) for 6–10 workers + materials"
+  - "Self-propelled crawler base (3.0 km/h stowed, 30% gradeability) + optional 5 t crane"
 faq:
-  - question: "Is ARC-F20 verified for a 20m working height?"
-    answer: "No. 20m is an archived source reference class. The actual platform height, outreach, deck, load distribution and movement limits require project-specific confirmation."
-  - question: "What project data is needed for a large-deck platform review?"
-    answer: "Send reflected ceiling plans, sections, work-zone heights, obstructions, floor route and slab data, openings and joints, task sequence, crew, tools, material loads, power and local access requirements."
-  - question: "Which documents define the final platform?"
-    answer: "The signed technical schedule, approved drawings, approved load chart, floor-route review and transport or packing data define the final configuration. Website visuals are not model evidence."
+  - question: "What is the difference between main deck SWL and extension deck SWL?"
+    answer: "On ARC-F20, the central 12×3 m structural deck is rated for 3.0–4.0 t (bulk ceiling panels, tools, and crew), while the cantilevered hydraulic side extensions (expanding total area to 12×8 m) are rated separately at 0.3–0.5 t."
+  - question: "Why use a reverse ceiling lifting platform instead of scissor lifts or scaffolding?"
+    answer: "A single 96 m² deck carries 6–10 installers and full stacks of long ceiling panels simultaneously, drastically cutting scaffolding erection time and minimizing repetitive lifts across wide industrial bays."
+  - question: "What indoor floor checks are required for ARC-F20?"
+    answer: "With an approx. 25.5–30 t deadweight, confirm your concrete floor slab capacity, doorway height/width, and floor-protection steel or timber mats before indoor deployment."
+  - question: "Can ARC-F20 travel while elevated?"
+    answer: "Factory specs list 3.0 km/h stowed travel and up to 1.0 km/h elevated positioning, subject to level concrete floor capacity and your approved site safety procedure."
 relatedProducts:
   - "arc-f25-crawler-ceiling-platform"
   - "arc-f31-crawler-ceiling-platform"
@@ -34,30 +37,16 @@ date: 2026-07-25
 draft: false
 ---
 
-## Use the 20m archived reference to build a zone map
+## 20m crawler large-deck reverse ceiling lifting platform (96 m² deck)
 
-ARC-F20 is the family's 20m archived reference class, retained to orient a zone-by-zone platform review. The buyer decision is whether the archive can help structure that review without being mistaken for an exact-model record. ARCLIFT acts as an integrated equipment supplier; it does not claim a deck, load, travel mode, or use case from the label.
+**ARC-F20** is a heavy-duty tracked **reverse ceiling lifting platform** (large-deck work platform) engineered for rapid installation of interior steel roof liners, acoustic ceiling panels, insulation blankets, fire sprinklers, HVAC ducts, and high-bay lighting up to **21.7 m working height** (20.0 m platform height).
 
-Mark each ceiling, wall, and service zone separately. Height alone is insufficient when horizontal offset, underside structure, indoor movement, or task loading changes between zones.
+## 96 m² elevated workspace for multi-trade efficiency
 
-## Define the building and task variables
+- **Hydraulic 12×8 m expanding deck:** Starts at a rigid **12.0 × 3.0 m** main deck (**3.0–4.0 t SWL**) and extends hydraulically to **12.0 × 8.0 m** (**0.3–0.5 t extension SWL**), letting **6–10 workers** span entire structural bays in one setup.
+- **Dual power flexibility:** Combines a **110 kW diesel crawler drive** (30% gradeability, 3.0 km/h stowed) for moving across unfinished sites with quiet **380 V / 18 kW electric lifting** (K3V63 hydraulic pump) inside enclosed halls.
+- **Optional 5 t material crane:** Hoist bundles of ceiling sheets and ductwork straight onto the elevated work deck.
 
-The ARC-F20 configuration may change after review of floor or ground bearing, the protected indoor access route, clear height at service zones, fixed obstructions, the deck, crew, and tool basis, and rescue and local rules. Slab openings, joints, ramps, finishes, underground spaces, work sequence, materials, and exclusion zones should be visible in the same brief.
+## Request an ARC-F20 quotation
 
-Please prepare:
-
-- Floor or ground bearing data and the proposed protected travel route
-- Indoor access dimensions, turns, ramps, doorways, and setup areas
-- Clear height, horizontal demand, underside geometry, and obstructions by zone
-- Deck, crew, and tool basis with materials, point loads, and distribution
-- Rescue and local rules, exclusion areas, power context, and task controls
-
-## Where the archive reference may not fit
-
-The platform route may not fit if slab capacity is unknown, indoor access cannot accommodate a reviewed envelope, overhead hazards cannot be isolated, loads are undefined, or rescue access is missing. The archive cannot replace a task risk assessment or competent site supervision.
-
-## Request a zone-based configuration review
-
-The signed technical schedule and approved drawings control the final configuration. The approved load chart, floor-route review, and packing data must match the selected arrangement. Ask ARCLIFT to review the zone map and load basis as a technical selection and supply partner; local access approval remains project-specific.
-
-**Image disclosure:** Representative editorial image — not model-specific evidence. Each raster scene is an **AI-assisted editorial composite**, and the diagram is explanatory; none verifies ARC-F20 geometry, suitability, or delivery.
+Share your ceiling truss height, doorway entry clearance, floor slab condition, required deck load, and destination port. Standard factory reference specifications are listed above; final drawings, deck load chart, and floor reaction data are confirmed in your signed quotation package.

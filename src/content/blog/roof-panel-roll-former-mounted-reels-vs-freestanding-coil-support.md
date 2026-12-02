@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261110-coil-processing-workshop.webp"
 coverAlt: "Blue and orange processing equipment stands in a workshop with metal coils on separate stands behind it."
 coverCaption: "Coil support and the machine inlet occupy distinct parts of the complete production layout."
 draft: false
+noindex: true
 ---
 
 **Choose freestanding coil support when the selected former base excludes overhead reels or the accepted loading layout requires independently supported coils. Choose a manufacturer-accepted mounted-reel package when its complete machine/base/rack arrangement meets the required duty and resolves a measured separate-entry-space constraint.** Where both layouts qualify for the same duty, choose the one with the lower complete ownership cost, including loading and integration resources. Issue the actual base drawing, coil records and common floor plan before purchasing accessories.

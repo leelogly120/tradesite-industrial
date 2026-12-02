@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261110-raised-deck-hall.webp"
 coverAlt: "A wide red work deck is raised below white roof steel in an unfinished high bay."
 coverCaption: "Coordinate high-level installation and later service positions along the approved smoke reservoir boundary."
 draft: false
+noindex: true
 ---
 
 **Choose a fixed baffle when the approved smoke design accepts a permanent drop and that drop clears the operating and service envelopes. Choose a retractable smoke curtain when the permanent drop blocks normal work and the approved fire-state layout preserves the curtain's deployment zone. Give the fire engineer both sections before ordering. If the fire-state overlap remains unresolved, hold the boundary order and revise the design.**

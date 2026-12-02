@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-profile-tooling-closeup.webp"
 coverAlt: "A silver ribbed sheet with small indentations sits beneath a shaped metal tool in a blue and orange frame."
 coverCaption: "Identify the released product and its matching tools. A discrete roofing shingle needs its own approved assembly and production route."
 draft: false
+noindex: true
 ---
 
 Buy custom dies and contract the pressing when you have an accepted metal shingle design and saleable orders, but too few repeat runs to keep a complete press line occupied. Buy the line when specific shingle families justify the investment and your shop can deliver a finished, inspected carton through every stage. Count a separate order for long roof panels against the roll former that produces those panels.

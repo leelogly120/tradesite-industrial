@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261102-workshop-low-deck.webp"
 coverAlt: "A low red work deck and gray lift structure sit on a crawler base inside a workshop."
 coverCaption: "The access purchase follows the work retained by the nominated ceiling installer."
 draft: false
+noindex: true
 ---
 
 **Buy the nominated specialist's membrane, perimeter and service-interface package for a stretched ceiling. Buy the released suspension and panel-installation package for a rigid ceiling. Compare the complete finished zone and its retained elevated tasks before selecting access equipment.** A personnel deck supplies working positions; it does not become a membrane tensioning, heating or material-lifting system through the purchase description.

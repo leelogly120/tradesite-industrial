@@ -10,6 +10,7 @@ coverAlt: "Upright roller shafts, blue bearing housings and loose cylindrical co
 coverCaption: "Buy the roll assembly and its identified working parts together, including the information needed for later replacements."
 articleStandard: "buyer-2026-11-19"
 draft: false
+noindex: true
 ---
 
 Choose segmented roof-panel rolls when replacing an identified working portion has recurring value for your production program and the toolmaker supplies the complete matched assembly. Choose one-piece rolls when a stable section and its quoted whole-roll replacement route give the better ownership case. Before comparing prices, have each bidder mark the replacement boundary on the same released panel section and price one complete return to accepted production.

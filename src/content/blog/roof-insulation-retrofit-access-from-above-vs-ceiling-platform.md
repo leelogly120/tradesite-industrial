@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-low-deck-workshop.webp"
 coverAlt: "A lowered red deck and gray lifting structure stand inside a workshop beneath a dark roof lining and an overhead crane."
 coverCaption: "An interior insulation project needs an access route through the building as well as a workable position beneath the roof."
 draft: false
+noindex: true
 ---
 
 **Use a ceiling-platform package for a designer-accepted insulation retrofit installed from below when the existing weathering roof can remain and the interior provides usable work zones. Combine insulation with exterior roof renewal when the accepted assembly requires access from above or the roof already needs replacement. Choose the retrofit assembly first; then compare complete access and production packages for the side from which the work must happen.**

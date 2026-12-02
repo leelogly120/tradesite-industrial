@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-yard.webp"
 coverAlt: "A green crawler platform is raised in a workshop yard with its tracks and extended supports visible."
 coverCaption: "The ceiling work package needs an identified access provider alongside the material supplier and installation crew."
 draft: false
+noindex: true
 ---
 
 **Choose labour-only ceiling work when the project supplies a complete material programme and the access responsibility is assigned and funded. Take supply-and-install work when your business can manage procurement, deliveries, product coordination and installation. Buy a platform only for access that your contract assigns to you and that your workload supports.** Supplying panels and owning access equipment are separate commitments.

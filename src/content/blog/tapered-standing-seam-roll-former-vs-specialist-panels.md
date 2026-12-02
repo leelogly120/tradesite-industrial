@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-roller-line-detail.webp"
 coverAlt: "Shaped metal rollers and shafts run along a blue machine frame with an orange side cover."
 coverCaption: "Select the forming process against the complete panel geometry, including any changing width."
 draft: false
+noindex: true
 ---
 
 Buy specialist tapered panels for isolated roofs or shapes outside your established production capability. Invest in a tapered-panel process when repeat accepted orders justify its geometry control, blank preparation, seam forming, inspection and handling. Require an accepted trial of the specified finished panel before purchasing the production package; a straight standing-seam former alone does not answer that investment question.

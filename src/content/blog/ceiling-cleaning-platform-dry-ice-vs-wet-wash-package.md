@@ -10,6 +10,7 @@ coverImage: "/images/equipment/buyer-20261030-deck-site-wide.webp"
 coverAlt: "A red broad personnel deck is raised in a white-framed industrial hall with an open ground approach and other equipment nearby."
 coverCaption: "Locate the overhead crew work and separate floor plant before comparing cleaning packages."
 draft: false
+noindex: true
 ---
 
 Choose accepted dry-ice cleaning where wetting is excluded and the complete CO2, air, dirt-control and personnel-access package qualifies. Choose wet washing where the retained surface accepts it and the complete supply, capture, waste and dry-release package costs less. When both qualify, award the lower complete cost through the same cleanliness and facility handback. Shortlist ARC-F25 only for sustained adjacent crew positions whose actual configuration accepts the cleaning environment, loads and hose interfaces; use different access for excluded tasks. Start with a representative surface-and-contaminant trial, then price the utilities and personnel workspace together.

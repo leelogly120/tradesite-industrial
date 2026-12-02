@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261103-sheet-roller-bed.webp"
 coverAlt: "A horizontal silver roller table and drive motor stand in a blue machine frame inside a workshop."
 coverCaption: "Include material support, drive and working space when comparing complete cutting-system proposals."
 draft: false
+noindex: true
 ---
 
 Choose stop-to-cut when a complete order trial meets your required dispatch output and finished-panel criteria. Choose flying cutting when repeated cutting stops prevent that output and the proposed moving cutter completes your actual length mix within the required time. Start with the shortest saleable panel and the number of cuts per order, then compare the installed production cells.

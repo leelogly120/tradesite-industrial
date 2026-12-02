@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261109-low-deck-workshop.webp"
 coverAlt: "Lowered red work deck and tracked undercarriage in a workshop with two visible floor finishes"
 coverCaption: "Survey the entire indoor route, including the visible boundary between floor finishes. Put each required surface class on the trial plan."
 draft: false
+noindex: true
 ---
 
 Choose **non-marking tracks** when the facility owner limits visible transfer on an exposed floor, the exact offered compound passes the agreed finish check, and the project team accepts its suitability for every required travel surface. Choose **standard tracks with an approved surface-control method** when that package meets the same finish and travel criteria at lower total cost. Reject both offers for that route if neither meets both criteria. Identify the protected surface on the floor owner’s signed route plan so the approval covers the correct area, and ask the vendor to identify the exact parts included in the price.

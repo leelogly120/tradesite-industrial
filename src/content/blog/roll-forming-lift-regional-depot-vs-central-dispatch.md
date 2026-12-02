@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
 coverAlt: "A blue roll-forming line sits on a low red crawler-mounted lifting structure with supports outside a workshop."
 coverCaption: "A regional base needs a complete ready-to-work production package, not just somewhere to park the lift."
 draft: false
+noindex: true
 ---
 
 Keep central dispatch when jobs are scattered or regional demand cannot support a complete local readiness service. Establish a regional depot when repeat contracted work justifies its premises, people, stock and maintenance scope after counting the full movements it removes. For a temporary cluster of jobs, compare a defined project staging base before committing to a permanent second depot.

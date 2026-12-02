@@ -10,6 +10,7 @@ coverAlt: "A broad red deck is raised above a black crawler in a paved factory y
 coverCaption: "Price personnel access for the internal installation work retained by the selected ventilation system."
 articleStandard: "buyer-2026-11-21"
 draft: false
+noindex: true
 ---
 
 Choose distributed supply-and-extract units when the accepted hall design permits direct air distribution, main duct routes conflict with operations, and roof interfaces and service access fit. Choose central air handling when the required zoning or treatment calls for that arrangement and its plant and distribution space are available. When both qualify, award the lower complete installation, operation and maintenance total for the same duty and period. Start by separating fresh-air ventilation from recirculation-only heating or cooling.

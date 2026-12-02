@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-yard.webp"
 coverAlt: "A green raised work deck and its crawler base stand in a concrete yard beside a factory."
 coverCaption: "Compare the marked setup area with the usable personnel section at the wall."
 draft: false
+noindex: true
 ---
 
 **Choose a towable boom lift for isolated exterior wall positions when the actual basket covers them and the contractor has an approved towing, staging and setup plan. Choose a broad crawler platform when a crew needs adjoining work positions and the approved ground route and working footprint support that deck. Give both bidders the same elevation and delivery plan, and exclude any bid that leaves a required position or the return journey unpriced.**

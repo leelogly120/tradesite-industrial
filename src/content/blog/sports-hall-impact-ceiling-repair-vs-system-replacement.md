@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261109-raised-deck-hall.webp"
 coverAlt: "A broad red deck is raised beneath white industrial roof framing above its crawler base."
 coverCaption: "Match the access period to the complete accepted ceiling repair or renewal scope."
 draft: false
+noindex: true
 ---
 
 **Buy a matched repair when the responsible ceiling specialists accept the retained assembly and specified replacement components together for the required sports use. Buy complete system renewal where that accepted repair route cannot be established.** Then price the access for inspection, repairs, restraints, panels and final acceptance. A panel that fits the opening is not, by itself, a complete impact-ceiling repair.

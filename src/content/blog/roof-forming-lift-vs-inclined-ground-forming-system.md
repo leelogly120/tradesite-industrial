@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261031-crawler-line-low.webp"
 coverAlt: "Blue roll-forming line on a lowered red crawler lifting structure in a yard"
 coverCaption: "The line, supporting structure and ground supports are separate parts of the production package."
 draft: false
+noindex: true
 ---
 
 Choose an engineered ground-to-eaves production package when its supplier accepts your panel, the complete inclined sheet path fits the site, and the roof crew can receive the output at the agreed eave. Choose a roof-forming lift when a reviewed raised-former arrangement reaches the receiving position but that ground-to-eaves path cannot be accommodated. Compare the two complete layouts before buying either machine.

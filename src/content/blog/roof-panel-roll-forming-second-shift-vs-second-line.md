@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-twin-lines.webp"
 coverAlt: "Two long blue roll-forming machines arranged next to each other in a workshop."
 coverCaption: "A parallel line adds useful capacity only when its people and supporting production route are available."
 draft: false
+noindex: true
 ---
 
 **Choose a separately staffed second shift when the current line is the proven capacity constraint, its permitted duty supports the programme, and material handling, quality control and dispatch can cover the extra hours. Add a second line when operating hours are fixed or simultaneous product duties justify parallel production. If the shortage is at coil supply, panel receiving or installation, fix that constraint before buying either expansion.**

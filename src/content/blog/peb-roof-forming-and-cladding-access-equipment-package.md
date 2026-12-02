@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-ceiling-wide.webp"
 coverAlt: "Large red work deck below a steel building roof with tracks, supports and the floor visible."
 coverCaption: "A broad crew-access deck belongs to a different equipment duty from the lift supporting a roof-panel former."
 draft: false
+noindex: true
 ---
 
 **For a pre-engineered building project, shortlist a roll-forming line for panel production, a forming lift for an elevated panel outlet, and a ceiling/wall platform for crew access. Buy only the duties your contract needs.** When roof production and ceiling installation share a building programme, assign a separate equipment duty to each.

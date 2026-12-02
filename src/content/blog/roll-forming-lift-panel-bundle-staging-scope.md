@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Elevated red forming apparatus beside steel framing with coils on the ground"
 coverCaption: "Reference photograph showing elevated forming apparatus beside steel framing and ground-level coils. It does not verify a panel staging service, roof storage capacity or active production."
 draft: false
+noindex: true
 ---
 
 A receiving point and a panel-staging service are different parts of a project. The former may deliver to an agreed receiver while nobody has quoted the space, custody or later handling for panels that wait after receipt. The buyer's useful output is a boundary map showing what happens commercially beyond the agreed handover, with the separate service either expressly included or visibly left to procure.

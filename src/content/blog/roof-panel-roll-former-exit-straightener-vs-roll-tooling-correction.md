@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261030-line-frame.webp"
 coverAlt: "Rows of silver forming rollers sit between grey stands on shared workshop machine frames."
 coverCaption: "Keep the approved stand and tooling references in the trial record before comparing any correction at the exit."
 draft: false
+noindex: true
 ---
 
 Choose an exit straightener when the roll-formed section already meets its drawing and the remaining bow, camber or twist is repeatable. Require the offered device to bring the released panel inside its lengthwise limits while keeping the seam and visible finish acceptable. Correct the coil, line setup or roll tooling first when the section is distorted or the result changes with setup or material. Start by measuring traceable pieces from the same accepted material on an agreed support layout.

@@ -1,63 +1,52 @@
 ---
-title: "ARC-F35 Crawler Large-Deck Ceiling Work Platform (35m Class)"
-description: "ARC-F35 large-deck catalog reference for the 35m class. Deck load and documents are confirmed on RFQ."
+title: "ARC-F35 Ultra-High Crawler Ceiling Platform (35m / 12×8m Deck)"
+description: "ARC-F35 35m crawler large-deck reverse ceiling platform: 36.7m working height (35m platform), 12×8m deck (96 m²), 1.2–3 t main SWL, 120 kW diesel + 18 kW lift."
 category: "Crawler Ceiling Platforms"
 specifications:
-  "Archived Height Class": "Catalog reference — confirm on RFQ; 35m class; project-specific confirmation required"
-  "Platform Envelope": "Historical reference — large-deck concept; final deck dimensions, extension and guard arrangement require review"
-  "Load Basis": "To be confirmed — crew, tools, materials, point loads and allowable distribution follow the approved load chart"
-  "Travel Mode": "Reference configuration — crawler travel concept; floor route, slope and movement restrictions require approval"
-  "Archived Power Basis": "Historical reference — electric or diesel options were recorded; final supply and controls are destination-specific"
-  "Floor Interface": "To be confirmed — wheel or track loads, support reactions, slab capacity and protection method"
-  "Final Confirmation": "Signed technical schedule, approved drawings and approved load chart"
+  "Max Working Height": "36.7 m (35.0 m platform height)"
+  "Main Deck Size": "12.0 × 3.0 m"
+  "Expanded Deck Size": "12.0 × 8.0 m (96 m²)"
+  "Main Deck SWL": "1.2–3.0 t (height-segmented)"
+  "Extension Deck SWL": "0.3–0.5 t (project-confirmed)"
+  "Crew Capacity": "6–10 workers"
+  "Machine Deadweight": "Approx. 48–53 t"
+  "Power System": "380 V / 18 kW lift + 120 kW diesel"
 images:
-  - "/images/editorial/large-deck-steel-structure.webp"
-  - "/images/editorial/ceiling-platform-underside.webp"
-  - "/images/editorial/ceiling-platform-project-data.svg"
+  - "/images/equipment/buyer-20261029-deck-hall.webp"
+  - "/images/equipment/buyer-20261103-raised-deck-hall.webp"
+  - "/images/equipment/buyer-20261103-low-deck-workshop.webp"
 features:
-  - "Zone-by-zone review — height, outreach, underside geometry and task are mapped for every work area"
-  - "Load planning — people, tools, materials and point loads are listed before platform size is selected"
-  - "Floor-route control — slab capacity, joints, openings, slopes, clearances and protection method require review"
-  - "Editorial visual boundary — page images explain work context and do not prove a model-specific platform"
+  - "36.7 m maximum working height (35.0 m platform height) for ultra-high arenas & industrial halls"
+  - "12.0 × 3.0 m main deck expanding via hydraulic cylinders to 12.0 × 8.0 m (96 m²)"
+  - "Height-segmented 1.2–3.0 t main-deck SWL with reinforced 48–53 t crawler undercarriage"
+  - "Upgraded 120 kW diesel crawler drive + 380 V / 18 kW electric lifting & K3V63 pump"
 faq:
-  - question: "Is ARC-F35 verified for a 35m working height?"
-    answer: "No. 35m is an archived source reference class. The actual platform height, outreach, deck, load distribution and movement limits require project-specific confirmation."
-  - question: "What project data is needed for a large-deck platform review?"
-    answer: "Send reflected ceiling plans, sections, work-zone heights, obstructions, floor route and slab data, openings and joints, task sequence, crew, tools, material loads, power and local access requirements."
-  - question: "Which documents define the final platform?"
-    answer: "The signed technical schedule, approved drawings, approved load chart, floor-route review and transport or packing data define the final configuration. Website visuals are not model evidence."
+  - question: "How is main-deck load rated at 35 m platform height?"
+    answer: "ARC-F35 uses a height-segmented load rating of 1.2–3.0 t on the 12×3 m main deck, with exact zone limits specified on the approved load chart; extension zones stay conservatively rated at 0.3–0.5 t."
+  - question: "What floor capacity is needed for ARC-F35?"
+    answer: "Because ARC-F35 weighs approx. 48–53 t for 35 m stability, a structural engineer must review slab bearing and spreader-mat design using our outrigger reaction drawings."
+  - question: "How does ARC-F35 power both travel and lifting?"
+    answer: "A 120 kW diesel engine drives the heavy crawler undercarriage (30% gradeability), while a 380 V / 18 kW electric hydraulic system powers clean indoor lifting and cylinder-driven deck expansion."
+  - question: "Can ARCLIFT customize power voltage or auxiliary attachments?"
+    answer: "Yes. Destination voltage (415 V / 440 V / 60 Hz) and optional 5 t material hoisting crane are engineered to project requirements."
 relatedProducts:
-  - "arc-f25-crawler-ceiling-platform"
   - "arc-f31-crawler-ceiling-platform"
+  - "arc-f25-crawler-ceiling-platform"
   - "arc-c32-crawler-roll-forming-lift"
 date: 2026-07-25
 draft: false
 ---
 
-## Treat the 35m reference concept as a feasibility checkpoint
+## Ultra-high 35m crawler large-deck ceiling platform (36.7m working height)
 
-ARC-F35 is a 35m reference concept for deciding whether a high indoor-work discussion has enough evidence to proceed at all. It is not an exact-model selection or a capability statement. ARCLIFT works as a technical selection and supply partner, organizing the review while competent project parties control structure, access, rescue, and local rules.
+**ARC-F35** is ARCLIFT's tallest tracked reverse ceiling lifting platform, engineered to deliver a **96 m²** elevated steel work deck up to **36.7 m working height** (**35.0 m platform height**) inside major sports arenas, convention centers, aircraft hangars, and tall industrial plants.
 
-Identify the highest zones, but also document how people, materials, and any reviewed arrangement would reach and leave them. The concept remains only a checkpoint until those paths and responsibilities are defined.
+## Reinforced stability for extreme indoor heights
 
-## Test the complete indoor route
+- **12×8 m cylinder-expanded deck:** Heavy structural **12.0 × 3.0 m** main deck (**1.2–3.0 t height-segmented SWL**) with hydraulic cylinder-driven extensions to **12.0 × 8.0 m** (**0.3–0.5 t SWL**) supporting **6–10 crew**.
+- **Upgraded 120 kW crawler undercarriage:** Approx. **48–53 t** deadweight provides a wide, rigid base with four heavy-duty 42CrMo hydraulic outriggers.
+- **Clean electric elevation:** 380 V / 18 kW electric hydraulic lifting (K3V63 pump) minimizes indoor fumes during extended overhead installation shifts.
 
-At the 35m concept screen, the configuration may change as floor or ground bearing, full indoor access and egress, clear height, high-zone obstructions, the deck, crew, and tool basis, and rescue and local rules are assigned to reviewers. High-zone exposure, isolation, communications, emergency access, slab transitions, and staging constraints belong in the initial pack.
+## Request an ARC-F35 quotation
 
-Prepare:
-
-- Floor or ground bearing evidence from entry through every setup area
-- Indoor access, staging, turning, ramp, doorway, and egress dimensions
-- Clear height, offsets, roof structure, services, cranes, and obstructions
-- Deck, crew, and tool basis with materials, point loads, and work sequence
-- Rescue and local rules, communications, isolation, and approval ownership
-
-## Missing rescue or structural data ends the screen
-
-This concept may not fit if floor support is unverified, access or egress is unresolved, high-zone obstructions are not surveyed, task loads are open, or rescue cannot be planned. The archive class provides no permission to proceed.
-
-## Request feasibility review, not model confirmation
-
-The signed technical schedule and approved drawings control the final configuration. A later arrangement would also need an approved load chart, floor-route review, and packing data. Ask ARCLIFT to review the feasibility inputs as an integrated equipment supplier; the page cannot confirm ARC-F35.
-
-**Image disclosure:** Representative editorial image — not model-specific evidence. Each paired raster is an **AI-assisted editorial composite**; with the project-data diagram, they are explanatory only and do not establish an ARC-F35 platform or outcome.
+Share your venue roof-truss height, access doorway dimensions, floor slab loading constraints, and destination port. Standard factory reference specifications are listed above; final drawings, outrigger reactions, and load chart are confirmed in your signed quotation package.

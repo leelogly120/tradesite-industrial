@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-truck-roof.webp"
 coverAlt: "A red truck-mounted lift holds forming equipment beside a multi-storey building."
 coverCaption: "The truck and elevated forming equipment occupy space beside the building as well as at roof level."
 draft: false
+noindex: true
 ---
 
 For an occupied factory, shortlist a roll-forming lift only when a protected ground position, a panel receiving route and the agreed roof-work window can operate together. It is a strong purchasing candidate for repeated long-panel replacement zones. For isolated repairs, very short closure windows or a site that cannot release the forming area, start with delivered panels and a separately planned installation route.

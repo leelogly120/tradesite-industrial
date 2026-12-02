@@ -9,6 +9,7 @@ coverImage: "/images/equipment/buyer-20261027-crawler-roof.webp"
 coverAlt: "A red crawler lift with an enclosed upper forming module stands beside a steel building."
 coverCaption: "A demonstration configuration needs a clear intended buyer group and a defined forming-line scope."
 draft: false
+noindex: true
 ---
 
 Start with project-led orders if prospective customers need different chassis, profiles, power arrangements or working positions. Buy a demonstration unit when several credible buyers share a repeatable equipment package and you have a suitable demonstration location, a support plan and a credible resale route for that exact unit.

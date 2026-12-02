@@ -8,6 +8,7 @@ coverImage: "/images/equipment/coil-real-handling.webp"
 coverAlt: "Raised red forming apparatus beside steel framing and ground-level coils"
 coverCaption: "Reference photograph showing elevated forming apparatus beside building steelwork with coils on the ground. It does not verify a measured parapet clearance or approved panel route."
 draft: false
+noindex: true
 ---
 
 A parapet creates a specific question between a roof-panel former and its receiver: **what occupies the proposed panel corridor at the roof edge?** A forming lift carries a compatible roll former toward the intended output level. Its height description does not establish how the emerging panel relates to the parapet's top, thickness, projections or the receiver beyond it.

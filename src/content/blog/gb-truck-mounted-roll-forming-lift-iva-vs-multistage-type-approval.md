@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261027-truck-roof.webp"
 coverAlt: "A red forming lift rises from a wheeled base beside a multi-storey industrial building."
 coverCaption: "Record the installed body and wheeled vehicle separately in the request for a finished-vehicle approval assessment."
 draft: false
+noindex: true
 ---
 
 **For one eligible heavy goods vehicle carrying a permanently fitted forming lift, price Individual Vehicle Approval (IVA) after the approval specialist has identified the finished vehicle and its application route. For repeated supplies of the same completed build, use a multistage type-approval offer when its named final-stage manufacturer can demonstrate that the exact chassis and lift are covered. Put the completion drawing and the applicant's name in the tender before placing a chassis order.**

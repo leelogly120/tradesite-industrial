@@ -11,6 +11,7 @@ coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
 coverAlt: "A raised red work deck stands under a white roof grid in an unfinished industrial hall."
 coverCaption: "Locate overhead pipe joints and service points on the high-bay drawings before pricing access."
 draft: false
+noindex: true
 ---
 
 **Choose spot probes for bounded catchments where the survey shows that water reaches the probe. Choose sensing cable for a longer suspended line where the approved route places cable in the expected drip paths and each alarm zone is traceable. Have facilities and the detection integrator trace those paths on a marked section. Redesign any catchment or cable run whose coverage cannot be demonstrated before releasing the quote.**
