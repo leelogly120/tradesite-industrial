@@ -2562,6 +2562,60 @@ export const DECEMBER_1_BUYER_ARTICLES = Object.freeze([
 ].map(article => Object.freeze(article)));
 export const DECEMBER_1_BUYER_ARTICLE_SLUGS = Object.freeze(DECEMBER_1_BUYER_ARTICLES.map(({ slug }) => slug));
 
+export const DECEMBER_2_BUYER_ARTICLES = Object.freeze([
+  {
+    "slug": "roof-panel-line-shared-trim-blanking-vs-separate-cut-cell",
+    "title": "Roof-Panel Lines: Shared Trim Blanking or a Separate Cut-to-Length Cell?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-panel-roll-former-sealed-vs-relubricatable-stand-bearings",
+    "title": "Roof-Panel Roll Former Bearings: Sealed Units or Relubricatable Stands?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "roof-forming-lift-moving-cable-carrier-vs-reel",
+    "title": "Roof-Forming Lift Moving Cables: Carrier or Retracting Reel?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "forming-lift-hydraulic-hose-oem-spare-vs-local-assembly",
+    "title": "Forming Lift Hose Replacements: OEM Spare or Local Assembly?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "crawler-platform-track-pad-kit-vs-complete-track-assembly",
+    "title": "Crawler Platform Tracks: Pad Kit or Complete Track Assembly?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "roll-forming-lift-original-bill-of-lading-vs-sea-waybill",
+    "title": "Forming Lift Shipping: Original Bill of Lading or Sea Waybill?",
+    "cluster": "forming-buyer-decision"
+  },
+  {
+    "slug": "crawler-ceiling-platform-fixed-width-vs-adjustable-track-base",
+    "title": "Crawler Ceiling Platforms: Fixed-Width or Adjustable Track Base?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "battery-ceiling-platform-swappable-power-pack-vs-onboard-charging",
+    "title": "Battery Ceiling Platforms: Swappable Power Pack or Onboard Charging?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "ceiling-platform-deck-outlet-vs-cordless-tools",
+    "title": "Ceiling Work Platforms: Factory Deck Outlet or Cordless Tools?",
+    "cluster": "ceiling-buyer-decision"
+  },
+  {
+    "slug": "crawler-ceiling-platform-open-vs-covered-low-loader",
+    "title": "Crawler Ceiling Platform Transport: Open or Covered Low Loader?",
+    "cluster": "ceiling-buyer-decision"
+  }
+].map(article => Object.freeze(article)));
+export const DECEMBER_2_BUYER_ARTICLE_SLUGS = Object.freeze(DECEMBER_2_BUYER_ARTICLES.map(({ slug }) => slug));
+
 // Only reviewed, explicitly registered cohorts select the buyer audit and layout.
 // Publication metadata cannot grant itself a different content standard.
 export const BUYER_ARTICLE_COHORTS = Object.freeze([
@@ -2598,6 +2652,7 @@ export const BUYER_ARTICLE_COHORTS = Object.freeze([
   Object.freeze({ id: 'daily-20261129', date: '2026-11-30', standard: 'buyer-2026-11-30', articles: NOVEMBER_29_BUYER_ARTICLES, slugs: NOVEMBER_29_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261130', date: '2026-11-30', standard: 'buyer-2026-11-30', articles: NOVEMBER_30_BUYER_ARTICLES, slugs: NOVEMBER_30_BUYER_ARTICLE_SLUGS }),
   Object.freeze({ id: 'daily-20261201', date: '2026-12-01', standard: 'buyer-2026-12-01', articles: DECEMBER_1_BUYER_ARTICLES, slugs: DECEMBER_1_BUYER_ARTICLE_SLUGS }),
+  Object.freeze({ id: 'daily-20261202', date: '2026-12-02', standard: 'buyer-2026-12-02', articles: DECEMBER_2_BUYER_ARTICLES, slugs: DECEMBER_2_BUYER_ARTICLE_SLUGS }),
 ]);
 export const BUYER_ARTICLES = Object.freeze(BUYER_ARTICLE_COHORTS.flatMap(cohort => cohort.articles));
 export const BUYER_ARTICLE_SLUGS = Object.freeze(BUYER_ARTICLES.map(article => article.slug));
@@ -2647,6 +2702,7 @@ export const ALL_LIFT_PLATFORM_ARTICLES = Object.freeze([
   ...NOVEMBER_29_BUYER_ARTICLES,
   ...NOVEMBER_30_BUYER_ARTICLES,
   ...DECEMBER_1_BUYER_ARTICLES,
+  ...DECEMBER_2_BUYER_ARTICLES,
 ]);
 
 export const ALL_LIFT_PLATFORM_ARTICLE_SLUGS = Object.freeze(ALL_LIFT_PLATFORM_ARTICLES.map(({ slug }) => slug));

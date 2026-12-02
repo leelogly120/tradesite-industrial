@@ -123,6 +123,8 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-folded-versus-working-envelope',
   ] },
   { name: 'Forming-line specification and interfaces', slugs: [
+    'roof-panel-line-shared-trim-blanking-vs-separate-cut-cell',
+    'roof-forming-lift-moving-cable-carrier-vs-reel',
     'roll-forming-lift-single-former-mount-vs-two-approved-adapters',
     'metal-step-tile-press-before-vs-after-roll-forming',
     'standing-seam-panel-end-finishing-cell-vs-separate-tools',
@@ -327,6 +329,8 @@ export const GUIDE_TOPICS = [
     'truck-mounted-forming-lift-jobsite-setup-review',
   ] },
   { name: 'Shipping, documents and equipment handover', slugs: [
+    'roll-forming-lift-original-bill-of-lading-vs-sea-waybill',
+    'crawler-ceiling-platform-open-vs-covered-low-loader',
     'roll-forming-lift-integrated-factory-acceptance-vs-separate-tests',
     'us-roll-forming-lift-import-post-import-assembly-valuation',
     'retired-roof-forming-lift-auction-vs-negotiated-sale',
@@ -365,6 +369,8 @@ export const GUIDE_TOPICS = [
     'roll-forming-lift-order-before-former-selection',
   ] },
   { name: 'Choosing a ceiling-access method', slugs: [
+    'battery-ceiling-platform-swappable-power-pack-vs-onboard-charging',
+    'ceiling-platform-deck-outlet-vs-cordless-tools',
     'mewp-fleet-exact-machine-vs-approved-substitute',
     'ceiling-work-platform-fixed-vs-folding-guardrails',
     'work-platform-entry-gated-opening-vs-sliding-midrail',
@@ -455,6 +461,7 @@ export const GUIDE_TOPICS = [
     'ceiling-platform-equipment-versus-access-service',
   ] },
   { name: 'Indoor routes, floors and work areas', slugs: [
+    'crawler-ceiling-platform-fixed-width-vs-adjustable-track-base',
     'crawler-ceiling-platform-fixed-vs-variable-outrigger-footprint',
     'crawler-ceiling-platform-non-marking-vs-standard-tracks',
     'ceiling-platform-approved-tool-tray-vs-ground-tool-staging',
@@ -484,6 +491,9 @@ export const GUIDE_TOPICS = [
     'ceiling-platform-ductwork-access-positions',
   ] },
   { name: 'Controls, maintenance and handover responsibilities', slugs: [
+    'roof-panel-roll-former-sealed-vs-relubricatable-stand-bearings',
+    'forming-lift-hydraulic-hose-oem-spare-vs-local-assembly',
+    'crawler-platform-track-pad-kit-vs-complete-track-assembly',
     'roof-forming-lift-ground-service-vs-separate-maintenance-access',
     'mewp-fault-diagnostics-connected-portal-vs-offline-service-records',
     'mewp-secondary-guarding-protective-frame-vs-pressure-sensing-device',
