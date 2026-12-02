@@ -29,7 +29,9 @@ const models = [
   'ARC-RF8',
 ];
 const defaultModel =
-  models.find((model) => model !== 'Not sure' && productName.startsWith(model)) || 'Not sure';
+  models.find((model) => model !== 'Not sure' && productName === model) ||
+  [...models].sort((a, b) => b.length - a.length).find((model) => model !== 'Not sure' && productName.startsWith(model)) ||
+  'Not sure';
 const families = [
   ['truck-mounted-roll-forming-lifts', 'Truck-Mounted Roll Forming Lifts'],
   ['crawler-roll-forming-lifts', 'Crawler Roll Forming Lifts'],

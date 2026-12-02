@@ -88,7 +88,7 @@ const { Content } = await render(product);
       <p class="product-sla">Factory-direct quotation from Xinxiang, China · Reply within 12–24 hours · Voltage &amp; chassis options customizable.</p>
     </div>
     <figure class="product-intro__photo" data-product-photo>
-      <img src={primaryPhoto.src} width={primaryPhoto.width} height={primaryPhoto.height} alt={primaryPhoto.alt} fetchpriority="high" />
+      <img src={primaryPhoto.src} width={primaryPhoto.width} height={primaryPhoto.height} alt={primaryPhoto.alt} loading="eager" fetchpriority="high" />
       <figcaption>{primaryPhoto.caption}</figcaption>
     </figure>
   </section>
