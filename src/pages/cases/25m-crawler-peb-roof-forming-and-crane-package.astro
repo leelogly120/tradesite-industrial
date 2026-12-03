@@ -1,0 +1,113 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InquiryForm from '../../components/InquiryForm.astro';
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
+---
+
+<BaseLayout
+  title="25m Crawler Roll Forming Lift + 5t Crane PEB Deployment"
+  description="Engineering configuration reference: 25m heavy-duty 15 t crawler roll forming lift equipped with a 5 t auxiliary crane and detachable ceiling/wall work deck for PEB construction."
+  ogImage="/images/equipment/buyer-20261027-crawler-roof.webp"
+  transparentNav={false}
+>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: '25m Heavy-Duty Crawler Roll Forming Lift with 5t Crane & Ceiling Deck for Large PEB Complex',
+    url: `${siteUrl}/cases/25m-crawler-peb-roof-forming-and-crane-package/`,
+    image: `${siteUrl}/images/equipment/buyer-20261027-crawler-roof.webp`,
+    author: { '@type': 'Organization', name: 'ARCLIFT Equipment Co., Ltd.' },
+  })} />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: 'Case Studies', item: `${siteUrl}/cases/` },
+      { '@type': 'ListItem', position: 3, name: '25m Crawler PEB Package', item: `${siteUrl}/cases/25m-crawler-peb-roof-forming-and-crane-package/` },
+    ],
+  })} />
+
+  <div class="bread"><a href="/">Home</a> / <a href="/cases/">Case Studies</a> / <span>25m Crawler PEB Package</span></div>
+
+  <article class="cs-shell cs-article">
+    <p class="eyebrow">Deployment Reference 01 · South Asia / Export PEB Configuration</p>
+    <h1>25m Heavy-Duty Crawler Roll Forming Lift with 5t Auxiliary Crane &amp; Multi-Role Work Decks</h1>
+    <p class="cs-lead">How combining a 25 m / 15 t crawler lifting platform with an onboard 5 t 360° crane and detachable ceiling/wall work decks consolidated three separate jobsite equipment rentals into one tracked machine.</p>
+
+    <div class="cs-stats">
+      <div><strong>25 m</strong><span>Max cutter-outlet height</span></div>
+      <div><strong>15 t</strong><span>Heavy-duty lifting capacity</span></div>
+      <div><strong>5 t / 360°</strong><span>Onboard auxiliary crane</span></div>
+      <div><strong>600 mm</strong><span>Heavy steel crawler tracks</span></div>
+    </div>
+
+    <div class="cs-gallery">
+      <figure><img src="/images/equipment/buyer-20261027-crawler-roof.webp" alt="25m crawler lift elevated beside PEB steel structure" width="1000" height="2197" /><figcaption>Crawler roll forming lift positioned along a multi-bay steel building eave.</figcaption></figure>
+      <figure><img src="/images/equipment/buyer-20261101-crawler-former-yard.webp" alt="Crawler lift carrying roof panel roll former with outriggers deployed" width="1600" height="1200" /><figcaption>Four 42CrMo hydraulic outriggers deployed during factory test with roll former mounted.</figcaption></figure>
+    </div>
+
+    <h2>1. The Jobsite Challenge</h2>
+    <p>Large pre-engineered metal buildings (PEB) in industrial parks frequently suffer from three overlapping bottlenecks during the roofing and cladding phase:</p>
+    <ul>
+      <li><strong>Unpaved perimeter yards:</strong> Soft compacted fill, rain mud, and drainage trenches make highway trucks slow or impossible to reposition along 150 m building elevations.</li>
+      <li><strong>Heavy standing-seam lines:</strong> Full-size industrial standing-seam roll formers plus coil stands exceed standard 8 t platforms.</li>
+      <li><strong>Multiple secondary lifts:</strong> After exterior roof sheeting finishes, contractors still need coil hoisting (crane) plus interior reverse-ceiling and exterior wall-panel access.</li>
+    </ul>
+
+    <h2>2. Configured Equipment Package (ARC-C25 Heavy-Duty Reference)</h2>
+    <table class="cs-table">
+      <tbody>
+        <tr><th>Base Platform</th><td><a href="/products/arc-c25-crawler-roll-forming-lift/">ARC-C25 Heavy-Duty Crawler Lift</a> (25 m cutter-outlet elevation, 15 t heavy-duty package)</td></tr>
+        <tr><th>Undercarriage &amp; Engine</th><td>600 mm heavy-duty steel tracks (60 t traction chain), 150 HP turbocharged diesel crawler drive</td></tr>
+        <tr><th>Hydraulic Lifting Power</th><td>380 V / 50 Hz dual 11 kW hydraulic pumps (lifting + shear), OD 180 mm 42CrMo outriggers</td></tr>
+        <tr><th>Optional Attachments</th><td>5 t 360° hydraulic auxiliary crane (with independent outriggers) + detachable 8×12 m ceiling &amp; wall-cladding deck</td></tr>
+        <tr><th>Deadweight (Full Multi-Role)</th><td>Approx. 32.8 t (incl. auxiliary crane &amp; large work deck, excl. roll former)</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Operational Impact &amp; Takeaways for Contractors</h2>
+    <ul>
+      <li><strong>Continuous ridge-to-eave sheets:</strong> Elevating the roll former straight to the 20–25 m eave allowed panels to feed directly onto purlins without crane spreader bars or mid-slope end laps.</li>
+      <li><strong>Self-sufficient coil handling:</strong> The onboard 5 t 360° crane loaded steel coils from delivery flatbeds straight onto the platform without waiting on a rented yard crane.</li>
+      <li><strong>Higher fleet utilization:</strong> Swapping to the detachable ceiling/wall deck kept the tracked machine productive after exterior roofing was complete.</li>
+    </ul>
+
+    <div class="cs-rfq">
+      <div>
+        <h2>Request a Similar 25m Crawler Multi-Role Quote</h2>
+        <p>Tell us your eave height, whether you need 8 t standard or 15 t heavy-duty capacity, and whether you want the optional 5 t crane or ceiling deck. Reply within 12–24 hours.</p>
+      </div>
+      <div class="cs-rfq-box">
+        <InquiryForm variant="product" productName="ARC-C25" productSlug="arc-c25-crawler-roll-forming-lift" />
+      </div>
+    </div>
+  </article>
+
+  <style>
+    .cs-shell { width: min(980px, calc(100% - 48px)); margin-inline: auto; }
+    .cs-article { padding-block: 28px 72px; color: #334e5c; font-size: 16px; line-height: 1.75; }
+    .eyebrow { margin: 0 0 10px; color: #a4411c; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 0 0 16px; color: #123b50; font-size: clamp(30px, 3.8vw, 44px); line-height: 1.1; }
+    .cs-lead { font-size: 18px; color: #475569; margin: 0 0 26px; }
+    .cs-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 28px; }
+    .cs-stats > div { background: #123b50; color: #fff; padding: 16px; border-radius: 5px; border-bottom: 3px solid #dc681c; }
+    .cs-stats strong { display: block; font-size: 22px; }
+    .cs-stats span { font-size: 12px; color: #cbdce5; }
+    .cs-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 30px; }
+    .cs-gallery figure { margin: 0; border: 1px solid #d7e0e5; border-radius: 6px; overflow: hidden; background: #f8fafc; }
+    .cs-gallery img { width: 100%; height: 290px; object-fit: cover; display: block; }
+    .cs-gallery figcaption { padding: 10px 14px; font-size: 13px; color: #526570; }
+    h2 { color: #123b50; font-size: 24px; margin: 30px 0 12px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .cs-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; }
+    .cs-table th, .cs-table td { border: 1px solid #cbd5e1; padding: 12px 14px; text-align: left; font-size: 15px; }
+    .cs-table th { background: #f1f5f9; color: #123b50; width: 30%; }
+    .cs-table a { color: #dc681c; font-weight: 700; }
+    .cs-rfq { margin-top: 40px; padding-top: 32px; border-top: 2px solid #cbd5e1; display: grid; grid-template-columns: .9fr 1.1fr; gap: 32px; align-items: start; }
+    .cs-rfq-box { background: #f8fafc; border: 1px solid #d7e0e5; border-radius: 6px; padding: 24px; }
+    @media (max-width: 768px) { .cs-stats { grid-template-columns: 1fr 1fr; } .cs-gallery, .cs-rfq { grid-template-columns: 1fr; } }
+  </style>
+</BaseLayout>

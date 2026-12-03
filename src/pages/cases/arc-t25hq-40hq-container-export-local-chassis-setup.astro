@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InquiryForm from '../../components/InquiryForm.astro';
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
+---
+
+<BaseLayout
+  title="ARC-T25HQ 40HQ Container Export & Local 8×4 Truck Mounting"
+  description="Export deployment reference: shipping a 25m vehicle-mounted roof panel roll former lift inside standard 40HQ sea containers for bolt-on local 8×4 truck chassis mounting."
+  ogImage="/images/equipment/buyer-20261031-container-rear.webp"
+  transparentNav={false}
+>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: 'Exporting a 25m Truck-Mounted Roll Forming Lift Inside 40HQ Containers for Local 8×4 Chassis Mounting',
+    url: `${siteUrl}/cases/arc-t25hq-40hq-container-export-local-chassis-setup/`,
+    image: `${siteUrl}/images/equipment/buyer-20261031-container-rear.webp`,
+    author: { '@type': 'Organization', name: 'ARCLIFT Equipment Co., Ltd.' },
+  })} />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: 'Case Studies', item: `${siteUrl}/cases/` },
+      { '@type': 'ListItem', position: 3, name: '40HQ Container Export', item: `${siteUrl}/cases/arc-t25hq-40hq-container-export-local-chassis-setup/` },
+    ],
+  })} />
+
+  <div class="bread"><a href="/">Home</a> / <a href="/cases/">Case Studies</a> / <span>ARC-T25HQ 40HQ Export</span></div>
+
+  <article class="cs-shell cs-article">
+    <p class="eyebrow">Deployment Reference 02 · International Container Export</p>
+    <h1>Shipping a 25m Truck-Mounted Roll Forming Lift in 40HQ Containers for Local Chassis Mounting</h1>
+    <p class="cs-lead">How overseas roofing contractors and distributors bypass high Ro-Ro / flat-rack freight rates and strict local truck emission laws by importing the modular ARC-T25HQ upper lift assembly.</p>
+
+    <div class="cs-stats">
+      <div><strong>25 m</strong><span>Cutter-outlet height class</span></div>
+      <div><strong>≤ 2.35 m</strong><span>40HQ door-fit module width</span></div>
+      <div><strong>8–15 t</strong><span>Configured lifting capacity</span></div>
+      <div><strong>Local 8×4</strong><span>Zero cab homologation risk</span></div>
+    </div>
+
+    <div class="cs-gallery">
+      <figure><img src="/images/equipment/buyer-20261031-container-rear.webp" alt="Modular lift packed inside 40HQ shipping container" width="1200" height="1600" /><figcaption>ARC-T25HQ modular upper assembly braced inside a standard 40HQ ocean container.</figcaption></figure>
+      <figure><img src="/images/equipment/buyer-20261027-truck-roof.webp" alt="Truck-mounted lift operating at building roofline" width="1080" height="1440" /><figcaption>Truck-mounted roll forming lift elevated to roofline delivering continuous metal sheets.</figcaption></figure>
+    </div>
+
+    <h2>1. Why Complete Truck Imports Often Fail Overseas</h2>
+    <ul>
+      <li><strong>Vehicle registration &amp; emission barriers:</strong> Many countries (Australia, Middle East GCC, Southeast Asia, Americas, Europe) restrict right-hand/left-hand drive imports or enforce Euro V / Euro VI / EPA engine approvals on imported truck cabs.</li>
+      <li><strong>Oversized freight surcharges:</strong> Shipping a complete 12 m assembled truck via Ro-Ro or flat-rack frequently costs 2× to 3× more than standard 40HQ container sea freight.</li>
+      <li><strong>Local chassis serviceability:</strong> Fleet owners strongly prefer running locally supported trucks (Volvo, Hino, Isuzu, Mercedes, Tata, Kenworth) with immediate local parts availability.</li>
+    </ul>
+
+    <h2>2. The ARC-T25HQ Modular Export Solution</h2>
+    <table class="cs-table">
+      <tbody>
+        <tr><th>Model</th><td><a href="/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/">ARC-T25HQ 40HQ Container-Export Lift</a> (25 m class, 8–15 t capacity)</td></tr>
+        <tr><th>Modular Packing Envelope</th><td>Sub-2.28–2.35 m disassembled sub-frames engineered to roll cleanly through standard 40HQ container doors</td></tr>
+        <tr><th>Export Weight</th><td>Approx. 20–25 t upper lift assembly (excluding local truck chassis and roll former)</td></tr>
+        <tr><th>Power &amp; Controls</th><td>380V / 415V / 440V (50/60 Hz customized), 15 kW hydraulic station, PLC &amp; wireless remote</td></tr>
+        <tr><th>Local Mounting Package</th><td>Sub-frame chassis mounting drawings, U-bolt/bracket kit, hydraulic hose tags &amp; remote video commissioning</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Step-by-Step Destination Assembly Workflow</h2>
+    <ol>
+      <li><strong>Pre-production chassis verification:</strong> Buyer shares frame-rail width, wheelbase, and axle ratings of their local 8×4 truck or flatbed semi-trailer before fabrication begins.</li>
+      <li><strong>Factory test &amp; modular packing:</strong> Full elevation and hydraulic pressure test recorded on video before modular breakdown and steel-braced 40HQ container loading.</li>
+      <li><strong>Local bolt-on mounting:</strong> Upon port arrival, standard yard crane unloads the container modules; a local truck-body workshop bolts the sub-frame onto the chassis following numbered ARCLIFT drawings.</li>
+    </ol>
+
+    <div class="cs-rfq">
+      <div>
+        <h2>Request an ARC-T25HQ 40HQ Packing &amp; CIF Quote</h2>
+        <p>Tell us your destination port and local truck chassis type — we'll send the 40HQ packing breakdown, chassis mounting requirements, and FOB/CIF pricing within 24 hours.</p>
+      </div>
+      <div class="cs-rfq-box">
+        <InquiryForm variant="product" productName="ARC-T25HQ" productSlug="arc-t25hq-truck-mounted-roll-forming-lift-40hq" />
+      </div>
+    </div>
+  </article>
+
+  <style>
+    .cs-shell { width: min(980px, calc(100% - 48px)); margin-inline: auto; }
+    .cs-article { padding-block: 28px 72px; color: #334e5c; font-size: 16px; line-height: 1.75; }
+    .eyebrow { margin: 0 0 10px; color: #a4411c; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 0 0 16px; color: #123b50; font-size: clamp(30px, 3.8vw, 44px); line-height: 1.1; }
+    .cs-lead { font-size: 18px; color: #475569; margin: 0 0 26px; }
+    .cs-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 28px; }
+    .cs-stats > div { background: #123b50; color: #fff; padding: 16px; border-radius: 5px; border-bottom: 3px solid #dc681c; }
+    .cs-stats strong { display: block; font-size: 22px; }
+    .cs-stats span { font-size: 12px; color: #cbdce5; }
+    .cs-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 30px; }
+    .cs-gallery figure { margin: 0; border: 1px solid #d7e0e5; border-radius: 6px; overflow: hidden; background: #f8fafc; }
+    .cs-gallery img { width: 100%; height: 290px; object-fit: cover; display: block; }
+    .cs-gallery figcaption { padding: 10px 14px; font-size: 13px; color: #526570; }
+    h2 { color: #123b50; font-size: 24px; margin: 30px 0 12px; }
+    ul, ol { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    .cs-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; }
+    .cs-table th, .cs-table td { border: 1px solid #cbd5e1; padding: 12px 14px; text-align: left; font-size: 15px; }
+    .cs-table th { background: #f1f5f9; color: #123b50; width: 30%; }
+    .cs-table a { color: #dc681c; font-weight: 700; }
+    .cs-rfq { margin-top: 40px; padding-top: 32px; border-top: 2px solid #cbd5e1; display: grid; grid-template-columns: .9fr 1.1fr; gap: 32px; align-items: start; }
+    .cs-rfq-box { background: #f8fafc; border: 1px solid #d7e0e5; border-radius: 6px; padding: 24px; }
+    @media (max-width: 768px) { .cs-stats { grid-template-columns: 1fr 1fr; } .cs-gallery, .cs-rfq { grid-template-columns: 1fr; } }
+  </style>
+</BaseLayout>

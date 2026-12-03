@@ -1,0 +1,130 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
+
+const cases = [
+  {
+    slug: '25m-crawler-peb-roof-forming-and-crane-package',
+    tag: 'Crawler Multi-Role PEB Build',
+    model: 'ARC-C25 (15 t HD + 5 t Crane + 8×12 m Deck)',
+    title: '25m Heavy-Duty Crawler Roll Forming Lift with 5t Crane & Ceiling Deck for Large PEB Complex',
+    summary: 'How a single 25 m / 15 t tracked high-altitude platform handled standing-seam roof forming, 5 t coil hoisting, and interior reverse-ceiling work on an unpaved industrial construction site.',
+    metrics: ['25 m lifting height', '15 t heavy-duty capacity', '5 t 360° crane + ceiling deck'],
+    image: '/images/equipment/buyer-20261027-crawler-roof.webp',
+    alt: '25m crawler roll forming lift elevated alongside a steel-frame PEB building',
+  },
+  {
+    slug: 'arc-t25hq-40hq-container-export-local-chassis-setup',
+    tag: '40HQ Container Export & Local Chassis',
+    model: 'ARC-T25HQ (25m Modular Upper Lift)',
+    title: 'Exporting a 25m Truck-Mounted Roll Forming Lift Inside 40HQ Containers for Local 8×4 Chassis Mounting',
+    summary: 'Solving international ocean freight surcharges and local vehicle emission rules by shipping the 25 m hydraulic upper assembly inside 40HQ containers for bolt-on local truck mounting.',
+    metrics: ['≤ 2.35 m module width', '40HQ sea container', 'Local 8×4 truck mounting'],
+    image: '/images/equipment/buyer-20261031-container-rear.webp',
+    alt: 'Modular 25m high-altitude roll forming lift loaded inside a 40HQ shipping container',
+  },
+  {
+    slug: 'large-deck-crawler-reverse-ceiling-installation',
+    tag: 'Reverse Ceiling & Steel-Hall MEP',
+    model: 'ARC-F20 / ARC-F25 (12×8 m Expanded Deck)',
+    title: '96 m² Crawler Reverse Ceiling Platform Replacing Full-Bay Scaffolding in a High-Bay Steel Hall',
+    summary: 'Deploying a tracked 12.0 × 3.0 m main deck (expanding to 12.0 × 8.0 m) with 380V/18 kW low-emission electric lifting to install overhead roof liners and ceiling panels with 6–10 crew per setup.',
+    metrics: ['21.7–26.7 m working height', '12 × 8 m deck (96 m²)', '3.0–4.0 t main-deck SWL'],
+    image: '/images/equipment/buyer-20261103-raised-deck-hall.webp',
+    alt: 'Crawler large-deck reverse ceiling platform raised beneath steel roof trusses',
+  },
+];
+---
+
+<BaseLayout
+  title="Equipment Deployment References & Field Configurations"
+  description="Real engineering deployment references for ARCLIFT 25m crawler roll forming lifts, 40HQ container exports (ARC-T25HQ), and 12×8m crawler ceiling platforms."
+  ogImage="/images/equipment/buyer-20261103-raised-deck-hall.webp"
+  transparentNav={false}
+>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'ARCLIFT Deployment References & Field Configurations',
+    url: `${siteUrl}/cases/`,
+    description: 'Desensitized field and export deployment configurations demonstrating how ARCLIFT lifting platforms solve real PEB roofing and ceiling-installation challenges.',
+  })} />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: 'Case Studies', item: `${siteUrl}/cases/` },
+    ],
+  })} />
+
+  <section class="cases-hero">
+    <div class="cases-shell">
+      <p class="eyebrow">Field &amp; Export Configurations · Desensitized References</p>
+      <h1>How ARCLIFT Lifts Deploy on Real PEB Sites &amp; Export Routes.</h1>
+      <p class="cases-lead">Review concrete engineering configurations — from 25 m heavy-duty multi-role crawlers and 40HQ modular container shipments to 96 m² steel-hall ceiling platforms. Client names are withheld for confidentiality.</p>
+    </div>
+  </section>
+
+  <section class="cases-shell cases-list">
+    {cases.map(item => (
+      <article class="case-card">
+        <a href={`/cases/${item.slug}/`} class="case-photo">
+          <img src={item.image} alt={item.alt} width="640" height="440" loading="lazy" />
+        </a>
+        <div class="case-body">
+          <p class="case-tag">{item.tag} · <span>{item.model}</span></p>
+          <h2><a href={`/cases/${item.slug}/`}>{item.title}</a></h2>
+          <p>{item.summary}</p>
+          <ul class="case-metrics">{item.metrics.map(m => <li>{m}</li>)}</ul>
+          <a href={`/cases/${item.slug}/`} class="case-link">Read full engineering breakdown →</a>
+        </div>
+      </article>
+    ))}
+  </section>
+
+  <section class="cases-cta">
+    <div class="cases-shell cases-cta-inner">
+      <div>
+        <h2>Planning a Similar PEB Project or Overseas Import?</h2>
+        <p>Send your building height, roll former weight, or destination port — we'll share matching configuration drawings and FOB/CIF pricing within 24 hours.</p>
+      </div>
+      <div class="cta-btns">
+        <a href="/contact/?request=quote" class="btn-orange">Request a Quote →</a>
+        <a href="/tools/lift-selector/" class="btn-ghost">Try Model Selector</a>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .cases-shell { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+    .cases-hero { padding: calc(var(--nav-height) + 46px) 0 42px; background: #eaf0f3; border-bottom: 1px solid #c4d0d7; }
+    .eyebrow { margin: 0 0 10px; color: #a4411c; font-size: 13px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+    h1 { margin: 0 0 14px; color: #123b50; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; max-width: 820px; }
+    .cases-lead { margin: 0; max-width: 740px; color: #334e5c; font-size: 17px; line-height: 1.6; }
+    .cases-list { padding-block: 48px 64px; display: grid; gap: 32px; }
+    .case-card { display: grid; grid-template-columns: 420px 1fr; gap: 32px; background: #fff; border: 1px solid #d7e0e5; border-left: 4px solid #dc681c; border-radius: 6px; overflow: hidden; }
+    .case-photo { display: block; background: #eaf0f3; }
+    .case-photo img { width: 100%; height: 100%; min-height: 260px; max-height: 330px; object-fit: cover; display: block; }
+    .case-body { padding: 26px 28px 26px 0; display: flex; flex-direction: column; }
+    .case-tag { margin: 0 0 8px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .07em; color: #a4411c; }
+    .case-tag span { color: #123b50; }
+    .case-body h2 { margin: 0 0 12px; font-size: 24px; line-height: 1.2; color: #123b50; }
+    .case-body h2 a { color: inherit; text-decoration: none; }
+    .case-body h2 a:hover { text-decoration: underline; }
+    .case-body > p:not(.case-tag) { margin: 0 0 16px; color: #475569; font-size: 15px; line-height: 1.65; }
+    .case-metrics { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0 0 18px; }
+    .case-metrics li { background: #eaf0f3; color: #123b50; font-size: 13px; font-weight: 700; padding: 5px 10px; border-radius: 4px; }
+    .case-link { margin-top: auto; color: #dc681c; font-weight: 700; font-size: 15px; text-decoration: none; }
+    .case-link:hover { text-decoration: underline; }
+    .cases-cta { background: #123b50; color: #fff; padding-block: 48px; }
+    .cases-cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+    .cases-cta h2 { margin: 0 0 10px; font-size: 30px; color: #fff; }
+    .cases-cta p { margin: 0; color: #d5e4ec; max-width: 620px; font-size: 16px; line-height: 1.55; }
+    .cta-btns { display: flex; flex-wrap: wrap; gap: 12px; flex-shrink: 0; }
+    .btn-orange { display: inline-flex; align-items: center; min-height: 48px; padding: 10px 22px; background: #dc681c; color: #fff; font-weight: 700; text-decoration: none; border-radius: 4px; }
+    .btn-ghost { display: inline-flex; align-items: center; min-height: 48px; padding: 10px 18px; border: 1px solid #fff; color: #fff; font-weight: 700; text-decoration: none; border-radius: 4px; }
+    @media (max-width: 880px) { .case-card { grid-template-columns: 1fr; gap: 0; } .case-body { padding: 22px; } .cases-cta-inner { flex-direction: column; align-items: flex-start; } }
+  </style>
+</BaseLayout>

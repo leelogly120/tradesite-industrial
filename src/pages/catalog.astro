@@ -1,0 +1,205 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
+const formAction = import.meta.env.PUBLIC_FORM_ENDPOINT || 'https://arclift-form.leelogly120.workers.dev/inquiry';
+const pdfPath = '/downloads/ARCLIFT-2026-Product-Catalog.pdf';
+---
+
+<BaseLayout
+  title="Download 2026 ARCLIFT Technical Product Catalog (PDF)"
+  description="Download the 8-page 2026 ARCLIFT PDF catalog: full specs for all 15 truck-mounted & crawler roll former lifts (12–32m), 12×8m ceiling platforms (20–35m), and 40HQ shipping."
+  ogImage="/images/equipment/buyer-20261101-crawler-former-yard.webp"
+  transparentNav={false}
+>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: '2026 ARCLIFT Technical Product Catalog (PDF Download)',
+    url: `${siteUrl}/catalog/`,
+    description: 'Downloadable 8-page technical catalog covering 15 high-altitude roof-panel roll forming lifts, crawler ceiling platforms, and 40HQ export packing.',
+  })} />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: '2026 PDF Catalog', item: `${siteUrl}/catalog/` },
+    ],
+  })} />
+
+  <section class="cat-hero">
+    <div class="cat-shell cat-hero-grid">
+      <div>
+        <p class="eyebrow">2026 Technical Brochure · 8 Pages · PDF</p>
+        <h1>Download the 2026 ARCLIFT Equipment Catalog.</h1>
+        <p class="cat-lead">Get side-by-side factory reference specifications for all 15 models — truck-mounted roll former lifts (12–31 m), crawler lifts (17–32 m), 12×8 m reverse ceiling platforms (20–35 m), ARC-RF8 forming lines, and 40HQ container export specs.</p>
+        <ul class="cat-bullets">
+          <li><strong>Pages 1–2:</strong> Workshop &amp; 40HQ export overview + Elevated Forming vs. Crane comparison</li>
+          <li><strong>Pages 3–4:</strong> Complete ARC-C (Crawler) &amp; ARC-T (Truck / 40HQ) 10-model spec tables</li>
+          <li><strong>Pages 5–6:</strong> ARC-F (12×8 m Ceiling Deck) &amp; ARC-RF8 roll-former compatibility specs</li>
+          <li><strong>Pages 7–8:</strong> Export shipping routes (40HQ vs. Flat-Rack vs. Ro-Ro) &amp; 8-point RFQ checklist</li>
+        </ul>
+      </div>
+
+      <div class="cat-card">
+        <h2>Get Your PDF + Tailored Price Range</h2>
+        <p class="cat-card-sub">Enter your email or WhatsApp below to unlock instant download (and receive matching FOB/CIF pricing if you'd like).</p>
+        <form id="catalog-form" action={formAction} novalidate>
+          <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="cfg">
+            <label for="cat-name">Your Name <span class="req">*</span></label>
+            <input id="cat-name" name="name" maxlength="120" required placeholder="Full name" />
+          </div>
+          <div class="cfg">
+            <label for="cat-contact">Work Email or WhatsApp <span class="req">*</span></label>
+            <input id="cat-contact" name="contact" maxlength="200" required placeholder="name@company.com or +86 / +61 / +971..." />
+          </div>
+          <div class="cfg">
+            <label for="cat-interest">Primary Equipment Interest</label>
+            <select id="cat-interest" name="model">
+              <option value="Full 2026 Catalog">Full 2026 Catalog (All 15 Models)</option>
+              <option value="ARC-T25HQ">Truck-Mounted 40HQ Container Export (ARC-T25HQ)</option>
+              <option value="ARC-T25">Truck-Mounted Roll Forming Lifts (12–31m)</option>
+              <option value="ARC-C25">Crawler Roll Forming Lifts (17–32m)</option>
+              <option value="ARC-F20">Crawler Large-Deck Ceiling Platforms (20–35m)</option>
+              <option value="ARC-RF8">Roof Panel Roll Forming Line (ARC-RF8)</option>
+            </select>
+          </div>
+          <button type="submit" class="cat-submit" id="cat-submit">
+            <span data-label>Download 2026 Catalog PDF ↓</span>
+            <span data-busy hidden>Preparing PDF…</span>
+          </button>
+          <p class="cat-status" id="cat-status" aria-live="polite"></p>
+        </form>
+        <div class="cat-direct">
+          <p>In a hurry? <a href={pdfPath} download="ARCLIFT-2026-Product-Catalog.pdf">Open PDF directly →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cat-shell cat-next">
+    <h2>Also helpful for project planning</h2>
+    <div class="cat-next-grid">
+      <a href="/tools/lift-selector/" class="cat-next-card">
+        <span>Interactive Tool</span>
+        <h3>Lift Model Selector Calculator</h3>
+        <p>Enter your eave height, ground condition, and 40HQ preference to get an instant model match.</p>
+        <strong>Launch selector →</strong>
+      </a>
+      <a href="/cases/" class="cat-next-card">
+        <span>Deployment References</span>
+        <h3>Field &amp; Export Configurations</h3>
+        <p>Review real 25m crawler + 5 t crane, 40HQ container export, and 12×8 m hall setups.</p>
+        <strong>View case studies →</strong>
+      </a>
+      <a href="/blog/high-altitude-roll-forming-lift-cost-and-roi-vs-crane/" class="cat-next-card">
+        <span>Buyer Guide</span>
+        <h3>Cost &amp; ROI vs. Crane Lifting</h3>
+        <p>Understand pricing drivers, 40HQ freight savings, and payback on long-span PEB roofs.</p>
+        <strong>Read ROI guide →</strong>
+      </a>
+    </div>
+  </section>
+
+  <script define:vars={{ pdfPath }}>
+    const form = document.getElementById('catalog-form');
+    const statusEl = document.getElementById('cat-status');
+    const submitBtn = document.getElementById('cat-submit');
+    const labelSpan = submitBtn?.querySelector('[data-label]');
+    const busySpan = submitBtn?.querySelector('[data-busy]');
+
+    function triggerDownload() {
+      const a = document.createElement('a');
+      a.href = pdfPath;
+      a.download = 'ARCLIFT-2026-Product-Catalog.pdf';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }
+
+    form?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!form || !statusEl) return;
+      const fd = new FormData(form);
+      const name = String(fd.get('name') || '').trim();
+      const contact = String(fd.get('contact') || '').trim();
+      const model = String(fd.get('model') || 'Full 2026 Catalog').trim();
+      if (!name || !contact) {
+        statusEl.textContent = 'Please enter your name and an email or WhatsApp number.';
+        statusEl.dataset.state = 'error';
+        return;
+      }
+      const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
+      if (submitBtn) submitBtn.disabled = true;
+      if (labelSpan) labelSpan.hidden = true;
+      if (busySpan) busySpan.hidden = false;
+      statusEl.textContent = '';
+
+      try {
+        await fetch(form.action, {
+          method: 'POST',
+          headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            _gotcha: String(fd.get('_gotcha') || ''),
+            requestType: 'datasheet',
+            formVariant: 'contact',
+            name,
+            email: isEmail ? contact : '',
+            phone: isEmail ? '' : contact,
+            model,
+            product: model,
+            message: `Downloaded 2026 ARCLIFT PDF Catalog (interest: ${model}).`,
+            sourcePage: '/catalog/',
+            submittedAt: new Date().toISOString(),
+          }),
+        }).catch(() => {});
+      } finally {
+        triggerDownload();
+        statusEl.innerHTML = `Your download has started! If it didn't start automatically, <a href="${pdfPath}" download="ARCLIFT-2026-Product-Catalog.pdf">click here to download the PDF</a>.`;
+        statusEl.dataset.state = 'ok';
+        if (submitBtn) submitBtn.disabled = false;
+        if (labelSpan) labelSpan.hidden = false;
+        if (busySpan) busySpan.hidden = true;
+      }
+    });
+  </script>
+
+  <style>
+    .honeypot { position: absolute !important; left: -10000px !important; width: 1px !important; height: 1px !important; overflow: hidden !important; }
+    .cat-shell { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+    .cat-hero { padding: calc(var(--nav-height) + 46px) 0 64px; background: linear-gradient(180deg, #eaf0f3 0%, #f8fafc 100%); border-bottom: 1px solid #c4d0d7; }
+    .cat-hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 48px; align-items: start; }
+    .eyebrow { margin: 0 0 12px; color: #a4411c; font-size: 13px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+    h1 { margin: 0 0 18px; color: #123b50; font-size: clamp(34px, 4vw, 52px); line-height: 1.06; }
+    .cat-lead { color: #334e5c; font-size: 17px; line-height: 1.65; margin: 0 0 24px; }
+    .cat-bullets { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+    .cat-bullets li { padding: 12px 16px; background: #fff; border-left: 3px solid #dc681c; border-radius: 0 4px 4px 0; color: #334e5c; font-size: 15px; line-height: 1.5; box-shadow: 0 1px 3px rgba(18,59,80,.06); }
+    .cat-bullets strong { color: #123b50; }
+    .cat-card { background: #fff; border: 1px solid #cbd5e1; border-top: 4px solid #123b50; border-radius: 6px; padding: 28px; box-shadow: 0 10px 28px rgba(18,59,80,.08); }
+    .cat-card h2 { margin: 0 0 8px; color: #123b50; font-size: 23px; }
+    .cat-card-sub { margin: 0 0 20px; color: #526570; font-size: 14px; line-height: 1.55; }
+    .cfg { margin-bottom: 16px; }
+    .cfg label { display: block; margin-bottom: 6px; font-weight: 650; font-size: 14px; color: #123b50; }
+    .req { color: #c2410c; }
+    .cfg input, .cfg select { width: 100%; height: 48px; padding: 0 14px; border: 1px solid #c4d0d7; border-radius: 4px; font: inherit; color: #1e293b; background: #fff; box-sizing: border-box; }
+    .cat-submit { width: 100%; height: 52px; border: 0; border-radius: 4px; background: #dc681c; color: #fff; font-size: 16px; font-weight: 700; cursor: pointer; }
+    .cat-submit:hover { background: #be5412; }
+    .cat-status { margin: 12px 0 0; font-size: 14px; font-weight: 600; min-height: 1.2em; }
+    .cat-status[data-state='error'] { color: #b91c1c; }
+    .cat-status[data-state='ok'] { color: #166534; }
+    .cat-status a { color: #123b50; text-decoration: underline; }
+    .cat-direct { margin-top: 16px; padding-top: 14px; border-top: 1px solid #e2e8f0; text-align: center; font-size: 14px; color: #526570; }
+    .cat-direct a { color: #123b50; font-weight: 700; }
+    .cat-next { padding-block: 56px 72px; }
+    .cat-next h2 { margin: 0 0 24px; color: #123b50; font-size: 28px; }
+    .cat-next-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    .cat-next-card { display: flex; flex-direction: column; padding: 24px; background: #f8fafc; border: 1px solid #d7e0e5; border-top: 3px solid #dc681c; border-radius: 6px; text-decoration: none; color: inherit; }
+    .cat-next-card span { font-size: 12px; font-weight: 800; color: #a4411c; text-transform: uppercase; letter-spacing: .07em; }
+    .cat-next-card h3 { margin: 8px 0 10px; color: #123b50; font-size: 20px; }
+    .cat-next-card p { margin: 0 0 16px; color: #475569; font-size: 15px; line-height: 1.55; }
+    .cat-next-card strong { margin-top: auto; color: #dc681c; font-size: 14px; }
+    @media (max-width: 860px) { .cat-hero-grid, .cat-next-grid { grid-template-columns: 1fr; } }
+  </style>
+</BaseLayout>

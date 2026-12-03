@@ -24,10 +24,11 @@ const fullTitle = title.includes(siteName) ? title : `${title} | ${siteName}`;
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/products/', label: 'Products' },
+  { href: '/tools/lift-selector/', label: 'Lift Selector' },
+  { href: '/cases/', label: 'Cases' },
   { href: '/applications/', label: 'Solutions' },
-  { href: '/blog/', label: 'Blog' },
+  { href: '/blog/', label: 'Guides' },
   { href: '/about/', label: 'About' },
-  { href: '/contact/', label: 'Contact' },
 ];
 
 function isActive(href: string) {
@@ -126,15 +127,19 @@ function isActive(href: string) {
           <a href="/compare/">Compare Models</a>
         </div>
         <div>
-          <h2 class="footer__heading">Solutions</h2>
-          <a href="/applications/warehouse/">PEB Warehouse &amp; Factory</a>
-          <a href="/applications/stadium/">Stadium &amp; Arena</a>
-          <a href="/applications/airport/">Airport Terminal</a>
+          <h2 class="footer__heading">Tools &amp; Resources</h2>
+          <a href="/catalog/">2026 PDF Catalog</a>
+          <a href="/tools/lift-selector/">Lift Selector Tool</a>
+          <a href="/cases/">Case Studies</a>
+          <a href="/blog/high-altitude-roll-forming-lift-cost-and-roi-vs-crane/">Cost &amp; ROI Guide</a>
+          <a href="/blog/">All Technical Guides</a>
         </div>
         <div>
           <h2 class="footer__heading">Company</h2>
           <a href="/about/">About Us</a>
-          <a href="/blog/">Technical Guides</a>
+          <a href="/applications/warehouse/">PEB Warehouse</a>
+          <a href="/applications/stadium/">Stadium &amp; Arena</a>
+          <a href="/applications/airport/">Airport Terminal</a>
           <a href="/contact/">Get a Quote</a>
         </div>
         <div>

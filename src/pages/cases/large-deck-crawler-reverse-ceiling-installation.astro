@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import InquiryForm from '../../components/InquiryForm.astro';
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
+---
+
+<BaseLayout
+  title="12×8m Crawler Reverse Ceiling Platform in Steel-Frame Hall"
+  description="Deployment reference: using a tracked 12×8m (96 m²) crawler reverse ceiling work platform (ARC-F20 / ARC-F25) with 380V electric lifting inside a high-bay steel building."
+  ogImage="/images/equipment/buyer-20261103-raised-deck-hall.webp"
+  transparentNav={false}
+>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: '96 m² Crawler Reverse Ceiling Platform Replacing Full-Bay Scaffolding in a High-Bay Steel Hall',
+    url: `${siteUrl}/cases/large-deck-crawler-reverse-ceiling-installation/`,
+    image: `${siteUrl}/images/equipment/buyer-20261103-raised-deck-hall.webp`,
+    author: { '@type': 'Organization', name: 'ARCLIFT Equipment Co., Ltd.' },
+  })} />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: 'Case Studies', item: `${siteUrl}/cases/` },
+      { '@type': 'ListItem', position: 3, name: '12×8m Reverse Ceiling Hall', item: `${siteUrl}/cases/large-deck-crawler-reverse-ceiling-installation/` },
+    ],
+  })} />
+
+  <div class="bread"><a href="/">Home</a> / <a href="/cases/">Case Studies</a> / <span>12×8m Reverse Ceiling Hall</span></div>
+
+  <article class="cs-shell cs-article">
+    <p class="eyebrow">Deployment Reference 03 · High-Bay Steel Hall Ceiling Installation</p>
+    <h1>96 m² Crawler Reverse Ceiling Platform for High-Bay Steel-Frame Roof Liner &amp; MEP Installation</h1>
+    <p class="cs-lead">How a self-propelled 12.0 × 8.0 m expanding crawler work deck replaces multi-week interior scaffolding for ceiling sheets, insulation blankets, sprinklers, and lighting grids across 20–26 m bays.</p>
+
+    <div class="cs-stats">
+      <div><strong>21.7–26.7 m</strong><span>Working height range</span></div>
+      <div><strong>12 × 8 m</strong><span>Expanded deck (96 m²)</span></div>
+      <div><strong>2.8–4.0 t</strong><span>Main-deck safe load</span></div>
+      <div><strong>6–10 Crew</strong><span>Simultaneous installers</span></div>
+    </div>
+
+    <div class="cs-gallery">
+      <figure><img src="/images/equipment/buyer-20261103-raised-deck-hall.webp" alt="Crawler large-deck platform inside steel-frame hall" width="1600" height="1067" /><figcaption>ARC-F crawler large-deck platform with auxiliary crane operating inside an unfinished steel hall.</figcaption></figure>
+      <figure><img src="/images/equipment/buyer-20261029-deck-hall.webp" alt="Expanded 12x8m ceiling deck reaching overhead roof purlins" width="1600" height="1067" /><figcaption>Full 12×8 m hydraulic deck raised flush beneath structural steel roof trusses.</figcaption></figure>
+    </div>
+
+    <h2>1. Why Standard Scissor Lifts Struggle on Large Industrial Ceilings</h2>
+    <ul>
+      <li><strong>Tiny baskets slow long panel work:</strong> Narrow 2–3 m scissor lifts cannot hold 6–10 m ceiling liner sheets safely, forcing slow two-machine coordination.</li>
+      <li><strong>Muddy unfinished hall floors:</strong> Before the final concrete floor slab is poured, wheeled scissor lifts get stuck in compacted earth or gravel subgrades.</li>
+      <li><strong>Scaffolding blocks floor trades:</strong> Full-bay birdcage scaffolding takes weeks to erect and prevents other trades from working below.</li>
+    </ul>
+
+    <h2>2. Configured Platform Specification (ARC-F20 / ARC-F25 Reference)</h2>
+    <table class="cs-table">
+      <tbody>
+        <tr><th>Models</th><td><a href="/products/arc-f20-crawler-ceiling-platform/">ARC-F20</a> (21.7 m working height) &amp; <a href="/products/arc-f25-crawler-ceiling-platform/">ARC-F25</a> (26.7 m working height)</td></tr>
+        <tr><th>Deck Dimensions</th><td>12.0 × 3.0 m main structural steel deck; hydraulically expands to 12.0 × 8.0 m (96 m²)</td></tr>
+        <tr><th>Separate Load Ratings</th><td><strong>Main deck:</strong> 2.8–4.0 t SWL (panel stacks + crew) &nbsp;|&nbsp; <strong>Extension wings:</strong> 0.3–0.5 t SWL</td></tr>
+        <tr><th>Dual Power Drive</th><td>110 kW diesel crawler travel (30% gradeability, 3.0 km/h stowed) + 380V / 18 kW low-emission electric lifting</td></tr>
+        <tr><th>Optional Hoist</th><td>5 t auxiliary material crane lifting ceiling bundles straight from floor level to elevated deck</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Key Planning Checks Before Indoor Deployment</h2>
+    <ul>
+      <li><strong>Floor &amp; subgrade bearing:</strong> With 25.5–32.6 t deadweight, confirm subgrade compaction or use engineered steel/timber spreader mats on finished concrete slabs.</li>
+      <li><strong>Entry clearance:</strong> Verify gate doorway height/width against stowed dimensions before moving inside closed buildings.</li>
+      <li><strong>Load-zone discipline:</strong> Keep heavy stacks of ceiling sheets strictly inside the central 12×3 m main deck boundary, using the side extensions for lightweight positioning access.</li>
+    </ul>
+
+    <div class="cs-rfq">
+      <div>
+        <h2>Request ARC-F Ceiling Platform Specs &amp; Drawings</h2>
+        <p>Share your ceiling truss height (20–35 m), floor condition, and destination port — we'll send full stowed dimensions, load charts, and FOB/CIF pricing within 24 hours.</p>
+      </div>
+      <div class="cs-rfq-box">
+        <InquiryForm variant="product" productName="ARC-F20" productSlug="arc-f20-crawler-ceiling-platform" />
+      </div>
+    </div>
+  </article>
+
+  <style>
+    .cs-shell { width: min(980px, calc(100% - 48px)); margin-inline: auto; }
+    .cs-article { padding-block: 28px 72px; color: #334e5c; font-size: 16px; line-height: 1.75; }
+    .eyebrow { margin: 0 0 10px; color: #a4411c; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 0 0 16px; color: #123b50; font-size: clamp(30px, 3.8vw, 44px); line-height: 1.1; }
+    .cs-lead { font-size: 18px; color: #475569; margin: 0 0 26px; }
+    .cs-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 28px; }
+    .cs-stats > div { background: #123b50; color: #fff; padding: 16px; border-radius: 5px; border-bottom: 3px solid #dc681c; }
+    .cs-stats strong { display: block; font-size: 22px; }
+    .cs-stats span { font-size: 12px; color: #cbdce5; }
+    .cs-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 30px; }
+    .cs-gallery figure { margin: 0; border: 1px solid #d7e0e5; border-radius: 6px; overflow: hidden; background: #f8fafc; }
+    .cs-gallery img { width: 100%; height: 290px; object-fit: cover; display: block; }
+    .cs-gallery figcaption { padding: 10px 14px; font-size: 13px; color: #526570; }
+    h2 { color: #123b50; font-size: 24px; margin: 30px 0 12px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .cs-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; }
+    .cs-table th, .cs-table td { border: 1px solid #cbd5e1; padding: 12px 14px; text-align: left; font-size: 15px; }
+    .cs-table th { background: #f1f5f9; color: #123b50; width: 30%; }
+    .cs-table a { color: #dc681c; font-weight: 700; }
+    .cs-rfq { margin-top: 40px; padding-top: 32px; border-top: 2px solid #cbd5e1; display: grid; grid-template-columns: .9fr 1.1fr; gap: 32px; align-items: start; }
+    .cs-rfq-box { background: #f8fafc; border: 1px solid #d7e0e5; border-radius: 6px; padding: 24px; }
+    @media (max-width: 768px) { .cs-stats { grid-template-columns: 1fr 1fr; } .cs-gallery, .cs-rfq { grid-template-columns: 1fr; } }
+  </style>
+</BaseLayout>

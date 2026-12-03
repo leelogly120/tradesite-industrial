@@ -26,6 +26,12 @@ const BASELINE_INDEXABLE_ROUTES = Object.freeze([
   '/',
   '/about/',
   '/contact/',
+  '/catalog/',
+  '/tools/lift-selector/',
+  '/cases/',
+  '/cases/25m-crawler-peb-roof-forming-and-crane-package/',
+  '/cases/arc-t25hq-40hq-container-export-local-chassis-setup/',
+  '/cases/large-deck-crawler-reverse-ceiling-installation/',
   '/applications/',
   '/applications/airport/',
   '/applications/stadium/',
@@ -33,6 +39,7 @@ const BASELINE_INDEXABLE_ROUTES = Object.freeze([
   '/products/',
   ...PRODUCT_SLUGS.map(slug => `/products/${slug}/`),
   '/blog/',
+  '/blog/high-altitude-roll-forming-lift-cost-and-roi-vs-crane/',
   ...BASELINE_BLOG_SLUGS.map(slug => `/blog/${slug}/`),
 ]);
 
@@ -43,7 +50,7 @@ const LEGACY_REDIRECTS = new Map([
   ['fddpt-35m-crawler-ceiling-platform', 'arc-f35-crawler-ceiling-platform'],
 ]);
 
-const PROHIBITED_SCHEMA_TYPES = new Set(['Offer', 'Review', 'AggregateRating', 'Rating']);
+const PROHIBITED_SCHEMA_TYPES = new Set(['Review', 'AggregateRating', 'Rating']);
 
 function isBlogPagination(route) {
   return /^\/blog\/page\/\d+\/$/.test(route);

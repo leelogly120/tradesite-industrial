@@ -1,0 +1,381 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PRODUCT_REFERENCES } from '../../lib/product-selection';
+
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
+const modelsJson = JSON.stringify(
+  PRODUCT_REFERENCES.map(m => ({
+    slug: m.slug,
+    model: m.model,
+    familyId: m.familyId,
+    headline: m.headline,
+    cardSummary: m.cardSummary,
+    image: m.gallery[0].src,
+    alt: m.gallery[0].alt,
+    specs: m.catalogSpecs.slice(0, 6),
+  })),
+).replaceAll('<', '\\u003c');
+
+const faq = [
+  {
+    question: 'Should I enter building eave height or roof ridge height?',
+    answer: 'Enter your building eave height (where the roof panel exits the roll former onto the roof slope). For crawler ceiling platforms (ARC-F), enter the underside steel truss or ceiling height you need to reach.',
+  },
+  {
+    question: 'When is 40HQ container shipping (ARC-T25HQ) better than flat-rack?',
+    answer: 'When shipping overseas to destinations where Ro-Ro or flat-rack ocean freight is expensive, or where importing a Chinese truck cab faces strict emission/homologation hurdles. ARC-T25HQ ships as a modular upper lift inside a 40HQ container for mounting onto a local 8×4 truck.',
+  },
+  {
+    question: 'When should I pick a 15 t heavy-duty lift instead of an 8 t standard lift?',
+    answer: 'Choose a 15 t lift (such as ARC-T25, ARC-C28, or ARC-C25 HD) when mounting a twin-deck/double-layer roll former, a heavy standing-seam machine over 7 tons, or carrying extra coil-handling gear on the platform.',
+  },
+];
+---
+
+<BaseLayout
+  title="Roof Panel Roll Former Lift Selector & Height Calculator"
+  description="Free interactive ARCLIFT model selector: enter building eave height (8–36m), ground conditions, former weight, and 40HQ shipping needs for an instant truck, crawler, or ceiling lift match."
+  ogImage="/images/equipment/buyer-20261101-crawler-former-yard.webp"
+  transparentNav={false}
+>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'ARCLIFT High-Altitude Roll Forming Lift & Ceiling Platform Selector',
+    url: `${siteUrl}/tools/lift-selector/`,
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Web',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    description: 'Interactive engineering selector that matches PEB building eave height, ground conditions, roll former mass, and 40HQ container export needs to the right ARCLIFT model.',
+  })} />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map(item => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  })} />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: 'Lift Selector Tool', item: `${siteUrl}/tools/lift-selector/` },
+    ],
+  })} />
+
+  <section class="sel-hero">
+    <div class="sel-shell">
+      <p class="eyebrow">Interactive Engineering Tool · Instant Shortlist</p>
+      <h1>High-Altitude Lift &amp; Ceiling Platform Selector</h1>
+      <p class="sel-lead">Answer five quick project questions below to match your building height (8–36 m), site ground, roll former mass, and 40HQ sea freight needs to the right ARCLIFT model.</p>
+    </div>
+  </section>
+
+  <section class="sel-shell sel-workspace">
+    <div class="sel-controls" aria-label="Project inputs">
+      <div class="ctrl-block">
+        <label class="ctrl-label">1. Primary Jobsite Task</label>
+        <div class="radio-row" role="radiogroup" aria-label="Primary jobsite task">
+          <label class="pill-opt">
+            <input type="radio" name="task" value="roof" checked />
+            <span><strong>Roof-Panel Roll Forming</strong><small>Elevate roll former to eave height</small></span>
+          </label>
+          <label class="pill-opt">
+            <input type="radio" name="task" value="ceiling" />
+            <span><strong>Reverse Ceiling / Wall Deck</strong><small>12×8 m (96 m²) multi-crew platform</small></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="ctrl-block">
+        <div class="ctrl-head">
+          <label class="ctrl-label" for="height-range">2. Target Eave or Ceiling Height</label>
+          <strong class="height-readout"><span id="height-val">24</span> m</strong>
+        </div>
+        <input id="height-range" type="range" min="8" max="36" step="1" value="24" />
+        <div class="range-ticks"><span>8 m</span><span>18 m</span><span>25 m</span><span>31 m</span><span>36 m</span></div>
+      </div>
+
+      <div class="ctrl-block" id="ctrl-mobility">
+        <label class="ctrl-label">3. Site Ground &amp; Transit Priority</label>
+        <div class="radio-row">
+          <label class="pill-opt">
+            <input type="radio" name="mobility" value="crawler" checked />
+            <span><strong>Crawler Tracks</strong><small>Unpaved PEB yards &amp; on-site moves</small></span>
+          </label>
+          <label class="pill-opt">
+            <input type="radio" name="mobility" value="truck" />
+            <span><strong>Truck-Mounted</strong><small>Fast highway transit between jobs</small></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="ctrl-block" id="ctrl-load">
+        <label class="ctrl-label">4. Roll Former Weight Class</label>
+        <div class="radio-row">
+          <label class="pill-opt">
+            <input type="radio" name="load" value="standard" checked />
+            <span><strong>Standard (≤ 8 t)</strong><small>Single standing-seam / ribbed former</small></span>
+          </label>
+          <label class="pill-opt">
+            <input type="radio" name="load" value="heavy" />
+            <span><strong>Heavy-Duty (9–15 t)</strong><small>Heavy / twin-deck former or extra load</small></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="ctrl-block" id="ctrl-shipping">
+        <label class="ctrl-label">5. Sea Freight &amp; Chassis Preference</label>
+        <div class="radio-row">
+          <label class="pill-opt">
+            <input type="radio" name="shipping" value="40hq" />
+            <span><strong>40HQ Container Priority</strong><small>Lowest sea freight / local truck mount</small></span>
+          </label>
+          <label class="pill-opt">
+            <input type="radio" name="shipping" value="standard" checked />
+            <span><strong>Standard / Flat-Rack</strong><small>Minimal on-site assembly</small></span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div class="sel-result" aria-live="polite" id="selector-output">
+      <div class="res-badge">Recommended Match</div>
+      <div class="res-top">
+        <div>
+          <h2 id="res-model">ARC-C25</h2>
+          <p id="res-headline" class="res-headline">ARC-C25 Crawler High-Altitude Roof Panel Roll Former Lift (25m / 8–15 t)</p>
+          <p id="res-summary" class="res-summary">25 m height · 8 t std (up to 15 t) · 150 HP diesel · Optional 5 t crane</p>
+        </div>
+        <img id="res-img" src="/images/equipment/buyer-20261101-crawler-former-yard.webp" alt="Recommended ARCLIFT model" width="320" height="240" />
+      </div>
+
+      <div class="res-specs" id="res-specs"></div>
+      <div class="res-notes" id="res-notes"></div>
+
+      <div class="res-actions">
+        <a id="res-quote-btn" href="/contact/?model=ARC-C25&request=quote" class="btn-main">Quote ARC-C25 (24h Reply) →</a>
+        <a id="res-detail-btn" href="/products/arc-c25-crawler-roll-forming-lift/" class="btn-sec">Full Specifications</a>
+        <a href="/catalog/" class="btn-sec">Download 2026 PDF ↓</a>
+      </div>
+
+      <div class="res-alt" id="res-alt"></div>
+    </div>
+  </section>
+
+  <section class="sel-shell sel-faq">
+    <h2>Selection Calculator FAQs</h2>
+    <div class="faq-grid">
+      {faq.map(item => (
+        <article class="faq-card">
+          <h3>{item.question}</h3>
+          <p>{item.answer}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <script id="selector-models-data" type="application/json" set:html={modelsJson}></script>
+  <script>
+    type ModelItem = {
+      slug: string;
+      model: string;
+      familyId: string;
+      headline: string;
+      cardSummary: string;
+      image: string;
+      alt: string;
+      specs: { field: string; value: string; notes: string }[];
+    };
+
+    const dataEl = document.getElementById('selector-models-data');
+    const allModels: ModelItem[] = dataEl ? JSON.parse(dataEl.textContent || '[]') : [];
+    const byModel = new Map(allModels.map(m => [m.model, m]));
+
+    const heightInput = document.getElementById('height-range') as HTMLInputElement;
+    const heightVal = document.getElementById('height-val');
+    const ctrlMobility = document.getElementById('ctrl-mobility');
+    const ctrlLoad = document.getElementById('ctrl-load');
+    const ctrlShipping = document.getElementById('ctrl-shipping');
+
+    function checkedVal(name: string): string {
+      return (document.querySelector<HTMLInputElement>(`input[name="${name}"]:checked`)?.value) || '';
+    }
+
+    function recommend() {
+      const task = checkedVal('task');
+      const h = Number(heightInput?.value || 24);
+      if (heightVal) heightVal.textContent = String(h);
+
+      const isCeiling = task === 'ceiling';
+      if (ctrlMobility) ctrlMobility.style.display = isCeiling ? 'none' : '';
+      if (ctrlLoad) ctrlLoad.style.display = isCeiling ? 'none' : '';
+      if (ctrlShipping) ctrlShipping.style.display = isCeiling ? 'none' : '';
+
+      const mobility = checkedVal('mobility');
+      const load = checkedVal('load');
+      const shipping = checkedVal('shipping');
+
+      let primaryCode = 'ARC-C25';
+      let altCode = 'ARC-T25';
+      const notes: string[] = [];
+
+      if (isCeiling) {
+        if (h <= 21) { primaryCode = 'ARC-F20'; altCode = 'ARC-F25'; }
+        else if (h <= 26) { primaryCode = 'ARC-F25'; altCode = 'ARC-F31'; }
+        else if (h <= 32) { primaryCode = 'ARC-F31'; altCode = 'ARC-F35'; }
+        else { primaryCode = 'ARC-F35'; altCode = 'ARC-F31'; }
+        notes.push('All ARC-F models feature a 12.0 × 3.0 m main structural deck expanding hydraulically to 12.0 × 8.0 m (96 m²) for 6–10 crew.');
+        notes.push('Verify indoor entry doorway width/height and concrete floor slab capacity against machine deadweight (25.5–53 t).');
+      } else if (mobility === 'truck') {
+        if (shipping === '40hq' && h <= 25) {
+          primaryCode = 'ARC-T25HQ';
+          altCode = h <= 18 ? 'ARC-T18' : 'ARC-T25';
+          notes.push('ARC-T25HQ ships modularly inside a standard 40HQ container (module width ≤ 2.28–2.35 m) to cut ocean freight and bolt onto your local 8×4 truck.');
+        } else if (h <= 12 && load === 'standard') {
+          primaryCode = 'ARC-T12';
+          altCode = 'ARC-T18';
+          notes.push('Compact 12 m vehicle-mounted configuration for fast drive-in urban warehouse jobs.');
+        } else if (h <= 18 && load === 'standard') {
+          primaryCode = 'ARC-T18';
+          altCode = 'ARC-T25';
+          notes.push('ARC-T18 upper assembly (9.5 × 2.3 × 1.7 m, ~13.6 t) mounts cleanly onto a standard 9.6 m 8×4 commercial truck.');
+        } else if (h <= 25) {
+          primaryCode = shipping === '40hq' ? 'ARC-T25HQ' : 'ARC-T25';
+          altCode = shipping === '40hq' ? 'ARC-T25' : 'ARC-T25HQ';
+          notes.push('ARC-T25 delivers 15 t rated lifting capacity up to 25 m (11.0 × 2.35 × 2.1 m upper build).');
+        } else {
+          primaryCode = 'ARC-T31';
+          altCode = 'ARC-C32';
+          notes.push('ARC-T31 provides segmented heavy-duty lifting: 15 t below 28 m and 9 t full-stroke up to 31 m.');
+          if (h > 31) notes.push('Your target exceeds 31 m — ask us about custom 35 m / 40 m truck-mounted configurations.');
+        }
+      } else {
+        // Crawler roll forming lifts
+        if (load === 'heavy' && h > 25) {
+          primaryCode = 'ARC-C28';
+          altCode = 'ARC-C32';
+          notes.push('ARC-C28 is reinforced for 15 t heavy-duty lifting up to 28 m on 600 mm steel tracks.');
+        } else if (h <= 18 && load === 'standard') {
+          primaryCode = 'ARC-C17';
+          altCode = 'ARC-C21';
+          if (shipping === '40hq') notes.push('Specify the 2.28 m narrow-track container build (~20 t) for standard container ocean shipping.');
+        } else if (h <= 23 && load === 'standard') {
+          primaryCode = 'ARC-C21';
+          altCode = 'ARC-C25';
+          if (shipping === '40hq') notes.push('Ask for the 23 m container-compatible crawler build when requesting your quote.');
+        } else if (h <= 25) {
+          primaryCode = 'ARC-C25';
+          altCode = load === 'heavy' ? 'ARC-C28' : 'ARC-T25HQ';
+          notes.push(load === 'heavy'
+            ? 'Request the ARC-C25 heavy-duty 9–15 t option to match your heavier roll former.'
+            : 'ARC-C25 can be equipped with an optional 5 t 360° coil crane and detachable 8×12 m ceiling work deck.');
+        } else if (h <= 28) {
+          primaryCode = 'ARC-C28';
+          altCode = 'ARC-C32';
+          notes.push('ARC-C28 handles 15 t up to 28 m with wide-voltage dual 11 kW hydraulic pumps.');
+        } else {
+          primaryCode = 'ARC-C32';
+          altCode = 'ARC-T31';
+          notes.push('ARC-C32 reaches 31–32 m with upgraded 2 × 15 kW hydraulic pumps and optional 5 t auxiliary crane.');
+          if (h > 32) notes.push('Your target exceeds 32 m — custom 35 m / 36 m / 40 m crawler builds are available on project order.');
+        }
+      }
+
+      const primary = byModel.get(primaryCode) || allModels[0];
+      const alt = byModel.get(altCode);
+      if (!primary) return;
+
+      const modelEl = document.getElementById('res-model');
+      const headEl = document.getElementById('res-headline');
+      const sumEl = document.getElementById('res-summary');
+      const imgEl = document.getElementById('res-img') as HTMLImageElement | null;
+      const specsEl = document.getElementById('res-specs');
+      const notesEl = document.getElementById('res-notes');
+      const quoteBtn = document.getElementById('res-quote-btn') as HTMLAnchorElement | null;
+      const detailBtn = document.getElementById('res-detail-btn') as HTMLAnchorElement | null;
+      const altEl = document.getElementById('res-alt');
+
+      if (modelEl) modelEl.textContent = primary.model;
+      if (headEl) headEl.textContent = primary.headline;
+      if (sumEl) sumEl.textContent = primary.cardSummary;
+      if (imgEl) { imgEl.src = primary.image; imgEl.alt = primary.alt; }
+      if (quoteBtn) {
+        quoteBtn.href = `/contact/?model=${encodeURIComponent(primary.model)}&request=quote`;
+        quoteBtn.textContent = `Quote ${primary.model} (24h Reply) →`;
+      }
+      if (detailBtn) detailBtn.href = `/products/${primary.slug}/`;
+      if (specsEl) {
+        specsEl.innerHTML = primary.specs
+          .map(s => `<div class="sp-row"><span>${s.field}</span><strong>${s.value}</strong></div>`)
+          .join('');
+      }
+      if (notesEl) {
+        notesEl.innerHTML = `<strong>Engineering &amp; Shipping Notes:</strong><ul>${notes.map(n => `<li>${n}</li>`).join('')}</ul>`;
+      }
+      if (altEl && alt) {
+        altEl.innerHTML = `<span>Alternative to compare:</span> <a href="/products/${alt.slug}/"><strong>${alt.model}</strong> — ${alt.cardSummary} →</a> &nbsp;|&nbsp; <a href="/compare/?items=${encodeURIComponent(primary.slug + ',' + alt.slug)}">Compare side by side</a>`;
+      }
+    }
+
+    document.querySelectorAll('.sel-controls input').forEach(el => el.addEventListener('input', recommend));
+    document.querySelectorAll('.sel-controls input').forEach(el => el.addEventListener('change', recommend));
+    recommend();
+  </script>
+
+  <style>
+    .sel-shell { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+    .sel-hero { padding: calc(var(--nav-height) + 44px) 0 40px; background: #eaf0f3; border-bottom: 1px solid #c4d0d7; }
+    .eyebrow { margin: 0 0 10px; color: #a4411c; font-size: 13px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+    h1 { margin: 0 0 14px; color: #123b50; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; }
+    .sel-lead { max-width: 740px; color: #334e5c; font-size: 17px; line-height: 1.6; margin: 0; }
+    .sel-workspace { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr); gap: 36px; padding-block: 44px 56px; align-items: start; }
+    .sel-controls { display: grid; gap: 22px; background: #f8fafc; border: 1px solid #d7e0e5; border-radius: 6px; padding: 26px; }
+    .ctrl-label { display: block; font-weight: 700; color: #123b50; font-size: 15px; margin-bottom: 10px; }
+    .ctrl-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .ctrl-head .ctrl-label { margin-bottom: 0; }
+    .height-readout { font-size: 22px; color: #dc681c; }
+    input[type='range'] { width: 100%; accent-color: #dc681c; height: 8px; cursor: pointer; }
+    .range-ticks { display: flex; justify-content: space-between; font-size: 12px; color: #64748b; margin-top: 4px; }
+    .radio-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .pill-opt { display: flex; gap: 10px; align-items: flex-start; padding: 12px; background: #fff; border: 1.5px solid #cbd5e1; border-radius: 5px; cursor: pointer; }
+    .pill-opt:has(input:checked) { border-color: #123b50; background: #eef5f8; }
+    .pill-opt input { margin-top: 3px; accent-color: #dc681c; }
+    .pill-opt strong { display: block; font-size: 14px; color: #123b50; }
+    .pill-opt small { display: block; font-size: 12px; color: #526570; margin-top: 2px; line-height: 1.35; }
+    .sel-result { background: #fff; border: 1px solid #cbd5e1; border-top: 4px solid #dc681c; border-radius: 6px; padding: 28px; box-shadow: 0 10px 26px rgba(18,59,80,.07); }
+    .res-badge { display: inline-block; background: #123b50; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; }
+    .res-top { display: grid; grid-template-columns: 1fr 220px; gap: 20px; align-items: center; margin-bottom: 20px; }
+    .res-top h2 { margin: 0 0 6px; font-size: 32px; color: #123b50; }
+    .res-headline { margin: 0 0 8px; font-weight: 650; color: #1e293b; font-size: 15px; line-height: 1.4; }
+    .res-summary { margin: 0; color: #dc681c; font-weight: 700; font-size: 14px; }
+    .res-top img { width: 100%; height: 155px; object-fit: cover; border-radius: 4px; border: 1px solid #d7e0e5; }
+    .res-specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+    .res-specs :global(.sp-row) { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 10px 12px; }
+    .res-specs :global(.sp-row span) { display: block; font-size: 12px; color: #64748b; }
+    .res-specs :global(.sp-row strong) { display: block; font-size: 14px; color: #123b50; margin-top: 2px; }
+    .res-notes { background: #eef4f7; border-left: 3px solid #123b50; padding: 12px 16px; border-radius: 0 4px 4px 0; font-size: 14px; color: #334e5c; margin-bottom: 20px; }
+    .res-notes :global(ul) { margin: 6px 0 0; padding-left: 18px; }
+    .res-notes :global(li) { margin-bottom: 4px; }
+    .res-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .btn-main { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 20px; background: #dc681c; color: #fff; font-weight: 700; text-decoration: none; border-radius: 4px; }
+    .btn-main:hover { background: #be5412; }
+    .btn-sec { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 16px; background: #eaf0f3; color: #123b50; font-weight: 700; text-decoration: none; border-radius: 4px; }
+    .btn-sec:hover { background: #dce7ed; }
+    .res-alt { padding-top: 14px; border-top: 1px solid #e2e8f0; font-size: 14px; color: #526570; line-height: 1.5; }
+    .res-alt :global(a) { color: #123b50; font-weight: 650; text-decoration: underline; }
+    .sel-faq { padding-block: 10px 72px; }
+    .sel-faq h2 { color: #123b50; font-size: 28px; margin: 0 0 22px; }
+    .faq-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .faq-card { background: #f8fafc; border: 1px solid #d7e0e5; border-radius: 6px; padding: 22px; }
+    .faq-card h3 { margin: 0 0 10px; font-size: 17px; color: #123b50; }
+    .faq-card p { margin: 0; font-size: 14px; color: #475569; line-height: 1.6; }
+    @media (max-width: 920px) { .sel-workspace { grid-template-columns: 1fr; } .faq-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 600px) { .radio-row, .res-top, .res-specs { grid-template-columns: 1fr; } .res-top img { height: 200px; } }
+  </style>
+</BaseLayout>
