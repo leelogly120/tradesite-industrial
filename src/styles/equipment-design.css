@@ -72,9 +72,10 @@ body.design-a2{
 .design-a2 .footer__brand-desc{font-size:14.5px;line-height:1.65;color:#b8cbd6;max-width:34ch}
 .design-a2 .footer__heading{font-size:15px;color:#fff;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.12)}
 .design-a2 .footer :is(a,span){color:#b8cbd6;font-size:14.5px}
+.design-a2 .footer__grid span{display:block;padding-block:4px}
 .design-a2 .footer a{padding-block:5px;min-height:34px;overflow-wrap:anywhere;transition:color .15s ease}
 .design-a2 .footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--a2-orange)}
-.design-a2 .footer__bottom{border-top:1px solid rgba(255,255,255,.12);max-width:1248px;gap:24px;line-height:1.6;padding-top:22px;margin-top:36px}
+.design-a2 .footer__bottom{border-top:1px solid rgba(255,255,255,.12);max-width:1248px;gap:24px;line-height:1.6;padding-top:22px;padding-right:150px;margin-top:36px}
 .design-a2 .footer__bottom span{font-size:13px;color:#8fa6b4}
 
 /* Desktop Floating WhatsApp Pill */
