@@ -24,14 +24,14 @@ const productView = buildProductView(product);
 if (!productView) throw new Error(`Unknown product reference: ${product.id}`);
 const model = productView.model;
 const category = productView.family.name;
-const equipment = EQUIPMENT_CATALOG.find(item => item.referenceFamilyId === productView.family.id) ?? RELATED_FORMING_EQUIPMENT;
 const metaTitle = data.title;
 const productGuides = getProductGuides(productView.family.id, await getCollection('blog'));
-const quoteUrl = `/contact/?model=${encodeURIComponent(model)}&product=${encodeURIComponent(model)}&request=quote`;
 const datasheetUrl = `/contact/?model=${encodeURIComponent(model)}&product=${encodeURIComponent(model)}&request=datasheet`;
 const catalogSchema = catalogProductJsonLd(product.id);
 const primaryPhoto = productView.gallery[0];
-const extraPhotos = productView.gallery.slice(1);
+const snapshotSpecs = productView.catalogSpecs.slice(0, 4);
+const waMessage = `Hi ARCLIFT, I'm interested in ${model} (${productView.cardSummary}). Please share full specifications and FOB/CIF pricing.`;
+const waHref = `https://wa.me/8615515922444?text=${encodeURIComponent(waMessage)}`;
 
 const allProducts = await getCollection('products');
 const relatedSlugs = getRelatedProductSlugs(product.id, data.relatedProducts);
@@ -40,9 +40,13 @@ const related = relatedSlugs.flatMap(slug => {
   return candidate ? [candidate] : [];
 });
 const { Content } = await render(product);
+
+const galleryJson = JSON.stringify(
+  productView.gallery.map(img => ({ src: img.src, alt: img.alt, caption: img.caption })),
+).replaceAll('<', '\\u003c');
 ---
 
-<BaseLayout title={metaTitle} description={data.description} ogImage={primaryPhoto.src} transparentNav={false}>
+<BaseLayout title={metaTitle} description={data.description} ogImage={primaryPhoto.src} transparentNav={false} waMessage={waMessage}>
   {catalogSchema && <script type="application/ld+json" set:html={JSON.stringify(catalogSchema)} />}
 
   {data.faq && data.faq.length > 0 && (
@@ -71,26 +75,43 @@ const { Content } = await render(product);
     <a href="/">Home</a> / <a href="/products/">Products</a> / <span>{model}</span>
   </div>
 
-  <section class="product-intro">
-    <div class="product-intro__copy">
-      <div class="product-hero__tag">{category}</div>
-      <h1 class="product-hero__name">{productView.headline}</h1>
-      <div class="reference-status">
-        <span>{productView.status}</span>
-        <strong>{productView.cardSummary}</strong>
+  <section class="product-intro-wrap">
+    <div class="product-intro">
+      <div class="product-intro__copy">
+        <div class="product-hero__tag">{category}</div>
+        <h1 class="product-hero__name">{productView.headline}</h1>
+        <div class="reference-status">
+          <span>{productView.status}</span>
+          <strong>{productView.cardSummary}</strong>
+        </div>
+
+        <!-- Above-the-fold 4-Metric Spec Snapshot -->
+        <div class="spec-snapshot" aria-label="Key technical snapshot">
+          {snapshotSpecs.map(sp => (
+            <div class="spec-snapshot__item">
+              <span>{sp.field}</span>
+              <strong>{sp.value}</strong>
+            </div>
+          ))}
+        </div>
+
+        <p class="product-workflow" data-product-workflow>{data.description}</p>
+        <div class="product-hero__btns">
+          <a href="#quick-rfq" class="btn btn--primary" data-product-primary-cta>Request {model} Quote →</a>
+          <a href={waHref} class="btn btn--wa" target="_blank" rel="noopener">WhatsApp {model}</a>
+          <a href="/catalog/" class="btn btn--outline-blue">2026 PDF Catalog ↓</a>
+        </div>
+        <p class="product-sla">Factory-direct from Xinxiang, China · Reply within 12–24 hours · Voltage &amp; chassis options customizable.</p>
       </div>
-      <p class="product-workflow" data-product-workflow>{data.description}</p>
-      <div class="product-hero__btns">
-        <a href="#quick-rfq" class="btn btn--primary" data-product-primary-cta>Request a Quote →</a>
-        <a href="/catalog/" class="btn btn--outline-blue">Download 2026 PDF Catalog ↓</a>
-        <a href="https://wa.me/8615515922444" class="btn btn--wa" target="_blank" rel="noopener">WhatsApp +86 15515922444</a>
-      </div>
-      <p class="product-sla">Factory-direct quotation from Xinxiang, China · Reply within 12–24 hours · Voltage &amp; chassis options customizable.</p>
+
+      <figure class="product-intro__photo" data-product-photo>
+        <button type="button" class="photo-zoom-trigger" data-lightbox-index="0" aria-label={`Zoom photograph: ${primaryPhoto.alt}`}>
+          <img src={primaryPhoto.src} width={primaryPhoto.width} height={primaryPhoto.height} alt={primaryPhoto.alt} loading="eager" fetchpriority="high" />
+          <span class="zoom-badge" aria-hidden="true">Click to zoom ({productView.gallery.length} photos)</span>
+        </button>
+        <figcaption>{primaryPhoto.caption}</figcaption>
+      </figure>
     </div>
-    <figure class="product-intro__photo" data-product-photo>
-      <img src={primaryPhoto.src} width={primaryPhoto.width} height={primaryPhoto.height} alt={primaryPhoto.alt} loading="eager" fetchpriority="high" />
-      <figcaption>{primaryPhoto.caption}</figcaption>
-    </figure>
   </section>
 
   {data.features && data.features.length > 0 && (
@@ -100,12 +121,12 @@ const { Content } = await render(product);
   )}
 
   <nav class="decision-nav" aria-label="Product sections">
-    <a href="#specifications">Specifications</a>
-    <a href="#photos">Equipment Photos</a>
-    <a href="#overview">Overview</a>
-    <a href="#faq">FAQs &amp; Documents</a>
-    <a href="#quick-rfq">Get a Quote</a>
-    <a href="#product-guides">Guides</a>
+    <a href="#specifications" data-sec-link="specifications" class="is-active">Specifications</a>
+    <a href="#photos" data-sec-link="photos">Photos ({productView.gallery.length})</a>
+    <a href="#overview" data-sec-link="overview">Overview</a>
+    <a href="#faq" data-sec-link="faq">FAQs &amp; Docs</a>
+    <a href="#quick-rfq" data-sec-link="quick-rfq" class="decision-nav__cta">Get a Quote</a>
+    <a href="#product-guides" data-sec-link="product-guides">Guides</a>
   </nav>
 
   <div class="decision-page">
@@ -138,12 +159,15 @@ const { Content } = await render(product);
       <div class="decision-section__heading">
         <p>Equipment Gallery</p>
         <h2>Workshop &amp; Field Photographs</h2>
-        <p>Real photographs of ARCLIFT-supplied lifting platforms, roll-forming assemblies, and export packing.</p>
+        <p>Click any photograph to inspect hydraulic cylinders, outriggers, boom welds, and container bracing at full resolution.</p>
       </div>
       <div class="real-photo-grid">
-        {productView.gallery.map(img => (
+        {productView.gallery.map((img, idx) => (
           <figure class="real-photo-card">
-            <img src={img.src} width={img.width} height={img.height} alt={img.alt} loading="lazy" />
+            <button type="button" class="photo-zoom-trigger" data-lightbox-index={idx} aria-label={`Inspect full size: ${img.alt}`}>
+              <img src={img.src} width={img.width} height={img.height} alt={img.alt} loading="lazy" />
+              <span class="zoom-badge zoom-badge--sm" aria-hidden="true">Zoom ↗</span>
+            </button>
             <figcaption>{img.caption}</figcaption>
           </figure>
         ))}
@@ -212,7 +236,7 @@ const { Content } = await render(product);
           <h2>Request {model} Price &amp; Specification Sheet</h2>
           <p>Leave your email or WhatsApp and destination port. Our technical team replies within <strong>12–24 hours</strong> with model pricing (FOB / CIF), drawings, and shipping options.</p>
           <div class="rfq-direct-box">
-            <p><strong>WhatsApp (Fastest):</strong> <a href="https://wa.me/8615515922444" target="_blank" rel="noopener">+86 15515922444</a></p>
+            <p><strong>WhatsApp (Fastest):</strong> <a href={waHref} target="_blank" rel="noopener">+86 15515922444 (Pre-filled for {model})</a></p>
             <p><strong>Email:</strong> <a href="mailto:leelogly120@gmail.com">leelogly120@gmail.com</a></p>
             <p><strong>Base:</strong> Xinxiang, Henan, China</p>
           </div>
@@ -236,8 +260,12 @@ const { Content } = await render(product);
       {related.map(rp => {
         const relatedView = buildProductView(rp);
         if (!relatedView) return null;
+        const thumb = relatedView.gallery[0];
         return (
           <a href={`/products/${rp.id}/`} class="related-card">
+            <div class="related-card__thumb">
+              <img src={thumb.src} width={thumb.width} height={thumb.height} alt="" loading="lazy" />
+            </div>
             <div class="related-card__body">
               <h3>{relatedView.model}</h3>
               <p>{relatedView.cardSummary}</p>
@@ -249,86 +277,225 @@ const { Content } = await render(product);
     </div>
   </section>
 
+  <!-- Equipment Photo Lightbox Modal -->
+  <div class="lb-modal" id="photo-lightbox" role="dialog" aria-modal="true" aria-label="Equipment photograph viewer" hidden>
+    <div class="lb-backdrop" data-lb-close></div>
+    <div class="lb-dialog">
+      <button type="button" class="lb-close" data-lb-close aria-label="Close photo viewer">×</button>
+      <div class="lb-stage">
+        <button type="button" class="lb-nav lb-prev" data-lb-prev aria-label="Previous photo">‹</button>
+        <img id="lb-img" src="" alt="" />
+        <button type="button" class="lb-nav lb-next" data-lb-next aria-label="Next photo">›</button>
+      </div>
+      <div class="lb-bar">
+        <p id="lb-caption"></p>
+        <span id="lb-counter"></span>
+      </div>
+    </div>
+  </div>
+
+  <script id="product-gallery-data" type="application/json" set:html={galleryJson}></script>
+  <script>
+    // 1. Photo Lightbox
+    type GalleryItem = { src: string; alt: string; caption: string };
+    const dataNode = document.getElementById('product-gallery-data');
+    const items: GalleryItem[] = dataNode ? JSON.parse(dataNode.textContent || '[]') : [];
+    const modal = document.getElementById('photo-lightbox');
+    const lbImg = document.getElementById('lb-img') as HTMLImageElement | null;
+    const lbCap = document.getElementById('lb-caption');
+    const lbCount = document.getElementById('lb-counter');
+    let currentIndex = 0;
+
+    function renderLightbox(index: number) {
+      if (!items.length || !lbImg) return;
+      currentIndex = (index + items.length) % items.length;
+      const item = items[currentIndex];
+      lbImg.src = item.src;
+      lbImg.alt = item.alt;
+      if (lbCap) lbCap.textContent = item.caption;
+      if (lbCount) lbCount.textContent = `${currentIndex + 1} / ${items.length}`;
+    }
+    function openLightbox(index: number) {
+      if (!modal || !items.length) return;
+      renderLightbox(index);
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+      modal.querySelector<HTMLButtonElement>('.lb-close')?.focus();
+    }
+    function closeLightbox() {
+      if (!modal || modal.hidden) return;
+      modal.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll<HTMLElement>('[data-lightbox-index]').forEach(btn => {
+      btn.addEventListener('click', () => openLightbox(Number(btn.dataset.lightboxIndex || 0)));
+    });
+    modal?.querySelectorAll('[data-lb-close]').forEach(el => el.addEventListener('click', closeLightbox));
+    modal?.querySelector('[data-lb-prev]')?.addEventListener('click', () => renderLightbox(currentIndex - 1));
+    modal?.querySelector('[data-lb-next]')?.addEventListener('click', () => renderLightbox(currentIndex + 1));
+    document.addEventListener('keydown', (e) => {
+      if (!modal || modal.hidden) return;
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft') renderLightbox(currentIndex - 1);
+      else if (e.key === 'ArrowRight') renderLightbox(currentIndex + 1);
+    });
+
+    // 2. Sticky Nav Active Section Highlighting
+    const navLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-sec-link]'));
+    const sections = navLinks
+      .map(link => document.getElementById(link.dataset.secLink || ''))
+      .filter((el): el is HTMLElement => Boolean(el));
+
+    if ('IntersectionObserver' in window && sections.length) {
+      const observer = new IntersectionObserver(
+        entries => {
+          const visible = entries.find(e => e.isIntersecting);
+          if (!visible) return;
+          navLinks.forEach(a => a.classList.toggle('is-active', a.dataset.secLink === visible.target.id));
+        },
+        { rootMargin: '-25% 0px -60% 0px' },
+      );
+      sections.forEach(sec => observer.observe(sec));
+    }
+  </script>
+
   <style>
+    .product-intro-wrap { background: linear-gradient(180deg, #f3f6f8 0%, #ffffff 100%); border-bottom: 1px solid #d5e0e6; }
     .product-intro {
       max-width: var(--max-w);
       margin-inline: auto;
       padding-inline: var(--section-px);
       display: grid;
-      grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
-      gap: clamp(2rem, 4.5vw, 4.5rem);
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, .95fr);
+      gap: clamp(2rem, 4vw, 4rem);
       align-items: center;
-      padding-block: 24px 32px;
+      padding-block: 24px 36px;
     }
     .product-intro__copy { min-width: 0; }
-    .product-hero__name { margin-block: 10px 14px; color: #123b50; font-size: clamp(30px, 3.5vw, 46px); line-height: 1.08; letter-spacing: -.03em; }
-    .product-hero__tag { color: #a4411c; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; }
-    .product-intro__photo { min-width: 0; margin: 0; background: #eaf0f3; border-bottom: 4px solid #dc681c; }
-    .product-intro__photo img { display: block; width: 100%; height: auto; max-height: 440px; object-fit: cover; }
-    .product-intro__photo figcaption { padding: 12px 16px; color: #526570; font-size: 13px; line-height: 1.5; background: #f3f6f8; }
-    .product-features { max-width: var(--max-w); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin: 0 auto 32px; padding: 0 var(--section-px); list-style: none; }
-    .product-features li { padding: 16px 18px; background: #eaf0f3; border-top: 2px solid #dc681c; color: #123b50; font-size: 15px; font-weight: 600; line-height: 1.5; }
+    .product-hero__name { margin-block: 8px 12px; color: #0b2533; font-size: clamp(28px, 3.3vw, 44px); line-height: 1.09; letter-spacing: -.03em; }
+    .product-hero__tag { color: #d95d16; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
+    .reference-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 10px 0 16px; color: #123b50; font-size: 14.5px; }
+    .reference-status span { padding: 3px 10px; border-radius: 999px; background: #123b50; color: #fff; font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+
+    /* 4-Metric Key Spec Snapshot */
+    .spec-snapshot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0 0 18px; font-variant-numeric: tabular-nums; }
+    .spec-snapshot__item { background: #fff; border: 1px solid #d2dde4; border-left: 3px solid #d95d16; border-radius: 5px; padding: 10px 13px; box-shadow: 0 2px 6px rgba(11, 37, 51, .04); }
+    .spec-snapshot__item span { display: block; font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: #617480; }
+    .spec-snapshot__item strong { display: block; font-size: 15px; color: #0b2533; margin-top: 2px; line-height: 1.3; }
+
+    .product-intro__photo { min-width: 0; margin: 0; background: #eaf0f3; border: 1px solid #cdd9e0; border-bottom: 4px solid #d95d16; border-radius: 7px; overflow: hidden; box-shadow: 0 14px 32px rgba(11, 37, 51, .11); }
+    .photo-zoom-trigger { position: relative; display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; text-align: left; }
+    .product-intro__photo img { display: block; width: 100%; height: auto; max-height: 440px; object-fit: cover; transition: transform .25s ease; }
+    .photo-zoom-trigger:hover img { transform: scale(1.02); }
+    .zoom-badge { position: absolute; right: 12px; bottom: 12px; background: rgba(11, 37, 51, .88); color: #fff; font-size: 12px; font-weight: 600; padding: 5px 11px; border-radius: 999px; backdrop-filter: blur(4px); }
+    .zoom-badge--sm { right: 10px; bottom: 10px; font-size: 11.5px; padding: 4px 9px; }
+    .product-intro__photo figcaption { padding: 11px 15px; color: #516470; font-size: 13px; line-height: 1.5; background: #f6f8fa; }
+
+    .product-features { max-width: var(--max-w); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 24px auto 28px; padding: 0 var(--section-px); list-style: none; }
+    .product-features li { padding: 14px 16px; background: #f6f8fa; border: 1px solid #d5e0e6; border-top: 2.5px solid #d95d16; border-radius: 6px; color: #0b2533; font-size: 14.5px; font-weight: 600; line-height: 1.48; }
     .product-hero__btns { display: flex; flex-wrap: wrap; gap: 10px; }
     .product-hero__btns .btn { padding-inline: 18px; }
     .btn--wa { background: #16a34a; color: #fff; border: 1px solid #16a34a; }
-    .btn--wa:hover { background: #15803d; color: #fff; }
-    .product-sla { margin: 14px 0 0; font-size: 13px; color: #526570; font-weight: 600; }
-    .product-workflow { margin: 1rem 0 1.4rem; color: #475569; font-size: 1.04rem; line-height: 1.65; }
-    .reference-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 12px 0 6px; color: #123b50; font-size: 14px; }
-    .reference-status span { padding: 4px 10px; border-radius: 999px; background: #eaf0f3; color: #123b50; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
-    .decision-nav { position: sticky; top: var(--nav-height); z-index: 12; display: flex; gap: 8px; max-width: var(--max-w); margin: 0 auto; padding: 12px var(--section-px); overflow-x: auto; background: rgba(255, 255, 255, .96); border-block: 1px solid #e2e8f0; backdrop-filter: blur(10px); }
-    .decision-nav a { flex: 0 0 auto; padding: 8px 14px; border-radius: 999px; background: #f1f5f9; color: #123b50; font-size: 14px; font-weight: 650; text-decoration: none; }
+    .btn--wa:hover { background: #15803d; border-color: #15803d; color: #fff; transform: translateY(-1px); }
+    .product-sla { margin: 13px 0 0; font-size: 13px; color: #516470; font-weight: 600; }
+    .product-workflow { margin: 0 0 18px; color: #3d5462; font-size: 16px; line-height: 1.62; }
+
+    .decision-nav { position: sticky; top: var(--nav-height); z-index: 12; display: flex; gap: 8px; max-width: var(--max-w); margin: 0 auto; padding: 11px var(--section-px); overflow-x: auto; background: rgba(255, 255, 255, .97); border-block: 1px solid #d5e0e6; backdrop-filter: blur(10px); }
+    .decision-nav a { flex: 0 0 auto; padding: 7px 14px; border-radius: 999px; background: #f1f5f8; color: #123b50; font-size: 14px; font-weight: 600; text-decoration: none; transition: background .15s ease, color .15s ease; }
     .decision-nav a:hover { background: #dce7ed; }
+    .decision-nav a.is-active { background: #123b50; color: #fff; }
+    .decision-nav a.decision-nav__cta { background: #fff3eb; color: #b84a0d; border: 1px solid #f0c2a4; }
+    .decision-nav a.decision-nav__cta.is-active, .decision-nav a.decision-nav__cta:hover { background: #d95d16; border-color: #d95d16; color: #fff; }
+
     .decision-page { max-width: var(--max-w); margin: 0 auto; padding: 0 var(--section-px); }
-    .decision-section { scroll-margin-top: calc(var(--nav-height) + 5rem); padding: 42px 0; border-bottom: 1px solid #e2e8f0; }
-    .decision-section--tint { margin-inline: calc(var(--section-px) * -1); padding-inline: var(--section-px); background: #f8fafc; }
+    .decision-section { scroll-margin-top: calc(var(--nav-height) + 4.5rem); padding: 48px 0; border-bottom: 1px solid #dbe4ea; }
+    .decision-section--tint { margin-inline: calc(var(--section-px) * -1); padding-inline: var(--section-px); background: #f6f8fa; }
     .decision-section__heading { max-width: 780px; margin-bottom: 26px; }
-    .decision-section__heading > p:first-child, .rfq-inline-copy .eyebrow { margin: 0 0 8px; color: #a4411c; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-    .decision-section__heading h2, .rfq-inline-copy h2 { margin: 0 0 12px; color: #123b50; font-size: clamp(26px, 3vw, 34px); line-height: 1.12; }
-    .decision-section__heading p:last-child { color: #475569; font-size: 16px; line-height: 1.65; }
-    .product-markdown { max-width: 860px; color: #334155; font-size: 16px; line-height: 1.85; }
-    .product-markdown :global(h2) { color: #123b50; font-size: 22px; margin: 28px 0 12px; }
+    .decision-section__heading > p:first-child, .rfq-inline-copy .eyebrow { margin: 0 0 8px; color: #d95d16; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+    .decision-section__heading h2, .rfq-inline-copy h2 { margin: 0 0 10px; color: #0b2533; font-size: clamp(25px, 2.8vw, 34px); line-height: 1.14; }
+    .decision-section__heading p:last-child { color: #516470; font-size: 16px; line-height: 1.62; }
+    .product-markdown { max-width: 860px; color: #2b414d; font-size: 16.5px; line-height: 1.8; }
+    .product-markdown :global(h2) { color: #0b2533; font-size: 23px; margin: 28px 0 12px; }
     .product-markdown :global(ul) { padding-left: 20px; margin: 12px 0 20px; }
     .product-markdown :global(li) { margin-bottom: 8px; }
-    .specs-table-wrap { overflow-x: auto; }
-    .specs-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #dbe3ee; }
-    .specs-table caption { padding: 0 0 12px; color: #475569; font-weight: 700; text-align: left; }
-    .specs-table th, .specs-table td { padding: 13px 16px; border-bottom: 1px solid #e2e8f0; text-align: left; font-size: 15px; vertical-align: top; }
-    .specs-table thead th { background: #123b50; color: #fff; font-weight: 700; }
-    .specs-table tbody th { background: #f8fafc; color: #123b50; font-weight: 650; width: 28%; }
-    .specs-table tbody td strong { color: #0f172a; }
+
+    .specs-table-wrap { overflow-x: auto; border-radius: 7px; border: 1px solid #cdd9e0; box-shadow: 0 4px 16px rgba(11, 37, 51, .05); }
+    .specs-table { width: 100%; border-collapse: collapse; background: #fff; font-variant-numeric: tabular-nums; }
+    .specs-table caption { padding: 12px 16px; color: #516470; background: #f3f6f8; font-size: 14px; font-weight: 600; text-align: left; border-bottom: 1px solid #d5e0e6; }
+    .specs-table th, .specs-table td { padding: 13px 16px; border-bottom: 1px solid #e4ecef; text-align: left; font-size: 15px; vertical-align: top; }
+    .specs-table thead th { background: #0b2533; color: #fff; font-weight: 600; font-size: 14px; letter-spacing: .03em; text-transform: uppercase; }
+    .specs-table tbody tr:nth-child(even) { background: #fafcfd; }
+    .specs-table tbody th { color: #0b2533; font-weight: 600; width: 27%; }
+    .specs-table tbody td strong { color: #0b2533; font-weight: 600; }
+
     .real-photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-    .real-photo-card { margin: 0; border: 1px solid #dbe3ee; border-radius: 8px; overflow: hidden; background: #fff; }
+    .real-photo-card { margin: 0; border: 1px solid #d5e0e6; border-radius: 7px; overflow: hidden; background: #fff; box-shadow: 0 3px 12px rgba(11, 37, 51, .05); transition: transform .16s ease, box-shadow .16s ease; }
+    .real-photo-card:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(11, 37, 51, .10); }
     .real-photo-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #eaf0f3; }
-    .real-photo-card figcaption { padding: 12px 14px; font-size: 13px; color: #475569; line-height: 1.5; background: #f8fafc; border-top: 1px solid #e2e8f0; }
+    .real-photo-card figcaption { padding: 12px 14px; font-size: 13px; color: #516470; line-height: 1.5; background: #f6f8fa; border-top: 1px solid #e4ecef; }
+
     .decision-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
-    .decision-list li { position: relative; padding: 18px 18px 18px 44px; border: 1px solid #dbe3ee; border-radius: 10px; background: #fff; color: #1e293b; font-weight: 650; font-size: 15px; }
-    .decision-list li::before { position: absolute; top: 18px; left: 18px; content: '✓'; color: #dc681c; font-weight: 900; }
+    .decision-list li { position: relative; padding: 16px 16px 16px 40px; border: 1px solid #d5e0e6; border-radius: 6px; background: #fff; color: #0b2533; font-weight: 600; font-size: 14.5px; }
+    .decision-list li::before { position: absolute; top: 16px; left: 16px; content: '✓'; color: #d95d16; font-weight: 700; }
     .workflow-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-    .workflow-grid article, .documents-panel { padding: 22px; border: 1px solid #dbe3ee; border-radius: 12px; background: #fff; }
-    .workflow-grid span { color: #a4411c; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
-    .workflow-grid h3 { margin: 10px 0 0; color: #123b50; font-size: 17px; line-height: 1.45; }
-    .documents-panel { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; margin-top: 30px; background: #f8fafc; }
-    .documents-panel h3 { margin-top: 0; color: #123b50; }
-    .documents-panel li, .documents-panel p { color: #475569; line-height: 1.65; }
-    .documents-panel__actions { display: flex; flex-direction: column; justify-content: center; gap: 10px; min-width: 260px; }
-    .rfq-inline-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr); gap: 40px; align-items: start; }
-    .rfq-inline-copy p { color: #475569; font-size: 16px; line-height: 1.65; margin: 0 0 18px; }
-    .rfq-direct-box { background: #eaf0f3; border: 1px solid #c4d0d7; padding: 20px; border-radius: 6px; }
-    .rfq-direct-box p { margin: 0 0 8px; font-size: 15px; color: #123b50; }
+    .workflow-grid article, .documents-panel { padding: 22px; border: 1px solid #d5e0e6; border-radius: 7px; background: #fff; }
+    .workflow-grid span { color: #d95d16; font-size: 12px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; }
+    .workflow-grid h3 { margin: 8px 0 0; color: #0b2533; font-size: 16.5px; line-height: 1.45; }
+
+    .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .faq-item { padding: 20px; border: 1px solid #d5e0e6; border-radius: 7px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 8px; font-size: 17px; color: #0b2533; }
+    .faq-item p { margin: 0; font-size: 14.5px; color: #445b68; line-height: 1.62; }
+
+    .documents-panel { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; margin-top: 28px; background: #f3f6f8; border-left: 4px solid #123b50; }
+    .documents-panel h3 { margin-top: 0; color: #0b2533; }
+    .documents-panel li, .documents-panel p { color: #445b68; line-height: 1.62; font-size: 15px; }
+    .documents-panel__actions { display: flex; flex-direction: column; justify-content: center; gap: 10px; min-width: 240px; }
+
+    .rfq-inline-grid { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.15fr); gap: 40px; align-items: start; }
+    .rfq-inline-copy p { color: #445b68; font-size: 16px; line-height: 1.65; margin: 0 0 18px; }
+    .rfq-direct-box { background: #eaf0f3; border: 1px solid #cdd9e0; border-left: 4px solid #16a34a; padding: 18px 20px; border-radius: 0 6px 6px 0; }
+    .rfq-direct-box p { margin: 0 0 8px; font-size: 14.5px; color: #0b2533; }
     .rfq-direct-box p:last-child { margin-bottom: 0; }
-    .rfq-direct-box a { color: #123b50; font-weight: 700; text-decoration: underline; }
-    .rfq-inline-form { background: #fff; border: 1px solid #d7e0e5; border-radius: 8px; padding: 26px; }
-    .catalog-disclaimer { max-width: 780px; margin: 0 0 18px; color: #64748b; font-size: 14px; line-height: 1.6; }
-    .related-card__body h3 { margin: 0 0 8px; color: #123b50; font-size: 20px; }
-    .related-card__body p { color: #475569; font-size: 14px; line-height: 1.5; margin: 0 0 12px; }
-    .related-card__body span { color: #dc681c; font-size: 14px; font-weight: 700; }
+    .rfq-direct-box a { color: #123b50; font-weight: 600; text-decoration: underline; }
+    .rfq-inline-form { background: #fff; border: 1px solid #cdd9e0; border-top: 4px solid #d95d16; border-radius: 7px; padding: 26px; box-shadow: 0 10px 26px rgba(11, 37, 51, .07); }
+
+    .catalog-disclaimer { max-width: 780px; margin: 0 0 18px; color: #617480; font-size: 14px; line-height: 1.6; }
+    .related { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; max-width: var(--max-w); margin: 0 auto; }
+    .related-card { display: flex; flex-direction: column; background: #fff; border: 1px solid #d5e0e6; border-radius: 7px; overflow: hidden; text-decoration: none; color: inherit; box-shadow: 0 2px 10px rgba(11, 37, 51, .05); transition: transform .16s ease, box-shadow .16s ease; }
+    .related-card:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(11, 37, 51, .11); }
+    .related-card__thumb { aspect-ratio: 16 / 9; background: #eaf0f3; overflow: hidden; }
+    .related-card__thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .related-card__body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .related-card__body h3 { margin: 0 0 8px; color: #0b2533; font-size: 20px; }
+    .related-card__body p { color: #516470; font-size: 14px; line-height: 1.52; margin: 0 0 14px; }
+    .related-card__body span { margin-top: auto; color: #d95d16; font-size: 14px; font-weight: 600; }
+
+    /* Lightbox Modal */
+    .lb-modal[hidden] { display: none; }
+    .lb-modal { position: fixed; inset: 0; z-index: 10005; display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .lb-backdrop { position: absolute; inset: 0; background: rgba(7, 22, 31, .9); backdrop-filter: blur(4px); }
+    .lb-dialog { position: relative; z-index: 1; max-width: min(1080px, 96vw); width: 100%; display: flex; flex-direction: column; gap: 12px; }
+    .lb-close { align-self: flex-end; width: 42px; height: 42px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .25); background: rgba(255, 255, 255, .12); color: #fff; font-size: 26px; line-height: 1; cursor: pointer; }
+    .lb-close:hover { background: #d95d16; border-color: #d95d16; }
+    .lb-stage { position: relative; display: flex; align-items: center; justify-content: center; }
+    .lb-stage img { max-width: 100%; max-height: 76vh; border-radius: 6px; background: #0b2533; object-fit: contain; box-shadow: 0 20px 50px rgba(0, 0, 0, .45); }
+    .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .25); background: rgba(11, 37, 51, .78); color: #fff; font-size: 28px; line-height: 1; cursor: pointer; }
+    .lb-nav:hover { background: #d95d16; border-color: #d95d16; }
+    .lb-prev { left: 10px; }
+    .lb-next { right: 10px; }
+    .lb-bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; color: #e2edf3; font-size: 14px; }
+    .lb-bar p { margin: 0; }
+    .lb-bar span { flex-shrink: 0; font-variant-numeric: tabular-nums; color: #9cb4c2; }
+
     @media (max-width: 900px) {
-      .real-photo-grid, .rfq-inline-grid { grid-template-columns: 1fr; }
+      .real-photo-grid, .rfq-inline-grid, .faq-grid, .related { grid-template-columns: 1fr; }
     }
     @media (max-width: 768px) {
-      .product-intro { grid-template-columns: 1fr; gap: 1.25rem; }
-      .product-hero__name { font-size: 30px; }
+      .product-intro { grid-template-columns: 1fr; gap: 1.5rem; }
+      .product-hero__name { font-size: 29px; }
+      .spec-snapshot { grid-template-columns: 1fr; }
       .product-features { grid-template-columns: 1fr; gap: 10px; }
       .product-intro__photo img { max-height: 300px; }
       .decision-list, .workflow-grid, .documents-panel { grid-template-columns: 1fr; }

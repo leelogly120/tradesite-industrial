@@ -3,6 +3,24 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { PRODUCT_REFERENCES } from '../../lib/product-selection';
 
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
+const maxHeightByModel: Record<string, number> = {
+  'ARC-T12': 12,
+  'ARC-T18': 18.5,
+  'ARC-T25': 25,
+  'ARC-T25HQ': 25,
+  'ARC-T31': 31,
+  'ARC-C17': 17.5,
+  'ARC-C21': 21.5,
+  'ARC-C25': 25,
+  'ARC-C28': 28,
+  'ARC-C32': 32,
+  'ARC-F20': 20.5,
+  'ARC-F25': 25,
+  'ARC-F31': 31,
+  'ARC-F35': 35,
+  'ARC-RF8': 25,
+};
+
 const modelsJson = JSON.stringify(
   PRODUCT_REFERENCES.map(m => ({
     slug: m.slug,
@@ -10,6 +28,7 @@ const modelsJson = JSON.stringify(
     familyId: m.familyId,
     headline: m.headline,
     cardSummary: m.cardSummary,
+    maxHeight: maxHeightByModel[m.model] || 25,
     image: m.gallery[0].src,
     alt: m.gallery[0].alt,
     specs: m.catalogSpecs.slice(0, 6),
@@ -70,9 +89,9 @@ const faq = [
 
   <section class="sel-hero">
     <div class="sel-shell">
-      <p class="eyebrow">Interactive Engineering Tool · Instant Shortlist</p>
+      <p class="eyebrow">Interactive Engineering Configurator · Instant Shortlist</p>
       <h1>High-Altitude Lift &amp; Ceiling Platform Selector</h1>
-      <p class="sel-lead">Answer five quick project questions below to match your building height (8–36 m), site ground, roll former mass, and 40HQ sea freight needs to the right ARCLIFT model.</p>
+      <p class="sel-lead">Dial in your building eave height (8–36 m), site ground, roll former mass, and 40HQ sea freight preference to match the optimal ARCLIFT build and check height clearance.</p>
     </div>
   </section>
 
@@ -145,7 +164,11 @@ const faq = [
     </div>
 
     <div class="sel-result" aria-live="polite" id="selector-output">
-      <div class="res-badge">Recommended Match</div>
+      <div class="res-header-row">
+        <div class="res-badge">Recommended Match</div>
+        <span class="res-margin-pill" id="res-margin">+1.0 m Reach Headroom</span>
+      </div>
+
       <div class="res-top">
         <div>
           <h2 id="res-model">ARC-C25</h2>
@@ -155,13 +178,25 @@ const faq = [
         <img id="res-img" src="/images/equipment/buyer-20261101-crawler-former-yard.webp" alt="Recommended ARCLIFT model" width="320" height="240" />
       </div>
 
+      <!-- Visual Building Height vs Platform Reach Gauge -->
+      <div class="reach-gauge" aria-label="Working height clearance indicator">
+        <div class="reach-gauge__labels">
+          <span>Your Building Target: <strong id="gauge-target">24 m</strong></span>
+          <span>Model Max Reach: <strong id="gauge-max">25 m</strong></span>
+        </div>
+        <div class="reach-gauge__track">
+          <div class="reach-gauge__model" id="gauge-model-bar" style="width:69%"></div>
+          <div class="reach-gauge__target" id="gauge-target-bar" style="width:66%"></div>
+        </div>
+      </div>
+
       <div class="res-specs" id="res-specs"></div>
       <div class="res-notes" id="res-notes"></div>
 
       <div class="res-actions">
         <a id="res-quote-btn" href="/contact/?model=ARC-C25&request=quote" class="btn-main">Quote ARC-C25 (24h Reply) →</a>
-        <a id="res-detail-btn" href="/products/arc-c25-crawler-roll-forming-lift/" class="btn-sec">Full Specifications</a>
-        <a href="/catalog/" class="btn-sec">Download 2026 PDF ↓</a>
+        <a id="res-wa-btn" href="https://wa.me/8615515922444" class="btn-wa" target="_blank" rel="noopener">WhatsApp Specs</a>
+        <a id="res-detail-btn" href="/products/arc-c25-crawler-roll-forming-lift/" class="btn-sec">Full Specs</a>
       </div>
 
       <div class="res-alt" id="res-alt"></div>
@@ -188,6 +223,7 @@ const faq = [
       familyId: string;
       headline: string;
       cardSummary: string;
+      maxHeight: number;
       image: string;
       alt: string;
       specs: { field: string; value: string; notes: string }[];
@@ -226,9 +262,9 @@ const faq = [
       const notes: string[] = [];
 
       if (isCeiling) {
-        if (h <= 21) { primaryCode = 'ARC-F20'; altCode = 'ARC-F25'; }
-        else if (h <= 26) { primaryCode = 'ARC-F25'; altCode = 'ARC-F31'; }
-        else if (h <= 32) { primaryCode = 'ARC-F31'; altCode = 'ARC-F35'; }
+        if (h <= 20.5) { primaryCode = 'ARC-F20'; altCode = 'ARC-F25'; }
+        else if (h <= 25) { primaryCode = 'ARC-F25'; altCode = 'ARC-F31'; }
+        else if (h <= 31) { primaryCode = 'ARC-F31'; altCode = 'ARC-F35'; }
         else { primaryCode = 'ARC-F35'; altCode = 'ARC-F31'; }
         notes.push('All ARC-F models feature a 12.0 × 3.0 m main structural deck expanding hydraulically to 12.0 × 8.0 m (96 m²) for 6–10 crew.');
         notes.push('Verify indoor entry doorway width/height and concrete floor slab capacity against machine deadweight (25.5–53 t).');
@@ -241,7 +277,7 @@ const faq = [
           primaryCode = 'ARC-T12';
           altCode = 'ARC-T18';
           notes.push('Compact 12 m vehicle-mounted configuration for fast drive-in urban warehouse jobs.');
-        } else if (h <= 18 && load === 'standard') {
+        } else if (h <= 18.5 && load === 'standard') {
           primaryCode = 'ARC-T18';
           altCode = 'ARC-T25';
           notes.push('ARC-T18 upper assembly (9.5 × 2.3 × 1.7 m, ~13.6 t) mounts cleanly onto a standard 9.6 m 8×4 commercial truck.');
@@ -256,16 +292,15 @@ const faq = [
           if (h > 31) notes.push('Your target exceeds 31 m — ask us about custom 35 m / 40 m truck-mounted configurations.');
         }
       } else {
-        // Crawler roll forming lifts
         if (load === 'heavy' && h > 25) {
           primaryCode = 'ARC-C28';
           altCode = 'ARC-C32';
           notes.push('ARC-C28 is reinforced for 15 t heavy-duty lifting up to 28 m on 600 mm steel tracks.');
-        } else if (h <= 18 && load === 'standard') {
+        } else if (h <= 17.5 && load === 'standard') {
           primaryCode = 'ARC-C17';
           altCode = 'ARC-C21';
           if (shipping === '40hq') notes.push('Specify the 2.28 m narrow-track container build (~20 t) for standard container ocean shipping.');
-        } else if (h <= 23 && load === 'standard') {
+        } else if (h <= 21.5 && load === 'standard') {
           primaryCode = 'ARC-C21';
           altCode = 'ARC-C25';
           if (shipping === '40hq') notes.push('Ask for the 23 m container-compatible crawler build when requesting your quote.');
@@ -298,16 +333,40 @@ const faq = [
       const specsEl = document.getElementById('res-specs');
       const notesEl = document.getElementById('res-notes');
       const quoteBtn = document.getElementById('res-quote-btn') as HTMLAnchorElement | null;
+      const waBtn = document.getElementById('res-wa-btn') as HTMLAnchorElement | null;
       const detailBtn = document.getElementById('res-detail-btn') as HTMLAnchorElement | null;
       const altEl = document.getElementById('res-alt');
+      const marginEl = document.getElementById('res-margin');
+      const gaugeTargetEl = document.getElementById('gauge-target');
+      const gaugeMaxEl = document.getElementById('gauge-max');
+      const gaugeModelBar = document.getElementById('gauge-model-bar');
+      const gaugeTargetBar = document.getElementById('gauge-target-bar');
+
+      const diff = Number((primary.maxHeight - h).toFixed(1));
+      if (marginEl) {
+        marginEl.textContent = diff >= 0 ? `+${diff} m Reach Headroom` : `Custom ${h}m+ Build Required`;
+        marginEl.classList.toggle('is-custom', diff < 0);
+      }
+      if (gaugeTargetEl) gaugeTargetEl.textContent = `${h} m`;
+      if (gaugeMaxEl) gaugeMaxEl.textContent = `${primary.maxHeight} m`;
+      if (gaugeModelBar) gaugeModelBar.style.width = `${Math.min(100, (primary.maxHeight / 36) * 100)}%`;
+      if (gaugeTargetBar) gaugeTargetBar.style.width = `${Math.min(100, (h / 36) * 100)}%`;
+
+      const summaryBrief = isCeiling
+        ? `Selector match: ${primary.model} for ${h}m ceiling/wall work deck.`
+        : `Selector match: ${primary.model} for ${h}m roof-panel roll forming (${mobility}, ${load} load, ${shipping} shipping).`;
 
       if (modelEl) modelEl.textContent = primary.model;
       if (headEl) headEl.textContent = primary.headline;
       if (sumEl) sumEl.textContent = primary.cardSummary;
       if (imgEl) { imgEl.src = primary.image; imgEl.alt = primary.alt; }
       if (quoteBtn) {
-        quoteBtn.href = `/contact/?model=${encodeURIComponent(primary.model)}&request=quote`;
+        quoteBtn.href = `/contact/?model=${encodeURIComponent(primary.model)}&height=${encodeURIComponent(`${h}m`)}&notes=${encodeURIComponent(summaryBrief)}&request=quote`;
         quoteBtn.textContent = `Quote ${primary.model} (24h Reply) →`;
+      }
+      if (waBtn) {
+        const waText = `Hi ARCLIFT, I used the Lift Selector (${summaryBrief}). Please send specs and FOB/CIF pricing.`;
+        waBtn.href = `https://wa.me/8615515922444?text=${encodeURIComponent(waText)}`;
       }
       if (detailBtn) detailBtn.href = `/products/${primary.slug}/`;
       if (specsEl) {
@@ -329,53 +388,72 @@ const faq = [
   </script>
 
   <style>
-    .sel-shell { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
-    .sel-hero { padding: calc(var(--nav-height) + 44px) 0 40px; background: #eaf0f3; border-bottom: 1px solid #c4d0d7; }
-    .eyebrow { margin: 0 0 10px; color: #a4411c; font-size: 13px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
-    h1 { margin: 0 0 14px; color: #123b50; font-size: clamp(32px, 4vw, 50px); line-height: 1.08; }
-    .sel-lead { max-width: 740px; color: #334e5c; font-size: 17px; line-height: 1.6; margin: 0; }
-    .sel-workspace { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr); gap: 36px; padding-block: 44px 56px; align-items: start; }
-    .sel-controls { display: grid; gap: 22px; background: #f8fafc; border: 1px solid #d7e0e5; border-radius: 6px; padding: 26px; }
-    .ctrl-label { display: block; font-weight: 700; color: #123b50; font-size: 15px; margin-bottom: 10px; }
+    .sel-shell { width: min(1248px, calc(100% - 48px)); margin-inline: auto; }
+    .sel-hero { padding: calc(var(--nav-height) + 42px) 0 38px; background: linear-gradient(180deg, #eef3f6 0%, #ffffff 100%); border-bottom: 1px solid #d5e0e6; }
+    .eyebrow { margin: 0 0 10px; color: #d95d16; font-size: 13px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
+    h1 { margin: 0 0 12px; color: #0b2533; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.08; }
+    .sel-lead { max-width: 740px; color: #3d5462; font-size: 17px; line-height: 1.6; margin: 0; }
+    .sel-workspace { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.15fr); gap: 36px; padding-block: 42px 56px; align-items: start; }
+    .sel-controls { display: grid; gap: 22px; background: #f6f8fa; border: 1px solid #d5e0e6; border-radius: 7px; padding: 26px; }
+    .ctrl-label { display: block; font-weight: 600; color: #0b2533; font-size: 15px; margin-bottom: 10px; }
     .ctrl-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
     .ctrl-head .ctrl-label { margin-bottom: 0; }
-    .height-readout { font-size: 22px; color: #dc681c; }
-    input[type='range'] { width: 100%; accent-color: #dc681c; height: 8px; cursor: pointer; }
-    .range-ticks { display: flex; justify-content: space-between; font-size: 12px; color: #64748b; margin-top: 4px; }
+    .height-readout { font-size: 26px; color: #d95d16; font-variant-numeric: tabular-nums; }
+    input[type='range'] { width: 100%; accent-color: #d95d16; height: 8px; cursor: pointer; }
+    .range-ticks { display: flex; justify-content: space-between; font-size: 12px; color: #617480; margin-top: 5px; font-variant-numeric: tabular-nums; }
     .radio-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .pill-opt { display: flex; gap: 10px; align-items: flex-start; padding: 12px; background: #fff; border: 1.5px solid #cbd5e1; border-radius: 5px; cursor: pointer; }
-    .pill-opt:has(input:checked) { border-color: #123b50; background: #eef5f8; }
-    .pill-opt input { margin-top: 3px; accent-color: #dc681c; }
-    .pill-opt strong { display: block; font-size: 14px; color: #123b50; }
-    .pill-opt small { display: block; font-size: 12px; color: #526570; margin-top: 2px; line-height: 1.35; }
-    .sel-result { background: #fff; border: 1px solid #cbd5e1; border-top: 4px solid #dc681c; border-radius: 6px; padding: 28px; box-shadow: 0 10px 26px rgba(18,59,80,.07); }
-    .res-badge { display: inline-block; background: #123b50; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; }
-    .res-top { display: grid; grid-template-columns: 1fr 220px; gap: 20px; align-items: center; margin-bottom: 20px; }
-    .res-top h2 { margin: 0 0 6px; font-size: 32px; color: #123b50; }
-    .res-headline { margin: 0 0 8px; font-weight: 650; color: #1e293b; font-size: 15px; line-height: 1.4; }
-    .res-summary { margin: 0; color: #dc681c; font-weight: 700; font-size: 14px; }
-    .res-top img { width: 100%; height: 155px; object-fit: cover; border-radius: 4px; border: 1px solid #d7e0e5; }
-    .res-specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
-    .res-specs :global(.sp-row) { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 10px 12px; }
-    .res-specs :global(.sp-row span) { display: block; font-size: 12px; color: #64748b; }
-    .res-specs :global(.sp-row strong) { display: block; font-size: 14px; color: #123b50; margin-top: 2px; }
-    .res-notes { background: #eef4f7; border-left: 3px solid #123b50; padding: 12px 16px; border-radius: 0 4px 4px 0; font-size: 14px; color: #334e5c; margin-bottom: 20px; }
+    .pill-opt { display: flex; gap: 10px; align-items: flex-start; padding: 12px; background: #fff; border: 1.5px solid #cbd7df; border-radius: 6px; cursor: pointer; transition: border-color .15s ease, background .15s ease, box-shadow .15s ease; }
+    .pill-opt:hover { border-color: #8fa6b4; }
+    .pill-opt:has(input:checked) { border-color: #123b50; background: #edf4f8; box-shadow: 0 2px 8px rgba(18, 59, 80, .1); }
+    .pill-opt input { margin-top: 3px; accent-color: #d95d16; }
+    .pill-opt strong { display: block; font-size: 14px; color: #0b2533; }
+    .pill-opt small { display: block; font-size: 12px; color: #516470; margin-top: 2px; line-height: 1.35; }
+
+    .sel-result { background: #fff; border: 1px solid #cdd9e0; border-top: 4px solid #d95d16; border-radius: 7px; padding: 28px; box-shadow: 0 14px 34px rgba(11, 37, 51, .09); }
+    .res-header-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+    .res-badge { display: inline-block; background: #0b2533; color: #fff; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding: 4px 11px; border-radius: 999px; }
+    .res-margin-pill { display: inline-block; background: #ecfdf5; color: #166534; border: 1px solid #bbf7d0; font-size: 12.5px; font-weight: 600; padding: 4px 11px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+    .res-margin-pill.is-custom { background: #fff7ed; color: #9a3412; border-color: #fed7aa; }
+
+    .res-top { display: grid; grid-template-columns: 1fr 220px; gap: 20px; align-items: center; margin-bottom: 18px; }
+    .res-top h2 { margin: 0 0 6px; font-size: 34px; color: #0b2533; }
+    .res-headline { margin: 0 0 8px; font-weight: 600; color: #1e333f; font-size: 15px; line-height: 1.4; }
+    .res-summary { margin: 0; color: #d95d16; font-weight: 600; font-size: 14px; font-variant-numeric: tabular-nums; }
+    .res-top img { width: 100%; height: 155px; object-fit: cover; border-radius: 6px; border: 1px solid #d5e0e6; }
+
+    /* Visual Reach Gauge */
+    .reach-gauge { background: #f6f8fa; border: 1px solid #d5e0e6; border-radius: 6px; padding: 12px 14px; margin-bottom: 18px; font-variant-numeric: tabular-nums; }
+    .reach-gauge__labels { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: #516470; margin-bottom: 8px; }
+    .reach-gauge__labels strong { color: #0b2533; }
+    .reach-gauge__track { position: relative; height: 10px; border-radius: 999px; background: #dce5eb; overflow: hidden; }
+    .reach-gauge__model { position: absolute; inset: 0 auto 0 0; background: #123b50; border-radius: 999px; transition: width .22s ease; }
+    .reach-gauge__target { position: absolute; inset: 0 auto 0 0; background: #d95d16; border-radius: 999px; border-right: 2px solid #fff; transition: width .22s ease; }
+
+    .res-specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; font-variant-numeric: tabular-nums; }
+    .res-specs :global(.sp-row) { background: #f6f8fa; border: 1px solid #e1e9ee; border-radius: 5px; padding: 10px 12px; }
+    .res-specs :global(.sp-row span) { display: block; font-size: 12px; color: #617480; }
+    .res-specs :global(.sp-row strong) { display: block; font-size: 14px; color: #0b2533; margin-top: 2px; }
+    .res-notes { background: #eef4f7; border-left: 4px solid #123b50; padding: 12px 16px; border-radius: 0 5px 5px 0; font-size: 14px; color: #334e5c; margin-bottom: 20px; }
     .res-notes :global(ul) { margin: 6px 0 0; padding-left: 18px; }
     .res-notes :global(li) { margin-bottom: 4px; }
     .res-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
-    .btn-main { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 20px; background: #dc681c; color: #fff; font-weight: 700; text-decoration: none; border-radius: 4px; }
-    .btn-main:hover { background: #be5412; }
-    .btn-sec { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 16px; background: #eaf0f3; color: #123b50; font-weight: 700; text-decoration: none; border-radius: 4px; }
+    .btn-main { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 20px; background: #d95d16; color: #fff; font-weight: 600; text-decoration: none; border-radius: 5px; box-shadow: 0 4px 12px rgba(217, 93, 22, .24); transition: background .15s ease, transform .14s ease; }
+    .btn-main:hover { background: #b84a0d; transform: translateY(-1px); }
+    .btn-wa { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 16px; background: #16a34a; color: #fff; font-weight: 600; text-decoration: none; border-radius: 5px; transition: background .15s ease, transform .14s ease; }
+    .btn-wa:hover { background: #15803d; transform: translateY(-1px); }
+    .btn-sec { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 16px; background: #eaf0f3; color: #123b50; font-weight: 600; text-decoration: none; border-radius: 5px; transition: background .15s ease; }
     .btn-sec:hover { background: #dce7ed; }
-    .res-alt { padding-top: 14px; border-top: 1px solid #e2e8f0; font-size: 14px; color: #526570; line-height: 1.5; }
-    .res-alt :global(a) { color: #123b50; font-weight: 650; text-decoration: underline; }
+    .res-alt { padding-top: 14px; border-top: 1px solid #e1e9ee; font-size: 14px; color: #516470; line-height: 1.5; }
+    .res-alt :global(a) { color: #123b50; font-weight: 600; text-decoration: underline; }
+
     .sel-faq { padding-block: 10px 72px; }
-    .sel-faq h2 { color: #123b50; font-size: 28px; margin: 0 0 22px; }
+    .sel-faq h2 { color: #0b2533; font-size: 28px; margin: 0 0 22px; }
     .faq-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-    .faq-card { background: #f8fafc; border: 1px solid #d7e0e5; border-radius: 6px; padding: 22px; }
-    .faq-card h3 { margin: 0 0 10px; font-size: 17px; color: #123b50; }
-    .faq-card p { margin: 0; font-size: 14px; color: #475569; line-height: 1.6; }
+    .faq-card { background: #f6f8fa; border: 1px solid #d5e0e6; border-radius: 7px; padding: 22px; }
+    .faq-card h3 { margin: 0 0 10px; font-size: 17px; color: #0b2533; }
+    .faq-card p { margin: 0; font-size: 14.5px; color: #445b68; line-height: 1.6; }
+
     @media (max-width: 920px) { .sel-workspace { grid-template-columns: 1fr; } .faq-grid { grid-template-columns: 1fr; } }
-    @media (max-width: 600px) { .radio-row, .res-top, .res-specs { grid-template-columns: 1fr; } .res-top img { height: 200px; } }
+    @media (max-width: 600px) { .radio-row, .res-top, .res-specs { grid-template-columns: 1fr; } .res-top img { height: 200px; } .reach-gauge__labels { flex-direction: column; gap: 2px; } }
   </style>
 </BaseLayout>

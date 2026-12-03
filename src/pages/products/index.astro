@@ -21,6 +21,16 @@ const referencesByFamily = new Map<string, NonNullable<ReturnType<typeof buildPr
   ]),
 );
 
+function getFilterTags(model: string, familyId: string): string {
+  const tags: string[] = ['all'];
+  if (['ARC-T12', 'ARC-T18', 'ARC-C17'].includes(model)) tags.push('h-low');
+  if (['ARC-C21', 'ARC-C25', 'ARC-T25', 'ARC-T25HQ', 'ARC-F20', 'ARC-F25'].includes(model)) tags.push('h-mid');
+  if (['ARC-C28', 'ARC-C32', 'ARC-T31', 'ARC-F31', 'ARC-F35'].includes(model)) tags.push('h-high');
+  if (['ARC-T25HQ', 'ARC-C17', 'ARC-C21', 'ARC-T18', 'ARC-RF8'].includes(model)) tags.push('export-40hq');
+  if (familyId === 'crawler-ceiling-platforms') tags.push('ceiling');
+  return tags.join(' ');
+}
+
 const familySections = EQUIPMENT_CATALOG.map(equipment => ({
   ...equipment,
   references: equipment.referenceFamilyId ? referencesByFamily.get(equipment.referenceFamilyId) ?? [] : [],
@@ -51,22 +61,39 @@ const itemListSchema = {
 >
   <script type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
 
-  <section class="catalog-intro catalog-shell">
-    <div class="catalog-intro__copy">
-      <p class="eyebrow">ARCLIFT Equipment Catalog · 15 Models</p>
-      <h1>High-altitude roll former lifts &amp; large ceiling platforms.</h1>
-      <p>Compare standard lifting heights (12–35 m), rated capacities (8–15 t), expanded 12×8 m ceiling decks, and 40HQ container-export configurations. Select up to four models to compare side by side.</p>
-      <div class="intro-actions">
-        <a class="catalog-button" href="/contact/?request=quote">Request a Quote →</a>
-        <a class="catalog-link" href="/catalog/">Download 2026 PDF Catalog ↓</a>
-        <a class="catalog-link" href="/tools/lift-selector/">Interactive Lift Selector →</a>
+  <section class="catalog-hero-wrap">
+    <div class="catalog-intro catalog-shell">
+      <div class="catalog-intro__copy">
+        <p class="eyebrow">ARCLIFT Equipment Catalog · 15 Standard Builds</p>
+        <h1>High-altitude roll former lifts &amp; large ceiling platforms.</h1>
+        <p>Filter by target height (12–35 m), 40HQ container export compatibility, or 12×8 m ceiling decks. Tick up to four models to compare full factory specs side by side.</p>
+        <div class="intro-actions">
+          <a class="catalog-button catalog-button--orange" href="/contact/?request=quote">Request a Quote →</a>
+          <a class="catalog-button" href="/tools/lift-selector/">30s Lift Selector ↗</a>
+          <a class="catalog-link" href="/catalog/">2026 PDF Catalog ↓</a>
+        </div>
       </div>
+      <figure class="catalog-intro__photo" data-catalog-photo>
+        <img src="/images/equipment/buyer-20261101-crawler-former-yard.webp" width="1600" height="1200" alt="Crawler hydraulic lift carrying a blue roof-panel roll forming machine with four hydraulic outriggers deployed" fetchpriority="high" />
+        <figcaption>Crawler high-altitude roll forming lift staged with outriggers deployed and forming line mounted.</figcaption>
+      </figure>
     </div>
-    <figure class="catalog-intro__photo" data-catalog-photo>
-      <img src="/images/equipment/buyer-20261101-crawler-former-yard.webp" width="1600" height="1200" alt="Crawler hydraulic lift carrying a blue roof-panel roll forming machine with four hydraulic outriggers deployed" fetchpriority="high" />
-      <figcaption>Crawler high-altitude roll forming lift staged with outriggers deployed and forming line mounted.</figcaption>
-    </figure>
   </section>
+
+  <!-- Instant Filter + Family Jump Bar -->
+  <div class="filter-strip">
+    <div class="catalog-shell filter-strip__inner">
+      <div class="filter-chips" role="group" aria-label="Quick filter models">
+        <button type="button" class="filter-chip is-active" data-filter="all">All Models (15)</button>
+        <button type="button" class="filter-chip" data-filter="h-low">12–18.5 m</button>
+        <button type="button" class="filter-chip" data-filter="h-mid">20–25 m Popular</button>
+        <button type="button" class="filter-chip" data-filter="h-high">28–35 m High-Reach</button>
+        <button type="button" class="filter-chip" data-filter="export-40hq">40HQ Export Ready</button>
+        <button type="button" class="filter-chip" data-filter="ceiling">12×8 m Ceiling Decks</button>
+      </div>
+      <span class="filter-count" id="filter-count" aria-live="polite">Showing 15 of 15 models</span>
+    </div>
+  </div>
 
   <nav id="equipment-routes" class="family-nav catalog-shell" aria-label="Equipment families">
     {EQUIPMENT_CATALOG.map(equipment => <a href={`#${equipment.id}`}>{equipment.shortName}</a>)}
@@ -75,15 +102,18 @@ const itemListSchema = {
 
   <section class="comparison" aria-labelledby="comparison-title">
     <div>
-      <h2 id="comparison-title">Compare Selected Models</h2>
-      <p id="compare-summary" aria-live="polite">Tick up to four models below to compare specs side by side.</p>
+      <h2 id="comparison-title">Side-by-Side Model Comparison</h2>
+      <p id="compare-summary" aria-live="polite">Tick up to four models below to compare lifting heights, payloads, and transport dimensions.</p>
     </div>
-    <button type="button" class="compare-button" data-compare-button disabled>Compare Selected</button>
+    <div class="comparison__btns">
+      <button type="button" class="compare-clear" data-compare-clear hidden>Clear</button>
+      <button type="button" class="compare-button" data-compare-button disabled>Compare Selected</button>
+    </div>
   </section>
 
   <div id="families" class="catalog-shell families">
     {familySections.map((family, index) => (
-      <section class="family-section" id={family.id}>
+      <section class="family-section" id={family.id} data-family-section>
         <div class="family-card">
           <div class="family-card__content">
             <p class="eyebrow">Series 0{index + 1}</p>
@@ -99,25 +129,45 @@ const itemListSchema = {
         </div>
 
         <div class="reference-grid" aria-label={`${family.name} models`}>
-          {family.references.map(reference => (
-            <article class="reference-card">
-              <div class="reference-card__topline">
-                <strong>{reference.model}</strong>
-                <span class="status-badge">{reference.status}</span>
-              </div>
-              <p class="reference-orientation">{reference.cardSummary}</p>
-              <a class="detail-link" href={`/products/${reference.slug}/`}>View {reference.model} specs <span aria-hidden="true">→</span></a>
-              <label class="compare-choice">
-                <input type="checkbox" value={reference.slug} data-compare-item />
-                <span>Compare {reference.model}</span>
-              </label>
-            </article>
-          ))}
+          {family.references.map(reference => {
+            const thumb = reference.gallery[0];
+            const keySpecs = reference.catalogSpecs.slice(0, 2);
+            return (
+              <article class="reference-card" data-model-card data-tags={getFilterTags(reference.model, reference.familyId)}>
+                <a class="ref-thumb" href={`/products/${reference.slug}/`} tabindex="-1" aria-hidden="true">
+                  <img src={thumb.src} width={thumb.width} height={thumb.height} alt="" loading="lazy" />
+                  <span class="status-badge">{reference.status}</span>
+                </a>
+                <div class="ref-body">
+                  <div class="reference-card__topline">
+                    <strong><a href={`/products/${reference.slug}/`}>{reference.model}</a></strong>
+                  </div>
+                  <p class="reference-orientation">{reference.cardSummary}</p>
+                  <div class="ref-pills">
+                    {keySpecs.map(sp => (
+                      <div class="ref-pill">
+                        <span>{sp.field}</span>
+                        <b>{sp.value}</b>
+                      </div>
+                    ))}
+                  </div>
+                  <div class="ref-actions">
+                    <a class="detail-link" href={`/products/${reference.slug}/`}>View Specs →</a>
+                    <a class="quick-quote-link" href={`/contact/?model=${encodeURIComponent(reference.model)}&request=quote`}>Quote</a>
+                  </div>
+                  <label class="compare-choice">
+                    <input type="checkbox" value={reference.slug} data-compare-item />
+                    <span>Add to compare</span>
+                  </label>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </section>
     ))}
 
-    <section class="family-section custom-build-section" id={CUSTOM_TRUCK_WORK_PLATFORM.id}>
+    <section class="family-section custom-build-section" id={CUSTOM_TRUCK_WORK_PLATFORM.id} data-custom-section>
       <div class="family-card">
         <div class="family-card__content">
           <p class="eyebrow">Custom Project Build</p>
@@ -149,10 +199,41 @@ const itemListSchema = {
   </section>
 
   <script>
+    // 1. Instant Model Filtering
+    const filterButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-filter]'));
+    const modelCards = Array.from(document.querySelectorAll<HTMLElement>('[data-model-card]'));
+    const familySections = Array.from(document.querySelectorAll<HTMLElement>('[data-family-section]'));
+    const customSection = document.querySelector<HTMLElement>('[data-custom-section]');
+    const filterCount = document.getElementById('filter-count');
+
+    function applyFilter(tag: string) {
+      filterButtons.forEach(btn => btn.classList.toggle('is-active', btn.dataset.filter === tag));
+      let visibleTotal = 0;
+      modelCards.forEach(card => {
+        const tags = (card.dataset.tags || '').split(/\s+/);
+        const match = tag === 'all' || tags.includes(tag);
+        card.hidden = !match;
+        if (match) visibleTotal++;
+      });
+      familySections.forEach(sec => {
+        const hasVisible = Array.from(sec.querySelectorAll<HTMLElement>('[data-model-card]')).some(c => !c.hidden);
+        sec.hidden = !hasVisible;
+      });
+      if (customSection) customSection.hidden = tag !== 'all';
+      if (filterCount) filterCount.textContent = `Showing ${visibleTotal} of ${modelCards.length} models`;
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => applyFilter(btn.dataset.filter || 'all'));
+    });
+
+    // 2. Side-by-Side Comparison Bar
     const compareItems = Array.from(document.querySelectorAll<HTMLInputElement>('[data-compare-item]'));
     const compareButton = document.querySelector<HTMLButtonElement>('[data-compare-button]');
+    const compareClear = document.querySelector<HTMLButtonElement>('[data-compare-clear]');
     const compareSummary = document.querySelector<HTMLElement>('#compare-summary');
     const comparison = document.querySelector<HTMLElement>('.comparison');
+
     function measureComparison() {
       const height = comparison && getComputedStyle(comparison).position === 'sticky' ? comparison.getBoundingClientRect().height : 0;
       document.documentElement.style.setProperty('--comparison-offset', `${height}px`);
@@ -161,16 +242,28 @@ const itemListSchema = {
     function updateComparison() {
       const selected = selectedReferences();
       comparison?.classList.toggle('comparison--active', selected.length > 0);
-      for (const item of compareItems) item.disabled = !item.checked && selected.length >= 4;
-      if (compareButton) compareButton.disabled = selected.length === 0;
+      for (const item of compareItems) {
+        item.disabled = !item.checked && selected.length >= 4;
+        item.closest('.reference-card')?.classList.toggle('is-selected', item.checked);
+      }
+      if (compareButton) {
+        compareButton.disabled = selected.length === 0;
+        compareButton.textContent = selected.length ? `Compare Selected (${selected.length})` : 'Compare Selected';
+      }
+      if (compareClear) compareClear.hidden = selected.length === 0;
       if (compareSummary) compareSummary.textContent = selected.length
-        ? `${selected.length} model${selected.length === 1 ? '' : 's'} selected (max 4).`
-        : 'Tick up to four models below to compare specs side by side.';
+        ? `${selected.length} model${selected.length === 1 ? '' : 's'} selected (max 4). Click Compare to view full spec matrix.`
+        : 'Tick up to four models below to compare lifting heights, payloads, and transport dimensions.';
       measureComparison();
     }
+
     if (comparison && 'ResizeObserver' in window) new ResizeObserver(measureComparison).observe(comparison);
     window.addEventListener('resize', measureComparison, { passive: true });
     compareItems.forEach(item => item.addEventListener('change', updateComparison));
+    compareClear?.addEventListener('click', () => {
+      compareItems.forEach(item => { item.checked = false; });
+      updateComparison();
+    });
     compareButton?.addEventListener('click', () => {
       const selected = selectedReferences();
       if (selected.length) window.location.assign(`/compare/?items=${encodeURIComponent(selected.join(','))}`);
@@ -179,72 +272,111 @@ const itemListSchema = {
   </script>
 
   <style>
-    .catalog-shell { width: min(1180px, calc(100% - 64px)); margin-inline: auto; }
-    .catalog-intro { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; padding-block: calc(var(--nav-height) + 38px) 30px; }
+    .catalog-shell { width: min(1248px, calc(100% - 64px)); margin-inline: auto; }
+    .catalog-hero-wrap { background: linear-gradient(180deg, #f1f5f8 0%, #ffffff 100%); border-bottom: 1px solid #d5e0e6; }
+    .catalog-intro { display: grid; grid-template-columns: 1.08fr 1fr; gap: 44px; align-items: center; padding-block: calc(var(--nav-height) + 38px) 36px; }
     .catalog-intro__copy { min-width: 0; }
-    .catalog-intro__photo { min-width: 0; margin: 0; background: #eaf0f3; border-bottom: 4px solid #dc681c; }
-    .catalog-intro__photo img { display: block; width: 100%; height: auto; max-height: 380px; object-fit: cover; }
-    .catalog-intro__photo figcaption { padding: 10px 14px; color: #526570; font-size: 13px; line-height: 1.5; }
-    .eyebrow { margin: 0 0 10px; color: #a4411c; font-size: 13px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
-    h1 { margin: 0 0 16px; color: #123b50; font-size: clamp(34px, 4vw, 54px); line-height: 1.06; letter-spacing: -.03em; }
-    .catalog-intro__copy > p:not(.eyebrow) { margin-bottom: 18px; color: #475569; font-size: 17px; line-height: 1.6; }
-    .intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
-    .catalog-link { color: #123b50; font-size: 15px; font-weight: 700; display: inline-flex; min-height: 44px; align-items: center; }
-    .family-nav { display: flex; flex-wrap: wrap; gap: 10px; padding-block: 18px; border-block: 1px solid #c8d5dc; }
-    .family-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 15px; background: #eaf0f3; color: #123b50; text-decoration: none; font-weight: 650; border-radius: 3px; }
-    .family-nav a:hover { background: #dce7ed; }
-    .comparison { max-width: 1180px; width: calc(100% - 64px); margin: 22px auto 0; padding: 14px 20px; display: flex; gap: 20px; align-items: center; justify-content: space-between; background: #f3f6f8; border: 1px solid #d2dde3; position: sticky; top: calc(var(--nav-height) + 8px); z-index: 8; }
-    .comparison h2 { margin: 0 0 4px; color: #123b50; font-size: 17px; }
-    .comparison p { margin: 0; font-size: 14px; color: #526570; line-height: 1.45; }
-    .compare-button { min-height: 44px; flex-shrink: 0; padding: 10px 18px; background: #123b50; color: #fff; border: 0; border-radius: 3px; font: inherit; font-weight: 700; cursor: pointer; }
-    .compare-button:disabled { background: #d2dce2; color: #475966; cursor: not-allowed; }
-    .family-reference-boundary { margin: 32px 0 0; padding: 14px 18px; border-left: 3px solid #123b50; background: #f8fafc; color: #526570; font-size: 14px; line-height: 1.6; }
-    .family-reference-boundary strong { color: #123b50; }
+    .catalog-intro__photo { min-width: 0; margin: 0; background: #eaf0f3; border: 1px solid #cdd9e0; border-bottom: 4px solid #d95d16; border-radius: 7px; overflow: hidden; box-shadow: 0 12px 28px rgba(11, 37, 51, .09); }
+    .catalog-intro__photo img { display: block; width: 100%; height: auto; max-height: 360px; object-fit: cover; }
+    .catalog-intro__photo figcaption { padding: 10px 14px; color: #516470; font-size: 13px; line-height: 1.5; background: #f6f8fa; }
+    .eyebrow { margin: 0 0 10px; color: #d95d16; font-size: 13px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
+    h1 { margin: 0 0 16px; color: #0b2533; font-size: clamp(32px, 3.8vw, 50px); line-height: 1.07; letter-spacing: -.03em; }
+    .catalog-intro__copy > p:not(.eyebrow) { margin-bottom: 20px; color: #3d5462; font-size: 17px; line-height: 1.6; }
+    .intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }
+    .catalog-link { color: #123b50; font-size: 15px; font-weight: 600; display: inline-flex; min-height: 44px; align-items: center; text-decoration: underline; text-underline-offset: 4px; }
+    .catalog-link:hover { color: #d95d16; }
+
+    /* Filter Strip */
+    .filter-strip { background: #fff; border-bottom: 1px solid #d5e0e6; padding-block: 16px; }
+    .filter-strip__inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .filter-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-chip { min-height: 38px; padding: 6px 14px; border-radius: 999px; border: 1.5px solid #cbd7df; background: #f6f8fa; color: #123b50; font: 600 13.5px/1.2 Barlow, 'Segoe UI', sans-serif; cursor: pointer; transition: all .15s ease; }
+    .filter-chip:hover { border-color: #123b50; background: #eaf0f3; }
+    .filter-chip.is-active { background: #123b50; border-color: #123b50; color: #fff; box-shadow: 0 3px 10px rgba(18, 59, 80, .18); }
+    .filter-count { font-size: 13.5px; font-weight: 600; color: #516470; font-variant-numeric: tabular-nums; }
+
+    .family-nav { display: flex; flex-wrap: wrap; gap: 8px; padding-block: 16px; border-bottom: 1px solid #d5e0e6; }
+    .family-nav a { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 14px; background: #f3f6f8; color: #123b50; text-decoration: none; font-size: 14px; font-weight: 600; border-radius: 5px; border: 1px solid #dbe4ea; transition: background .15s ease, border-color .15s ease; }
+    .family-nav a:hover { background: #e3ecf1; border-color: #123b50; }
+
+    .comparison { max-width: 1248px; width: calc(100% - 64px); margin: 20px auto 0; padding: 14px 20px; display: flex; gap: 18px; align-items: center; justify-content: space-between; background: #f4f7f9; border: 1px solid #cdd9e0; border-radius: 6px; position: sticky; top: calc(var(--nav-height) + 8px); z-index: 10; transition: background .18s ease, border-color .18s ease, box-shadow .18s ease; }
+    .comparison--active { background: #0b2533; border-color: #0b2533; box-shadow: 0 10px 26px rgba(11, 37, 51, .22); }
+    .comparison h2 { margin: 0 0 3px; color: #123b50; font-size: 16px; }
+    .comparison p { margin: 0; font-size: 13.5px; color: #516470; line-height: 1.4; }
+    .comparison--active h2 { color: #fff; }
+    .comparison--active p { color: #c4d7e2; }
+    .comparison__btns { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .compare-clear { min-height: 40px; padding: 6px 12px; background: transparent; border: 1px solid rgba(255, 255, 255, .35); color: #fff; border-radius: 5px; font: 600 13.5px/1 Barlow, sans-serif; cursor: pointer; }
+    .compare-clear:hover { background: rgba(255, 255, 255, .1); }
+    .compare-button { min-height: 42px; flex-shrink: 0; padding: 9px 18px; background: #d95d16; color: #fff; border: 0; border-radius: 5px; font: 600 14.5px/1 Barlow, sans-serif; cursor: pointer; transition: background .15s ease; }
+    .compare-button:hover:not(:disabled) { background: #b84a0d; }
+    .compare-button:disabled { background: #cbd7df; color: #526570; cursor: not-allowed; }
+
+    .family-reference-boundary { margin: 36px 0 0; padding: 16px 20px; border: 1px solid #d5e0e6; border-left: 4px solid #123b50; border-radius: 0 6px 6px 0; background: #f6f8fa; color: #516470; font-size: 14px; line-height: 1.6; }
+    .family-reference-boundary strong { color: #0b2533; }
     .family-reference-boundary p { margin: 4px 0 0; }
-    .family-section { padding-block: 48px; border-bottom: 1px solid #ccd8df; scroll-margin-top: calc(var(--nav-height) + 140px); }
+    .family-section { padding-block: 48px; border-bottom: 1px solid #d5e0e6; scroll-margin-top: calc(var(--nav-height) + 140px); }
     .family-card { display: grid; grid-template-columns: 1.12fr 1fr; gap: 40px; align-items: center; }
     .family-card__content, .family-card__photo { min-width: 0; }
-    .family-card h2 { margin: 0 0 14px; color: #123b50; font-size: clamp(28px, 3vw, 38px); line-height: 1.12; letter-spacing: -.025em; }
-    .family-card__content > p:not(.eyebrow) { color: #475569; font-size: 16px; line-height: 1.65; }
-    .equipment-features { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; margin: 20px 0; padding: 0; list-style: none; }
-    .equipment-features li { padding-left: 14px; border-left: 2px solid #dc681c; color: #123b50; font-size: 14px; font-weight: 600; line-height: 1.5; }
-    .catalog-button { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 20px; background: #123b50; color: #fff; text-decoration: none; font-weight: 700; border-radius: 3px; }
-    .catalog-button:hover { background: #20536b; }
-    .catalog-button--orange { background: #dc681c; }
-    .catalog-button--orange:hover { background: #be5412; }
-    .family-card__photo { margin: 0; background: #eaf0f3; }
-    .family-card__photo img { display: block; width: 100%; height: auto; max-height: 380px; object-fit: cover; }
-    .family-card__photo figcaption { padding: 12px 16px; color: #526570; background: #f3f6f8; font-size: 13px; line-height: 1.5; }
-    .reference-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
-    .reference-card { min-width: 0; overflow-wrap: anywhere; display: flex; flex-direction: column; padding: 18px; background: #f7f9fa; border: 1px solid #d7e0e5; border-radius: 4px; }
-    .reference-card__topline { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; color: #123b50; }
-    .reference-card__topline strong { font-size: 19px; }
-    .status-badge { background: #eaf0f3; color: #123b50; padding: 3px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
-    .reference-orientation { color: #334e5c; font-size: 14px; font-weight: 500; line-height: 1.55; margin: 10px 0 12px; }
-    .detail-link { display: flex; gap: 8px; align-items: center; min-height: 42px; margin-top: auto; color: #dc681c; font-weight: 700; text-decoration: none; }
-    .detail-link:hover { text-decoration: underline; }
-    .compare-choice { display: flex; align-items: center; gap: 9px; min-height: 40px; color: #526570; font-size: 14px; cursor: pointer; border-top: 1px solid #e2e8f0; margin-top: 6px; padding-top: 8px; }
-    .compare-choice input { width: 18px; height: 18px; accent-color: #123b50; }
+    .family-card h2 { margin: 0 0 12px; color: #0b2533; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.12; letter-spacing: -.025em; }
+    .family-card__content > p:not(.eyebrow) { color: #445b68; font-size: 16px; line-height: 1.65; }
+    .equipment-features { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; margin: 18px 0 22px; padding: 0; list-style: none; }
+    .equipment-features li { padding-left: 12px; border-left: 2.5px solid #d95d16; color: #123b50; font-size: 14px; font-weight: 600; line-height: 1.48; }
+    .catalog-button { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 20px; background: #123b50; color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; border-radius: 5px; transition: background .16s ease, transform .14s ease; }
+    .catalog-button:hover { background: #1d516b; transform: translateY(-1px); }
+    .catalog-button--orange { background: #d95d16; box-shadow: 0 3px 12px rgba(217, 93, 22, .22); }
+    .catalog-button--orange:hover { background: #b84a0d; }
+    .family-card__photo { margin: 0; background: #eaf0f3; border-radius: 7px; overflow: hidden; border: 1px solid #d5e0e6; box-shadow: 0 6px 18px rgba(11, 37, 51, .07); }
+    .family-card__photo img { display: block; width: 100%; height: auto; max-height: 360px; object-fit: cover; }
+    .family-card__photo figcaption { padding: 11px 15px; color: #516470; background: #f6f8fa; font-size: 13px; line-height: 1.5; }
+
+    /* Model Cards */
+    .reference-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 28px; }
+    .reference-card { min-width: 0; display: flex; flex-direction: column; background: #fff; border: 1.5px solid #d5e0e6; border-radius: 7px; overflow: hidden; box-shadow: 0 2px 10px rgba(11, 37, 51, .04); transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease; }
+    .reference-card:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(11, 37, 51, .10); border-color: #a9becb; }
+    .reference-card.is-selected { border-color: #d95d16; background: #fffaf6; box-shadow: 0 0 0 2px rgba(217, 93, 22, .16); }
+    .ref-thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: #eaf0f3; overflow: hidden; }
+    .ref-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s ease; }
+    .reference-card:hover .ref-thumb img { transform: scale(1.04); }
+    .status-badge { position: absolute; top: 10px; right: 10px; background: rgba(11, 37, 51, .88); color: #fff; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+    .ref-body { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 16px; }
+    .reference-card__topline strong { font-size: 21px; color: #0b2533; }
+    .reference-card__topline a { color: inherit; text-decoration: none; }
+    .reference-card__topline a:hover { color: #d95d16; }
+    .reference-orientation { color: #445b68; font-size: 14px; line-height: 1.52; margin: 6px 0 12px; }
+    .ref-pills { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; font-variant-numeric: tabular-nums; }
+    .ref-pill { background: #f4f7f9; border: 1px solid #e1e9ee; border-radius: 5px; padding: 7px 9px; }
+    .ref-pill span { display: block; font-size: 11px; color: #617480; line-height: 1.25; }
+    .ref-pill b { display: block; font-size: 13px; color: #0b2533; margin-top: 2px; font-weight: 600; }
+    .ref-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 4px; }
+    .detail-link { display: inline-flex; gap: 6px; align-items: center; min-height: 38px; color: #d95d16; font-size: 14.5px; font-weight: 600; text-decoration: none; }
+    .detail-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .quick-quote-link { display: inline-flex; align-items: center; min-height: 34px; padding: 4px 12px; border-radius: 4px; border: 1px solid #123b50; color: #123b50; font-size: 13px; font-weight: 600; text-decoration: none; transition: background .15s ease, color .15s ease; }
+    .quick-quote-link:hover { background: #123b50; color: #fff; }
+    .compare-choice { display: flex; align-items: center; gap: 9px; min-height: 38px; color: #516470; font-size: 13.5px; font-weight: 600; cursor: pointer; border-top: 1px solid #e4ecef; margin-top: 10px; padding-top: 8px; }
+    .compare-choice input { width: 17px; height: 17px; accent-color: #d95d16; }
+
     .inputs { display: flex; align-items: center; justify-content: space-between; gap: 40px; padding-block: 54px 72px; }
     .inputs > div { max-width: 720px; }
-    .inputs h2 { margin: 0 0 12px; color: #123b50; font-size: 32px; }
-    .inputs p:last-child { color: #475569; line-height: 1.65; }
+    .inputs h2 { margin: 0 0 12px; color: #0b2533; font-size: 32px; }
+    .inputs p:last-child { color: #445b68; line-height: 1.65; }
     .inputs > a { flex-shrink: 0; }
-    a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #c7592e; outline-offset: 4px; }
-    @media (max-width: 850px) { .family-card { gap: 24px; } .equipment-features { grid-template-columns: 1fr; } .reference-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+    @media (max-width: 960px) { .reference-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 850px) { .family-card { gap: 24px; } .equipment-features { grid-template-columns: 1fr; } }
     @media (max-width: 720px) {
-      .catalog-shell { width: calc(100% - 40px); }
-      .catalog-intro { grid-template-columns: 1fr; gap: 20px; padding-block: calc(var(--nav-height) + 24px) 20px; }
+      .catalog-shell { width: calc(100% - 36px); }
+      .catalog-intro { grid-template-columns: 1fr; gap: 20px; padding-block: calc(var(--nav-height) + 22px) 22px; }
       .catalog-intro__copy > p:not(.eyebrow) { font-size: 16px; }
       .catalog-intro__photo img { max-height: 240px; }
       .family-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-      .family-nav a { font-size: 14px; padding: 10px 12px; line-height: 1.4; }
+      .family-nav a { font-size: 13.5px; padding: 8px 10px; line-height: 1.35; }
       .family-card { grid-template-columns: 1fr; }
       .family-card__photo { order: 2; }
       .family-section { padding-block: 34px; scroll-margin-top: calc(var(--nav-height) + 20px); }
-      .reference-grid { grid-template-columns: 1fr; margin-top: 16px; }
-      .comparison { position: static; width: calc(100% - 40px); padding: 12px; gap: 12px; }
-      .comparison--active { position: fixed; inset-inline: 12px; top: auto; bottom: 4.25rem; width: auto; margin: 0; z-index: 20; box-shadow: 0 12px 32px rgb(15 23 42 / 20%); }
+      .reference-grid { grid-template-columns: 1fr; margin-top: 18px; }
+      .comparison { position: static; width: calc(100% - 36px); padding: 12px 14px; gap: 12px; flex-wrap: wrap; }
+      .comparison--active { position: fixed; inset-inline: 12px; top: auto; bottom: 62px; width: auto; margin: 0; z-index: 25; }
       .inputs { display: block; padding-block: 38px 48px; }
       .inputs > a { margin-top: 18px; }
     }

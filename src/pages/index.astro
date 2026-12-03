@@ -2,6 +2,14 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { EQUIPMENT_CATALOG } from '../lib/equipment-catalog';
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
+const waHome = `https://wa.me/8615515922444?text=${encodeURIComponent("Hi ARCLIFT, I'm interested in your high-altitude roof-panel roll forming lifts and ceiling platforms. Please share specs and FOB/CIF pricing.")}`;
+
+const familyBadges: Record<string, string> = {
+  'crawler-roll-forming-lifts': '17–32 m · 8–15 t',
+  'truck-mounted-roll-forming-lifts': '12–31 m · 40HQ Ready',
+  'crawler-ceiling-platforms': '20–35 m · 12×8 m Deck',
+  'roll-forming-machines': '760 / 820 / 840 Profiles',
+};
 ---
 <BaseLayout
   title="High-Altitude Roof Panel Roll Former Lift Platforms | ARCLIFT"
@@ -33,24 +41,38 @@ const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclif
     },
   })} />
 
-  <section class="home-hero a2-shell" aria-labelledby="hero-title">
-    <div class="home-hero-title">
-      <p class="a2-eyebrow">High-Altitude Roll Forming Lifts &amp; Ceiling Platforms · Xinxiang, China</p>
-      <h1 id="hero-title">Truck-mounted &amp; crawler lifts for roof-panel roll forming.</h1>
-      <p class="hero-lead">Elevate your standing-seam or trapezoidal roof-panel roll former directly to eave height (12–32 m, 8–15 t capacity) — eliminating crane lifts and sheet damage on long PEB roofs. Plus 12×8 m crawler reverse ceiling work platforms up to 35 m.</p>
-    </div>
-    <div class="hero-actions">
-      <div class="a2-actions">
-        <a class="a2-button a2-button--orange" href="/contact/?request=quote">Get a Quote (24h Reply)</a>
-        <a class="a2-button quote-outline" href="/tools/lift-selector/">Find Your Model ↗</a>
-        <a class="a2-button quote-outline" href="/catalog/">2026 PDF Catalog ↓</a>
+  <section class="home-hero-wrap" aria-labelledby="hero-title">
+    <div class="home-hero a2-shell">
+      <div class="home-hero-title">
+        <p class="hero-pill"><span class="hero-pill__dot" aria-hidden="true"></span>Factory-Direct Export · Xinxiang, China</p>
+        <h1 id="hero-title">Truck-mounted &amp; crawler lifts for roof-panel roll forming.</h1>
+        <p class="hero-lead">Elevate your standing-seam or trapezoidal roll former directly to eave height (12–32 m, 8–15 t capacity) — eliminating crane lifts and sheet damage on long PEB roofs. Plus 12×8 m crawler reverse ceiling work platforms up to 35 m.</p>
       </div>
-      <p>Direct WhatsApp: <a href="https://wa.me/8615515922444" target="_blank" rel="noopener">+86 15515922444</a> · <a href="/products/">Compare 15 models</a> · <a href="/cases/">Deployment cases</a></p>
+      <div class="hero-actions">
+        <div class="a2-actions">
+          <a class="a2-button a2-button--orange" href="/contact/?request=quote">Get a Quote (24h Reply) →</a>
+          <a class="a2-button" href="/tools/lift-selector/">30s Lift Selector ↗</a>
+          <a class="a2-button quote-outline" href="/catalog/">2026 PDF Catalog ↓</a>
+        </div>
+        <p class="hero-sublinks">
+          <span>Fastest reply: <a href={waHome} target="_blank" rel="noopener">WhatsApp +86 15515922444</a></span>
+          <span class="sep" aria-hidden="true">·</span>
+          <a href="/products/">Compare 15 models</a>
+          <span class="sep" aria-hidden="true">·</span>
+          <a href="/cases/">Deployment cases</a>
+        </p>
+      </div>
+      <figure class="hero-photo" data-equipment-hero>
+        <div class="hero-photo__frame">
+          <img src="/images/equipment/buyer-20261101-crawler-former-yard.webp" width="1600" height="1200" alt="ARCLIFT crawler high-altitude roof panel roll former lift carrying a blue standing-seam roll forming machine with four hydraulic outriggers deployed" fetchpriority="high" />
+          <div class="hero-spec-badge" aria-hidden="true">
+            <strong>ARC-C25</strong>
+            <span>25 m Reach · 8–15 t · 4 Outriggers</span>
+          </div>
+        </div>
+        <figcaption>Crawler hydraulic lifting platform carrying a roof-panel roll former with four outriggers deployed.</figcaption>
+      </figure>
     </div>
-    <figure class="hero-photo" data-equipment-hero>
-      <img src="/images/equipment/buyer-20261101-crawler-former-yard.webp" width="1600" height="1200" alt="ARCLIFT crawler high-altitude roof panel roll former lift carrying a blue standing-seam roll forming machine with four hydraulic outriggers deployed" fetchpriority="high" />
-      <figcaption>Crawler hydraulic lifting platform carrying a roof-panel roll former with four outriggers deployed.</figcaption>
-    </figure>
   </section>
 
   <section class="proof-strip" aria-label="Core equipment capabilities">
@@ -66,7 +88,7 @@ const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclif
   <section class="a2-shell home-section" id="equipment-series" aria-labelledby="series-title">
     <div class="home-section-head">
       <div>
-        <p class="a2-eyebrow">Equipment Catalog</p>
+        <p class="a2-eyebrow">Equipment Catalog · 15 Standard Builds</p>
         <h2 id="series-title">Four product lines built for PEB &amp; metal roofing.</h2>
       </div>
       <p>Compare standard lifting heights, rated tonnages, retracted transport sizes, and 40HQ container-export configurations across our complete range.</p>
@@ -76,34 +98,66 @@ const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclif
         <article class="series-card">
           <a class="series-photo" href={`/products/#${family.id}`} aria-label={`Explore ${family.name}`}>
             <img src={family.image.src} width={family.image.width} height={family.image.height} alt={family.image.alt} loading="lazy" />
+            <span class="series-spec-chip">{familyBadges[family.id] || 'Factory Spec'}</span>
           </a>
-          <p class="series-number">0{index + 1} / {index < 2 ? 'Roof-panel forming' : index === 2 ? 'Reverse ceiling access' : 'Forming machine'}</p>
-          <h3><a href={`/products/#${family.id}`}>{family.name}</a></h3>
-          <p>{family.description}</p>
-          <ul>{family.features.slice(0, 3).map(feature => <li>{feature}</li>)}</ul>
-          <a class="a2-text-link" href={`/products/#${family.id}`}>View models &amp; specs <span aria-hidden="true">→</span></a>
+          <div class="series-card__body">
+            <p class="series-number">0{index + 1} · {index < 2 ? 'Roof-panel forming' : index === 2 ? 'Reverse ceiling access' : 'Forming machine'}</p>
+            <h3><a href={`/products/#${family.id}`}>{family.name}</a></h3>
+            <p class="series-desc">{family.description}</p>
+            <ul>{family.features.slice(0, 3).map(feature => <li>{feature}</li>)}</ul>
+            <a class="a2-text-link" href={`/products/#${family.id}`}>View models &amp; specs <span aria-hidden="true">→</span></a>
+          </div>
         </article>
       ))}
     </div>
-    <p class="related-equipment">Need to weigh models side by side? Open the <a href="/compare/">ARCLIFT model comparison table</a>, or ask about <a href="/products/#truck-mounted-work-platforms">custom truck-mounted work decks</a>.</p>
+    <div class="catalog-banner">
+      <div>
+        <strong>Not sure which height or chassis fits your jobsite?</strong>
+        <span>Filter all 15 models, compare specs side by side, or run our 30-second height &amp; 40HQ selector.</span>
+      </div>
+      <div class="catalog-banner__actions">
+        <a class="a2-button a2-button--orange" href="/tools/lift-selector/">Launch Lift Selector →</a>
+        <a class="a2-button quote-outline" href="/compare/">Side-by-Side Compare</a>
+      </div>
+    </div>
   </section>
 
   <section class="application-band" id="matching" aria-labelledby="application-title">
     <div class="a2-shell application-grid">
-      <figure>
+      <figure class="app-figure">
         <img src="/images/equipment/buyer-20261103-raised-deck-hall.webp" width="1600" height="1067" alt="Crawler large-deck reverse ceiling lifting platform working beneath steel roof trusses inside a factory hall" loading="lazy" />
         <figcaption>Large-deck crawler platform operating beneath PEB roof steelwork with optional auxiliary crane.</figcaption>
       </figure>
       <div>
         <p class="a2-eyebrow">Why Elevated Roll Forming</p>
         <h2 id="application-title">Form continuous 1–200m roof sheets right at the eaves.</h2>
-        <p>Traditional ground-level roll forming forces roofing crews to hoist fragile 30–100 m sheets with heavy cranes — adding crane rental cost, wind delays, and panel creasing. ARCLIFT high-altitude lifting platforms raise the forming machine straight to roof level.</p>
+        <p>Traditional ground-level roll forming forces roofing crews to hoist fragile 30–100 m sheets with heavy cranes — adding daily crane rental, wind delays, and panel creasing. ARCLIFT platforms lift the forming machine straight to roof level.</p>
+
+        <div class="vs-box" aria-label="Crane hoisting versus ARCLIFT elevated forming">
+          <div class="vs-col vs-col--old">
+            <span>Ground Forming + Crane</span>
+            <ul>
+              <li>Repeated crane mobilization &amp; daily hire</li>
+              <li>Long panels bend or crease in crosswinds</li>
+              <li>Slow sheet hoisting bottlenecks roof crew</li>
+            </ul>
+          </div>
+          <div class="vs-col vs-col--new">
+            <span>ARCLIFT Roof-Level Forming</span>
+            <ul>
+              <li>Sheets exit directly onto purlins at eave height</li>
+              <li>Zero lifting distortion on 30–100m+ standing seam</li>
+              <li>Self-propelled tracks or local 8×4 truck mount</li>
+            </ul>
+          </div>
+        </div>
+
         <dl>
           <div><dt>Compatible Formers</dt><dd>760 / 820 / 470 standing-seam &amp; 840 / 900 ribbed machines (0.3–1.0 mm PPGI, GI, Al-Mn).</dd></div>
           <div><dt>Export Shipping</dt><dd>Standard 40HQ container modular packing (ARC-T25HQ &amp; 2.28 m crawler options) or flat-rack / Ro-Ro.</dd></div>
           <div><dt>Local Chassis</dt><dd>Import the upper lift module and bolt onto your locally registered 8×4 truck or semi-trailer.</dd></div>
         </dl>
-        <a class="a2-text-link" href="/blog/roof-level-roll-forming-long-panels/">Read the roof-level roll forming guide →</a>
+        <a class="a2-text-link" href="/blog/high-altitude-roll-forming-lift-cost-and-roi-vs-crane/">Read the Cost &amp; ROI vs. Crane analysis →</a>
       </div>
     </div>
   </section>
@@ -118,9 +172,9 @@ const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclif
         <li><strong>Receive model specs &amp; drawings</strong><span>We match truck vs. crawler chassis, load chart, voltage (380V/415V/440V), and 40HQ packing.</span></li>
         <li><strong>Factory test &amp; export delivery</strong><span>Workshop load testing, pre-shipment inspection video, chassis drawings, and remote commissioning support.</span></li>
       </ol>
-      <a class="a2-text-link" href="/about/">See our workshop &amp; process →</a>
+      <a class="a2-text-link" href="/about/">See our workshop &amp; export process →</a>
     </div>
-    <figure>
+    <figure class="app-figure">
       <img src="/images/equipment/buyer-20261103-low-deck-workshop.webp" width="1600" height="1200" alt="Crawler hydraulic lift boom and undercarriage in heavy fabrication workshop under overhead crane" loading="lazy" />
       <figcaption>Heavy steel boom and crawler undercarriage assembly inside the fabrication workshop.</figcaption>
     </figure>
@@ -129,26 +183,29 @@ const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclif
   <section class="a2-reading a2-shell" aria-labelledby="reading-title">
     <div class="home-section-head">
       <div>
-        <p class="a2-eyebrow">Engineering &amp; Buying Guides</p>
+        <p class="a2-eyebrow">Engineering &amp; Buying Resources</p>
         <h2 id="reading-title">Practical answers before you buy.</h2>
       </div>
       <a class="a2-text-link" href="/blog/">All technical guides →</a>
     </div>
     <div class="a2-reading-links">
-      <a href="/blog/high-altitude-roll-forming-lift-cost-and-roi-vs-crane/"><span>Cost &amp; ROI</span><h3>Roll Forming Lift Cost vs. Crane</h3><p>What drives 12–35m pricing, 40HQ freight savings, and real jobsite payback.</p><span aria-hidden="true">↗</span></a>
-      <a href="/cases/arc-t25hq-40hq-container-export-local-chassis-setup/"><span>40HQ Case Study</span><h3>25m Lift in 40HQ Containers</h3><p>How overseas buyers ship ARC-T25HQ in 40HQ containers for local truck mounting.</p><span aria-hidden="true">↗</span></a>
-      <a href="/tools/lift-selector/"><span>Interactive Tool</span><h3>Lift Model Selector Calculator</h3><p>Match your building eave height, ground conditions, and shipping route in 30 seconds.</p><span aria-hidden="true">↗</span></a>
+      <a href="/blog/high-altitude-roll-forming-lift-cost-and-roi-vs-crane/"><span>Cost &amp; ROI Guide</span><h3>Roll Forming Lift Cost vs. Crane</h3><p>What drives 12–35 m pricing, 40HQ ocean freight savings, and real jobsite payback periods.</p><span>Read ROI breakdown →</span></a>
+      <a href="/cases/arc-t25hq-40hq-container-export-local-chassis-setup/"><span>40HQ Case Study</span><h3>25 m Lift in 40HQ Containers</h3><p>How overseas contractors ship ARC-T25HQ in standard 40HQ containers for local 8×4 truck mounting.</p><span>View deployment case →</span></a>
+      <a href="/catalog/"><span>8-Page Brochure</span><h3>2026 Technical Product Catalog</h3><p>Download complete factory specifications for all 15 ARC-C, ARC-T, ARC-F, and ARC-RF8 models in one PDF.</p><span>Download 2026 PDF ↓</span></a>
     </div>
   </section>
 
   <section class="a2-inquiry" aria-labelledby="inquiry-title">
     <div class="a2-shell a2-inquiry-inner">
-      <h2 id="inquiry-title">Get specifications &amp; FOB/CIF pricing within 24 hours.</h2>
       <div>
-        <p>Send your building height, roll former model, or destination port via our quick form or WhatsApp.</p>
+        <p class="inquiry-eyebrow">Direct Engineering Sales · 12–24h Response</p>
+        <h2 id="inquiry-title">Get specifications &amp; FOB/CIF pricing within 24 hours.</h2>
+      </div>
+      <div>
+        <p>Send your building eave height, roll former model, or destination port via our quick RFQ form or WhatsApp.</p>
         <a class="a2-button a2-button--orange" href="/contact/?request=quote">Request a Quote →</a>
         <div class="a2-contact-links">
-          <a href="https://wa.me/8615515922444" target="_blank" rel="noopener">WhatsApp: +86 15515922444</a>
+          <a href={waHome} target="_blank" rel="noopener">WhatsApp: +86 15515922444</a>
           <a href="mailto:leelogly120@gmail.com">leelogly120@gmail.com</a>
         </div>
       </div>
@@ -157,88 +214,126 @@ const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclif
 
   <style>
     img{object-fit:cover}
+    .home-hero-wrap{background:linear-gradient(180deg,#f2f6f8 0%,#ffffff 100%);border-bottom:1px solid #d9e3e9}
     .home-hero{padding-block:calc(var(--nav-height) + 42px) 52px;display:grid;grid-template-columns:1.05fr 1fr;gap:0 48px;align-items:center}
     .home-hero-title{grid-column:1;grid-row:1}
-    .home-hero h1{font-size:clamp(36px,4vw,56px);max-width:620px;margin:0;color:#123b50;line-height:1.06}
-    .hero-lead{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:48ch;color:#334e5c}
-    .hero-photo{grid-column:2;grid-row:1/3;margin:0;background:#eaf0f3;padding:12px;align-self:stretch;display:flex;flex-direction:column;justify-content:center;border-bottom:4px solid #dc681c}
-    .hero-photo img{width:100%;height:auto;display:block;border-radius:2px}
-    .hero-photo figcaption{font-size:13px;padding:10px 2px 0;line-height:1.5;color:#526570}
+    .hero-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;margin:0 0 16px;background:#fff;border:1px solid #cdd9e0;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#123b50;box-shadow:0 2px 6px rgba(11,37,51,.04)}
+    .hero-pill__dot{width:7px;height:7px;border-radius:999px;background:#d95d16;display:inline-block}
+    .home-hero h1{font-size:clamp(35px,3.9vw,54px);max-width:600px;margin:0;color:#0b2533;line-height:1.06;letter-spacing:-.03em}
+    .hero-lead{font-size:18px;line-height:1.6;margin:18px 0 0;max-width:50ch;color:#38505e}
+    .hero-photo{grid-column:2;grid-row:1/3;margin:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+    .hero-photo__frame{position:relative;background:#eaf0f3;padding:10px;border-radius:8px;border:1px solid #cdd9e0;border-bottom:4px solid #d95d16;box-shadow:0 16px 38px rgba(11,37,51,.12)}
+    .hero-photo img{width:100%;height:auto;display:block;border-radius:4px}
+    .hero-spec-badge{position:absolute;left:20px;bottom:20px;background:rgba(11,37,51,.92);color:#fff;padding:9px 14px;border-radius:5px;border-left:3px solid #d95d16;backdrop-filter:blur(6px);box-shadow:0 6px 18px rgba(0,0,0,.22)}
+    .hero-spec-badge strong{display:block;font-size:14px;color:#fff;letter-spacing:.03em}
+    .hero-spec-badge span{display:block;font-size:12.5px;color:#d0e0ea;margin-top:2px;font-variant-numeric:tabular-nums}
+    .hero-photo figcaption{font-size:13px;padding:10px 4px 0;line-height:1.5;color:#516470}
     .hero-actions{grid-column:1;grid-row:2;align-self:start;margin-top:24px}
-    .hero-actions>p{font-size:14px;color:#526570;margin:14px 0 0}
-    .hero-actions>p a{color:#123b50;font-weight:700;text-decoration:underline}
-    .quote-outline{background:transparent;color:#123b50;border:1px solid #123b50}
+    .hero-sublinks{font-size:14px;color:#516470;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+    .hero-sublinks a{color:#123b50;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#c4d2da}
+    .hero-sublinks a:hover{color:#d95d16;text-decoration-color:#d95d16}
+    .hero-sublinks .sep{color:#a8bbc6}
+    .quote-outline{background:#fff;color:#123b50;border:1.5px solid #123b50}
     .quote-outline:hover{background:#123b50;color:#fff}
-    .proof-strip{background:#123b50;color:#fff;padding-block:24px}
-    .proof-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
-    .proof-grid>div{border-left:2px solid #dc681c;padding-left:14px}
+
+    .proof-strip{background:#0b2533;color:#fff;padding-block:26px}
+    .proof-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;font-variant-numeric:tabular-nums}
+    .proof-grid>div{border-left:3px solid #d95d16;padding-left:14px}
     .proof-grid strong{display:block;font-size:24px;line-height:1.15;color:#fff}
-    .proof-grid span{display:block;font-size:13px;color:#cbdce5;margin-top:4px;line-height:1.4}
-    .home-section{padding-block:58px;border-top:1px solid #c4d0d7}
+    .proof-grid span{display:block;font-size:13px;color:#c2d6e0;margin-top:4px;line-height:1.4}
+
+    .home-section{padding-block:64px}
     .home-section-head{display:flex;align-items:end;justify-content:space-between;gap:36px;margin-bottom:34px}
-    .home-section-head h2,.application-grid h2,.company-grid h2{font-size:38px;color:#123b50;margin:0;max-width:20ch}
-    .home-section-head>p{max-width:44ch;font-size:17px;line-height:1.6;margin:0}
-    .series-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-    .series-card{min-width:0;display:flex;flex-direction:column}
-    .series-photo{display:flex;height:210px;background:#eaf0f3;overflow:hidden;border-radius:4px}
-    .series-photo img{width:100%;height:100%;object-fit:cover}
-    .series-number{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#a4411c;font-weight:700;margin:16px 0 8px}
-    .series-card h3{font-size:23px;line-height:1.16;margin:0 0 12px;color:#123b50}
+    .home-section-head h2,.application-grid h2,.company-grid h2{font-size:clamp(30px,3vw,38px);color:#0b2533;margin:0;max-width:22ch}
+    .home-section-head>p{max-width:44ch;font-size:16px;line-height:1.6;margin:0;color:#516470}
+
+    .series-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+    .series-card{min-width:0;display:flex;flex-direction:column;background:#fff;border:1px solid #d4dfe6;border-radius:7px;overflow:hidden;box-shadow:0 3px 12px rgba(11,37,51,.05);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+    .series-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(11,37,51,.11);border-color:#b2c4cf}
+    .series-photo{position:relative;display:block;height:198px;background:#eaf0f3;overflow:hidden}
+    .series-photo img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+    .series-card:hover .series-photo img{transform:scale(1.04)}
+    .series-spec-chip{position:absolute;left:10px;bottom:10px;background:rgba(11,37,51,.9);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;font-variant-numeric:tabular-nums;border:1px solid rgba(255,255,255,.15)}
+    .series-card__body{display:flex;flex-direction:column;flex:1;padding:18px 18px 20px}
+    .series-number{font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;color:#d95d16;font-weight:600;margin:0 0 8px}
+    .series-card h3{font-size:21px;line-height:1.18;margin:0 0 10px;color:#0b2533}
     .series-card h3 a{color:inherit;text-decoration:none}
-    .series-card h3 a:hover{text-decoration:underline}
-    .series-card>p:not(.series-number){font-size:15px;line-height:1.6;margin:0 0 16px;color:#475569}
-    .series-card ul{list-style:none;padding:0;margin:0 0 18px;font-size:14px;line-height:1.5;color:#123b50}
-    .series-card li{padding:7px 0;border-top:1px solid #dbe3e7}
-    .series-card>.a2-text-link{margin-top:auto;font-size:15px}
-    .related-equipment{border-top:1px solid #c4d0d7;margin:30px 0 0;padding-top:18px;font-size:15px;color:#475569}
-    .related-equipment a{color:#123b50;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-    .application-band{background:#eaf0f3;padding-block:58px}
-    .application-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
-    .application-grid figure,.company-grid figure{margin:0}
-    .application-grid figure img,.company-grid figure img{display:block;width:100%;height:auto;max-height:460px;object-fit:cover;border-radius:4px}
-    .application-grid figcaption,.company-grid figcaption{font-size:13px;color:#526570;line-height:1.5;padding-top:10px}
-    .application-grid p{margin:18px 0;line-height:1.65;color:#334e5c}
-    .application-grid dl{margin:24px 0}
-    .application-grid dl>div{display:grid;grid-template-columns:150px 1fr;gap:14px;border-top:1px solid #c4d0d7;padding-block:12px}
-    .application-grid dt{font-weight:700;color:#123b50}
-    .application-grid dd{font-size:15px;margin:0;color:#334e5c}
-    .company-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-    .company-grid p{margin:18px 0;line-height:1.65;color:#334e5c}
-    .company-grid ol{list-style:none;counter-reset:steps;padding:0;margin:24px 0}
-    .company-grid li{counter-increment:steps;display:grid;grid-template-columns:35px 1fr;gap:3px 10px;padding:12px 0;border-top:1px solid #dbe3e7}
-    .company-grid li:before{content:'0' counter(steps);grid-row:1/3;font-size:14px;font-weight:700;color:#dc681c}
-    .company-grid li strong{color:#123b50}
-    .company-grid li span{font-size:15px;grid-column:2;color:#475569}
-    .a2-reading{padding-top:20px}
-    .a2-reading h2{max-width:20ch}
-    .a2-inquiry h2{font-size:38px}
+    .series-card h3 a:hover{color:#d95d16}
+    .series-desc{font-size:14.5px;line-height:1.58;margin:0 0 14px;color:#516470}
+    .series-card ul{list-style:none;padding:0;margin:0 0 16px;font-size:13.5px;line-height:1.45;color:#123b50}
+    .series-card li{padding:6px 0 6px 14px;border-top:1px solid #e6edf1;position:relative}
+    .series-card li::before{content:'';position:absolute;left:0;top:13px;width:5px;height:5px;border-radius:999px;background:#d95d16}
+    .series-card__body>.a2-text-link{margin-top:auto;font-size:14.5px;min-height:36px}
+
+    .catalog-banner{margin-top:34px;padding:24px 28px;background:#f4f7f9;border:1px solid #cdd9e0;border-left:4px solid #123b50;border-radius:6px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+    .catalog-banner strong{display:block;font-size:18px;color:#0b2533}
+    .catalog-banner span{display:block;font-size:14.5px;color:#516470;margin-top:4px}
+    .catalog-banner__actions{display:flex;flex-wrap:wrap;gap:10px}
+
+    .application-band{background:#f3f6f8;border-block:1px solid #d9e3e9;padding-block:64px}
+    .application-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:center}
+    .app-figure{margin:0}
+    .app-figure img{display:block;width:100%;height:auto;max-height:460px;object-fit:cover;border-radius:7px;border:1px solid #cdd9e0;box-shadow:0 12px 28px rgba(11,37,51,.09)}
+    .app-figure figcaption{font-size:13px;color:#516470;line-height:1.5;padding-top:10px}
+    .application-grid p{margin:16px 0;line-height:1.65;color:#38505e;font-size:16.5px}
+
+    .vs-box{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0 22px}
+    .vs-col{padding:14px 16px;border-radius:6px;border:1px solid #cdd9e0;background:#fff}
+    .vs-col--old{border-top:3px solid #94a3b8;background:#f9fbfc}
+    .vs-col--new{border-top:3px solid #d95d16;box-shadow:0 4px 14px rgba(11,37,51,.06)}
+    .vs-col span{display:block;font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px;color:#516470}
+    .vs-col--new span{color:#d95d16}
+    .vs-col ul{margin:0;padding:0;list-style:none;font-size:13.5px;line-height:1.5;color:#334e5c}
+    .vs-col li{padding:3px 0 3px 16px;position:relative}
+    .vs-col--old li::before{content:'×';position:absolute;left:0;color:#94a3b8;font-weight:700}
+    .vs-col--new li::before{content:'✓';position:absolute;left:0;color:#16a34a;font-weight:700}
+
+    .application-grid dl{margin:20px 0}
+    .application-grid dl>div{display:grid;grid-template-columns:148px 1fr;gap:14px;border-top:1px solid #cdd9e0;padding-block:11px}
+    .application-grid dt{font-weight:600;color:#0b2533;font-size:15px}
+    .application-grid dd{font-size:14.5px;margin:0;color:#38505e}
+
+    .company-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+    .company-grid p{margin:16px 0;line-height:1.65;color:#38505e;font-size:16.5px}
+    .company-grid ol{list-style:none;counter-reset:steps;padding:0;margin:22px 0;display:grid;gap:12px}
+    .company-grid li{counter-increment:steps;display:grid;grid-template-columns:40px 1fr;gap:2px 12px;padding:14px 16px;background:#f6f8fa;border:1px solid #d9e3e9;border-radius:6px}
+    .company-grid li:before{content:'0' counter(steps);grid-row:1/3;display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:5px;background:#123b50;color:#fff;font-size:13.5px;font-weight:600;font-variant-numeric:tabular-nums}
+    .company-grid li strong{color:#0b2533;font-size:16px}
+    .company-grid li span{font-size:14.5px;grid-column:2;color:#516470;line-height:1.5}
+
+    .a2-reading{padding-top:16px}
+    .a2-reading h2{max-width:22ch}
+    .inquiry-eyebrow{margin:0 0 10px;font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#f59e62}
+    .a2-inquiry h2{font-size:clamp(28px,3.2vw,38px)}
+
     @media(max-width:1100px){
       .home-hero{gap:0 28px}
-      .series-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 24px}
+      .series-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
       .proof-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-      .application-grid,.company-grid{gap:36px}
+      .application-grid,.company-grid{gap:34px}
     }
     @media(max-width:768px){
-      .home-hero{padding-top:calc(var(--nav-height) + 24px);padding-bottom:36px;gap:20px;grid-template-columns:1fr}
+      .home-hero{padding-top:calc(var(--nav-height) + 22px);padding-bottom:36px;gap:20px;grid-template-columns:1fr}
       .home-hero-title{grid-column:1;grid-row:1}
       .hero-actions{grid-column:1;grid-row:2;margin-top:0}
-      .hero-photo{grid-column:1;grid-row:3;padding:10px}
-      .home-hero h1{font-size:36px;max-width:18ch}
-      .hero-lead{font-size:17px}
+      .hero-photo{grid-column:1;grid-row:3}
+      .home-hero h1{font-size:34px;max-width:18ch}
+      .hero-lead{font-size:16.5px}
+      .hero-spec-badge{left:14px;bottom:14px;padding:7px 11px}
       .proof-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-      .home-section,.application-band{padding-block:40px}
-      .home-section-head{display:block}
-      .home-section-head>p{margin-top:14px}
-      .home-section-head h2,.application-grid h2,.company-grid h2{font-size:30px}
+      .home-section,.application-band{padding-block:42px}
+      .home-section-head{display:block;margin-bottom:24px}
+      .home-section-head>p{margin-top:12px}
       .application-grid,.company-grid{grid-template-columns:1fr;gap:28px}
       .application-grid figure,.company-grid figure{order:2}
+      .vs-box{grid-template-columns:1fr}
       .application-grid dl>div{grid-template-columns:1fr;gap:4px}
-      .a2-inquiry h2{font-size:30px}
+      .catalog-banner{padding:20px}
     }
     @media(max-width:520px){
-      .series-grid{grid-template-columns:1fr;gap:32px}
+      .series-grid{grid-template-columns:1fr;gap:20px}
       .hero-actions .a2-actions{display:grid;grid-template-columns:1fr;gap:10px}
-      .home-hero h1{font-size:32px}
+      .home-hero h1{font-size:31px}
     }
   </style>
 </BaseLayout>

@@ -12,14 +12,27 @@ interface Props {
   transparentNav?: boolean;
   noindex?: boolean;
   follow?: boolean;
+  waMessage?: string;
 }
 
-const { title, description, ogImage, ogType, canonical, transparentNav = true, noindex = false, follow = false } = Astro.props;
+const {
+  title,
+  description,
+  ogImage,
+  ogType,
+  canonical,
+  transparentNav = true,
+  noindex = false,
+  follow = false,
+  waMessage,
+} = Astro.props;
 const siteName = 'ARCLIFT';
 const currentPath = Astro.url.pathname;
 
 // Avoid duplicate brand name in title
 const fullTitle = title.includes(siteName) ? title : `${title} | ${siteName}`;
+const defaultWaText = waMessage || "Hi ARCLIFT, I'm interested in your high-altitude roll forming lifts / ceiling platforms. Please share specs and FOB/CIF pricing.";
+const waHref = `https://wa.me/8615515922444?text=${encodeURIComponent(defaultWaText)}`;
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -57,9 +70,10 @@ function isActive(href: string) {
     <a href="#main-content" class="skip-link">Skip to content</a>
 
     <div class="contact-strip" aria-label="Direct contact">
-      <span>High-altitude roof-panel roll forming lifts &amp; ceiling platforms · Reply within 24h</span>
+      <span class="contact-strip__tagline"><i class="live-dot" aria-hidden="true"></i>Direct Export Supply from Xinxiang, China · Reply within 12–24h</span>
+      <a href="/catalog/" class="contact-strip__cat">2026 PDF Catalog ↓</a>
       <a href="mailto:leelogly120@gmail.com">leelogly120@gmail.com</a>
-      <a href="https://wa.me/8615515922444">WhatsApp: +86 15515922444</a>
+      <a href={waHref} target="_blank" rel="noopener">WhatsApp: +86 15515922444</a>
     </div>
 
     <!-- NAVBAR -->
@@ -72,7 +86,7 @@ function isActive(href: string) {
           </a>
         ))}
       </div>
-      <a href="/contact/" class="nav__cta">Get a Quote</a>
+      <a href="/contact/?request=quote" class="nav__cta">Get a Quote</a>
       <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-drawer">
         <span></span><span></span><span></span>
       </button>
@@ -87,8 +101,9 @@ function isActive(href: string) {
           {link.label}
         </a>
       ))}
-      <a href="/contact/" class="btn btn--primary" style="margin-top:1.5rem;text-align:center;">Get a Quote</a>
-      <a href="https://wa.me/8615515922444">WhatsApp: +86 15515922444</a>
+      <a href="/catalog/">2026 PDF Catalog</a>
+      <a href="/contact/?request=quote" class="btn btn--primary" style="margin-top:1.25rem;text-align:center;">Get a Quote (24h Reply)</a>
+      <a href={waHref} target="_blank" rel="noopener">WhatsApp: +86 15515922444</a>
       <a href="mailto:leelogly120@gmail.com">leelogly120@gmail.com</a>
     </div>
 
@@ -116,7 +131,7 @@ function isActive(href: string) {
       <div class="footer__grid">
         <div>
           <div class="footer__brand"><img src="/images/logo.png" width="174" height="55" alt="ARCLIFT" loading="lazy" /></div>
-          <p class="footer__brand-desc">High-altitude roof-panel roll forming lifts (truck-mounted &amp; crawler), crawler large-deck ceiling platforms, and export supply from Xinxiang, Henan, China.</p>
+          <p class="footer__brand-desc">High-altitude roof-panel roll forming lifts (truck-mounted &amp; crawler), crawler 12×8 m reverse ceiling platforms, and 40HQ export supply from Xinxiang, Henan, China.</p>
         </div>
         <div>
           <h2 class="footer__heading">Products</h2>
@@ -127,7 +142,7 @@ function isActive(href: string) {
           <a href="/compare/">Compare Models</a>
         </div>
         <div>
-          <h2 class="footer__heading">Tools &amp; Resources</h2>
+          <h2 class="footer__heading">Tools &amp; Guides</h2>
           <a href="/catalog/">2026 PDF Catalog</a>
           <a href="/tools/lift-selector/">Lift Selector Tool</a>
           <a href="/cases/">Case Studies</a>
@@ -143,11 +158,11 @@ function isActive(href: string) {
           <a href="/contact/">Get a Quote</a>
         </div>
         <div>
-          <h2 class="footer__heading">Contact</h2>
-          <a href="https://wa.me/8615515922444">WhatsApp: +86 15515922444</a>
+          <h2 class="footer__heading">Direct Sales</h2>
+          <a href={waHref} target="_blank" rel="noopener">WhatsApp: +86 15515922444</a>
           <a href="mailto:leelogly120@gmail.com">Email: leelogly120@gmail.com</a>
           <span>Xinxiang, Henan, China</span>
-          <span>Mon–Sat · Reply within 24h</span>
+          <span>Mon–Sat · Reply within 12–24h</span>
         </div>
       </div>
       <div class="footer__bottom">
@@ -159,48 +174,56 @@ function isActive(href: string) {
     <!-- STICKY MOBILE CTA BAR -->
     {currentPath.replace(/\/+$/, '') !== '/contact' && (
       <div class="mobile-sticky-cta" aria-label="Quick inquiry actions">
-        <a href="https://wa.me/8615515922444" class="mobile-sticky-cta__wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a href={waHref} class="mobile-sticky-cta__wa" target="_blank" rel="noopener">WhatsApp</a>
         <a href="/contact/?request=quote" class="mobile-sticky-cta__quote">Get a Quote →</a>
       </div>
     )}
 
     <style is:global>
       @media(min-width:769px){
-        body.design-a2{--nav-height:120px}
-        .design-a2 .nav{top:32px;height:88px}
-        .design-a2 .nav__links{gap:22px}
+        body.design-a2{--nav-height:118px}
+        .design-a2 .nav{top:34px;height:84px}
       }
-      .contact-strip{position:fixed;inset:0 0 auto;z-index:1001;height:32px;display:flex;align-items:center;justify-content:flex-end;gap:28px;padding-inline:max(24px,calc((100vw - 1248px)/2));background:#123b50;color:#fff;font-size:13px;line-height:1.2}
-      .contact-strip span{margin-right:auto;color:#d2e0e7}
-      .contact-strip a{color:#fff;padding-block:6px}
-      .contact-strip a:hover{text-decoration:underline}
+      .contact-strip{position:fixed;inset:0 0 auto;z-index:1001;height:34px;display:flex;align-items:center;justify-content:flex-end;gap:22px;padding-inline:max(24px,calc((100vw - 1248px)/2));background:#0b2533;color:#fff;font-size:12.5px;line-height:1.2;border-bottom:1px solid rgba(255,255,255,.08)}
+      .contact-strip__tagline{margin-right:auto;color:#c9dbe4;display:inline-flex;align-items:center;gap:8px}
+      .live-dot{width:7px;height:7px;border-radius:999px;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.22);display:inline-block}
+      .contact-strip a{color:#e8f1f6;padding-block:6px;text-decoration:none;font-weight:600}
+      .contact-strip a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+      .contact-strip__cat{color:#f59e62 !important}
       .design-a2 .mobile-drawer{overflow-y:auto;overscroll-behavior:contain}
       .design-a2 .mobile-drawer a{flex-shrink:0}
       .design-a2 #main-content>.bread{padding-top:calc(var(--nav-height) + 16px)}
       .mobile-sticky-cta{display:none}
-      @media(max-width:1050px) and (min-width:769px){.design-a2 .nav__links{gap:15px}.design-a2 .nav__cta{padding-inline:15px}.contact-strip span{display:none}}
+      @media(max-width:1120px) and (min-width:769px){
+        .design-a2 .nav__links{gap:14px}
+        .design-a2 .nav__links a{font-size:14.5px}
+        .design-a2 .nav__cta{padding-inline:14px;font-size:14px}
+        .contact-strip__tagline{display:none}
+      }
       @media(max-width:768px){
         .contact-strip,.design-a2 .wa{display:none !important}
-        body.design-a2{padding-bottom:64px}
-        .mobile-sticky-cta{position:fixed;inset:auto 0 0;z-index:990;display:grid;grid-template-columns:1fr 1.35fr;background:#fff;border-top:1px solid #c4d0d7;box-shadow:0 -4px 16px rgba(18,59,80,.12)}
-        .mobile-sticky-cta a{display:flex;align-items:center;justify-content:center;min-height:52px;font-weight:700;font-size:15px;text-decoration:none}
+        body.design-a2{padding-bottom:58px}
+        .mobile-sticky-cta{position:fixed;inset:auto 0 0;z-index:990;display:grid;grid-template-columns:1fr 1.35fr;background:#fff;border-top:1px solid #d2dde4;box-shadow:0 -4px 18px rgba(11,37,51,.14)}
+        .mobile-sticky-cta a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:52px;font-weight:600;font-size:15px;text-decoration:none}
         .mobile-sticky-cta__wa{background:#16a34a;color:#fff}
-        .mobile-sticky-cta__quote{background:#123b50;color:#fff}
+        .mobile-sticky-cta__quote{background:#d95d16;color:#fff}
       }
     </style>
 
-    <!-- WHATSAPP (Desktop) -->
-    <a href="https://wa.me/8615515922444" class:list={['wa', { 'wa--contact': currentPath.replace(/\/+$/, '') === '/contact' }]} target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <!-- WHATSAPP (Desktop Pill) -->
+    <a href={waHref} class:list={['wa', { 'wa--contact': currentPath.replace(/\/+$/, '') === '/contact' }]} target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span>WhatsApp</span>
     </a>
 
     <script>
-      // Navbar solid on scroll
+      // Navbar scroll shadow
       const nav = document.getElementById('nav');
-      const updateNav = () => nav?.classList.toggle(
-        'nav--solid',
-        nav.dataset.transparent !== 'true' || window.scrollY > 80,
-      );
+      const updateNav = () => {
+        if (!nav) return;
+        nav.classList.toggle('nav--solid', nav.dataset.transparent !== 'true' || window.scrollY > 80);
+        nav.classList.toggle('nav--scrolled', window.scrollY > 12);
+      };
       updateNav();
       window.addEventListener('scroll', updateNav, { passive: true });
 

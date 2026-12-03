@@ -287,6 +287,18 @@ const families = [
   const requestType = form?.querySelector<HTMLSelectElement>('#requestType');
   const queryRequest = (query.get('request') || '').toLowerCase();
   if (requestType && ['quote', 'datasheet', 'advice'].includes(queryRequest)) requestType.value = queryRequest;
+  const queryHeight = query.get('height') || '';
+  const heightField = form?.querySelector<HTMLInputElement>('#work_height_m');
+  const detailsWrap = form?.querySelector<HTMLDetailsElement>('.rfq-details');
+  if (queryHeight && heightField) {
+    heightField.value = queryHeight;
+    if (detailsWrap) detailsWrap.open = true;
+  }
+  const queryNotes = query.get('notes') || '';
+  const msgField = form?.querySelector<HTMLTextAreaElement>('#message');
+  if (queryNotes && msgField && !msgField.value) {
+    msgField.value = queryNotes;
+  }
   const updateRequestHelp = () => {
     const help = form?.querySelector<HTMLElement>('[data-request-help]');
     if (help) help.textContent = requestType?.value === 'datasheet'
@@ -419,16 +431,17 @@ const families = [
 
   #inquiry-form input,
   #inquiry-form select {
-    height: 50px;
+    height: 48px;
     box-sizing: border-box;
     width: 100%;
     min-width: 0;
     border: 1px solid #c4d0d7;
-    border-radius: 4px;
+    border-radius: 5px;
     background: #fff;
-    color: #273c47;
+    color: #1e333f;
     padding: 0 14px;
     font: inherit;
+    transition: border-color .15s ease, box-shadow .15s ease;
   }
 
   #inquiry-form textarea {
@@ -437,12 +450,19 @@ const families = [
     min-height: 92px;
     box-sizing: border-box;
     border: 1px solid #c4d0d7;
-    border-radius: 4px;
+    border-radius: 5px;
     padding: 12px 14px;
     background: #fff;
-    color: #273c47;
+    color: #1e333f;
     font: inherit;
     resize: vertical;
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+
+  #inquiry-form :is(input, select, textarea):focus {
+    outline: none;
+    border-color: #123b50;
+    box-shadow: 0 0 0 3px rgba(18, 59, 80, .12);
   }
 
   #inquiry-form label {
@@ -495,19 +515,21 @@ const families = [
   }
 
   .submit {
-    height: 54px;
+    height: 52px;
     box-sizing: border-box;
     padding: 0 18px;
     border: 0;
-    border-radius: 4px;
-    background: #dc681c;
+    border-radius: 5px;
+    background: #d95d16;
     color: #fff;
     font-size: 1rem;
-    font-weight: 700;
+    font-weight: 600;
     cursor: pointer;
+    box-shadow: 0 4px 14px rgba(217, 93, 22, .24);
+    transition: background .16s ease, transform .14s ease, box-shadow .16s ease;
   }
 
-  .submit:hover { background: #be5412; }
+  .submit:hover { background: #b84a0d; transform: translateY(-1px); box-shadow: 0 6px 18px rgba(217, 93, 22, .32); }
   .submit:disabled { opacity: .65; cursor: wait; }
 
   .form-note {
