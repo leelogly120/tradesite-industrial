@@ -178,6 +178,8 @@ body.design-a2{
 .design-a2 #main-content .scenario__text h2,.design-a2 #main-content .story__text h2{font-weight:600;color:var(--a2-navy);text-transform:none}
 .design-a2 #main-content .scenario__feature{background:var(--a2-steel);color:var(--a2-navy);border-radius:var(--a2-radius-sm)}
 .design-a2 #main-content .comparison-intro,.design-a2 #main-content .compare-workspace{background:#fff}
+/* Prevent wide-screen double-constraining on legacy max-width containers that also use --section-px */
+.design-a2 #main-content :is(.case-content,.product-hero,.tabs,.tab-content){padding-inline:24px}
 
 /* Blog Directory */
 .design-a2 #main-content .blog-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1248px;gap:28px 40px}
