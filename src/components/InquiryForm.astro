@@ -339,7 +339,7 @@ const families = [
 
     const payload = {
       ...data,
-      formVariant,
+      formVariant: 'contact',
       product: formVariant === 'contact'
         ? (value('model') === 'Not sure' ? '' : value('model'))
         : (value('model') !== pageModel ? value('model') : form.dataset.product || ''),
