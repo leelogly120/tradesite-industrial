@@ -22,12 +22,12 @@
 - [x] **Day 2 (2026-12-06):** `how-to-export-25m-roll-forming-lift-40hq-container-local-truck` — Step-by-Step Guide: Importing a 25m Roll Forming Lift in 40HQ Containers for Local 8×4 Truck Mounting
 - [x] **Day 3 (2026-12-07):** `arc-t18-vs-arc-c17-18m-peb-warehouse-roll-forming-lift` — ARC-T18 vs. ARC-C17: Best 17–18.5m Roof-Panel Roll Forming Lift for Standard PEB Warehouses
 - [x] **Day 3 (2026-12-07):** `high-reach-31m-32m-roll-forming-lift-arc-t31-vs-arc-c32` — ARC-T31 vs. ARC-C32: 31–32m High-Reach Roll Forming Lifts for Mega-Logistics Hubs & Hangars
-- [ ] **Day 4:** `auxiliary-5t-coil-crane-on-crawler-roll-forming-lift-guide` — Why Adding a 5 t 360° Auxiliary Coil Crane Eliminates Jobsite Crane Wait Time on PEB Roofs
-- [ ] **Day 4:** `crawler-roll-forming-lift-narrow-2280mm-container-export-spec` — Narrow-Track 2.28m Crawler Roll Forming Lifts (ARC-C17 / ARC-C21): Container Shipping Specs & Limits
-- [ ] **Day 5:** `peb-roof-sheeting-equipment-middle-east-gcc-voltage-heat-guide` — Specifying High-Altitude Roll Forming Lifts for Middle East & GCC Projects (415V, Ambient Heat & 40HQ Freight)
-- [ ] **Day 5:** `southeast-asia-monsoon-peb-roofing-crawler-vs-truck-lift` — PEB Metal Roofing in Southeast Asia: Why 600mm Steel-Track Crawlers Outperform Trucks on Unpaved Rainy Sites
-- [ ] **Day 6:** `australia-nz-local-truck-chassis-roll-forming-lift-export-guide` — Importing Roll Forming Lifts into Australia & New Zealand: Local ADR Truck Mounting via ARC-T25HQ
-- [ ] **Day 6:** `bundled-arc-rf8-roll-forming-line-vs-existing-former-mounting` — Buying a Bundled ARC-RF8 Roll Former + Lift Platform vs. Mounting Your Existing Standing-Seam Machine
+- [x] **Day 4 (2026-12-09):** `auxiliary-5t-coil-crane-on-crawler-roll-forming-lift-guide` — Why Adding a 5 t 360° Auxiliary Coil Crane Eliminates Jobsite Crane Wait Time on PEB Roofs
+- [x] **Day 4 (2026-12-09):** `crawler-roll-forming-lift-narrow-2280mm-container-export-spec` — Narrow-Track 2.28m Crawler Roll Forming Lifts (ARC-C17 / ARC-C21): Container Shipping Specs & Limits
+- [x] **Day 5 (2026-12-10):** `peb-roof-sheeting-equipment-middle-east-gcc-voltage-heat-guide` — Specifying High-Altitude Roll Forming Lifts for Middle East & GCC Projects (415V, Ambient Heat & 40HQ Freight)
+- [x] **Day 5 (2026-12-10):** `southeast-asia-monsoon-peb-roofing-crawler-vs-truck-lift` — PEB Metal Roofing in Southeast Asia: Why 600mm Steel-Track Crawlers Outperform Trucks on Unpaved Rainy Sites
+- [x] **Day 6 (2026-12-11):** `australia-nz-local-truck-chassis-roll-forming-lift-export-guide` — Importing Roll Forming Lifts into Australia & New Zealand: Local ADR Truck Mounting via ARC-T25HQ
+- [x] **Day 6 (2026-12-11):** `bundled-arc-rf8-roll-forming-line-vs-existing-former-mounting` — Buying a Bundled ARC-RF8 Roll Former + Lift Platform vs. Mounting Your Existing Standing-Seam Machine
 - [ ] **Day 7:** `reverse-ceiling-platform-vs-scaffolding-stadium-airport-roi` — 12×8m (96 m²) Reverse Ceiling Work Platform vs. Tubular Scaffolding: Crew Speed & Safety Comparison
 - [ ] **Day 7:** `hydraulic-outrigger-ground-bearing-checklist-roll-forming-lifts` — Outrigger Ground Bearing & Pad Sizing Checklist for 20–43 t High-Altitude Roll Forming Lifts
 
