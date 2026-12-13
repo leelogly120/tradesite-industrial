@@ -51,7 +51,7 @@ for stream in (sys.stdout, sys.stderr):
 
 def looks_like_path(arg):
     a = arg.replace("\\", "/")
-    return "/" in a and os.path.isfile(os.path.join(ROOT, a.replace("/", os.sep)))
+    return os.path.isfile(os.path.join(ROOT, a.replace("/", os.sep)))
 
 
 args = sys.argv[1:]

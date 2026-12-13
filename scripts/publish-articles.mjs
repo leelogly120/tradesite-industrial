@@ -34,7 +34,8 @@ if (posArgs.length === 0) {
 
 function looksLikeRepoFile(arg) {
   const norm = arg.replace(/\\/g, '/');
-  return norm.includes('/') && fs.existsSync(path.join(ROOT, ...norm.split('/')));
+  const full = path.join(ROOT, ...norm.split('/'));
+  return fs.existsSync(full) && fs.statSync(full).isFile();
 }
 
 let commitMsg = null;
