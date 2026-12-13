@@ -28,12 +28,12 @@
 - [x] **Day 5 (2026-12-10):** `southeast-asia-monsoon-peb-roofing-crawler-vs-truck-lift` — PEB Metal Roofing in Southeast Asia: Why 600mm Steel-Track Crawlers Outperform Trucks on Unpaved Rainy Sites
 - [x] **Day 6 (2026-12-11):** `australia-nz-local-truck-chassis-roll-forming-lift-export-guide` — Importing Roll Forming Lifts into Australia & New Zealand: Local ADR Truck Mounting via ARC-T25HQ
 - [x] **Day 6 (2026-12-11):** `bundled-arc-rf8-roll-forming-line-vs-existing-former-mounting` — Buying a Bundled ARC-RF8 Roll Former + Lift Platform vs. Mounting Your Existing Standing-Seam Machine
-- [ ] **Day 7:** `reverse-ceiling-platform-vs-scaffolding-stadium-airport-roi` — 12×8m (96 m²) Reverse Ceiling Work Platform vs. Tubular Scaffolding: Crew Speed & Safety Comparison
-- [ ] **Day 7:** `hydraulic-outrigger-ground-bearing-checklist-roll-forming-lifts` — Outrigger Ground Bearing & Pad Sizing Checklist for 20–43 t High-Altitude Roll Forming Lifts
+- [x] **Day 7 (2026-12-12):** `reverse-ceiling-platform-vs-scaffolding-stadium-airport-roi` — 12×8m (96 m²) Reverse Ceiling Work Platform vs. Tubular Scaffolding: Crew Speed & Safety Comparison
+- [x] **Day 7 (2026-12-12):** `hydraulic-outrigger-ground-bearing-checklist-roll-forming-lifts` — Outrigger Ground Bearing & Pad Sizing Checklist for 20–43 t High-Altitude Roll Forming Lifts
 
 ### Week 2 — Engineering Deep-Dives, Export Logistics & Application Playbooks
-- [ ] **Day 8:** `cold-storage-warehouse-roof-and-ceiling-platform-package` — Cold-Storage & Logistics Warehouse Construction: Pairing Roof-Level Roll Forming with 12×8m Ceiling Platforms
-- [ ] **Day 8:** `aircraft-hangar-30m-35m-roof-forming-and-ceiling-access` — Aircraft Hangar Construction (28–35m): Matching ARC-C32 / ARC-T31 & ARC-F35 Ceiling Decks
+- [x] **Day 8 (2026-12-13):** `cold-storage-warehouse-roof-and-ceiling-platform-package` — Cold-Storage & Logistics Warehouse Construction: Pairing Roof-Level Roll Forming with 12×8m Ceiling Platforms
+- [x] **Day 8 (2026-12-13):** `aircraft-hangar-30m-35m-roof-forming-and-ceiling-access` — Aircraft Hangar Construction (28–35m): Matching ARC-C32 / ARC-T31 & ARC-F35 Ceiling Decks
 - [ ] **Day 9:** `standing-seam-760-820-470-roof-panel-elevated-forming-guide` — Forming 760, 820 & 470 Standing-Seam Panels at Eave Height: Preventing Oil-Canning & End-Lap Leaks
 - [ ] **Day 9:** `industrial-voltage-380v-415v-440v-480v-roll-forming-lift-power` — Specifying 380V / 415V / 440V / 480V Power & Generator Sizing for High-Altitude Roll Forming Lifts
 - [ ] **Day 10:** `how-to-inspect-high-altitude-roll-forming-lift-before-shipment` — Pre-Shipment Factory Inspection Checklist (FAT Video, Hydraulic Cylinders, Load Test & 40HQ Bracing)
