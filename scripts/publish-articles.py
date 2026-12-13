@@ -11,9 +11,11 @@ Legacy usage (still supported):
     python publish-articles.py "<commit message>" <rel_path_1> [rel_path_2 ...]
 """
 import base64
+import glob
 import json
 import os
 import re
+import shutil
 import socket
 import ssl
 import subprocess
@@ -25,7 +27,20 @@ import urllib.request
 ROOT = r"D:\TradeSite\arclift-site-fix"
 CRED = r"D:\ARCLIFT-更新SOP与凭据-2026-10-02.txt"
 REPO = "leelogly120/tradesite-industrial"
-NODE = r"C:\Users\Administrator\AppData\Local\OpenAI\Codex\runtimes\cua_node\76f5b5935a63c7ba\bin\node.exe"
+def _find_node():
+    candidates = [os.environ.get("ARCLIFT_NODE", ""), shutil.which("node") or "", r"C:\Program Files\nodejs\node.exe"]
+    candidates += sorted(
+        glob.glob(r"C:\Users\Administrator\AppData\Local\OpenAI\Codex\runtimes\cua_node\*\bin\node.exe"),
+        key=os.path.getmtime,
+        reverse=True,
+    )
+    for c in candidates:
+        if c and os.path.isfile(c):
+            return c
+    raise RuntimeError("node.exe not found (set ARCLIFT_NODE env var to its full path)")
+
+
+NODE = _find_node()
 REVIEW_SCRIPT = os.path.join(ROOT, "scripts", "review-article-quality.mjs")
 LOCAL_PROXY = ("127.0.0.1", 7897)
 
