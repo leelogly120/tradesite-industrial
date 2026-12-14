@@ -34,8 +34,8 @@
 ### Week 2 — Engineering Deep-Dives, Export Logistics & Application Playbooks
 - [x] **Day 8 (2026-12-13):** `cold-storage-warehouse-roof-and-ceiling-platform-package` — Cold-Storage & Logistics Warehouse Construction: Pairing Roof-Level Roll Forming with 12×8m Ceiling Platforms
 - [x] **Day 8 (2026-12-13):** `aircraft-hangar-30m-35m-roof-forming-and-ceiling-access` — Aircraft Hangar Construction (28–35m): Matching ARC-C32 / ARC-T31 & ARC-F35 Ceiling Decks
-- [ ] **Day 9:** `standing-seam-760-820-470-roof-panel-elevated-forming-guide` — Forming 760, 820 & 470 Standing-Seam Panels at Eave Height: Preventing Oil-Canning & End-Lap Leaks
-- [ ] **Day 9:** `industrial-voltage-380v-415v-440v-480v-roll-forming-lift-power` — Specifying 380V / 415V / 440V / 480V Power & Generator Sizing for High-Altitude Roll Forming Lifts
+- [x] **Day 9 (2026-12-14):** `standing-seam-760-820-470-roof-panel-elevated-forming-guide` — Forming 760, 820 & 470 Standing-Seam Panels at Eave Height: Preventing Oil-Canning & End-Lap Leaks
+- [x] **Day 9 (2026-12-14):** `industrial-voltage-380v-415v-440v-480v-roll-forming-lift-power` — Specifying 380V / 415V / 440V / 480V Power & Generator Sizing for High-Altitude Roll Forming Lifts
 - [ ] **Day 10:** `how-to-inspect-high-altitude-roll-forming-lift-before-shipment` — Pre-Shipment Factory Inspection Checklist (FAT Video, Hydraulic Cylinders, Load Test & 40HQ Bracing)
 - [ ] **Day 10:** `long-span-100m-metal-roof-sheets-wind-safety-elevated-forming` — Producing 50–150m Continuous Roof Sheets at Height: Wind Speed Hold Points & Roof Crew Coordination
 - [ ] **Day 11:** `arc-c28-15t-heavy-duty-crawler-lift-twin-deck-roll-formers` — ARC-C28 (28m / 15 t): Heavy-Duty Crawler Lift Guide for Twin-Deck & Wide Standing-Seam Roll Formers
