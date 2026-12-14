@@ -268,10 +268,14 @@ async function main() {
     const changedBlogs = changedFiles
       .filter((f) => f.startsWith('src/content/blog/') && f.endsWith('.md'))
       .map((f) => path.basename(f, '.md'));
-    commitMsg =
-      changedBlogs.length > 0
-        ? `content(daily): publish ${changedBlogs.join(' and ')}`
-        : `chore: sync ${changedFiles.join(', ')}`;
+    const today = new Date().toISOString().slice(0, 10);
+    if (changedBlogs.length > 2) {
+      commitMsg = `content(daily): publish ${changedBlogs.length} B2B buyer guides (${today})\n\n${changedBlogs.map((s) => `- ${s}`).join('\n')}`;
+    } else if (changedBlogs.length > 0) {
+      commitMsg = `content(daily): publish ${changedBlogs.join(' and ')}`;
+    } else {
+      commitMsg = `chore: sync ${changedFiles.join(', ')}`;
+    }
   }
 
   if (DRY_RUN) {

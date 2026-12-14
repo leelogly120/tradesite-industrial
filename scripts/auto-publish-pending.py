@@ -186,7 +186,7 @@ def main():
             return 5
 
         files = pending + [QUEUE_REL]
-        code = run([sys.executable, os.path.join(ROOT, "scripts", "publish-articles.py")] + files, "publish")
+        code = run([node, os.path.join(ROOT, "scripts", "publish-articles.mjs")] + files, "publish")
         log("DONE: published successfully." if code == 0 else f"FAILED: publisher exit code {code}")
         return code
     except Exception as e:  # noqa: BLE001
