@@ -18,12 +18,15 @@ interface Props {
   guideTopic?: string;
   isBuyerGuide?: boolean;
   noindex?: boolean;
+  tocItems?: { slug: string; text: string }[];
+  faqSchemaItems?: { question: string; answer: string }[];
 }
 
 const {
   title, description, date, updated, tags = [], coverImage,
   coverAlt, coverCaption, readTime, author = 'ARCLIFT Team',
   relatedGuides = [], guideTopic, isBuyerGuide = false, noindex = false,
+  tocItems = [], faqSchemaItems = [],
 } = Astro.props;
 const formattedDate = new Date(date).toLocaleDateString('en-US', {
   year: 'numeric', month: 'long', day: 'numeric',
@@ -61,6 +64,21 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', {
     ],
   })} />
 
+  {!noindex && faqSchemaItems.length >= 2 && (
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqSchemaItems.map(item => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.answer,
+        },
+      })),
+    })} />
+  )}
+
   <!-- HERO BANNER -->
   <section class:list={['hero-banner', { 'hero-banner--buyer': isBuyerGuide }]}>
     <div class="overline">{tags.length > 0 ? tags[0] : 'Blog'}</div>
@@ -94,13 +112,40 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', {
       </figure>
     )}
 
+    {!noindex && tocItems.length >= 4 && (
+      <nav class="article-toc" aria-label="On this page">
+        <div class="article-toc__title">On This Page — Quick Engineering Jump</div>
+        <ol class="article-toc__list">
+          {tocItems.map(item => (
+            <li><a href={`#${item.slug}`}>{item.text}</a></li>
+          ))}
+        </ol>
+      </nav>
+    )}
+
     <!-- CONTENT -->
     <div class="article-content">
       <slot />
     </div>
 
+    {!noindex && (
+      <div class="buyer-tools-strip" aria-label="Engineering sizing and quotation tools">
+        <div class="buyer-tools-strip__head">
+          <strong>Fast Engineering &amp; Procurement Tools</strong>
+          <span>Verify model sizing, download factory specs, or request FOB/CIF drawings in 12–24h.</span>
+        </div>
+        <div class="buyer-tools-strip__links">
+          <a href="/tools/lift-selector/" class="bts-link">30-Sec Lift Selector</a>
+          <a href="/compare/" class="bts-link">Compare Models</a>
+          <a href="/catalog/" class="bts-link">2026 PDF Catalog</a>
+          <a href="/contact/?request=quote" class="bts-link bts-link--primary">Get FOB/CIF Quote →</a>
+          <a href="https://wa.me/8615515922444" target="_blank" rel="noopener" class="bts-link bts-link--wa">WhatsApp +86 15515922444</a>
+        </div>
+      </div>
+    )}
+
     <!-- AUTHOR BOX -->
-    <GuideLinks id="related-guides" title={guideTopic ? `More on ${guideTopic.toLowerCase()}` : 'Related project guides'} links={relatedGuides} compact />
+    <GuideLinks id="related-guides" title={guideTopic ? `More on ${guideTopic.toLowerCase()}` : 'Related engineering buyer guides'} links={relatedGuides} compact />
 
     <div class="author-box">
       <div class="author-box__avatar">AR</div>
@@ -282,7 +327,119 @@ const formattedDate = new Date(date).toLocaleDateString('en-US', {
     margin-bottom: 8px;
   }
 
+  /* Table of Contents & Buyer Tools Strip */
+  .article-toc {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid #123b50;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin: 0 0 36px;
+  }
+  .article-toc__title {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #123b50;
+    margin-bottom: 12px;
+  }
+  .article-toc__list {
+    margin: 0;
+    padding-left: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 8px 24px;
+  }
+  .article-toc__list li {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .article-toc__list a {
+    color: #1e40af;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .article-toc__list a:hover {
+    color: #dc681c;
+    text-decoration: underline;
+  }
+
+  .buyer-tools-strip {
+    margin: 44px 0 36px;
+    padding: 24px 28px;
+    background: linear-gradient(135deg, #0f293a, #123b50);
+    border-radius: 14px;
+    color: #fff;
+  }
+  .buyer-tools-strip__head strong {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+  .buyer-tools-strip__head span {
+    display: block;
+    font-size: 14px;
+    color: #cbd5e1;
+    margin-bottom: 16px;
+  }
+  .buyer-tools-strip__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .bts-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 15px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .bts-link:hover {
+    background: rgba(255, 255, 255, 0.22);
+  }
+  .bts-link--primary {
+    background: #dc681c;
+  }
+  .bts-link--primary:hover {
+    background: #c25610;
+  }
+  .bts-link--wa {
+    background: #15803d;
+  }
+  .bts-link--wa:hover {
+    background: #166534;
+  }
+
   /* Article Content */
+  .article {
+    max-width: 860px;
+  }
+  .article-content :global(> p:first-of-type) {
+    background: #f1f5f9;
+    border-left: 4px solid #dc681c;
+    padding: 20px 24px;
+    border-radius: 0 12px 12px 0;
+    color: #1e293b;
+    font-size: 17px;
+    line-height: 1.75;
+  }
+  .article-content :global(ul.contains-task-list) {
+    list-style: none;
+    margin-left: 0;
+    padding: 20px 24px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+  }
+  .article-content :global(h2) {
+    scroll-margin-top: 96px;
+  }
   .article-content {
     font-size: 17px;
     color: #475569;

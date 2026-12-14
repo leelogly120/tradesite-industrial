@@ -181,9 +181,12 @@ def main():
         if run([node, r"node_modules\astro\bin\astro.mjs", "build"], "astro build") != 0:
             log("ABORT: astro build failed - nothing pushed.")
             return 4
+        if run([node, r"scripts\optimize-build-images.mjs"], "optimize-build-images") != 0:
+            log("ABORT: optimize-build-images failed - nothing pushed.")
+            return 5
         if run([node, r"scripts\audit-build.mjs"], "audit-build") != 0:
             log("ABORT: build audit failed - nothing pushed.")
-            return 5
+            return 6
 
         files = pending + [QUEUE_REL]
         code = run([node, os.path.join(ROOT, "scripts", "publish-articles.mjs")] + files, "publish")

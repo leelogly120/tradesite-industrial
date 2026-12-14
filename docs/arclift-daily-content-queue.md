@@ -1,22 +1,36 @@
-# ARCLIFT Daily High-Value SEO & Buyer Guide Publishing Queue (5 Flagship Articles / Day)
+# ARCLIFT Daily High-Value SEO & Buyer Guide Publishing Queue (10 Flagship Articles / Day — GSC Data-Driven)
 
-## Strict Quality & Accuracy Rules (Mandatory for Every Run — Quality First, Never Rush)
-1. **5 Flagship Articles / Day (Zero Compromise on Depth):** Pick the next **5** unchecked `- [ ]` topics in order (if fewer than 5 unchecked `- [ ]` items remain, first append 15 new high-intent non-duplicate PEB / roll-forming / 40HQ export / reverse-ceiling buyer topics to this queue before writing today's 5 articles). Every single article must reach **>= 1,400–2,000+ words** of rigorous, buyer-first engineering depth (automated gate blocks `< 1,350` words). Draft in two focused waves (Articles 1–3, then Articles 4–5) so Articles 4 and 5 never drop in depth or precision.
-2. **Verified Factory Facts Only:** Every height, tonnage, dimension, power, cylinder OD, track width, and weight figure MUST match `D:\TradeSite\arclift-site-fix\src\lib\product-selection.ts` (never fabricate CE/ISO/UL/OSHA/TÜV certificates, client names, unverified generator kVA ratings, or unverified USD prices).
-3. **Real Equipment Photos Only:** Use ONLY existing `.webp` files inside `D:\TradeSite\arclift-site-fix\public\images\equipment\` (1–2 distinct inline `.webp` photos per article, no repeated inline image within the same post).
-4. **Astro Frontmatter Schema:** `title` (`30–90` chars, unique), `description` (`110–160` chars, unique), `date` (today's `YYYY-MM-DD`), `updated` (today's `YYYY-MM-DD`), `draft: false`, `noindex: false`, `tags`, `author: "ARCLIFT Engineering Team"`, `coverImage`, `coverAlt` (`≥ 25` chars), `coverCaption` (`≥ 25` chars).
-5. **Conversion & GEO Structure:** `**Direct answer:**` opening executive summary, verified Markdown comparison/parameter table, 1–2 embedded real `.webp` equipment photos with italic captions, actionable buyer/engineering checklist (`≥ 5` `- [ ]` items), `≥ 3` FAQs (`## Frequently Asked Questions` + `### ...?`), internal links to `≥ 2` exact `/products/<slug>/` pages + `≥ 3` conversion hubs (`/tools/lift-selector/`, `/catalog/`, `/compare/`, `/cases/`, `/contact/?request=quote`), and direct WhatsApp `+86 15515922444`.
-6. **No Duplicate Slugs:** Always verify none of today's 5 slugs already exist in `src/content/blog/` before writing.
-7. **Mandatory 3-Stage Review Gate Before Push (NO EXCEPTIONS — ALL 5 ARTICLES MUST PASS):**
-   - **Gate A (Automated 14-Point Quality Script):** Run `node.exe D:\TradeSite\arclift-site-fix\scripts\review-article-quality.mjs` across all 5 `.md` files — enforces `>= 1,350` words, direct-answer opening, verified spec table, real `.webp` images on disk, `>= 4` H2s, `>= 3` FAQs, `>= 5` checklist items, valid `/products/`, `/cases/`, and `/blog/` links on disk, `>= 3` conversion hubs, WhatsApp CTA, zero banned claims, and unique titles/descriptions. (`scripts/publish-articles.mjs` re-runs this gate and blocks push if any article fails.)
-   - **Gate B (Parallel Independent Chief Editor Audit):** Launch **two parallel `research` subagents** (Auditor 1 auditing Articles 1–3; Auditor 2 auditing Articles 4–5) acting as skeptical overseas PEB contractors & chief editors to cross-check EVERY engineering figure line-by-line against `src/lib/product-selection.ts`. **Every single one of the 5 articles must score `>= 95/100`** — revise and re-verify any article scoring `< 95/100` before proceeding.
-   - **Gate C (Full Site Build & SEO Audit):** Run `astro.mjs build` + `scripts/audit-build.mjs` (must pass with **0 errors**) before marking `[x]` and pushing via `node.exe D:\TradeSite\arclift-site-fix\scripts\publish-articles.mjs`.
+## Google Search Console (GSC) Strategic Foundation (2026-12-14 Audit)
+1. **Traffic Scope Diagnosis:** 44% of legacy page impressions came from off-topic filler articles (welding fumes, titanium-zinc, louvres, chilled ceilings, glazing, railways — now `noindex: true`). Meanwhile, **6 core in-scope product clusters** already rank in **Positions 2–27** (e.g. `truck chassis access` Pos 10.2, `truck chassis integration` Pos 7.6, `datum height` Pos 8.1, `suspended access design` Pos 4.5, `suspended under-deck access` Pos 17.5, `crawler lift` Pos 2.0, `container roof panel roll forming line` Pos 11.0, `roof panel roll former with hydraulic cutting` Pos 11.0, `ARC-F35` Pos 8.5, `ARC-F25` Pos 9.2, `ARC-RF8` Pos 9.6, `ARC-C17` Pos 7.2, `ARC-C21` Pos 8.5, `ARC-C28` Pos 9.8, plus `/applications/airport/` 292 imps & `/applications/stadium/` 169 imps).
+2. **Two-Engine Amplification Strategy (10 Flagship Articles / Day = 5 at 10:00 + 5 at 16:00):**
+   - **Engine A (`[UPGRADE]` Ranked Zero-CTR URLs):** Rewrite existing Page-1/Page-2 legacy baseline URLs (and reclaim mis-noindexed core comparison URLs with `noindex: false`) using CTR-engineered titles (concrete heights/tonnages/models), 1,450–2,000+ word verified engineering depth, spec tables, and direct conversion paths — turning existing Google impressions into immediate clicks without losing URL age.
+   - **Engine B (New High-Intent Cluster Expansion):** Build deep supporting spokes around the 6 GSC-proven clusters + top impression countries (USA, UK, Canada, India, Brazil, Australia, SE Asia, Mexico, GCC, South Africa), interlinking directly to `/products/<slug>/`, `/applications/airport/`, `/applications/stadium/`, `/applications/warehouse/`, `/tools/lift-selector/`, `/catalog/`, `/compare/`, and `/contact/?request=quote`.
+
+## Strict SEO, UX & Accuracy Rules (Mandatory for Every Run — 5 Articles per Run × 2 Runs/Day = 10/Day)
+1. **Cadence & Zero Fatigue:** Each scheduled run (`10:00` and `16:00` Asia/Shanghai) picks the next **5** unchecked `- [ ]` topics in order (total **10 flagship articles/day**). Draft in two focused waves within each run (Articles 1–3, then Articles 4–5) so every single article reaches **1,450–2,000+ words** (automated gate hard-blocks `< 1,350` words). If fewer than 10 unchecked `- [ ]` items remain, append 20 new non-duplicate GSC-cluster topics before drafting.
+2. **Handling `[UPGRADE]` vs. New Items:**
+   - If an item is tagged `[UPGRADE]`, **overwrite the existing `src/content/blog/<slug>.md` in place** (keep its original `date` if present so URL publication history is preserved, set `updated` to today's `YYYY-MM-DD`, set `noindex: false`, `draft: false`, and `author: "ARCLIFT Engineering Team"`).
+   - If an item is NOT tagged `[UPGRADE]`, verify `src/content/blog/<slug>.md` does not already exist before creating it (`date` and `updated` = today's `YYYY-MM-DD`).
+3. **Verified Factory Facts Only:** Every height, tonnage, dimension, power, cylinder OD, track width, and weight figure MUST match `D:\TradeSite\arclift-site-fix\src\lib\product-selection.ts` (never fabricate CE/ISO/UL/OSHA/TÜV certificates, client names, unverified generator kVA ratings, or unverified USD prices).
+4. **High-CTR SEO Frontmatter & Real Photos:**
+   - `title` (`30–90` chars, unique): Front-load the target GSC keyword + concrete ARCLIFT spec numbers (`18.5m`, `25m`, `31–32m`, `8–15 t`, `12×8m / 96 m²`, `40HQ`) to maximize SERP CTR.
+   - `description` (`110–160` chars, unique): Clear commercial value + verified model names + CTA hook.
+   - `coverImage` & 1–2 distinct inline `.webp` photos: Use ONLY existing `.webp` files in `D:\TradeSite\arclift-site-fix\public\images\equipment\` (`coverAlt` ≥ 25 chars, `coverCaption` ≥ 25 chars, italic captions under inline photos, no repeated inline image).
+5. **B2B UX & Conversion Architecture (Auto-Enhanced by `BlogLayout.astro` TOC + `FAQPage` JSON-LD):**
+   - Open immediately with `**Direct answer:**` (renders as an executive callout card; answer the buyer's core engineering/commercial question in the first 80 words).
+   - At least **4 descriptive H2 sections** (auto-indexed into the `On This Page` jump-link TOC).
+   - At least **1 verified Markdown spec/comparison table** + **1 actionable buyer checklist (`≥ 5` `- [ ]` task items)** + **`## Frequently Asked Questions` with `≥ 3` `### ...?` Q&As** (auto-emitted as `FAQPage` JSON-LD).
+   - Link to `≥ 2` verified `/products/<slug>/` pages + `≥ 3` conversion/application hubs (`/tools/lift-selector/`, `/catalog/`, `/compare/`, `/cases/`, `/applications/airport/`, `/applications/stadium/`, `/applications/warehouse/`, `/contact/?request=quote`) + WhatsApp `+86 15515922444`.
+6. **Mandatory 3-Stage Review Gate Before Push (ALL 5 ARTICLES IN THE RUN MUST PASS):**
+   - **Gate A:** `node.exe D:\TradeSite\arclift-site-fix\scripts\review-article-quality.mjs` across all 5 files (`>= 1,350` words, 14-point check — 100% PASS).
+   - **Gate B:** Two parallel `research` subagents (Auditor 1 on Articles 1–3; Auditor 2 on Articles 4–5) verifying every number line-by-line against `src/lib/product-selection.ts` — **all 5 must score `>= 95/100`**.
+   - **Gate C:** `astro.mjs build` then `scripts/audit-build.mjs` (**0 errors**), followed by atomic push via `node.exe D:\TradeSite\arclift-site-fix\scripts\publish-articles.mjs`.
 
 ---
 
 ## Publishing Ledger & Queue
 
-### Completed Batches (Days 1–9 · 18 Articles Live)
+### Completed Batches (Days 1–9 · 18 Flagship Articles Live)
 - [x] **Day 1 (2026-12-06):** `arc-t25hq-vs-arc-c25-25m-roll-forming-lift-comparison` — ARC-T25HQ vs. ARC-C25: Choosing the Right 25m Roof-Panel Roll Forming Lift (Commit `60345409`)
 - [x] **Day 1 (2026-12-06):** `standing-seam-roof-panel-roll-former-lift-sizing-8t-vs-15t` — Standing-Seam & PEB Roof Roll Former Lift Sizing: 8 t vs. 15 t Capacity Guide (Commit `60345409`)
 - [x] **Day 2 (2026-12-06):** `arc-f-series-12x8m-crawler-ceiling-platform-selection-guide` — ARC-F20 / F25 / F31 / F35 12×8m Crawler Reverse Ceiling Platform Selection & Indoor Floor/Doorway Guide
@@ -38,67 +52,110 @@
 
 ---
 
-### Upcoming 5-Articles/Day Flagship Schedule
+### Day 10 (10 Articles = AM 5 + PM 5) — GSC Top Striking-Distance URLs CTR & Ranking Amplification (`[UPGRADE]` Wave 1)
+- [ ] **Day 10-AM1 [UPGRADE]:** `crawler-platform-vs-spider-lift-vs-scaffolding` — 12×8m Crawler Ceiling Platform vs. Spider Lift vs. Scaffolding: High-Bay Cost, 4 t Load & Speed Guide (GSC 90 imps, Pos 14.6)
+- [ ] **Day 10-AM2 [UPGRADE]:** `ceiling-platform-overhead-clearance-survey` — Ceiling Platform Overhead Clearance Survey: Sizing 20–36.7m ARC-F Decks Around Trusses, Cranes & Ducts (GSC 86 imps, Pos 9.2)
+- [ ] **Day 10-AM3 [UPGRADE]:** `truck-mounted-roll-forming-chassis-interface-review` — Roll Forming Lift Truck Chassis Integration Guide: 8×4 Frame Rails, Axle Loads & 40HQ Mounting (ARC-T18 / T25 / T25HQ / T31) (GSC 69 imps, Pos 10.0; `truck chassis access` + `roll forming truck chassis`)
+- [ ] **Day 10-AM4 [UPGRADE]:** `ceiling-platform-vs-suspended-access-deck` — 12×8m Crawler Ceiling Platform vs. Suspended Under-Deck Access System: Rigging Time, 4 t SWL & Safety (`noindex: false` recovery; GSC 61 imps, Pos 16.4; `suspended access decking system`)
+- [ ] **Day 10-AM5 [UPGRADE]:** `warehouse-ceiling-access-platform-planning` — Warehouse Ceiling Work Platform Planning: 21.7–26.7m ARC-F20 / F25 (96 m² Deck), Slab Loads & Aisle Entry (GSC 60 imps, Pos 10.9; link `/applications/warehouse/`)
+- [ ] **Day 10-PM1 [UPGRADE]:** `roof-level-roll-forming-long-panels` — Roof-Level Roll Forming of 50–200m Long Metal Panels: Portable Eave Lifts vs. Ground Forming + Cranes (GSC 54 imps, Pos 18.3)
+- [ ] **Day 10-PM2 [UPGRADE]:** `crawler-vs-truck-mounted-roll-forming-system` — Crawler vs. Truck-Mounted Roll Forming Lifts (12–32m): Off-Road Tracks, 40HQ Freight & Jobsite Mobility (GSC 46 imps, Pos 21.8; `crawler lift` + `liftcrawler`)
+- [ ] **Day 10-PM3 [UPGRADE]:** `airport-terminal-maintenance-access-planning` — Airport Terminal Ceiling Construction & Maintenance Access: 26.7–36.7m Large-Deck Crawler Platforms (GSC 44 imps, Pos 18.1; link `/applications/airport/` [292 imps])
+- [ ] **Day 10-PM4 [UPGRADE]:** `large-deck-crawler-platform-vs-mast-climbing-work-platform` — 12×8m Large-Deck Crawler Platform vs. Mast Climbing Work Platforms: Interior Hall Mobility & Load Comparison (`noindex: false` recovery; GSC 44 imps; `mast climbing work platform`)
+- [ ] **Day 10-PM5 [UPGRADE]:** `40hq-shipping-truck-mounted-roll-forming-lift` — 40HQ Container Shipping for Truck-Mounted Roll Forming Lifts: ARC-T25HQ Modular Packing & Local 8×4 Setup (GSC 40 imps, Pos 19.0)
 
-#### Batch 10 — FAT Inspection, Long-Span Wind Safety, Heavy 15 t Lifts & Arena Decks (5 Articles)
-- [ ] **Batch 10-1:** `how-to-inspect-high-altitude-roll-forming-lift-before-shipment` — Pre-Shipment Factory Inspection Checklist (FAT Video, Hydraulic Cylinders, Load Test & 40HQ Bracing)
-- [ ] **Batch 10-2:** `long-span-100m-metal-roof-sheets-wind-safety-elevated-forming` — Producing 50–150m Continuous Roof Sheets at Height: Wind Speed Hold Points & Roof Crew Coordination
-- [ ] **Batch 10-3:** `arc-c28-15t-heavy-duty-crawler-lift-twin-deck-roll-formers` — ARC-C28 (28m / 15 t): Heavy-Duty Crawler Lift Guide for Twin-Deck & Wide Standing-Seam Roll Formers
-- [ ] **Batch 10-4:** `local-8x4-truck-chassis-wheelbase-axle-guide-for-arc-t18-t25` — Local 8×4 Truck Chassis Requirements for Mounting ARC-T18, ARC-T25 & ARC-T25HQ Upper Modules
-- [ ] **Batch 10-5:** `stadium-arena-curved-steel-roof-ceiling-platform-planning` — Stadium & Arena High-Bay Steelwork: Using ARC-F31 / ARC-F35 (96 m² Deck) for Multi-Trade Ceiling Work
+### Day 11 (10 Articles = AM 5 + PM 5) — GSC Page-1 Datum, Ground Pressure, Controls & Stadium Amplification (`[UPGRADE]` Wave 2)
+- [ ] **Day 11-AM1 [UPGRADE]:** `roof-forming-lift-vs-inclined-ground-forming-system` — High-Altitude Roof Forming Lift vs. Inclined Ground-to-Eave Ramp Systems: 18–32m Alignment & Panel Safety (`noindex: false` recovery; GSC 32 imps, Pos 6.9 Page 1)
+- [ ] **Day 11-AM2 [UPGRADE]:** `roll-forming-lift-height-specification-datum` — Roll Forming Lift Cutter-Outlet Datum Height Explained: Sizing 12m to 32m Lifts Against Eaves & Parapets (GSC 22 imps, Pos 7.7 Page 1; `datum height`)
+- [ ] **Day 11-AM3 [UPGRADE]:** `crawler-ceiling-wall-panel-platform-project-data` — Crawler Ceiling & High-Bay Wall Cladding Platforms: 96 m² Deck Specs, Load Zones & RFQ Data Checklist (GSC 19 imps, Pos 11.4; `high bay walling`)
+- [ ] **Day 11-AM4 [UPGRADE]:** `roll-forming-line-fat-sat-acceptance-checklist` — Factory Acceptance Test (FAT) & Site Commissioning Checklist for High-Altitude Roll Forming Lifts & ARC-RF8 (GSC 19 imps)
+- [ ] **Day 11-AM5 [UPGRADE]:** `large-deck-crawler-platform-work-zone-layout` — 12×8m (96 m²) Large-Deck Crawler Platform Work-Zone Layout: Managing 3–4 t Main Deck vs. 0.3–0.5 t Wing Loads (GSC 18 imps)
+- [ ] **Day 11-PM1 [UPGRADE]:** `roll-forming-line-specification-long-span-roof-panels` — Specifying a Roof-Panel Roll Forming Line (ARC-RF8, 0.3–1.0mm) for 1–200m Continuous Standing-Seam Roofs (GSC 17 imps; `roof panel roll former with hydraulic cutting`)
+- [ ] **Day 11-PM2 [UPGRADE]:** `existing-roof-panel-former-lift-retrofit-purchase` — Mounting Your Existing Roof-Panel Roll Former onto an ARCLIFT 8 t or 15 t Hydraulic Lift Platform (`noindex: false` recovery; GSC 17 imps)
+- [ ] **Day 11-PM3 [UPGRADE]:** `indoor-aerial-platform-ground-pressure-guide` — Indoor Concrete Slab Bearing & Ground Pressure Guide for 25.5–53 t Crawler Ceiling Platforms (ARC-F20–F35) (GSC 16 imps, Pos 6.8 Page 1)
+- [ ] **Day 11-PM4 [UPGRADE]:** `roll-forming-line-electrical-control-interfaces` — PLC Length Encoders, Hydraulic Post-Cut Shear Signals & Wireless Remote Integration on Roll Forming Lifts (GSC 16 imps, Pos 9.4 Page 1)
+- [ ] **Day 11-PM5 [UPGRADE]:** `stadium-ceiling-access-platform-planning` — Stadium & Arena Roof Rafter & Ceiling Access Planning: 32.7–36.7m ARC-F31 / ARC-F35 96 m² Crawler Decks (GSC 16 imps; link `/applications/stadium/` [169 imps], `stadium rafters`, `stadium ceiling`)
 
-#### Batch 11 — Fleet Distribution, PLC Safety, Hydraulics Maintenance & 2026 Master Checklist (5 Articles)
-- [ ] **Batch 11-1:** `distributor-dealer-guide-importing-arclift-roll-forming-lifts` — Equipment Distributor & Rental Fleet Guide: Stocking Modular High-Altitude Roll Forming Lifts
-- [ ] **Batch 11-2:** `wireless-remote-plc-controls-hydraulic-safety-roll-forming-lifts` — PLC Controls, Wireless Remotes & Hydraulic Safety Locks on Modern High-Altitude Roll Forming Lifts
-- [ ] **Batch 11-3:** `preventive-maintenance-42crmo-cylinders-huntsman-seals-guide` — Preventive Maintenance & Spare Parts Kit Guide for 42CrMo Cylinders & Huntsman Seals on Roll Forming Lifts
-- [ ] **Batch 11-4:** `complete-2026-buyers-checklist-high-altitude-roll-forming-lifts` — The Complete 2026 Buyer's Checklist for High-Altitude Roof-Panel Roll Forming Lifts (12–35m)
-- [ ] **Batch 11-5:** `arc-t12-compact-12m-truck-roll-forming-lift-urban-peb-guide` — ARC-T12 (12m Class / 8 t): Compact Truck-Mounted Roll Forming Lift Guide for Tight Urban Industrial Yards
+### Day 12 (10 Articles = AM 5 + PM 5) — Cluster 1 & 4 Deep Expansion: Truck Chassis, Heavy 15 t Lifts, Wind Safety & Container Lines
+- [ ] **Day 12-AM1:** `local-8x4-truck-chassis-wheelbase-axle-guide-for-arc-t18-t25` — Local 8×4 Truck Chassis Requirements for Mounting ARC-T18 (13.6 t), ARC-T25 (25 t) & ARC-T25HQ Upper Lifts (targets `roll forming truck chassis`, `truck chassis access`)
+- [ ] **Day 12-AM2:** `arc-c28-15t-heavy-duty-crawler-lift-twin-deck-roll-formers` — ARC-C28 (28m / 15 t): Heavy-Duty Crawler Roll Forming Lift Guide for Twin-Deck & Wide Standing-Seam Machines
+- [ ] **Day 12-AM3:** `long-span-100m-metal-roof-sheets-wind-safety-elevated-forming` — Producing 50–150m Continuous Roof Sheets at Eave Height: Wind Speed Hold Points & Roof Crew Handover
+- [ ] **Day 12-AM4:** `container-roof-panel-roll-forming-line-vs-elevated-lift-system` — Containerized Ground Roll Forming Line vs. Elevated 40HQ Roll Forming Lift (ARC-T25HQ + ARC-RF8) (targets GSC Pos 11 `container roof panel roll forming line`)
+- [ ] **Day 12-AM5:** `roof-panel-roll-former-hydraulic-post-cut-shear-guide` — Roof Panel Roll Formers with Hydraulic Post-Cut Shearing: Burr-Free Seam Cuts & PLC Accuracy at 12–32m (targets GSC Pos 11 `roof panel roll former with hydraulic cutting`)
+- [ ] **Day 12-PM1:** `how-to-inspect-high-altitude-roll-forming-lift-before-shipment` — Pre-Shipment Factory Inspection Guide: Elevation Video, 42CrMo Cylinders, Load Test & 40HQ Steel Bracing
+- [ ] **Day 12-PM2:** `lifting-beam-spreader-bar-vs-elevated-roll-forming-lift-roi` — Standing-Seam Roof Spreader Beams & Cranes vs. Eave-Height Roll Forming Lifts: Sheet Scrap & Cost Comparison (targets GSC `lifting beam for standing seam roofing sheets`)
+- [ ] **Day 12-PM3:** `arc-t12-compact-12m-truck-roll-forming-lift-urban-peb-guide` — ARC-T12 (12m Class / 8 t): Compact Truck-Mounted Roof Roll Forming Lift for Tight Urban Workshops
+- [ ] **Day 12-PM4:** `semi-trailer-mounted-vs-rigid-8x4-truck-roll-forming-lift-gvw` — Rigid 8×4 Truck vs. Multi-Axle Flatbed Semi-Trailer Mounting for 25–31m Roll Forming Lifts (GVW & Axle Math)
+- [ ] **Day 12-PM5:** `destination-workshop-assembly-guide-arc-t25hq-40hq-modules` — Assembling ARC-T25HQ From 40HQ Containers in Your Local Truck-Body Workshop: Crane, Bolt & Hydraulic Guide
 
-#### Batch 12 — High-Intent Head-to-Head Model Comparisons (5 Articles)
-- [ ] **Batch 12-1:** `arc-c21-vs-arc-c25-mid-rise-peb-crawler-roll-forming-lift` — ARC-C21 (20–23m) vs. ARC-C25 (25m): Choosing the Right Mid-Rise Crawler Roll Forming Lift
-- [ ] **Batch 12-2:** `arc-t25-complete-truck-vs-arc-t25hq-40hq-modular-export` — ARC-T25 Complete Truck vs. ARC-T25HQ 40HQ Upper Module: Landed Cost, GVW & Registration Comparison
-- [ ] **Batch 12-3:** `arc-c25-hd-15t-vs-arc-c28-15t-heavy-crawler-lift-comparison` — ARC-C25 Heavy-Duty (25m / 15 t) vs. ARC-C28 (28m / 15 t): Sizing Heavy Crawler Lifts for Wide Formers
-- [ ] **Batch 12-4:** `arc-f20-vs-arc-f25-warehouse-reverse-ceiling-platform-guide` — ARC-F20 (21.7m) vs. ARC-F25 (26.7m): 12×8m Crawler Ceiling Platform Comparison for Logistics Halls
-- [ ] **Batch 12-5:** `arc-f31-vs-arc-f35-ultra-high-ceiling-platform-slab-load-guide` — ARC-F31 (32.7m / 41.6 t) vs. ARC-F35 (36.7m / 53 t): Ultra-High Ceiling Platform & Floor Bearing Guide
+### Day 13 (10 Articles = AM 5 + PM 5) — Cluster 2 & 3 Deep Expansion: Airport, Stadium, Suspended Deck & Spider/Mast Comparisons
+- [ ] **Day 13-AM1:** `airport-concourse-curved-ceiling-and-long-span-roof-equipment` — Airport Concourse Roof & Interior Ceiling Package: Pairing 25–32m Roll Forming Lifts with 96 m² ARC-F Decks (amplifies `/applications/airport/` [292 imps])
+- [ ] **Day 13-AM2:** `airport-maintenance-safe-overhead-access-crawler-ceiling-lifts` — Safe Access for Airport Terminal Ceiling Maintenance & MEP Retrofits: Low-Emission 380V/18kW ARC-F Platforms (targets GSC `safe access for airport maintenance`, `airport ceilings`)
+- [ ] **Day 13-AM3:** `stadium-roof-installation-and-rafter-access-platform-comparison` — Stadium Roof Installation & Rafter Access: Mobile Cranes vs. 31–36.7m Crawler Roll Forming & Ceiling Lifts (amplifies `/applications/stadium/` [169 imps], `cranes for stadiums`, `stadium roof installation`)
+- [ ] **Day 13-AM4:** `suspended-under-deck-access-vs-ground-crawler-ceiling-platform` — Suspended Under-Deck Access Systems vs. Self-Propelled 12×8m Crawler Ceiling Platforms: Structural Load & ROI (targets GSC `suspended under-deck access system`, `suspended access design`)
+- [ ] **Day 13-AM5:** `double-stacked-mast-climbers-vs-96m2-crawler-ceiling-platform` — Double-Stacked Mast Climbers vs. Free-Standing 20–35m Crawler Large-Deck Platforms in High-Bay Steel Halls (targets GSC `double stacked mast climbers`)
+- [ ] **Day 13-PM1:** `spider-lift-boom-vs-12x8m-crawler-ceiling-platform-high-bay` — Narrow Spider Lifts vs. 12×8m (96 m²) Crawler Ceiling Work Platforms: When Multi-Crew 4 t Deck Capacity Wins (targets GSC `spider platforms for construction`)
+- [ ] **Day 13-PM2:** `arc-f20-vs-arc-f25-warehouse-reverse-ceiling-platform-guide` — ARC-F20 (21.7m) vs. ARC-F25 (26.7m): Comparing 12×8m Crawler Ceiling Platforms for Logistics & Exhibition Halls
+- [ ] **Day 13-PM3:** `arc-f31-vs-arc-f35-ultra-high-ceiling-platform-slab-load-guide` — ARC-F31 (32.7m / 41.6 t) vs. ARC-F35 (36.7m / 53 t): Ultra-High Ceiling Platform Selection & Slab Engineering
+- [ ] **Day 13-PM4:** `aircraft-mro-hangar-tail-and-truss-access-arc-f31-f35-guide` — Aircraft MRO Hangar Truss & Overhead Fire-System Access: Deploying 32.7–36.7m ARC-F Crawler Platforms (targets GSC `aircraft access platform`, `aircraft maintenance dock`)
+- [ ] **Day 13-PM5:** `multi-trade-hvac-sprinkler-liner-sequencing-96m2-ceiling-deck` — Coordinating Roof Liner, Fire Sprinkler, HVAC & LED Crews Simultaneously on One 12×8m Crawler Deck
 
-#### Batch 13 — Regional Export, Chassis Compliance & Climate Playbooks (5 Articles)
-- [ ] **Batch 13-1:** `latin-america-mexico-brazil-peb-roll-forming-lift-import-guide` — Importing High-Altitude Roll Forming Lifts to Mexico, Brazil & Latin America: 440V/480V 60Hz & 40HQ Freight
-- [ ] **Batch 13-2:** `india-south-asia-peb-industrial-park-roll-forming-lift-guide` — High-Altitude Roll Forming Lifts for South Asia PEB Parks: 415V Power, Monsoon Yards & Local 8×4 Mounting
-- [ ] **Batch 13-3:** `africa-mining-port-warehouse-crawler-roll-forming-lift-guide` — Specifying Crawler & 40HQ Truck Roll Forming Lifts for African Mining, Port & Industrial Projects
-- [ ] **Batch 13-4:** `cis-central-asia-cold-climate-hydraulic-roll-forming-lift-spec` — Cold-Climate Hydraulic Oil, 380V 50Hz Power & Overland Transport Specs for Central Asia & CIS PEB Projects
-- [ ] **Batch 13-5:** `european-eastern-europe-local-euro6-truck-mounting-arc-t25hq` — Mounting ARC-T18 & ARC-T25HQ Upper Lift Modules on Local Euro VI 8×4 Trucks & Semi-Trailers
+### Day 14 (10 Articles = AM 5 + PM 5) — Cluster 5 & Model Head-to-Head Comparisons: Crawlers, Remote Sites, Coil Cranes & Controls
+- [ ] **Day 14-AM1:** `arc-c21-vs-arc-c25-mid-rise-peb-crawler-roll-forming-lift` — ARC-C21 (20–23m) vs. ARC-C25 (25m): Choosing the Right Mid-Rise Self-Propelled Crawler Roll Forming Lift
+- [ ] **Day 14-AM2:** `arc-t25-complete-truck-vs-arc-t25hq-40hq-modular-export` — ARC-T25 Complete Truck vs. ARC-T25HQ 40HQ Modular Upper Lift: Landed Freight, GVW & Homologation Guide
+- [ ] **Day 14-AM3:** `arc-c25-hd-15t-vs-arc-c28-15t-heavy-crawler-lift-comparison` — ARC-C25 Heavy-Duty (25m / 15 t) vs. ARC-C28 (28m / 15 t): Sizing Heavy Crawler Lifts for Twin-Deck Formers
+- [ ] **Day 14-AM4:** `remote-greenfield-site-access-crawler-roll-forming-lifts` — Remote & Greenfield Industrial Sites: Why Self-Propelled 500/600mm Steel-Track Roll Forming Lifts Beat Trucks (targets GSC Pos 11.6 `remote site access lifts`, `crawler lift`)
+- [ ] **Day 14-AM5:** `ground-decoiler-and-5t-coil-handling-crane-workflow-guide` — Jobsite Steel Coil Handling for Elevated Roll Forming: Ground Decoilers vs. Onboard 5 t 360° Auxiliary Cranes (targets GSC `coil handling lift`, `coil handling`)
+- [ ] **Day 14-PM1:** `wireless-remote-plc-controls-hydraulic-safety-roll-forming-lifts` — PLC Controls, Wireless Remotes & Hydraulic Holding Valves on High-Altitude Roll Forming Lifts
+- [ ] **Day 14-PM2:** `preventive-maintenance-42crmo-cylinders-huntsman-seals-guide` — Preventive Maintenance & Spare Parts Kit Guide for 42CrMo Outrigger Cylinders & Huntsman Hydraulic Seals
+- [ ] **Day 14-PM3:** `360-degree-slewing-radius-5000mm-vs-8000mm-trench-clearance` — 5,000mm vs. 8,000mm Slewing Output Radius: Clearing Perimeter Trenches, Canopies & Scaffolds at Eave Height
+- [ ] **Day 14-PM4:** `detachable-8x12m-ceiling-deck-on-arc-c25-c32-vs-dedicated-arc-f` — Detachable 8×12m Ceiling Deck on ARC-C25 / ARC-C32 vs. Dedicated ARC-F Platforms: Capital Budget & ROI
+- [ ] **Day 14-PM5:** `complete-2026-buyers-checklist-high-altitude-roll-forming-lifts` — The Complete 2026 Buyer's Checklist for High-Altitude Roof-Panel Roll Forming Lifts (12–35m)
 
-#### Batch 14 — Roof Profile, Al-Mn Material, Coil Feeding & Tooling Integration (5 Articles)
-- [ ] **Batch 14-1:** `al-mn-aluminum-standing-seam-roof-elevated-roll-forming-guide` — Elevated Roll Forming of 0.7–1.0mm Al-Mn Alloy Standing-Seam Roofs: Thermal Expansion & Roller Setup
-- [ ] **Batch 14-2:** `840-900-trapezoidal-ribbed-roof-panel-elevated-forming-guide` — High-Speed Elevated Forming of 840 & 900 Trapezoidal Roof Sheets on PEB Factories (0.3–1.0mm PPGI/GI)
-- [ ] **Batch 14-3:** `ground-decoiler-to-eave-strip-feeding-geometry-roll-forming-lift` — Ground-Decoiler to 25–32m Eave Strip Feeding: Entry Guides, Tension Control & Coil Staging Layout
-- [ ] **Batch 14-4:** `hydraulic-post-cut-shear-plc-encoder-accuracy-elevated-formers` — Preventing Seam Distortion & Length Drift: Hydraulic Post-Cut Shears & PLC Encoders on ARC-RF8 Lifts
-- [ ] **Batch 14-5:** `quick-change-subframe-swapping-two-roll-formers-one-arclift` — Running Two Roof Profiles on One ARCLIFT Platform: Quick-Change Sub-Frame & CG Alignment Guide
+### Day 15 (10 Articles = AM 5 + PM 5) — Cluster 6 Global Export Markets (Aligned to Top GSC Impression Countries: USA, Canada, UK, India, Brazil, Mexico)
+- [ ] **Day 15-AM1:** `usa-canada-480v-60hz-semi-trailer-roll-forming-lift-import-guide` — Importing High-Altitude Roll Forming Lifts to the USA & Canada: 480V 60Hz Power, Semi-Trailer Axles & 40HQ Freight (GSC #1 USA 1,259 imps + Canada 174 imps)
+- [ ] **Day 15-AM2:** `uk-ireland-400v-8x4-local-chassis-roll-forming-lift-guide` — Specifying Modular Roll Forming Lifts for UK & Ireland Cladding Contractors: 400V 50Hz & Local 8×4 Mounting (GSC UK 504 imps + Ireland 26 imps)
+- [ ] **Day 15-AM3:** `india-south-asia-peb-industrial-park-roll-forming-lift-guide` — High-Altitude Roll Forming Lifts for India & South Asia PEB Contractors: 415V Power, Monsoon Yards & 40HQ Import (GSC India 166 imps + Bangladesh/Pakistan 51 imps)
+- [ ] **Day 15-AM4:** `brazil-argentina-south-america-peb-roll-forming-lift-guide` — Importing 25m 40HQ Roll Forming Lifts into Brazil, Argentina & Chile: Voltage Matrix, Local 8×4 Trucks & Freight (GSC Brazil 113 imps + Argentina 44 imps + Colombia/Chile 32 imps)
+- [ ] **Day 15-AM5:** `mexico-nearshoring-industrial-park-peb-roof-forming-lift-guide` — Nearshoring PEB Warehouses in Mexico: Pairing 440V/480V 60Hz ARC-T25HQ & ARC-C25 Lifts with Standing-Seam Lines (GSC Mexico 45 imps)
+- [ ] **Day 15-PM1:** `philippines-indonesia-vietnam-peb-crawler-roll-forming-lifts` — Typhoon-Zone Standing-Seam PEB Roofing in the Philippines, Indonesia & Vietnam: Crawler vs. 40HQ Truck Lifts (GSC Philippines 58 + Vietnam 39 + Indonesia 31 imps)
+- [ ] **Day 15-PM2:** `singapore-malaysia-high-bay-logistics-hub-ceiling-roof-lifts` — High-Bay Logistics & Semiconductor Halls in Singapore & Malaysia: 25–32m Roll Forming & 96 m² Ceiling Lifts (GSC Singapore 49 + Malaysia 30 imps)
+- [ ] **Day 15-PM3:** `european-euro6-local-truck-mounting-arc-t18-arc-t25hq-guide` — Mounting ARC-T18 & ARC-T25HQ Upper Lift Modules on Local European Euro VI 8×4 Trucks & Flatbed Trailers (GSC Germany 47 + Italy/Poland/Netherlands/France 60 imps)
+- [ ] **Day 15-PM4:** `south-africa-ghana-nigeria-mining-warehouse-roll-forming-lifts` — High-Altitude Roll Forming Lifts for Mining, Port & Industrial Sheds in South Africa, Ghana & West Africa (GSC South Africa 35 + Ghana 22 + Morocco/Egypt 45 imps)
+- [ ] **Day 15-PM5:** `cis-central-asia-cold-climate-hydraulic-roll-forming-lift-spec` — Cold-Climate Hydraulic Oil, 380V 50Hz Power & Overland Transport Specs for Central Asia & CIS PEB Projects
 
-#### Batch 15 — Mega-Project Industry Vertical Playbooks (5 Articles)
-- [ ] **Batch 15-1:** `asrs-automated-high-bay-warehouse-31m-roof-forming-lift-guide` — 28–32m AS/RS Automated High-Bay Warehouses: Roof-Level Roll Forming with ARC-T31 & ARC-C32
-- [ ] **Batch 15-2:** `airport-concourse-terminal-long-span-roof-and-ceiling-platforms` — Airport Terminal & Concourse Construction: Pairing Long-Span Elevated Roof Forming with 96 m² Ceiling Decks
-- [ ] **Batch 15-3:** `ev-battery-gigafactory-clean-industrial-hall-roof-ceiling-lifts` — EV, Battery & Semiconductor Megafactories: Fast-Track Roof Forming & Low-Emission 380V Ceiling Platforms
-- [ ] **Batch 15-4:** `port-bulk-grain-fertilizer-shed-corrosion-roof-forming-lifts` — Port Bulk Storage & Fertilizer Sheds: Forming Continuous Corrosion-Free Metal Roofs Without End Laps
-- [ ] **Batch 15-5:** `power-plant-turbine-hall-steel-mill-high-reach-roof-lifts` — Power Plant & Steel Mill High-Eave Cladding: Heavy-Duty 28–32m Crawler Roll Forming Lift Planning
+### Day 16 (10 Articles = AM 5 + PM 5) — Cluster 4 Standing-Seam, Trapezoidal & Portable Roll Forming Engineering Deep-Dives
+- [ ] **Day 16-AM1:** `portable-on-site-roll-forming-at-eave-height-advantages-limits` — Advantages & Engineering Limits of Portable Eave-Height Roll Forming on 50–200m Industrial Metal Roofs (targets GSC `advantages using portable rollforming`)
+- [ ] **Day 16-AM2:** `symmetrical-vs-snap-lock-standing-seam-elevated-roll-forming` — Forming Symmetrical, Mechanical-Lock & Snap-Lock Standing-Seam Roof Panels at Eave Height on ARC-RF8 (targets GSC Pos 9 `symmetrical roof panel`)
+- [ ] **Day 16-AM3:** `exposed-fastener-840-900-trapezoidal-vs-standing-seam-lifts` — Exposed-Fastener Trapezoidal (840/900) vs. Concealed-Clip Standing-Seam (760/820/470) Elevated Roll Forming (targets GSC `exposed fastener metal roofing panels`)
+- [ ] **Day 16-AM4:** `al-mn-aluminum-standing-seam-roof-elevated-roll-forming-guide` — Elevated Roll Forming of 0.7–1.0mm Al-Mn Alloy Standing-Seam Roofs: Thermal Expansion, Clips & Roller Setup
+- [ ] **Day 16-AM5:** `cut-to-length-200m-metal-roof-panels-plc-encoder-calibration` — Producing Cut-to-Length 1–200m Metal Roof Panels at Eave Height: PLC Encoder Calibration & Thermal Allowance (targets GSC Pos 14 `metal roofing panels cut to length`)
+- [ ] **Day 16-PM1:** `quick-change-subframe-swapping-two-roll-formers-one-arclift` — Running Two Roof Profiles on One ARCLIFT Platform: Quick-Change Sub-Frame, Bolt Layout & CG Alignment
+- [ ] **Day 16-PM2:** `roll-forming-entry-guide-decoiler-alignment-ground-to-eave` — Roll Forming Entry Guides & Ground-to-Eave Strip Feeding Geometry for 18–32m Lifting Platforms (targets GSC `roll forming entry lines`)
+- [ ] **Day 16-PM3:** `variable-width-vs-fixed-profile-standing-seam-formers-on-lifts` — Mounting Variable-Width vs. Fixed-Width Standing-Seam Roll Formers on 8 t & 15 t ARCLIFT Platforms (targets GSC `variable width standing seam roll former`)
+- [ ] **Day 16-PM4:** `solar-pv-ready-standing-seam-industrial-roofs-elevated-forming` — Forming Continuous Clamp-Ready Solar PV Standing-Seam Roofs at Eave Height Without Mid-Slope Lap Joints
+- [ ] **Day 16-PM5:** `preventing-coating-scratch-ppgi-pvdf-sheets-elevated-forming` — Protecting Pre-Painted PPGI & PVDF Coil Finishes During High-Altitude Roll Forming and Roof Handover
 
-#### Batch 16 — Ocean Freight Modes, Trailer Axle Math & Destination Assembly (5 Articles)
-- [ ] **Batch 16-1:** `40hq-container-vs-flat-rack-vs-roro-roll-forming-lift-freight` — 40HQ Container vs. Flat-Rack vs. Ro-Ro: Complete Ocean Freight Comparison for 17–32m Roll Forming Lifts
-- [ ] **Batch 16-2:** `semi-trailer-mounted-vs-rigid-8x4-truck-roll-forming-lift-gvw` — Rigid 8×4 Truck vs. Multi-Axle Flatbed Semi-Trailer Mounting for 25–31m Roll Forming Lifts (GVW & Axle Math)
-- [ ] **Batch 16-3:** `low-bed-trailer-ramp-loading-30-percent-gradeability-crawlers` — Mobilizing 20–53 t Crawler Roll Forming & Ceiling Lifts: Low-Bed Ramps, 30% Gradeability & Tie-Downs
-- [ ] **Batch 16-4:** `port-customs-packing-list-cg-drawings-roll-forming-lifts` — Importing Roll Forming Lifts & ARC-RF8 Lines: Packing Lists, CG Drawings & Port Unloading Preparation
-- [ ] **Batch 16-5:** `destination-workshop-assembly-guide-arc-t25hq-40hq-modules` — What Your Local Truck-Body Workshop Needs to Assemble ARC-T25HQ From 40HQ Containers (Cranes, Oil & Tools)
+### Day 17 (10 Articles = AM 5 + PM 5) — Mega-Project Industry Verticals & Commercial Fleet / Rental Models
+- [ ] **Day 17-AM1:** `asrs-automated-high-bay-warehouse-31m-roof-forming-lift-guide` — 28–32m AS/RS Automated High-Bay Warehouses: Roof-Level Roll Forming with ARC-T31 & ARC-C32
+- [ ] **Day 17-AM2:** `ev-battery-gigafactory-clean-industrial-hall-roof-ceiling-lifts` — EV, Battery & Semiconductor Megafactories: Fast-Track Roof Forming & Low-Emission 380V Ceiling Platforms
+- [ ] **Day 17-AM3:** `port-bulk-grain-fertilizer-shed-corrosion-roof-forming-lifts` — Port Bulk Storage & Fertilizer Sheds: Forming Continuous Corrosion-Free Metal Roofs Without End Laps
+- [ ] **Day 17-AM4:** `power-plant-turbine-hall-steel-mill-high-reach-roof-lifts` — Power Plant & Steel Mill High-Eave Cladding: Heavy-Duty 28–32m Crawler Roll Forming Lift Planning
+- [ ] **Day 17-AM5:** `shipyard-assembly-hall-high-bay-roof-and-35m-ceiling-platforms` — Shipyard & Heavy Fabrication Halls (28–36.7m): Matching ARC-C32 Roof Lifts with ARC-F35 96 m² Ceiling Decks
+- [ ] **Day 17-PM1:** `distributor-dealer-guide-importing-arclift-roll-forming-lifts` — Equipment Distributor & Rental Fleet Guide: Stocking Modular High-Altitude Roll Forming Lifts (targets GSC `where can i rent one`, `cross hire`)
+- [ ] **Day 17-PM2:** `rental-fleet-cross-hire-roi-12x8m-crawler-ceiling-platforms` — Rental Fleet & Cross-Hire Economics for 12×8m Crawler Ceiling Platforms (ARC-F20–F35) in High-Bay Construction
+- [ ] **Day 17-PM3:** `peb-contractor-roi-calculator-crane-rental-vs-owned-arclift` — PEB Roofing Contractor Payback Analysis: How Many m² of Long-Span Roof Pays Back an Elevated Forming Lift?
+- [ ] **Day 17-PM4:** `40hq-container-vs-flat-rack-vs-roro-roll-forming-lift-freight` — 40HQ Container vs. Flat-Rack vs. Ro-Ro: Complete Ocean Freight Comparison for 17–32m Roll Forming Lifts
+- [ ] **Day 17-PM5:** `how-to-write-technical-rfq-high-altitude-roll-forming-lift` — How to Write an Engineering-Grade RFQ for a High-Altitude Roll Forming Lift (Avoid Vague Quotes)
 
-#### Batch 17 — Structural Clearances, Slab Bearing & 96 m² Multi-Trade Operations (5 Articles)
-- [ ] **Batch 17-1:** `360-degree-slewing-radius-5000mm-vs-8000mm-trench-clearance` — 5,000mm vs. 8,000mm Slewing Output Radius: Clearing Perimeter Trenches, Canopies & Scaffolds at Eave Height
-- [ ] **Batch 17-2:** `indoor-concrete-slab-point-load-spreader-mats-arc-f-platforms` — Calculating Spreader Mats & Concrete Slab Protection for 25.5–53 t ARC-F 12×8m Ceiling Platforms
-- [ ] **Batch 17-3:** `main-deck-4t-vs-extension-wing-500kg-load-zone-safety-arc-f` — Load-Zone Discipline on 96 m² Reverse Ceiling Platforms: Managing 3–4 t Main Decks vs. 0.3–0.5 t Wings
-- [ ] **Batch 17-4:** `detachable-8x12m-ceiling-deck-on-arc-c25-c32-vs-dedicated-arc-f` — Detachable 8×12m Ceiling Deck on ARC-C25 / ARC-C32 vs. Dedicated ARC-F Platforms: When Each Wins
-- [ ] **Batch 17-5:** `multi-trade-hvac-sprinkler-liner-sequencing-96m2-ceiling-deck` — Coordinating Roof Liner, Fire Sprinkler, HVAC & LED Crews Simultaneously on One 12×8m Crawler Deck
-
-#### Batch 18 — Payback Modeling, Engineering RFQs, Hydraulics & EPC Submittals (5 Articles)
-- [ ] **Batch 18-1:** `peb-contractor-roi-calculator-crane-rental-vs-owned-arclift` — PEB Roofing Contractor Payback Analysis: How Many m² of Long-Span Roof Pays Back an Elevated Forming Lift?
-- [ ] **Batch 18-2:** `how-to-write-technical-rfq-high-altitude-roll-forming-lift` — How to Write an Engineering-Grade RFQ for a High-Altitude Roll Forming Lift (Avoid Vague Quotes)
-- [ ] **Batch 18-3:** `hydraulic-oil-selection-thermal-management-dual-pump-lifts` — Hydraulic Oil Viscosity, Tank Cooling & Dual-Pump Duty Cycles (2×11 kW / 2×15 kW) on Long Roofing Shifts
-- [ ] **Batch 18-4:** `komatsu-pc200-class-60t-crawler-undercarriage-care-jobsite-mud` — Maintaining 500/600mm Steel Tracks & 60 t Crawler Undercarriages on Abrasive Gravel and Monsoon Clay Sites
-- [ ] **Batch 18-5:** `epc-tender-submittal-drawings-load-charts-roll-forming-lifts` — EPC & Industrial Park Method Statements: Required Load Charts, Outrigger Drawings & Rescue Plans for Elevated Lifts
+### Day 18 (10 Articles = AM 5 + PM 5) — Heavy Mechanical, Hydraulic, Transport & EPC Site Safety Playbooks
+- [ ] **Day 18-AM1:** `low-bed-trailer-ramp-loading-30-percent-gradeability-crawlers` — Mobilizing 20–53 t Crawler Roll Forming & Ceiling Lifts: Low-Bed Ramps, 30% Gradeability & Tie-Downs
+- [ ] **Day 18-AM2:** `port-customs-packing-list-cg-drawings-roll-forming-lifts` — Importing Roll Forming Lifts & ARC-RF8 Lines: Packing Lists, CG Drawings & Port Unloading Preparation
+- [ ] **Day 18-AM3:** `hydraulic-oil-selection-thermal-management-dual-pump-lifts` — Hydraulic Oil Viscosity, Tank Cooling & Dual-Pump Duty Cycles (2×11 kW / 2×15 kW) on Long Roofing Shifts
+- [ ] **Day 18-AM4:** `komatsu-pc200-class-60t-crawler-undercarriage-care-jobsite-mud` — Maintaining 500/600mm Steel Tracks & 60 t Crawler Undercarriages on Abrasive Gravel and Monsoon Clay Sites
+- [ ] **Day 18-AM5:** `epc-tender-submittal-drawings-load-charts-roll-forming-lifts` — EPC & Industrial Park Method Statements: Required Load Charts, Outrigger Drawings & Rescue Plans for Elevated Lifts
+- [ ] **Day 18-PM1:** `emergency-lowering-tilt-alarm-overload-safety-arc-f-platforms` — Emergency Lowering, Tilt Alarms & Outrigger Interlocks on 20–35m ARC-F Large-Deck Ceiling Platforms
+- [ ] **Day 18-PM2:** `stepped-multi-level-peb-roofs-repositioning-roll-forming-lifts` — Forming Multi-Level & Stepped-Eave Industrial Roofs (5–32m Output Range): Slew & Repositioning Strategy
+- [ ] **Day 18-PM3:** `occupied-factory-re-roofing-overcladding-elevated-roll-forming` — Re-Roofing & Over-Cladding Occupied Factories Without Halting Production: Eave-Height Roll Forming Plan
+- [ ] **Day 18-PM4:** `convention-center-exhibition-hall-long-span-truss-arc-f31-f35` — Convention Center & Exhibition Hall Mega-Trusses: Replacing Full-Hall Birdcage Scaffolds with ARC-F31 / F35
+- [ ] **Day 18-PM5:** `data-center-hyperscale-hall-fast-track-roof-and-mep-platforms` — Hyperscale Data Center Shell & Overhead MEP Fit-Out: Pairing Roof-Level Roll Forming with 380V Ceiling Decks

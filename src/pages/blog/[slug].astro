@@ -15,15 +15,63 @@ export async function getStaticPaths() {
     }));
 }
 
+function stripMarkdown(md: string): string {
+  return md
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\*([^*]+)\*/g, '$1')
+    .replace(/^>\s*/gm, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function extractFaqs(markdown: string): { question: string; answer: string }[] {
+  const faqSectionMatch = markdown.match(/^##\s+(?:Frequently Asked Questions|FAQs?)\b[^\n]*\n([\s\S]*)$/im);
+  const scope = faqSectionMatch ? faqSectionMatch[1] : '';
+  if (!scope) return [];
+  const nextH2 = scope.search(/^##\s+/m);
+  const faqBody = nextH2 >= 0 ? scope.slice(0, nextH2) : scope;
+  const items: { question: string; answer: string }[] = [];
+  const matches = [...faqBody.matchAll(/^###\s+(.+?\?)\s*\r?\n([\s\S]*?)(?=^###\s+|\Z)/gm)];
+  for (const block of faqBody.split(/^###\s+/m).slice(1)) {
+    const nl = block.indexOf('\n');
+    if (nl < 0) continue;
+    const rawQ = block.slice(0, nl).trim();
+    if (!rawQ.endsWith('?')) continue;
+    const rawA = block
+      .slice(nl + 1)
+      .split(/\r?\n/)
+      .filter(line => !/^\*Note:/i.test(line.trim()))
+      .join(' ');
+    const question = stripMarkdown(rawQ);
+    const answer = stripMarkdown(rawA);
+    if (question.length >= 10 && answer.length >= 20) {
+      items.push({ question, answer });
+    }
+  }
+  void matches;
+  return items;
+}
+
 const { post } = Astro.props;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
 const wordCount = (post.body.match(/[A-Za-z0-9]+(?:[-'][A-Za-z0-9]+)*/g) ?? []).length;
 const readTime = Math.max(1, Math.ceil(wordCount / 200));
 const allPosts = (await getCollection('blog')).filter(p => !p.data.draft && !p.data.noindex);
-const relatedGuides = getRelatedGuides(post.id, allPosts);
-const guideTopic = getGuideTopic(post.id)?.name;
 const slug = post.id.replace(/\.md$/, '');
-const isBuyerGuide = Boolean(buyerCohortForSlug(slug)) || REVISED_BUYER_ARTICLE_SLUGS.includes(slug);
+const relatedGuides = getRelatedGuides(slug, allPosts);
+const guideTopic = getGuideTopic(slug)?.name;
+const isBuyerGuide =
+  Boolean(buyerCohortForSlug(slug)) ||
+  REVISED_BUYER_ARTICLE_SLUGS.includes(slug) ||
+  post.data.author === 'ARCLIFT Engineering Team' ||
+  !post.data.noindex;
+const tocItems = headings
+  .filter(h => h.depth === 2 && h.slug && h.text)
+  .map(h => ({ slug: h.slug, text: h.text }));
+const faqSchemaItems = !post.data.noindex ? extractFaqs(post.body) : [];
 ---
 
 <BlogLayout
@@ -41,6 +89,8 @@ const isBuyerGuide = Boolean(buyerCohortForSlug(slug)) || REVISED_BUYER_ARTICLE_
   guideTopic={guideTopic}
   isBuyerGuide={isBuyerGuide}
   noindex={post.data.noindex}
+  tocItems={tocItems}
+  faqSchemaItems={faqSchemaItems}
 >
   <Content />
 </BlogLayout>

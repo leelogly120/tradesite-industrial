@@ -1,6 +1,14 @@
 type GuidePost = {
   id: string;
-  data: { title: string; description: string; draft?: boolean };
+  data: {
+    title: string;
+    description: string;
+    draft?: boolean;
+    tags?: string[];
+    author?: string;
+    date?: Date;
+    updated?: Date;
+  };
 };
 
 export type GuideLink = { href: string; title: string; description: string };
@@ -628,45 +636,107 @@ export const STARTER_GUIDES = [
 
 const PRODUCT_GUIDES: Record<string, readonly string[]> = {
   'crawler-roll-forming-lifts': [
-    'roof-level-roll-forming-long-panels',
+    'arc-t25hq-vs-arc-c25-25m-roll-forming-lift-comparison',
+    'high-reach-31m-32m-roll-forming-lift-arc-t31-vs-arc-c32',
+    'auxiliary-5t-coil-crane-on-crawler-roll-forming-lift-guide',
+    'crawler-roll-forming-lift-narrow-2280mm-container-export-spec',
+    'hydraulic-outrigger-ground-bearing-checklist-roll-forming-lifts',
     'crawler-vs-truck-mounted-roll-forming-system',
-    'crawler-roll-forming-lift-access-route-survey',
-    'crawler-roll-forming-lift-ground-support-review',
-    'high-altitude-roll-forming-lift-rfq-data',
   ],
   'truck-mounted-roll-forming-lifts': [
+    'how-to-export-25m-roll-forming-lift-40hq-container-local-truck',
+    'arc-t25hq-vs-arc-c25-25m-roll-forming-lift-comparison',
+    'arc-t18-vs-arc-c17-18m-peb-warehouse-roll-forming-lift',
+    'australia-nz-local-truck-chassis-roll-forming-lift-export-guide',
     'truck-mounted-roll-forming-chassis-interface-review',
     '40hq-shipping-truck-mounted-roll-forming-lift',
-    'truck-mounted-roll-forming-payload-allocation-review',
-    'roll-forming-lift-technical-document-package',
   ],
   'crawler-ceiling-platforms': [
-    'crawler-under-ceiling-platform-buyers-guide',
-    'indoor-aerial-platform-ground-pressure-guide',
-    'large-crawler-work-platform-building-entry-survey',
-    'aerial-platform-worker-tool-material-load-planning',
+    'arc-f-series-12x8m-crawler-ceiling-platform-selection-guide',
+    'reverse-ceiling-platform-vs-scaffolding-stadium-airport-roi',
+    'cold-storage-warehouse-roof-and-ceiling-platform-package',
+    'aircraft-hangar-30m-35m-roof-forming-and-ceiling-access',
+    'ceiling-platform-overhead-clearance-survey',
+    'warehouse-ceiling-access-platform-planning',
   ],
   'roll-forming-machines': [
+    'standing-seam-760-820-470-roof-panel-elevated-forming-guide',
+    'bundled-arc-rf8-roll-forming-line-vs-existing-former-mounting',
+    'standing-seam-roof-panel-roll-former-lift-sizing-8t-vs-15t',
+    'industrial-voltage-380v-415v-440v-480v-roll-forming-lift-power',
     'roll-forming-line-specification-long-span-roof-panels',
-    'roof-panel-profile-material-tooling-data',
-    'coil-handling-roll-forming-line-feeding-plan',
-    'roll-forming-line-fat-sat-acceptance-checklist',
   ],
 };
 
+function cleanId(id: string): string {
+  return id.replace(/\.md$/, '');
+}
+
+const KEY_TOKENS = [
+  '40hq', 'crawler', 'truck', '8x4', 'ceiling', '12x8m', '96m2', 'standing-seam',
+  '760', '820', '470', '840', '900', 'rf8', '25m', '31m', '32m', '18m', '15t', '8t',
+  'crane', 'outrigger', 'voltage', '415v', '440v', '480v', 'airport', 'hangar',
+  'stadium', 'warehouse', 'cold-storage', 'container', 'spider', 'mast', 'suspended',
+];
+
 export function getGuideLinks(slugs: readonly string[], posts: readonly GuidePost[]): GuideLink[] {
   return [...new Set(slugs)].flatMap(slug => {
-    const post = posts.find(candidate => candidate.id === slug && !candidate.data.draft);
-    return post ? [{ href: `/blog/${post.id}/`, title: post.data.title, description: post.data.description }] : [];
+    const post = posts.find(candidate => cleanId(candidate.id) === slug && !candidate.data.draft);
+    return post ? [{ href: `/blog/${cleanId(post.id)}/`, title: post.data.title, description: post.data.description }] : [];
   });
 }
 
 export function getGuideTopic(slug: string) {
-  return GUIDE_TOPICS.find(topic => (topic.slugs as readonly string[]).includes(slug));
+  const clean = cleanId(slug);
+  return GUIDE_TOPICS.find(topic => (topic.slugs as readonly string[]).includes(clean));
 }
 
-export function getRelatedGuides(slug: string, posts: readonly GuidePost[]): GuideLink[] {
-  return getGuideLinks((getGuideTopic(slug)?.slugs ?? []).filter(id => id !== slug), posts);
+export function getRelatedGuides(slug: string, posts: readonly GuidePost[], limit = 6): GuideLink[] {
+  const clean = cleanId(slug);
+  const topicSlugs = (getGuideTopic(clean)?.slugs ?? []).filter(id => id !== clean);
+  const topicLinks = getGuideLinks(topicSlugs, posts);
+
+  const current = posts.find(p => cleanId(p.id) === clean);
+  const curTags = new Set((current?.data.tags ?? []).map(t => t.toLowerCase()));
+  const curText = `${clean} ${current?.data.title ?? ''}`.toLowerCase();
+  const curTokens = KEY_TOKENS.filter(tok => curText.includes(tok));
+
+  const scored = posts
+    .filter(p => !p.data.draft && cleanId(p.id) !== clean)
+    .map(p => {
+      const pid = cleanId(p.id);
+      let score = 0;
+      for (const t of p.data.tags ?? []) {
+        if (curTags.has(t.toLowerCase())) score += 4;
+      }
+      const pText = `${pid} ${p.data.title}`.toLowerCase();
+      for (const tok of curTokens) {
+        if (pText.includes(tok)) score += 2;
+      }
+      if (p.data.author === 'ARCLIFT Engineering Team') score += 3;
+      const ts = p.data.updated?.getTime() ?? p.data.date?.getTime() ?? 0;
+      return { post: p, pid, score, ts };
+    })
+    .filter(x => x.score > 0)
+    .sort((a, b) => b.score - a.score || b.ts - a.ts);
+
+  const seen = new Set(topicLinks.slice(0, 3).map(l => l.href));
+  const combined: GuideLink[] = [...topicLinks.slice(0, 3)];
+  for (const item of scored) {
+    const href = `/blog/${item.pid}/`;
+    if (seen.has(href)) continue;
+    seen.add(href);
+    combined.push({ href, title: item.post.data.title, description: item.post.data.description });
+    if (combined.length >= limit) break;
+  }
+  for (const extra of topicLinks.slice(3)) {
+    if (combined.length >= limit) break;
+    if (!seen.has(extra.href)) {
+      seen.add(extra.href);
+      combined.push(extra);
+    }
+  }
+  return combined.slice(0, limit);
 }
 
 export function getProductGuides(familyId: string, posts: readonly GuidePost[]): GuideLink[] {

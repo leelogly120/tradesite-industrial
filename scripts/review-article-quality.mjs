@@ -29,6 +29,8 @@ const validProductSlugs = new Set(
     .map((f) => f.replace(/\.md$/, '')),
 );
 
+const validAppSlugs = new Set(['airport', 'stadium', 'warehouse']);
+
 const validCaseSlugs = new Set(
   fs.existsSync(CASES_DIR)
     ? fs
@@ -77,7 +79,7 @@ function checkArticle(relOrAbsPath, allBlogFiles) {
 
   const raw = fs.readFileSync(fullPath, 'utf-8');
   const { fm, body } = parseFrontmatter(raw);
-  const isStrict2026Dec15Plus = (fm.date || '') >= '2026-12-15';
+  const isStrict2026Dec15Plus = (fm.updated || fm.date || '') >= '2026-12-15';
 
   // 1. Frontmatter completeness & SEO bounds
   if (!fm.title || fm.title.length < 30 || fm.title.length > 90) {
@@ -168,7 +170,14 @@ function checkArticle(relOrAbsPath, allBlogFiles) {
     }
   }
 
-  const conversionTargets = ['/contact/', '/tools/lift-selector/', '/catalog/', '/compare/', '/cases/'];
+  const appLinks = [...body.matchAll(/\]\(\/applications\/([a-z0-9-]+)\/\)/g)].map((m) => m[1]);
+  for (const aSlug of new Set(appLinks)) {
+    if (!validAppSlugs.has(aSlug)) {
+      errors.push(`Broken application link slug: /applications/${aSlug}/`);
+    }
+  }
+
+  const conversionTargets = ['/contact/', '/tools/lift-selector/', '/catalog/', '/compare/', '/cases/', '/applications/'];
   const matchedHubs = conversionTargets.filter((t) => body.includes(`(${t}`));
   const minHubs = isStrict2026Dec15Plus ? 3 : 2;
   if (matchedHubs.length < minHubs) {
