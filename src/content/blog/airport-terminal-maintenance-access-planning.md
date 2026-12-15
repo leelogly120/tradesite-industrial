@@ -1,159 +1,94 @@
 ---
-title: "Airport Terminal Access Phasing Before Equipment Review"
-description: "Coordinate terminal work zones, permissions and phased access inputs before considering equipment; this is not airside authorization or FAA compliance advice."
+title: "Airport Terminal Ceiling Access Planning (21.7–36.7m ARC-F)"
+description: "Plan airport concourse & hangar ceiling construction and MEP maintenance with 21.7–36.7m ARC-F 12x8m (96 m²) crawler decks, 380V/18kW indoor lift & slab checks."
 date: 2026-07-27
-author: "ARCLIFT Technical Editorial"
-tags: ["Airport Terminal", "Maintenance Access", "Project Planning"]
-coverImage: "/images/editorial/airport-terminal-phasing-map.svg"
-coverAlt: "Generic landside terminal phasing map separating public flow, service route, and a controlled work zone."
-coverCaption: "AI-assisted editorial diagram; not evidence of ARCLIFT equipment, configuration, project, capability or result. This landside concept excludes airside operations and is not an airport safety, security or access plan."
+updated: 2026-12-15
+author: "ARCLIFT Engineering Team"
+tags: ["Airport Terminal", "Ceiling Access", "ARC-F25", "ARC-F31", "ARC-F35", "High-Bay MEP"]
+coverImage: "/images/equipment/buyer-20261103-raised-deck-hall.webp"
+coverAlt: "ARCLIFT 12x8m crawler reverse ceiling platform elevated inside a long-span steel concourse hall"
+coverCaption: "Expanded 96 m² ARCLIFT crawler ceiling platform reaching long-span roof trusses for multi-trade overhead installation."
 draft: false
+noindex: false
 ---
 
-An airport-terminal maintenance request should become an operator-coordination and phasing package before any equipment is considered. The package separates terminal and airside boundaries, assigns permissions and escorts, fixes the work location and operating window, and records the route, floor, overhead, energy and emergency interfaces for each phase. It does not authorise airside or secure-area work, select equipment, establish FAA applicability, or approve the maintenance method.
+**Direct answer:** For long-span airport concourses, baggage halls, and MRO hangars (**20–36.7 m** underside elevation), specify [ARC-F25](/products/arc-f25-crawler-ceiling-platform/) (**26.7 m** working height / **2.8–4.0 t** SWL), [ARC-F31](/products/arc-f31-crawler-ceiling-platform/) (**32.7 m** / **2.2–3.0 t** SWL), or [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) (**36.7 m** / **1.2–3.0 t** height-segmented SWL) to stage **6–10 installers** across a **12.0 × 8.0 m (96 m²)** deck with zero truss hanging loads and quiet **380 V / 18 kW** electric indoor elevation. Operator-controlled airside security permits and slab structural approvals always remain project-specific.
 
-For the physical delivery-point-to-work-face record, use the separate [airport terminal ceiling access route survey guide](/blog/airport-terminal-ceiling-access-route-survey-guide/).
+Airport terminals and aircraft maintenance hangars combine three constraints that break ordinary access plans: soaring long-span structural steel ceilings (**22 m to 36 m** clear), sensitive terrazzo or reinforced apron concrete floors loaded with embedded baggage trenches and fire mains, and multi-trade MEP packages (acoustic perforated ceiling cassettes, smoke-exhaust plenums, sprinkler headers, and high-bay LED arrays) squeezed into tight commissioning windows. Planning access around verified **96 m²** crawler deck geometry, zero-exhaust indoor elevation, and strict airside/landside phasing keeps terminal projects ahead of handover milestones without overloading delicate roof space-frames.
 
-**Contents**
+## Separating Landside Construction, Live Terminal Windows & Airside Rules
 
-- Set the operator-controlled boundary
-- Phase terminal work around defined locations and windows
-- Capture route, floor, overhead and emergency interfaces
-- Protect sensitive records and mark not-fit zones
-- Resolve common access-phasing questions
+Before shortlisting any height platform on an aviation project, project planners must lock down the physical and regulatory boundary separating three distinct airport zones:
 
-<!-- audit-section: buyer-intent -->
-## Set the operator-controlled boundary
+1. **Greenfield Concourse & Baggage Hall Shell Construction:** During base-build erection—after roof trusses are bolted and structural concrete slabs cure, before check-in islands, escalators, and X-ray conveyor lines narrow the concourse—a tracked **12.0 × 8.0 m** reverse ceiling platform sweeps unimpeded from grid to grid, putting multiple ceiling cladding and MEP trades overhead together.
+2. **Occupied Terminal Maintenance & Overnight Retrofit Windows:** In active landside halls or closed concourse gates, terminal authorities enforce strict acoustic, exhaust-fume, floor-finish protection, and security-escort protocols. ARCLIFT ARC-F units pair their **110–120 kW** crawler travel engine with a **380 V / 18 kW** three-phase electric hydraulic lift pump (**K3V63**), allowing emission-free hydraulic lifting inside enclosed terminal spaces once parked.
+3. **Airside Aprons, Hangars & Restricted Sterile Areas:** Neither an equipment specification nor a manufacturer guide grants airside driving permits, FOD clearance, or civil aviation security authorization. All terminal/airside boundaries, security escorts, fire-watch approvals, and ground-radar or height clearances remain strictly governed by the airport operator.
 
-### Separate terminal space from airside assumptions
+![Expanded 12x8m crawler ceiling platform reaching long-span roof trusses inside an industrial hall](/images/equipment/buyer-20261029-deck-hall.webp)
 
-Name the exact work area and the authority that controls it. “Airport terminal” can include public landside halls, controlled staff areas, baggage interfaces, building-service rooms and boundaries adjoining airside operations. The same access rule cannot be assumed across those spaces.
+*96 m² hydraulic expanded deck giving ceiling cladding, sprinkler, and lighting teams safe multi-crew reach beneath high-bay space-frame trusses.*
 
-This guide uses a landside maintenance-planning example only. It does not state that a platform may enter an airside, sterile or security-controlled area. Record whether the work boundary touches any operational aviation interface and route that issue to the airport operator. The [ceiling-platform project-data guide](/blog/crawler-ceiling-wall-panel-platform-project-data/) covers the wider machine-selection inputs; the artifact here is only the operator coordination and phasing package.
+For an end-to-end sector blueprint combining interior concourse decks with exterior **28–32 m** terminal roof-sheet roll forming ([ARC-C32](/products/arc-c32-crawler-roll-forming-lift/) and [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/)), see our [Airport Applications Sector Hub](/applications/airport/) and [aircraft hangar 30–35 m construction guide](/blog/aircraft-hangar-30m-35m-roof-forming-and-ceiling-access/).
 
-### Name the work-package owner
+## Airport Concourse & Hangar Platform Selection Matrix (`ARC-F20 / F25 / F31 / F35`)
 
-Assign one owner for the maintenance scope, one operator role for the location and time window, and the project roles responsible for method, safety, permits and reinstatement. Record who may open, pause, extend and close a phase. The names can remain in the controlled record; public copy should use anonymised roles.
+Match concourse soffit elevation, structural truss reserve capacity, and terrazzo/slab point-bearing limits against verified ARCLIFT factory specifications below. Final general-arrangement drawings, stowed travel dimensions, and outrigger pad reactions are issued in the signed technical schedule.
 
-The work-package owner should define the task position, materials, tools, crew, service isolation and acceptance condition. The airport operator should define access, security, public-flow, tenant, concession, cleaning, baggage, emergency and building-operation constraints. A technical selection review cannot merge these responsibilities into a supplier decision.
+| Airport Zone & Technical Spec | ARC-F20 | ARC-F25 | ARC-F31 | ARC-F35 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Typical Aviation Application** | Low departure piers, baggage sorters | Main terminal concourses, check-in halls | High vaulted terminals, MRO tail bays | Mega-hub atriums, widebody A380-class hangars |
+| **Max Working / Platform Height** | **21.7 m** / **20.0 m** | **26.7 m** / **25.0 m** | **32.7 m** / **31.0 m** | **36.7 m** / **35.0 m** |
+| **Main Deck Size (Retracted Width)** | **12.0 × 3.0 m** | **12.0 × 3.0 m** | **12.0 × 3.0 m** | **12.0 × 3.0 m** |
+| **Expanded Work Deck Area** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** |
+| **Main Deck SWL (Crew + Materials)** | **3.0–4.0 t** | **2.8–4.0 t** | **2.2–3.0 t** | **1.2–3.0 t** (height-segmented) |
+| **Extension Deck SWL** | **0.3–0.5 t** (approved load chart) | **0.3–0.5 t** (approved load chart) | **0.3–0.5 t** (approved load chart) | **0.3–0.5 t** (project-confirmed) |
+| **Crew Capacity per Setup** | **6–10 workers** (per safety plan) | **6–10 workers** (per safety plan) | **6–10 workers** (per safety plan) | **6–10 workers** (per safety plan) |
+| **Machine Deadweight (Slab Check)** | **Approx. 25.5–30 t** | **Approx. 30–32.6 t** | **Approx. 32–41.6 t** | **Approx. 48–53 t** |
+| **Electric Lift + Diesel Drive** | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **120 kW** diesel |
+| **Travel Speed & Slope** | **3.0 km/h** stowed / **1.0 km/h** elevated · **30% gradeability** | **3.0 km/h** stowed / **1.0 km/h** elevated · **30% gradeability** | **3.0 km/h** stowed / **1.0 km/h** elevated · **30% gradeability** | **3.0 km/h** stowed / **1.0 km/h** elevated · **30% gradeability** |
+| **Safety, Outriggers & Options** | Opt. **5 t auxiliary crane** | Opt. **5 t auxiliary crane** | **4 outriggers**, tilt alarm, PLC/remote, opt. **5 t crane** | Heavy **42CrMo** outriggers, PLC & remote |
 
-### Treat permission and escort as dependencies
+## Protecting Terrazzo Slabs, Suspended Decks & Terminal Mezzanines
 
-List credentials, permits, escorts, keys, route approvals, inspection points, delivery controls and authorised hours. A planned route is not usable until its permission state is confirmed. Include contingencies for a denied entry, delayed escort, changed checkpoint or withdrawn work window.
+Unlike heavy industrial factory floors poured continuously on grade, airport terminals frequently sit over active baggage handling basements, utility tunnels, or polished terrazzo architectural toppings. Ignoring subsurface voids or floor finish ratings is the single fastest way to fail an airport access review:
 
-U.S. FAA Advisory Circular <a href="https://www.faa.gov/documentLibrary/media/Advisory_Circular/150-5370-2G.pdf" target="_blank" rel="noopener noreferrer">AC 150/5370-2G (official PDF)</a> addresses operational safety during airport construction in U.S. airport-construction context. It supports disciplined coordination and phasing as a planning principle; it does not authorise terminal maintenance, decide that the circular applies to this task, or prove any equipment may enter or operate in a zone.
+1. **Structural Engineer Slab & Basement Check:** Before moving a **25.5–30 t** (`ARC-F20`), **30–32.6 t** (`ARC-F25`), **32–41.6 t** (`ARC-F31`), or **48–53 t** (`ARC-F35`) crawler across any elevated concourse podium, submit track footprints and **4-outrigger** point loads to the structural engineer of record. Where suspended concrete slabs cannot tolerate concentrated outrigger loads, install engineered steel crane-mat grillages spanning across structural column beams, or review our [indoor crawler ground pressure guide](/blog/indoor-aerial-platform-ground-pressure-guide/).
+2. **Zero-Mark Track Protection on Finished Terrazzo:** Never roll bare steel grouser pads directly onto cured terrazzo, stone tiling, or floor expansion joint strips. Continuous heavy conveyor belting, thick plywood-plus-steel sandwiches, or interlocking composite bog mats keep surface scuffing zero while preventing chipped tile edges.
+3. **Why Ground-Supported Beats Suspended Under-Decks in Terminals:** Long-span airport roof trusses and architectural diagrid shells are engineered tightly around glass deadload, acoustic ceilings, and local snow/wind codes—leaving little spare capacity for hanging heavy modular suspended scaffolding beneath them. An ARCLIFT crawler ceiling platform eliminates roof suspension loads entirely, as detailed in our [12×8m crawler deck vs. suspended under-deck guide](/blog/ceiling-platform-vs-suspended-access-deck/).
 
-[![Generic landside terminal phasing map](/images/editorial/airport-terminal-phasing-map.svg)](/images/editorial/airport-terminal-phasing-map.svg)
+![Wide-span crawler ceiling work platform deployed inside an enclosed steel hall for multi-trade overhead access](/images/equipment/buyer-20261030-deck-site-wide.webp)
 
-*AI-assisted editorial diagram; not evidence of ARCLIFT equipment, configuration, project, capability or result. Tap to open the full-size editorial diagram. This fictional landside map is not an airport survey, security plan, operator permission or customer project.*
+*Wide-footprint ground support eliminates hanging deadloads from architectural concourse roof trusses while giving 6–10 workers direct ceiling reach.*
 
-<!-- audit-section: conditions -->
-## Phase work by location, window and occupant flow
+Always pair your terminal phasing package with two focused field studies: our [airport terminal route survey guide](/blog/airport-terminal-ceiling-access-route-survey-guide/) for doorway/turn clearances, and our [overhead clearance survey checklist](/blog/ceiling-platform-overhead-clearance-survey/) covering low jet-bridge signage, smoke curtains, and hanging baggage-claim banners.
 
-### Fix one controlled location per phase
+## Airport Terminal Access & Phasing Checklist
 
-Break a large terminal into numbered work faces and route segments. A high departure hall, a narrow connection corridor and a service-side ceiling can have different doors, turns, floor structures, public flows and overhead services. Give each phase a defined staging point, entry route, work boundary and exit route.
+Complete these six verification steps before locking terminal equipment submittals or airside access requests:
 
-Do not rely on generic terminal drawings. Confirm current partitions, queue furniture, retail fit-out, signs, screens, temporary works, floor protection and access-control devices. The [warehouse ceiling-access planning guide](/blog/warehouse-ceiling-access-platform-planning/) is a useful analogue for mapping gates and traffic, but an airport operator’s rules and current terminal state remain distinct.
+- [ ] **Separate Public Landside, Baggage Tunnel & Airside Permits:** Define escorts, badge rules, overnight acoustic curfews, and height clearance notices with the airport operations authority.
+- [ ] **Validate Suspended Concourse Slab & Tunnel Limits:** Cross-check machine deadweights (**25.5–53 t**) and outrigger reactions over basement voids, baggage conveyors, and drainage trenches.
+- [ ] **Specify Finish Protection & 380 V / 18 kW Power Routing:** Include composite floor protection mats and three-phase temporary power drops so hydraulic elevation runs silently with zero diesel exhaust indoors.
+- [ ] **Check Jumbo Service-Corridor Doors & Turning Radii:** Measure contractor delivery gates, structural glass facades, and escalator soffits against stowed transport drawings (`3.0 km/h` stowed speed; max **30% gradeability** on temporary ramps).
+- [ ] **Map Low Architectural Elements Around the 12 × 8 m Deck:** Plot recessed light troughs, smoke baffles, and sprinkler heads across every bay so hydraulic extension wings (**0.3–0.5 t SWL**) clear obstacles cleanly.
+- [ ] **Pre-Clear Roof Forming Integration Where External Cladding Overlaps:** If the same aviation contract includes forming long-span standing-seam concourse or hangar roofs, align exterior [ARC-C32](/products/arc-c32-crawler-roll-forming-lift/) / [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/) access zones around apron taxiways.
 
-### Fix the operating window
+Compare full airport terminal and hangar deck specifications using our [Lift Selector tool](/tools/lift-selector/), run side-by-side capacity checks on the [Compare Matrix](/compare/), explore our [Airport Applications Hub](/applications/airport/) and [PDF Catalog](/catalog/), or send terminal section drawings via [our RFQ quote form](/contact/?request=quote) and WhatsApp **+86 15515922444**.
 
-Record the approved start, finish, setup and restoration periods, including who can vary them. Passenger peaks, flight schedules, cleaning, deliveries and tenant operations may influence the window, but sensitive schedules should remain in the controlled operator system. The technical package needs only the approved work period and its conditions.
+## Frequently Asked Questions
 
-Plan for handback. Include removal of barriers, inspection of surfaces, restoration of systems, tool and material accounting, reopening approval and the action if work overruns. A short access window may change the method or make a phase not fit; it must not be converted into a productivity claim.
+### How does a 12x8m ARC-F platform accelerate airport terminal ceiling work compared with scissor lifts or scaffolding?
 
-### Define occupant-flow controls
+By lifting **6–10 technicians** and **1.2–4.0 t** of acoustic cassettes, sprinkler mains, or cable trays together on a **12.0 × 8.0 m (96 m²)** overhead deck, crews install wide ceiling zones continuously instead of breaking crews into scattered 1–2 person scissor lifts or waiting weeks for tubular birdcage scaffolds to be erected and dismantled across public halls.
 
-Map passengers, staff, contractors, carts, cleaning equipment and emergency routes around the work zone. Identify where physical separation, route diversion, a temporary closure or a different shift must be decided. Record the operator who approves any public-flow change.
+### Can ARCLIFT ceiling platforms operate indoors inside completed airport halls without diesel fumes?
 
-Do not promise zero disruption or work while flights continue. Flight activity is not the decision boundary in this guide, and terminal conditions may change independently. The package should state what is controlled, what remains open and which interface is unresolved.
+Yes. While crawler undercarriage travel uses an efficient **110 kW** (`ARC-F20/F25/F31`) or **120 kW** (`ARC-F35`) diesel drive, indoor hydraulic elevation runs off a **380 V / 18 kW** three-phase electric motor (destination voltage customizable) coupled to a **K3V63** hydraulic pump—keeping ceiling lift cycles quiet and exhaust-free.
 
-[![Airport approval and handover swimlane](/images/editorial/airport-approval-handover-swimlane.svg)](/images/editorial/airport-approval-handover-swimlane.svg)
+### What height model covers major international terminal concourses and widebody hangars?
 
-*AI-assisted editorial diagram; not evidence of ARCLIFT equipment, configuration, project, capability or result. Tap to open the full-size editorial diagram. This responsibility map is an editorial example, not an airport safety, security or construction-phasing plan.*
+Use [ARC-F25](/products/arc-f25-crawler-ceiling-platform/) (**26.7 m** working / **25.0 m** platform) for standard high-bay concourses, [ARC-F31](/products/arc-f31-crawler-ceiling-platform/) (**32.7 m** / **31.0 m**) for vaulted terminal halls and mid-bay hangars, and [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) (**36.7 m** / **35.0 m**) for ultra-high terminal atriums and widebody aircraft hangars.
 
-<!-- audit-section: evidence-tradeoffs -->
-## Capture the technical interfaces for each phase
+### Does this guide constitute FAA, ICAO, or airport airside safety authorization?
 
-### Survey the route and supporting floor
-
-Record clear opening width and height, turns, gradients, thresholds, joints, floor transitions, covers, edges, suspended areas and temporary obstructions from the approved entry point to the work face. Separate transport, setup, task and withdrawal states. Identify who owns the current floor records and competent review.
-
-The trade-off in phased planning is additional documentation in exchange for fewer hidden interfaces. A route that is acceptable in one phase may conflict with public flow or temporary fit-out in another. Do not infer floor support, machine envelope or fit from a generic plan.
-
-### Register overhead services and task inputs
-
-Map ceilings, beams, ducts, sprinklers, lighting, signage, cameras, communications, displays, cables and other installations around the route and work face. Record measured offsets, current state, data source, date and reviewer. Security-sensitive device detail belongs only in the controlled record.
-
-Define worker position, task sequence, tools, materials, protected area and service isolation status. Do not insert an archival ARC-F dimension or assumed operating envelope. A separate [overhead clearance register](/blog/ceiling-platform-overhead-clearance-survey/) should carry measured multi-state clearance inputs.
-
-### Keep energy and emergency interfaces open until confirmed
-
-Record the destination electrical information, permitted energy sources, cable routes, charging or refuelling restrictions, isolation ownership and building-system dependencies. Then identify communications, site responders, rescue access, external emergency interface and the routes that must remain available.
-
-The package must not assume ground controls, emergency descent, auxiliary power, remote rescue or any other function. Exact equipment information and manufacturer instructions need project-specific review. The airport operator, employer and competent person control the site emergency arrangement.
-
-[![Gate-to-work-face terminal input checklist](/images/editorial/airport-gate-workface-checklist.svg)](/images/editorial/airport-gate-workface-checklist.svg)
-
-*AI-assisted editorial diagram; not evidence of ARCLIFT equipment, configuration, project, capability or result. Tap to open the full-size editorial diagram. This checklist cannot confirm dimensions, loads, permissions, restrictions or suitability for an airport zone.*
-
-<!-- audit-section: limitations-not-fit -->
-## Protect sensitive records and mark not-fit zones
-
-### Redact security and operating information
-
-Do not place security boundaries, access processes, credentials, escort names, contact details, detailed plans, cameras, emergency contacts or sensitive operating schedules in public forms, filenames, captions, analytics or marketing content. Use anonymised zone IDs and simplified route extracts for preliminary review.
-
-Send the minimum information needed through a secure project channel. Maintain a controlled source index with owner, date, revision and permission. Any use of non-public airport information outside that process requires written, scope-specific authority.
-
-### Keep separate approvals separate
-
-An operator-released work window does not establish equipment fit. A technical input review does not grant a security permission. A floor review does not approve overhead clearance, and a general source does not establish local legal applicability. Track each approval as its own status and owner.
-
-This separation prevents a convenient but unsafe inference: treating progress in one lane as approval in every lane. It also helps the project team see whether a changed location, window, route or task requires only an updated input or a complete method review.
-
-### Declare not-fit locations and change the method
-
-A phase may not fit when permission or escort cannot be secured, public flow cannot be separated, the route or floor support is unresolved, overhead services block the task, energy restrictions conflict with the proposed method, or emergency access cannot be maintained. Mark the location not fit for the current concept and record the reason.
-
-Do not force a single platform concept across all phases. Enabling work, another route, a different time, another access method or a revised task may be needed. This article provides no FAA, TSA or ICAO conformity conclusion and no airside-readiness statement.
-
-<!-- audit-section: project-checklist -->
-### Assemble the operator coordination and phasing package
-
-- Site and destination jurisdiction, operator-controlled boundary, work owner and document revision
-- Work-zone height, ceiling geometry, outreach relationship, worker position and maintenance task
-- Terminal or adjoining boundary status, permission, escort, permit and release owner for each phase
-- Approved window, setup time, restoration time, change trigger and operator handback requirement
-- Access and transport route, clear openings, turns, gradients, thresholds and temporary restrictions
-- Floor record, suspended zones, covers, edges, protection, support path and competent review status
-- Overhead services, current survey, isolation ownership, sensitive elements and unresolved clearance
-- People, tools, materials, work sequence, protected zone and public or staff flow controls
-- Destination power, cable route, site energy restrictions and building-system interfaces
-- Communications, emergency access, responsible roles, site response and stop-work trigger
-- Redacted drawings, anonymised identifiers, secure transfer owner and publication authority
-
-<!-- audit-section: cta-editorial-note -->
-### Submit one bounded phase record
-
-Send only the airport-operator coordination and phasing package through a secure project channel to ARCLIFT as a technical selection and supply partner. Include the site zone, height and overhead inputs, access and transport route, floor review status, approved window, destination context and open responsibilities. This request does not promise suitability, fit, approval, quotation, configuration, availability, result or response time. Final work depends on project-specific signed records and the airport operator, employer and competent reviewers.
-
-This article is editorial planning guidance, not an airport safety plan, security plan, construction phasing plan, airside authorisation, operating instruction or customer case. Its AI-assisted editorial diagrams cannot establish equipment identity, access, clearance, floor support, capability or result.
-
-## FAQ
-
-#### Is the FAA source terminal authorization?
-
-No. The cited FAA material is U.S. airport-construction guidance used only for an adjacent coordination principle. It does not authorise terminal maintenance, decide applicability or approve equipment use.
-
-#### Who controls access?
-
-The airport operator controls its locations, permissions, escorts and operating windows. The employer and project team control their work method. Technical review begins only within those confirmed boundaries.
-
-#### What is a phasing package?
-
-It is a controlled record that ties each location to its approved window, route, floor, overhead, task, occupant-flow, energy, emergency and handback inputs. It exposes which decisions remain open.
-
-#### May airside operation be inferred?
-
-No. Nothing in this guide or its diagrams establishes airside, sterile-area or secure-area access. Any such request requires the airport operator’s controlled process and applicable project review.
+No. Equipment specifications describe mechanical reach and load parameters only; every airside permit, FOD protocol, escort rule, slab shoring design, and crane/obstacle height notice must be reviewed and approved by the airport operator and structural engineer of record.

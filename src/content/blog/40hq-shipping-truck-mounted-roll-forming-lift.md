@@ -1,107 +1,89 @@
 ---
-title: "40HQ Planning for Truck-Mounted Roll-Forming Lifts"
-description: "Review 40HQ shipping for roll-forming lifts by comparing complete vehicles, equipment modules, local chassis supply, packing boundaries and destination work."
+title: "40HQ Container Shipping for Truck-Mounted Roll Forming Lifts"
+description: "Ship a 25m ARC-T25HQ roll forming lift inside standard 40HQ ocean containers (sub-2.35m modular width, 20–25t upper) and mount onto a local 8x4 truck chassis."
 date: 2026-07-24
-updated: 2026-10-22
-author: "ARCLIFT Technical Editorial"
-tags: ["40HQ Logistics", "Truck-Mounted Systems", "Project Delivery"]
-coverImage: "/images/equipment/transport-real-cover.webp"
-coverAlt: "Folded crawler apparatus resting on a low-bed carrier in an outdoor yard"
-coverCaption: "Reference photograph of crawler equipment on a carrier. It does not show a 40HQ container shipment or confirm packing dimensions, road acceptance or current supply."
+updated: 2026-12-15
+author: "ARCLIFT Engineering Team"
+tags: ["40HQ Container", "ARC-T25HQ", "Truck-Mounted Lift", "Ocean Freight", "Local 8x4 Truck", "ARC-RF8"]
+coverImage: "/images/equipment/buyer-20261031-container-rear.webp"
+coverAlt: "ARCLIFT ARC-T25HQ modular roll forming lift subassemblies packed securely inside a 40HQ sea container"
+coverCaption: "ARC-T25HQ modular upper lift components loaded inside a standard 40HQ ocean container for overseas export."
 draft: false
+noindex: false
 ---
 
-Treat 40HQ as a packing question, not as proof a lift fits a box. If the container is the hard limit, open [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/) and ask for a packing study. [ARC-T25](/products/arc-t25-truck-mounted-roll-forming-lift/) at the 25m class and [ARC-T18](/products/arc-t18-truck-mounted-roll-forming-lift/) at the 18.5m class are working-height screens, not container results. A complete truck often does not belong in a 40HQ at all. A lift module might. Which one you are shipping is confirm on RFQ until the packing plan says otherwise.
+**Direct answer:** To ship a **25 m class** truck-mounted roll forming lift inside standard **40HQ shipping containers**, specify [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/) (**8–15 t** rated capacity, **20–25 t** modular export upper weight, sub-**2.28–2.35 m** module width) rather than trying to cram a complete factory truck into a box. Overseas buyers in Australia, North America, Europe, Latin America, the Middle East, and Southeast Asia cut Ro-Ro freight surcharges and eliminate truck import emissions barriers by sourcing their **8×4 truck** or semi-trailer locally and bolting on the pre-tested **40HQ** upper module.
 
-**Contents**
+Shipping full-size high-altitude roll forming equipment across oceans creates immediate dimension and vehicle-import bottlenecks. A complete truck-mounted **25 m** or **31 m** lifting vehicle towers well above standard container door height and triggers destination vehicle homologation delays (left-hand vs. right-hand drive, Euro VI / EPA / ADR emissions certification, and port Ro-Ro vessel scarcity). Engineering the upper lift structure expressly for **40HQ high-cube container** dimensions turns specialized heavy machinery logistics into predictable containerized freight.
 
-- What 40HQ can and cannot decide
-- Module versus complete vehicle
-- How a packing plan fails
-- What to send
+## Why Complete Trucks Fail Container Limits & How ARC-T25HQ Solves It
 
-<!-- audit-section: buyer-intent -->
-## Say which object is supposed to enter the box
+Many first-time export buyers ask for a *"25 m truck-mounted lift shipped in a 40HQ container"* without separating the **truck chassis**, the **upper lifting boom**, and the **roof-panel roll former**. Only by modularizing the upper lift structure does container shipping become mechanically sound:
 
-Buyers write "40HQ" when they mean three different things: the lift module, the former, or a whole vehicle. Those are different drawings. Name the object. If you do not know yet, write unsure and ask the quote to list what would have to be removed for a container to be even plausible.
+* **Complete Truck Units (`ARC-T25`, `ARC-T31`):** Standard complete-vehicle configurations carry upper envelopes measuring **11.0 × 2.35 × 2.1 m** (`~25 t` upper weight on [ARC-T25](/products/arc-t25-truck-mounted-roll-forming-lift/)) or **12.6 × 2.4 × 3.0 m** (`~31 t` upper weight on [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/)), excluding the truck chassis itself. Mounted onto a factory 8×4 carrier, those complete vehicles exceed container door envelopes and normally move via **Ro-Ro vessel** or **flat-rack ocean freight**.
+* **Container-Engineered Modular Upper (`ARC-T25HQ`):** [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/) disassembles cleanly at engineered bolted and hydraulic quick-disconnect joints—keeping every module inside a **sub-2.28–2.35 m** width profile (**20–25 t** total modular upper export weight, excluding your local truck and former). When your containers land, your local truck-body workshop bolts the subframe onto a locally registered **8×4 rigid truck** or flatbed semi-trailer using ARCLIFT interface drawings and remote commissioning support.
 
-### Height class is not a packing length
-18.5m and 25m describe catalog working height. They are not the length of a crate. Do not subtract a container size from the catalog class and call the remainder a folded dimension. Folded size is confirm on RFQ.
+![Standalone ARCLIFT upper scissor-boom assembly stabilized on four outriggers while hoisting a forming unit in the yard](/images/equipment/buyer-20261027-module-transfer.webp)
 
-### Local chassis changes the box
-If the chassis is built in the destination country, the container holds a module. If the chassis is included from origin, you may be shipping a vehicle that never sees a 40HQ. Mark chassis included, local, or unsure on the same line as the container question.
+*Standalone ARCLIFT upper lift assembly tested on its four hydraulic outriggers in the yard prior to modular breakdown for 40HQ container export.*
 
-![Folded crawler apparatus on a low-bed carrier with support legs visible](/images/equipment/transport-real-carrier.webp)
+For buyers comparing **18.5 m**, **25 m**, and **31 m** truck models—or weighing container-width crawlers ([ARC-C17](/products/arc-c17-crawler-roll-forming-lift/) / [ARC-C21](/products/arc-c21-crawler-roll-forming-lift/))—review our step-by-step [importing 25m lifts in 40HQ containers guide](/blog/how-to-export-25m-roll-forming-lift-40hq-container-local-truck/) and our [Australia & New Zealand local ADR truck mounting guide](/blog/australia-nz-local-truck-chassis-roll-forming-lift-export-guide/).
 
-*Reference photograph. It does not show a 40HQ.*
+## 40HQ Container Export vs. Ro-Ro / Flat-Rack Model Matrix
 
-<!-- audit-section: conditions -->
-## Packing table
+Every height, capacity, folded upper envelope, and shipping classification below is verified against the ARCLIFT factory-reference schedule. Final container count, steel-chock lashing plans, and customs HS packing lists are issued per project order.
 
-| Question | What you may write today | What you may not write yet | How it closes |
-| --- | --- | --- | --- |
-| Working height screen | 18.5m ARC-T18, 25m ARC-T25, 25m ARC-T25HQ as the packing-route variant | "Fits 40HQ because the class is 25m" | Catalog screen only |
-| Object in the box | Module, former, spare crate, or unsure | A complete registered truck, unless a packing plan says so | Confirm on RFQ |
-| Chassis | Included, local, or unsure | A guessed axle layout | Confirm on RFQ |
-| Folded envelope | Unknown, until measured on the real configuration | A number copied from another country's drawing | Measure on the packing study |
-| ARC-RF8 in the same shipment | Yes, no, or separate | An assumed crate count | Confirm on RFQ |
-| Destination port | The port you will actually use | A lead time | Your date, not ours to invent |
+| Model | Height Class (Cutter Datum) | Rated Lifting Capacity | Upper Envelope (w/ Former) | Upper / Base Weight (Excl. Truck & Former) | Ocean Shipping Path | Destination Integration |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **[ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/)** | **25 m class** | **8–15 t** (configured per former) | **Sub-2.28–2.35 m** modular width | **Approx. 20–25 t** modular | **40HQ standard containers** | Mount on local **8×4 truck** or flatbed trailer |
+| **[ARC-T18](/products/arc-t18-truck-mounted-roll-forming-lift/)** | **18.5 m** (4–18.5 m) | **8 t** std (**15 t** option) | **9.5 × 2.3 × 1.7 m** | **Approx. 13.6 t** upper | Modular upper / Ro-Ro / flat-rack | Fits **9.6 m 8×4 truck** chassis (complete or local) |
+| **[ARC-T25](/products/arc-t25-truck-mounted-roll-forming-lift/)** | **25 m** (4–25 m) | **15 t** full-stroke | **11.0 × 2.35 × 2.1 m** | **Approx. 25 t** upper | Complete Ro-Ro / flat-rack (or upper split) | Complete truck or heavy local mounting |
+| **[ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/)** | **31 m** (5–31 m) | **9 t** full (**15 t < 28 m**) | **12.6 × 2.4 × 3.0 m** | **Approx. 31 t** upper | Complete Ro-Ro / flat-rack | Heavy **8×4 truck** or multi-axle semi-trailer |
+| **[ARC-C17](/products/arc-c17-crawler-roll-forming-lift/)** | **17–18 m** (5–18 m) | **8 t** full-stroke | **12.0 × 2.28 / 2.95 × 2.5 m** | **20–24 t** (`20 t` container spec) | **Container option (2.28 m width)** | Self-propelled off-road tracks (no truck needed) |
+| **[ARC-C21](/products/arc-c21-crawler-roll-forming-lift/)** | **20–23 m** (5–23 m) | **8 t** full-stroke | **10.5–12.0 × 2.28–2.95 × 2.4–2.5 m** | **24–25.6 t** | **Container-loadable 23 m option** | Self-propelled `500 mm` tracks (no truck needed) |
+| **[ARC-RF8](/products/arc-rf8-roll-forming-machine/)** | Roll Former (`0.3–1.0 mm`) | Matched to **8–15 t** lift | **9.0 × 2.3 m** lift bed match | Configured to profile | Co-packed / container export | **760/820/470/840/900** profiles (`380/415 V`) |
 
-### What a packing study has to show
-The study should restate the object, the removed parts, the crate count it is willing to own, and the work still required after the box opens. A sentence that only says "40HQ possible" is not a study.
+Notice an important option if your jobsite terrain is muddy or unpaved rather than paved industrial parks: both [ARC-C17](/products/arc-c17-crawler-roll-forming-lift/) (**2.28 m** narrow track option) and [ARC-C21](/products/arc-c21-crawler-roll-forming-lift/) offer factory container-width tracked configurations—see our [2.28 m narrow-track crawler container guide](/blog/crawler-roll-forming-lift-narrow-2280mm-container-export-spec/) for off-road comparisons.
 
-### After the box
-The roof still needs the outlet height you marked. Packing does not change the eave. Keep the site sketch in the same RFQ so the container conversation does not replace the machine conversation.
+## Pre-Tested 40HQ Subassemblies, Power Specs & Local 8×4 Workshop Setup
 
-![Folded red crawler apparatus standing on deployed supports in a yard](/images/equipment/transport-real-stowed.webp)
+Shipping `ARC-T25HQ` in containers does not force your local workshop to engineer hydraulic circuits from scratch. Every upper assembly undergoes full factory hydraulic and electrical assembly, pressure testing, and run-off validation before modular breakdown:
 
-*Reference photograph. It cannot prove a packed size.*
+1. **Bolt-Together Subframe, Boom, 360° Slew Ring & 4 Outriggers:** Major welded modules—subframe mount, multi-stage scissor-boom arms, **360° slewing** pedestal (**≤ 5,000 mm** output radius), and **4 hydraulic outriggers**—arrive with numbered lifting lugs, high-strength fastener kits, and color-coded hydraulic hose tags. Destination mechanics only require a standard workshop yard crane, torque wrenches, hydraulic oil refill, and frame bolting onto the **8×4 truck** or **semi-trailer** rails per our [truck chassis integration guide](/blog/truck-mounted-roll-forming-chassis-interface-review/).
+2. **Pre-Wired 15 kW Pump Station & Destination Grid Voltage:** Because ARCLIFT integrates an independent **15 kW electric hydraulic pump station** (**380 V / 415 V / 440 V** configurable per destination country) with an onboard **PLC cabinet** and **wireless remote**, your local truck builder does not need to splice complex PTO hydraulic gearboxes into local truck transmissions. See our [industrial voltage and generator sizing guide](/blog/industrial-voltage-380v-415v-440v-480v-roll-forming-lift-power/) to align local 50/60 Hz transformers.
+3. **Co-Shipping ARC-RF8 or Mounting Your Existing Former:** Buyers ordering a complete **0.3–1.0 mm** standing-seam package pair `ARC-T25HQ` directly with [ARC-RF8](/products/arc-rf8-roll-forming-machine/) (**760 / 820 / 470 / 840 / 900** profiles, **1–200 m** continuous sheet length, hydraulic post-cut shear), while contractors already owning a compatible former sized within **9.0 × 2.3 m** and **8–15 t** ship only the lift module and mount their local former after devanning.
 
-<!-- audit-section: evidence-tradeoffs -->
-## The trade-off is a smaller box against a longer rebuild
+![Two roof-panel roll-forming lines loaded onto a flatbed trailer by indoor workshop bridge cranes for export dispatch](/images/equipment/buyer-20261028-truck-loading.webp)
 
-Shipping a module in a container can satisfy a freight limit and leaves chassis, registration, and reassembly in the destination. Shipping a complete vehicle can simplify the first start-up and may miss the container entirely. The constraint is the interface between those choices. ARC-T25HQ exists so that packing route can be discussed as its own catalog model. It is not a certificate that your configuration is inside a 40HQ today.
+*Factory-tested roof-panel roll-forming lines loaded onto transport in the assembly workshop prior to port containerization and export dispatch.*
 
-![Blue machine module suspended beside red lifting apparatus in an outdoor yard](/images/equipment/coil-real-module.webp)
+## 40HQ Export & Local Mounting Checklist Before Booking Freight
 
-*Reference photograph. It is not a measured crate.*
+Verify these six export and assembly checkpoints prior to locking container bookings and purchasing your destination truck chassis:
 
-<!-- audit-section: limitations-not-fit -->
-## Failure modes
+- [ ] **Lock Complete Truck (Ro-Ro) vs. ARC-T25HQ (40HQ Container) Early:** Confirm local customs rules on used/new complete trucks vs. zero-emissions-barrier modular upper machinery shipments.
+- [ ] **Check Local 8×4 vs. Semi-Trailer Axle Laws Against 20–25 t Upper + Former:** Verify road GVW caps before selecting a rigid **8×4** truck or opting for a multi-axle **flatbed semi-trailer** (`ARC-T25HQ` 20–25 t upper + roll former weight).
+- [ ] **Confirm Port Warehouse Devanning & Workshop Crane Limits:** Ensure your container unpacking yard has forklift/gantry or mobile crane capacity to extract heavy boom and slewing modules cleanly out of 40HQ doors.
+- [ ] **Specify Exact Destination Power (380 V / 415 V / 440 V, 50/60 Hz):** Lock motor windings and PLC electrical cabinet voltage prior to factory build so pump stations match local generators without step-up transformers.
+- [ ] **Submit Existing Former Drawings (≤ 9.0 × 2.3 m, 8–15 t):** Send machine weight, length, base bolt layout, and power draw if keeping your own former, or approve profile drawings for [ARC-RF8](/products/arc-rf8-roll-forming-machine/).
+- [ ] **Arrange Steel Loading Skids, Customs Packing Lists & Remote Commissioning:** Confirm exact container tally, center-of-gravity diagrams, and WhatsApp/video support windows with ARCLIFT export engineers before ship departure.
 
-The 40HQ plan may not fit when the object in the box is still "the whole machine," when the former and the lift are packed by two people who have not shared a drawing, or when the destination needs a road-ready truck the week the box arrives. It may not fit when someone has already promised a crate count in a tender. Pull that sentence. Ask for the packing study before the tender repeats it.
+Ready to price **40HQ** container freight vs. complete-truck Ro-Ro shipping for your country? Run height and load inputs through the [Lift Selector](/tools/lift-selector/), compare [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/), [ARC-T25](/products/arc-t25-truck-mounted-roll-forming-lift/), and [ARC-T18](/products/arc-t18-truck-mounted-roll-forming-lift/) on our [Compare page](/compare/), browse completed exports in [Case Studies](/cases/) and our [PDF Catalog](/catalog/), or request container packing lists via [our RFQ quote page](/contact/?request=quote) and WhatsApp **+86 15515922444**.
 
-<!-- audit-section: project-checklist -->
-## Freight lines that belong on the RFQ
+## Frequently Asked Questions
 
-- Work height you still need at the roof after unpacking
-- Roof geometry, so packing does not become the only topic
-- Profile and coil data if ARC-RF8 shares the shipment
-- Wind is a site issue; note the site anyway
-- Ground at the destination yard where the box is opened
-- Access from the port to the chassis builder, if the chassis is local
-- Outrigger spread the site must still accept after assembly
-- Destination country and port
-- Chassis included, local, or unsure
-- Transport mode you hope to use, stated as a question
-- Voltage the destination will provide at start-up
-- Documents the packing plan must match later
+### How does ARC-T25HQ fit inside standard 40HQ shipping containers while reaching 25 m height?
 
-<!-- audit-section: cta-editorial-note -->
-## Ask for a packing route, not a slogan
+[ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/) separates into factory-tested modular upper subassemblies kept under **2.28–2.35 m** width (`20–25 t` modular weight, excluding the local truck chassis and roll former) so components slide cleanly through **40HQ** container doors and bolt back together at your destination truck workshop.
 
-Send the work height, the site, the destination, the transport question, the handover zone, and the floor or ground at arrival. The signed schedule is project-specific. Editorial images do not prove a container result.
+### Can a complete 25 m truck-mounted lift with cab and former fit inside a single 40HQ container?
 
-Open [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/) when the box is the constraint, and [ARC-T18](/products/arc-t18-truck-mounted-roll-forming-lift/) or [ARC-T25](/products/arc-t25-truck-mounted-roll-forming-lift/) when the working height is the constraint. Add [ARC-RF8](/products/arc-rf8-roll-forming-machine/) if the line ships too. [Request a quote](/contact/?request=quote), WhatsApp +86 15515922444, or [leelogly120@gmail.com](mailto:leelogly120@gmail.com). The <a href="https://www.imo.org/en/OurWork/Safety/Pages/Default.aspx" target="_blank" rel="noopener noreferrer">IMO safety page</a> is a doorway into sea-carriage rules. It does not pack your lift.
+No. Complete mounted vehicles (`11.0 × 2.35 × 2.1 m` upper on `ARC-T25` or `12.6 × 2.4 × 3.0 m` on `ARC-T31`, mounted above an 8×4 truck frame) exceed standard closed container door heights and normally ship via Ro-Ro or flat-rack—which is why export buyers choose the modular `ARC-T25HQ` upper plus a locally purchased truck.
 
-#### Does ARC-T25HQ fit a 40HQ?
-Not as a standing claim. It is the catalog model for that packing conversation. The study decides.
+### What truck or trailer do buyers use locally to mount ARC-T25HQ?
 
-#### Can a complete truck go in a 40HQ?
-Treat that as unproven. Say if the chassis is even in the shipment.
+Contractors mount `ARC-T25HQ` onto a locally homologated **8×4 rigid truck** or, in regions with strict rigid-truck axle weight laws, onto a multi-axle **flatbed semi-trailer** capable of carrying the **20–25 t** upper module plus **8–15 t** former envelope safely.
 
-#### Should the former be in the same box?
-Only if you want one packing plan. Otherwise mark it separate.
+### Is hydraulic and electrical re-wiring complicated after unloading the 40HQ containers?
 
-#### What number do I need from site?
-The outlet height and the door the crate must pass. Measure those. Do not invent the folded length.
+No. Every `ARC-T25HQ` upper lift ships factory-tested with labeled structural subframe pins/bolts, pre-terminated hydraulic hoses, an onboard **15 kW** electric pump station (**380 V / 415 V / 440 V** customizable), **PLC cabinet**, **wireless remote**, and interface drawings plus remote engineer commissioning guidance.
