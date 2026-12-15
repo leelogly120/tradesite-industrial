@@ -53,11 +53,11 @@
 ---
 
 ### Day 10 (10 Articles = AM 5 + PM 5) — GSC Top Striking-Distance URLs CTR & Ranking Amplification (`[UPGRADE]` Wave 1)
-- [ ] **Day 10-AM1 [UPGRADE]:** `crawler-platform-vs-spider-lift-vs-scaffolding` — 12×8m Crawler Ceiling Platform vs. Spider Lift vs. Scaffolding: High-Bay Cost, 4 t Load & Speed Guide (GSC 90 imps, Pos 14.6)
-- [ ] **Day 10-AM2 [UPGRADE]:** `ceiling-platform-overhead-clearance-survey` — Ceiling Platform Overhead Clearance Survey: Sizing 20–36.7m ARC-F Decks Around Trusses, Cranes & Ducts (GSC 86 imps, Pos 9.2)
-- [ ] **Day 10-AM3 [UPGRADE]:** `truck-mounted-roll-forming-chassis-interface-review` — Roll Forming Lift Truck Chassis Integration Guide: 8×4 Frame Rails, Axle Loads & 40HQ Mounting (ARC-T18 / T25 / T25HQ / T31) (GSC 69 imps, Pos 10.0; `truck chassis access` + `roll forming truck chassis`)
-- [ ] **Day 10-AM4 [UPGRADE]:** `ceiling-platform-vs-suspended-access-deck` — 12×8m Crawler Ceiling Platform vs. Suspended Under-Deck Access System: Rigging Time, 4 t SWL & Safety (`noindex: false` recovery; GSC 61 imps, Pos 16.4; `suspended access decking system`)
-- [ ] **Day 10-AM5 [UPGRADE]:** `warehouse-ceiling-access-platform-planning` — Warehouse Ceiling Work Platform Planning: 21.7–26.7m ARC-F20 / F25 (96 m² Deck), Slab Loads & Aisle Entry (GSC 60 imps, Pos 10.9; link `/applications/warehouse/`)
+- [x] **Day 10-AM1 (2026-12-15) [UPGRADE]:** `crawler-platform-vs-spider-lift-vs-scaffolding` — 12×8m Crawler Ceiling Platform vs. Spider Lift vs. Scaffolding: High-Bay Cost, 4 t Load & Speed Guide (GSC 90 imps, Pos 14.6)
+- [x] **Day 10-AM2 (2026-12-15) [UPGRADE]:** `ceiling-platform-overhead-clearance-survey` — Ceiling Platform Overhead Clearance Survey: Sizing 20–36.7m ARC-F Decks Around Trusses, Cranes & Ducts (GSC 86 imps, Pos 9.2)
+- [x] **Day 10-AM3 (2026-12-15) [UPGRADE]:** `truck-mounted-roll-forming-chassis-interface-review` — Roll Forming Lift Truck Chassis Integration Guide: 8×4 Frame Rails, Axle Loads & 40HQ Mounting (ARC-T18 / T25 / T25HQ / T31) (GSC 69 imps, Pos 10.0; `truck chassis access` + `roll forming truck chassis`)
+- [x] **Day 10-AM4 (2026-12-15) [UPGRADE]:** `ceiling-platform-vs-suspended-access-deck` — 12×8m Crawler Ceiling Platform vs. Suspended Under-Deck Access System: Rigging Time, 4 t SWL & Safety (`noindex: false` recovery; GSC 61 imps, Pos 16.4; `suspended access decking system`)
+- [x] **Day 10-AM5 (2026-12-15) [UPGRADE]:** `warehouse-ceiling-access-platform-planning` — Warehouse Ceiling Work Platform Planning: 21.7–26.7m ARC-F20 / F25 (96 m² Deck), Slab Loads & Aisle Entry (GSC 60 imps, Pos 10.9; link `/applications/warehouse/`)
 - [ ] **Day 10-PM1 [UPGRADE]:** `roof-level-roll-forming-long-panels` — Roof-Level Roll Forming of 50–200m Long Metal Panels: Portable Eave Lifts vs. Ground Forming + Cranes (GSC 54 imps, Pos 18.3)
 - [ ] **Day 10-PM2 [UPGRADE]:** `crawler-vs-truck-mounted-roll-forming-system` — Crawler vs. Truck-Mounted Roll Forming Lifts (12–32m): Off-Road Tracks, 40HQ Freight & Jobsite Mobility (GSC 46 imps, Pos 21.8; `crawler lift` + `liftcrawler`)
 - [ ] **Day 10-PM3 [UPGRADE]:** `airport-terminal-maintenance-access-planning` — Airport Terminal Ceiling Construction & Maintenance Access: 26.7–36.7m Large-Deck Crawler Platforms (GSC 44 imps, Pos 18.1; link `/applications/airport/` [292 imps])

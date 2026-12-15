@@ -1,195 +1,97 @@
 ---
-title: "Overhead Clearance Register for Ceiling Access Review"
-description: "Record measured overhead conditions by route, setup and work state before configuration review; it does not prove equipment fit, clearance or site approval."
+title: "Ceiling Platform Overhead Clearance Survey (20–36.7m Guide)"
+description: "Plan 20–36.7m ARC-F20/F25/F31/F35 12x8m crawler ceiling platform clearance around overhead trusses, EOT cranes, sprinkler mains, and doorway entries."
 date: 2026-07-27
-updated: 2026-10-22
-author: "ARCLIFT Technical Editorial"
-tags: ["Overhead Clearance", "Ceiling Access", "Site Survey"]
+updated: 2026-12-15
+author: "ARCLIFT Engineering Team"
+tags: ["Overhead Clearance", "Ceiling Access", "Site Survey", "12x8m Platform", "ARC-F25", "ARC-F31"]
 coverImage: "/images/equipment/entry-real-approach.webp"
-coverAlt: "Raised red platform structure outside an industrial building with open bays"
-coverCaption: "Reference photograph of a raised platform outside an industrial building. It does not verify an entry route, transport envelope, task clearance or suitability for another site."
+coverAlt: "ARCLIFT raised crawler ceiling platform structure positioned outside an industrial bay"
+coverCaption: "Site approach and elevated work-deck geometry review prior to entering high-bay steel framing."
 draft: false
+noindex: false
 ---
 
-Describe the ceiling work as a volume: the local floor reference below, beams and services around it, and the proposed platform, people, tools and materials within it. A low duct beside the task and a higher beam directly above it create different questions. One minimum height cannot explain both. The useful enquiry shows each obstruction's location and extent and asks the equipment provider which proposed arrangement it has compared with that geometry. This guide supplies survey inputs, not a clearance value, electrical assessment or work authorization.
+**Direct answer:** A reliable ceiling platform overhead clearance survey must map **four separate elevations**—finished slab datum, lowest obstruction underside (crane girders, ducts, fire drops), target **platform floor height (`20.0 m` to `35.0 m`)**, and **working height (`21.7 m` to `36.7 m`)**—across every bay where a **12.0 × 8.0 m (96 m²)** ARCLIFT crawler deck ([ARC-F20](/products/arc-f20-crawler-ceiling-platform/) through [ARC-F35](/products/arc-f35-crawler-ceiling-platform/)) deploys, extends, or relocates. Never rely on a single ridge-height number from architectural drawings when trusses, overhead bridge cranes, and MEP trunking vary bay by bay.
 
-**Contents**
+High-bay roofing, insulated ceiling installation, and MEP retrofit contractors repeatedly run into expensive delays when a pre-tender inquiry simply states *"warehouse roof is 24 m high."* In reality, a 24 m steel building might feature deep 2.2 m roof trusses, an active EOT bridge-crane runway sitting at 17.5 m, and newly hung HVAC ducts dropping to 19.2 m along two perimeter column lines. Knowing how to survey overhead clearance specifically for a wide hydraulic scissor-boom deck prevents mid-project collisions, protects suspended services, and confirms before shipment whether the **12.0 × 3.0 m** main deck can expand fully to **12.0 × 8.0 m** in every zone.
 
-- Start with the task section and its surroundings
-- Measure current overhead conditions
-- Describe changing services during the work window
-- Use the register without overstating it
-- FAQ
+## Four Elevations & Three Machine States Every Survey Must Separate
 
-<!-- audit-section: buyer-intent -->
-## Start with the task section and its surroundings
+Standard personnel baskets check clearance at a single point; a broad **96 m²** reverse ceiling platform creates a three-dimensional working prism above the crawler chassis. To prevent conflicts between drawings and field crews, divide every survey grid into four reference elevations and three machine states:
 
-### Locate the actual ceiling task
+1. **Local Floor Slab Datum:** Establish the exact elevation under the tracks and four hydraulic outriggers in each bay. Loading-dock ramps, trench drains, sunken equipment pits, or sloped apron slabs shift vertical reach and outrigger stroke requirements immediately.
+2. **Lowest Overhead Pinch Obstruction:** Record the underside of overhead bridge-crane rails, busbars, HVAC ducts, sprinkler branch mains, cable trays, and structural wind bracing—not just the bottom flange of primary rafters.
+3. **Platform Floor Elevation (`20.0 m` to `35.0 m`):** Match the structural steel deck floor elevation of [ARC-F20](/products/arc-f20-crawler-ceiling-platform/) (**20.0 m**), [ARC-F25](/products/arc-f25-crawler-ceiling-platform/) (**25.0 m**), [ARC-F31](/products/arc-f31-crawler-ceiling-platform/) (**31.0 m**), or [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) (**35.0 m**) safely beneath obstruction envelopes while leaving comfortable ergonomic height to reach fasteners.
+4. **Max Working Height (`21.7 m` to `36.7 m`):** Accounts for the vertical reach of a standing **6–10 worker** crew on the guarded deck above deck floor height (`+1.7 m`).
 
-Mark the fastening, inspection or installation position in plan and section. Show the adjacent structure and services, not just the ceiling plane. A task beneath a beam differs from one beside it, even where the building drawings give the same general ceiling elevation. The work face should be identifiable before a platform outline is added.
+![Low-elevation crawler ceiling platform frame positioned beneath industrial hall roof framing](/images/equipment/buyer-20261101-deck-hall-low.webp)
 
-Request the proposed configuration's task arrangement rather than tracing a reference photograph or assuming an ARC-F outline. Distinguish platform elevation, personnel task position and the surveyed building elevation. The [ceiling-platform project-data guide](/blog/crawler-ceiling-wall-panel-platform-project-data/) supplies the broader application brief; this survey contributes the located overhead geometry.
+*Mapping structural steel trusses, side-wall purlins, and doorway entry clearances prior to elevating a broad crawler work deck.*
 
-Place the resulting register inside the broader [ceiling maintenance pre-task checklist](/blog/ceiling-maintenance-safety-checklist/), where route, floor, task load, work-zone and rescue owners can see which decisions remain on hold. The checklist does not convert the survey into equipment clearance or work authorization.
+Just as critical, record clearances for all **three machine states**: **(a) Stowed Travel State** crossing exterior yard gates, interior roller doors, and column aisles at up to **3.0 km/h**; **(b) Partially Elevated Transit State** where site-approved **1.0 km/h** repositioning is used under floor-load verification; and **(c) Expanded Work State** when hydraulic cylinder-driven wings extend the **12.0 × 3.0 m** core deck out to **12.0 × 8.0 m (96 m²)** overhead.
 
-### Draw the equipment and task objects separately
+## Overhead Survey Matrix for ARC-F20 / F25 / F31 / F35 Ceiling Platforms
 
-Show the equipment outline supplied for the candidate, then identify the people, tool, fixture and material positions the task owner proposes. These are separate objects with separate information sources. Long trim, packaged panels or a proposed accessory can occupy space beyond the machine outline. Spare space in a photograph does not define a task envelope.
+Use the verified model matrix below to benchmark your surveyed building heights, structural slab limits, and working payloads before finalizing crane-bay or truss-clearance schedules. All values come directly from ARCLIFT factory reference specifications and are finalized via signed general-arrangement drawings.
 
-Ask which of those positions the equipment proposal actually addresses. Keep an unconfirmed attachment or material orientation visible as a question. The [task-load schedule](/blog/aerial-platform-worker-tool-material-load-planning/) records simultaneous quantities and locations; this page addresses their relationship with beams, ducts and other overhead objects.
+| Survey Parameter | ARC-F20 | ARC-F25 | ARC-F31 | ARC-F35 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Max Working Height** | **21.7 m** | **26.7 m** | **32.7 m** | **36.7 m** |
+| **Max Platform Height** | **20.0 m** | **25.0 m** | **31.0 m** | **35.0 m** |
+| **Main Deck Footprint** | **12.0 × 3.0 m** | **12.0 × 3.0 m** | **12.0 × 3.0 m** | **12.0 × 3.0 m** |
+| **Expanded Deck Area** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** |
+| **Main Deck SWL** | **3.0–4.0 t** | **2.8–4.0 t** | **2.2–3.0 t** | **1.2–3.0 t** (height-segmented) |
+| **Extension Deck SWL** | **0.3–0.5 t** | **0.3–0.5 t** | **0.3–0.5 t** | **0.3–0.5 t** (project-confirmed) |
+| **Machine Deadweight** | **25.5–30 t** | **30–32.6 t** | **32–41.6 t** | **48–53 t** |
+| **Power & Hydraulics** | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **120 kW** diesel |
+| **Travel & Slope** | **3.0 km/h** stowed · **30%** gradeability | **3.0 km/h** stowed · **30%** gradeability | **3.0 km/h** stowed · **30%** gradeability | **3.0 km/h** stowed · **30%** gradeability |
+| **Best Fit Structure** | Standard PEB halls & warehouses | Logistics hubs & concourses | Hangars, stadiums & mega-halls | Ultra-high arenas & convention halls |
 
-### Connect entry, work and the way out
+When a survey shows overhead bridge cranes or lower structural haunches cutting across a **12.0 × 8.0 m** rectangle, note two built-in operational advantages of the ARC-F design: first, the deck does not have to open symmetrically along all bays if one wing encounters a wall column—check confirmed partial-extension rules and stowed doorway envelope dimensions in your general arrangement package; second, you keep the **12.0 × 3.0 m** rigid main deck centered directly under the primary work line where heavier **1.2–4.0 t** materials sit, reserving the **0.3–0.5 t** side wings for light installation work around purlins.
 
-The arrangement that passes the entrance may differ from the one proposed beneath the ceiling. Ask for the relevant entry, setup and task information, including the occupied volume of documented configuration changes. Measure the surrounding area for each applicable state; clearance above a folded centreline cannot describe a broad raised deck.
+## Mapping Dynamic Services, Guardrails, Auxiliary Cranes & Floor Limits
 
-Include the expected withdrawal condition. Materials, temporary installations or changed building services can occupy a previously clear return area. The state table below combines these questions without prescribing a movement sequence. The [entry-survey guide](/blog/large-crawler-work-platform-building-entry-survey/) develops the separate connected entrance geometry.
+A static laser scan taken in an empty shell becomes obsolete the moment steel erectors finish roof framing and MEP subcontractors hang fire mains or lighting grids. Good project managers tie their overhead clearance register directly to four site interfaces:
 
-![Red lifting structure with a broad raised platform beneath steel building framing](/images/equipment/entry-real-cover.webp)
+1. **Bridge Cranes, Monorails & Roll-Up Doors:** Lock out and tag out EOT overhead cranes in active bays before elevating any ARC-F platform inside crane travel zones, and confirm roll-up door tracks in retracted open position so they do not overhang perimeter work bays.
+2. **Material Vertical Envelope on Deck:** Guardrails and long ceiling liner sheets, cable-ladder bundles, or ductwork staged on the deck protrude above deck floor height. Survey clearance to accommodate **workers + guardrails + staged panels**, particularly when an optional **5 t auxiliary lifting crane** (available on `ARC-F20`, `ARC-F25`, and `ARC-F31` builds) slews panels onto the elevated work zone.
+3. **Doorway Thresholds & Slab Bearing Continuity:** A survey of the ceiling means nothing if the **25.5–53 t** crawler cannot drive cleanly through the loading bay door or traverse floor trenches safely. Cross-check slab load zones in our [indoor crawler platform ground pressure guide](/blog/indoor-aerial-platform-ground-pressure-guide/) and review doorway geometry principles alongside our [stadium and airport ceiling ROI comparison](/blog/reverse-ceiling-platform-vs-scaffolding-stadium-airport-roi/).
+4. **Multi-Trade Sequencing in Large Halls:** In mega-projects covered in our [aircraft hangar 30–35 m guide](/blog/aircraft-hangar-30m-35m-roof-forming-and-ceiling-access/) and [cold-storage warehouse package guide](/blog/cold-storage-warehouse-roof-and-ceiling-platform-package/), scheduling ceiling liner installation *before* dropping low HVAC trunking maximizes unobstructed **12.0 × 8.0 m** extension sweeps across every truss bay.
 
-*Reference photograph of a broad platform and red lifting structure within a building. It does not establish the proposed model, dimensions, load limits or approval for a ceiling task.*
+![Industrial doorway approach and structural overhead beam envelope check for wide crawler deck](/images/equipment/entry-real-clearance.webp)
 
-<!-- audit-section: conditions -->
-## Measure current overhead conditions
+*Verifying doorway height, structural columns, and overhead truss clearance before tracking a crawler deck into an interior bay.*
 
-### Build an obstruction inventory
+For multi-bay logistics buildings, align your obstruction register with the [warehouse ceiling work platform planning guide](/blog/warehouse-ceiling-access-platform-planning/) and benchmark platform vs. alternative methods in [12×8m crawler platform vs. spider lift vs. scaffolding](/blog/crawler-platform-vs-spider-lift-vs-scaffolding/) or the [suspended under-deck comparison](/blog/ceiling-platform-vs-suspended-access-deck/).
 
-Give every obstruction a stable anonymised ID, type, location and owner. Typical categories include structure, fixed building service, electrical line, moving service, temporary installation, stored item and task-generated obstruction. Record the object's extent in plan as well as its elevation: which part of the route or task zone lies beneath or beside it? A point measurement should identify the point or surface it represents, not silently describe the whole bay. Photograph or sketch only when the source and publication authority allow it.
+## Pre-Mobilization Overhead Clearance Checklist
 
-Do not infer status from appearance. A cable can be live, isolated, abandoned or unidentified; a duct or rail can move; a panel can hide another service. Record unknown status explicitly and route it to the responsible owner. The purpose is to make uncertainty visible, not to turn the register into a declaration of safety.
+Complete these six engineering checks on site before issuing purchase orders or scheduling crane unloading:
 
-### Record offsets, elevations and measurement sources
+- [ ] **Laser-Verify Lowest Chord & MEP Elevation Per Bay:** Measure actual as-built floor-to-obstruction height at both ends and mid-span of every grid bay rather than relying on design-stage architectural sections.
+- [ ] **Check Both Stowed (3.0 km/h) and Elevated Travel Routes:** Map all interior columns, braced bays, fire-door headers, and suspended lighting fixtures along every path between work zones.
+- [ ] **Verify EOT Crane Lockout & Power Isolation:** Confirm positive isolation of overhead bridge cranes, bare conductor rails, and temporary high-voltage drops inside every working bay.
+- [ ] **Confirm Doorway Width & Threshold Ramp Grade:** Measure exterior apron grade and doorway width/height against stowed crawler transport drawings, verifying ramps remain well within **30% gradeability**.
+- [ ] **Account for Guardrail, Material Stack & Optional 5 t Crane Clearance:** Check total vertical height with workers standing, guardrail height, stacked liner bundles, and auxiliary jib swing where installed.
+- [ ] **Submit Marked Grid Plans With Your RFQ:** Upload bay heights, column spacing, and obstacle sketches through the [ARCLIFT Lift Selector](/tools/lift-selector/), compare candidates in the [Compare table](/compare/), or request formal general-arrangement drawings via [our RFQ quote page](/contact/?request=quote) and WhatsApp **+86 15515922444**.
 
-Use a defined coordinate or reference system and state the instrument, method, date and responsible survey role. Connect each obstruction's measured point or surface, plan extent and elevation to the task position and local floor reference. Keep the work state attached to that relationship.
+Ready to confirm exact stowed height, boom clearances, and deck dimensions for your hall? Download full specs from our [PDF catalog](/catalog/) or explore sector briefs in [airport applications](/applications/airport/) and [stadium applications](/applications/stadium/).
 
-Consider a hypothetical bay with a low duct along one edge and a higher beam above the proposed task line. A single “minimum height” reports the duct but loses where that measurement applies; an average of the two elevations loses both objects. Neither summary explains the beam's relationship to the task. Retain both objects on the same referenced plan and section, so the reviewer can distinguish a local low point from an obstruction extending across the required area.
+## Frequently Asked Questions
 
-That distinction does not establish that avoiding the lowest object makes a task feasible. The approach, proposed equipment, people and materials still need their own defined space and review. If only a spot measurement is available, mark the unobserved extent as missing rather than extending the measured height across the zone.
+### Why is ARC-F working height 1.7 m higher than platform height?
 
-Include measurement uncertainty and access limitations where the project process requires them. If an item could not be reached, observed or identified, mark the field unknown. Never substitute a convenient value from a marketing drawing, editorial diagram or archival product page.
+On every ARCLIFT ceiling platform, **platform height** (**20.0 m**, **25.0 m**, **31.0 m**, or **35.0 m**) measures the raised structural steel deck floor above ground, while **working height** (**21.7 m**, **26.7 m**, **32.7 m**, or **36.7 m**) represents typical standing crew reach above that deck. Always survey structural obstructions against guardrail, crew, and material stack height rather than platform floor height alone.
 
-### Draw the task materials separately from the machine
+### Can the 12x8m expanded deck operate near side walls or low perimeter ducts?
 
-In the hypothetical duct-and-beam bay, a platform-only outline could leave the long ceiling component beside the task undefined. Ask the task owner for that component's geometry and proposed position, including whether the enquiry concerns the packaged or working form. These can be different objects at different stages. Do not enlarge the machine outline by an assumed allowance and call the result a verified work volume.
+Yes, by planning work zones so the **12.0 × 3.0 m** main deck runs parallel to columns or duct runs and verifying partial or full hydraulic side-extension limits in your signed general arrangement drawing. Keep heavier pallets within the **1.2–4.0 t** main-deck zone and respect the **0.3–0.5 t** extension-deck load limit when reaching perimeter edges.
 
-The practical output is a section that distinguishes surveyed building surfaces, supplier-provided equipment geometry and task-owner material positions. It should make the remaining question explicit: has the proposed arrangement been assessed with all those objects, or does the response address the machine alone? The drawing itself does not authorize opening packaging, turning material or using a proposed attachment.
+### What machine deadweights and power connections should our building survey include?
 
-### Put floor and obstruction measurements on the same reference
+Include **25.5–30 t** for [ARC-F20](/products/arc-f20-crawler-ceiling-platform/), **30–32.6 t** for [ARC-F25](/products/arc-f25-crawler-ceiling-platform/), **32–41.6 t** for [ARC-F31](/products/arc-f31-crawler-ceiling-platform/), and **48–53 t** for [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) in structural slab bearing checks, along with **380 V / 18 kW** electrical supply routing (or project-configured destination voltage) for indoor hydraulic elevation.
 
-A building drawing may give the underside of a beam as an elevation relative to the project's survey datum. An equipment drawing may describe height above its supporting surface. Those descriptions are not interchangeable. Ask the survey team to identify the floor reference at the relevant position, any difference between floor levels and the datum used for each overhead measurement. Let the configuration reviewer establish how that information relates to the actual support arrangement.
+### How does ARCLIFT prevent accidental overload or uneven setup during ceiling surveys?
 
-The difference between two drawing dimensions is not automatically usable clearance. One may start at a different floor level or describe another equipment state. Keep the source and datum visible, then ask the reviewer how the actual support arrangement relates to that local floor reference. This survey supplies no clearance allowance.
-
-The following comparison is a survey brief, not a set of permitted movements. Complete only the states relevant to the proposed method and add any state that the exact configuration requires.
-
-*On smaller screens, scroll the table sideways to read all three columns.*
-
-| State being reviewed | Geometry and status to capture together | Question that remains for configuration review |
-| --- | --- | --- |
-| Passage through an opening | Lowest obstruction, floor reference, approach and exit alignment, door or service position | Which documented entry/travel arrangement is being compared with these measurements? |
-| Setup at the work zone | Surrounding structure and services, floor references across the area, temporary obstructions | What space does the documented setup arrangement require, including any configuration changes? |
-| Work beneath the ceiling | Task-face location, each obstruction's plan extent and measured surface, service status and task-material positions | Can the equipment, people and task be assessed together using the exact approved information? |
-| Withdrawal from the task | Return path, remaining materials, changed services and temporary installations | Is the reviewed way out still available in the condition expected after the task? |
-
-Keep a separate source or drawing reference beside each entry in the private survey. If floor and service measurements were made at different times, state that explicitly rather than presenting them as a single verified site condition.
-
-### Control drawing revisions and site changes
-
-Compare current measurements with available as-built or design records, but do not assume a drawing is current merely because it is labelled as-built. Record the drawing number, revision, date and owner in the secure record, then note any field conflict.
-
-Identify the work window the information describes and the changes that require further survey or review. Ceiling installation, service movement, floor-level changes or revised task materials can affect only part of the section or several states. The [stadium planning guide](/blog/stadium-ceiling-access-platform-planning/) provides a venue example of separating event, changeover and maintenance conditions.
-
-![People on a yellow raised platform beneath steel roof framing inside a building](/images/equipment/entry-real-interior.webp)
-
-*Reference photograph of people on a raised platform beneath roof framing. It does not establish a permitted occupant count, task load, working method or approved arrangement.*
-
-<!-- audit-section: evidence-tradeoffs -->
-## Describe changing services during the work window
-
-### Route electrical-line status to its owner
-
-U.S. OSHA’s <a href="https://www.osha.gov/etools/scaffolding/aerial-lifts" target="_blank" rel="noopener noreferrer">Aerial Lifts eTool</a> identifies ceilings, overhead objects and power lines among work-zone considerations in U.S. occupational-safety context. Its guidance is a survey prompt only. It does not establish an electrical approach distance for this project, classify an ARC-F reference, decide legal applicability or clear a route.
-
-Record the line or service owner, status, applicable jurisdiction and responsible competent review. Do not use a generic distance or assume insulation, de-energisation or protection. If status or the required separation is unknown, the method remains on hold.
-
-### Capture moving services and changing states
-
-Overhead doors, cranes, curtains, hoists, screens, lighting rigs, conveyors and maintenance systems can occupy different positions. Record every state that may coincide with transport, setup, task or withdrawal. Name the owner who can isolate or control movement.
-
-The trade-off is between a simple static section and a proposal that addresses the actual work window. Keep fixed beam/duct geometry distinct from the space a moving service can occupy. Its owner must establish the relevant state and applicable control arrangements; a survey cannot supply them by assumption.
-
-In a hypothetical work window near an overhead door, the site proposes ceiling work while the door remains in a specified position. Ask the door owner which geometry and arrangements apply for that period; a photograph with the door closed cannot answer for all positions. Then show whether the intended withdrawal area remains available after the ceiling component is present. If either condition is unresolved, name that dependency in the proposal enquiry. This is a planning illustration, not an ARCLIFT case or instruction to operate or isolate the door.
-
-For risk-identification context, <a href="https://www.ipaf.org/en-gb/operator-feeds/avoid-overhead-obstructions" target="_blank" rel="noopener noreferrer">IPAF's guidance on overhead obstructions</a> describes contact and entrapment hazards for MEWPs near structures. That guidance explains why the people and task matter as well as the machine outline. It does not establish the classification, required clearance or protective measures for a particular ARCLIFT configuration.
-
-### Escalate missing as-built data
-
-When records are absent or conflict with the site, identify the information needed and ask the responsible owner to arrange an appropriate investigation. A concealed void behind a ceiling panel or a service hidden by other equipment remains unobserved until a competent project process establishes its contents and geometry. A photograph of the visible face cannot fill that volume with assumed empty space.
-
-Give the unknown area its own entry, state why it was not observed and mark which task position depends on the answer. Keep that uncertainty distinct from a confirmed obstruction: the next request is for reliable information, not automatically for removal or an alternative machine. This register does not authorize opening a ceiling, disturbing services or choosing a survey access method.
-
-Share service details and sensitive site drawings through the agreed private project channel. An anonymised preliminary section can still identify the specific missing geometry or service-status question without publishing the site information.
-
-![Folded red crawler apparatus outdoors with support beams extended to the ground](/images/equipment/transport-real-stowed.webp)
-
-*Reference photograph of a separate folded crawler apparatus with extended supports. It does not show the same machine as the platform photographs or establish a permitted travel state, conversion or platform option.*
-
-<!-- audit-section: limitations-not-fit -->
-## Use the register without overstating it
-
-### Hand off to configuration review
-
-The register becomes useful when a reviewer can compare its measured states with exact approved configuration information. That review may need transport dimensions, setup envelope, task envelope, permitted movements, load state and stated restrictions. This article provides none of those values.
-
-The [under-ceiling platform buyer guide](/blog/crawler-under-ceiling-platform-buyers-guide/) can place clearance beside floor, task, power and rescue inputs. Keep the register as one input, not a selection conclusion. Any mismatch should return to the project team as an open interface.
-
-### Redesign the method when the path is not fit
-
-The current method may not fit when an obstruction cannot be identified or controlled, a required separation is unresolved, the route depends on an unavailable service state, measurements conflict, the worker position cannot be reviewed, or withdrawal is blocked. Record the reason rather than forcing a smaller assumed envelope.
-
-Possible project responses include another route, a different work window, removal or isolation by the responsible owner, enabling work, another access method or a revised task. Those choices require site authority and competent review.
-
-### Keep approval with the responsible reviewers
-
-A surveyor records conditions; that act does not approve equipment fit. A supplier can organise questions; it does not approve structure, electrical separation, work method or rescue. The site owner or employer and competent reviewers retain their respective decisions.
-
-Do not publish “fits under,” “zero-clearance,” “safe near live services,” generic clearance dimensions or an assumption that a drawing establishes the current site. Reference photographs on this page provide context only and cannot supply missing site measurements.
-
-<!-- audit-section: project-checklist -->
-### Issue a measured clearance register
-
-- Site and destination jurisdiction, anonymised zone ID, work owner, survey date and document revision
-- Work-zone height, ceiling geometry, task position and horizontal outreach relationship
-- Access and transport route, openings, turns, floor levels, gradients and temporary restrictions
-- Transport, setup, elevated task and withdrawal states, each with a clear state definition
-- Obstruction ID, type, owner, plan extent, measured point or surface, elevation, horizontal offset and measurement source
-- Structure, services, electrical lines, moving items, temporary works and stored obstructions
-- Floor reference, support-path status and connection between level data and each measurement
-- Electrical status owner, applicable review, isolation record and unresolved separation question
-- Exact configuration information requested, its source/date and all unknown envelope fields
-- Site access, communications, rescue route, emergency interface and stop-work trigger
-- Redacted drawings, secure transfer record, sensitive-data owner and publication boundary
-
-<!-- audit-section: cta-editorial-note -->
-### Ask for an equipment response to the located geometry
-
-[Ask ARCLIFT about the proposed work-platform arrangement](/contact/?product=crawler-ceiling-platforms&request=advice) using the located plan and task section. Include height/floor references, beam and duct extents, material positions, service states, entry and transport boundary, work window and destination. Identify whether the missing answer concerns site geometry or the candidate's equipment/task envelope. ARCLIFT supports equipment selection and supply coordination; final fit, service separation and work-method decisions remain with the responsible project reviewers and signed information.
-
-This article is editorial survey guidance, not a configuration schedule, electrical assessment, operating instruction, site approval or rescue plan. The reference photographs cannot establish an equipment envelope, service status, clearance, capability or result.
-
-## FAQ
-
-#### Why record more than ceiling height?
-
-Ceiling height is one vertical value. The reviewer also needs each relevant obstruction's location and extent, the floor reference and service state at the actual task. A local minimum cannot represent an entire bay; a nominal clear height does not describe a changing door, an offset beam or the space occupied by people and task materials.
-
-#### Which work states need measurement?
-
-At minimum, record transport, setup, elevated task and withdrawal states wherever their occupied volumes or surrounding conditions differ. Add states when the project method requires them.
-
-#### How are electrical lines handled?
-
-Identify the line owner and status, keep the source jurisdiction visible, and route the required separation and method to the responsible competent review. Never assume status or use a generic distance.
-
-#### Does a register prove fit?
-
-No. It records project inputs for comparison with exact approved configuration information. Equipment fit, site approval and the work method remain separate decisions.
+Each platform deploys **4 hydraulic outriggers** for leveling, with **tilt alarm**, **emergency lowering**, and **overload protection** options listed on [ARC-F31](/products/arc-f31-crawler-ceiling-platform/) and **42CrMo** cylinders plus **PLC and wireless remote** controls on [ARC-F35](/products/arc-f35-crawler-ceiling-platform/), paired with site-confirmed outrigger spreader pads.
