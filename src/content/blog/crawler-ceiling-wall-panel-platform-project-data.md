@@ -1,176 +1,95 @@
 ---
-title: "Crawler Ceiling Platform Project Data for Procurement"
-description: "Turn ceiling and wall-panel tasks into comparable platform inputs: work packages, people, material transfers, site conditions and defined supply boundaries."
+title: "Crawler Ceiling & Wall Cladding Platform Project Data Guide"
+description: "Prepare an engineering RFQ brief for 20–35m ARC-F 12x8m (96 m²) crawler ceiling and high-bay wall platforms: load zones, slab bearing, doorways & power specs."
 date: 2026-07-24
-updated: 2026-10-22
-author: "ARCLIFT Technical Editorial"
-tags: ["Crawler Platforms", "Ceiling Work", "Project Data"]
-coverImage: "/images/equipment/entry-real-cover.webp"
-coverAlt: "Red broad work platform beneath steel roof framing inside an unfinished building"
-coverCaption: "Reference photograph of a red broad platform inside a building. It does not establish platform dimensions, permitted loads, occupancy or suitability for a project."
+updated: 2026-12-16
+author: "ARCLIFT Engineering Team"
+tags: ["Ceiling Platform", "High-Bay Wall", "Project Data", "ARC-F20", "ARC-F25", "ARC-F31"]
+coverImage: "/images/equipment/buyer-20261103-raised-deck-hall.webp"
+coverAlt: "ARCLIFT 12x8m crawler ceiling work platform raised inside an industrial steel-frame hall"
+coverCaption: "Expanded 96 m² ARCLIFT crawler ceiling platform providing multi-trade overhead access beneath PEB roof framing."
 draft: false
+noindex: false
 ---
 
-A useful ceiling or wall-platform enquiry describes the work the proposed arrangement must cover. Repeating overhead installation, inspection of finished work and access along a wall can share a height while requiring different worker positions, material presentation and building clearance. Put those differences into the brief so the supplier can propose an arrangement, identify the repeating work it addresses and explain the exceptions or material functions outside its scope.
+**Direct answer:** To receive an exact load chart and general arrangement drawing for **20–35 m** overhead ceiling or high-bay wall cladding access, send five mandatory project inputs with your RFQ: **(1) target working height (`21.7–36.7 m`)** vs. lowest beam/duct obstruction, **(2) main-deck vs. extension load breakdown (`1.2–4.0 t` + `0.3–0.5 t`)**, **(3) wall vs. overhead ceiling orientation**, **(4) concrete slab bearing (`25.5–53 t` deadweight) and doorway clearance**, and **(5) site three-phase voltage (`380 V / 18 kW` lift standard)**.
 
-[Crawler large-deck work platforms](/products/#crawler-ceiling-platforms) provide a broad working area for ceiling and wall tasks. This is a separate product line from lifts that elevate a roof-panel roll former. The [under-ceiling platform buyer guide](/blog/crawler-under-ceiling-platform-buyers-guide/) discusses product-family and host-option selection. This page connects the actual installation activities to the response procurement should request.
+Sending a one-line inquiry reading *"Quote 25 m ceiling platform price"* forces any serious equipment supplier to guess your building clearances, structural floor limits, and wall-versus-soffit rigging requirements—delaying engineering drawings by weeks and risking mismatched capacity on arrival. Because ARCLIFT's crawler platforms span **20.0 m to 35.0 m** platform height (**21.7 m to 36.7 m** working height), carry **25.5 t to 53 t** of heavy structural steel deadweight, and configure between overhead **12.0 × 8.0 m (96 m²)** horizontal decks and wall-facing access frames, organizing your project brief cleanly lets engineers confirm fit within one round.
 
-**Contents**
+## Separating Ceiling Soffit, High-Bay Wall & Post-Install Inspection Tasks
 
-- Translate each application into a platform question
-- Describe the material and building conditions
-- Ask for a proposal against the task list
-- Prepare the application brief
-- FAQ
+Not every elevated steel-hall scope uses the same platform posture or material staging sequence. Define which of these three industrial tasks dominates your contract hours:
 
-<!-- audit-section: buyer-intent -->
-## Translate each application into a platform question
+* **Continuous Overhead Ceiling & MEP Installation:** Installing insulated liner panels, acoustic cassettes, ESFR sprinkler mains, cable-tray trunking, and high-bay LED lighting along wide repeating structural bays. Here the **12.0 × 3.0 m** main deck hydraulically extends via cylinders to **12.0 × 8.0 m (96 m²)**, putting **6–10 workers** (subject to site safety plan and local regulations) beneath multiple purlin rows from a single outrigger setup.
+* **High-Bay Interior or Exterior Wall Cladding (`Vertical Workface`):** Fixing tall insulated wall panels, acoustic wall liners, or heavy louver banks along perimeter steel columns up to **21.7–36.7 m** without tying mast anchors through finished cladding. Note that a wall-oriented access arrangement puts workers and vacuum/cladding tooling along one vertical plane rather than centered under trusses—always specify wall-facing orientation explicitly in your project data sheet so the general arrangement drawing reflects side guardrails and clear wall approach offsets.
+* **Commissioning, Balancing & Inspection After Fit-Out:** Once overhead ducts, conveyors, or cleanroom partitions are hung, clear access lanes shrink drastically compared with open-shell erection. Include both **pre-fit-out erection aisles** and **post-fit-out inspection clearances** if one platform fleet must serve both phases.
 
-### Repeating ceiling installation
+![Yellow crawler hydraulic platform with vertical wall-facing cladding frame in factory yard](/images/equipment/buyer-20261029-wall-yard.webp)
 
-Start with the band or bay of work that repeats. Identify where people and tools need to be positioned beneath the workface, whether adjacent positions must be occupied together, and how the next item is proposed to reach the installation area. An overhead panel task and a service-fixing task can require different space even when their nominal ceiling height matches.
+*Wall-oriented crawler hydraulic platform configuration undergoing yard inspection—distinct from horizontal 12 × 8 m overhead ceiling deck geometry.*
 
-Ask the supplier to describe the proposed deck arrangement for that repeating task. The response should identify the working area considered, the material-transfer boundary it assumes and the positions still needing another assessment. A broad deck is a reason to investigate a shared working area; it is not proof of a permitted person count, material load or installation rate.
+To compare overhead crawler platforms against alternative elevation equipment on interior halls, read our [12×8m crawler platform vs. spider lift vs. scaffolding comparison](/blog/crawler-platform-vs-spider-lift-vs-scaffolding/) and [crawler deck vs. mast climbing work platform guide](/blog/large-deck-crawler-platform-vs-mast-climbing-work-platform/).
 
-### Inspection after installation
+## Verified ARC-F Project Data & Specification Matrix (`ARC-F20 / F25 / F31 / F35`)
 
-Later inspection deserves a separate row when completed work changes the approach. Identify the viewing side, tool access and building state at that time. Material demand may be smaller than during installation, but the needed position can be harder to describe because services, lining or closure pieces now occupy adjacent space.
+Use this verified factory specification matrix to fill the equipment side of your RFQ engineering data sheet. Note explicitly that roof-panel *roll forming lifts* (`ARC-C17`–`C32` and `ARC-T12`–`T31`) are a separate product family; if your project also requires forming roof panels at eave height, list both scopes separately.
 
-Consider a hypothetical ceiling band installed while one side remains open. A later inspection requires access to an edge beside completed services. The location and height have not changed, yet the earlier open-side layout does not answer the later task. Ask the proposal to address the completed condition and state whether the same configuration covers that inspection position.
+| RFQ Project Parameter | ARC-F20 | ARC-F25 | ARC-F31 | ARC-F35 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Max Working / Platform Height** | **21.7 m** / **20.0 m** | **26.7 m** / **25.0 m** | **32.7 m** / **31.0 m** | **36.7 m** / **35.0 m** |
+| **Main Structural Work Deck** | **12.0 × 3.0 m** | **12.0 × 3.0 m** | **12.0 × 3.0 m** | **12.0 × 3.0 m** |
+| **Expanded Overhead Work Deck** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** |
+| **Main Deck SWL (Tools + Crew + Panels)** | **3.0–4.0 t** | **2.8–4.0 t** | **2.2–3.0 t** | **1.2–3.0 t** (height-segmented) |
+| **Hydraulic Extension Wing SWL** | **0.3–0.5 t** | **0.3–0.5 t** | **0.3–0.5 t** | **0.3–0.5 t** (project-confirmed) |
+| **Simultaneous Crew Rating** | **6–10 workers** (per safety plan) | **6–10 workers** (per safety plan) | **6–10 workers** (per safety plan) | **6–10 workers** (per safety plan) |
+| **Machine Deadweight (Slab Input)** | **Approx. 25.5–30 t** | **Approx. 30–32.6 t** | **Approx. 32–41.6 t** | **Approx. 48–53 t** |
+| **Indoor Electric Lift + Diesel Travel** | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **120 kW** diesel |
+| **Hydraulic Pump & Travel Speed** | **K3V63** · **3.0 km/h** stowed / **1.0 km/h** elevated | **K3V63** · **3.0 km/h** stowed / **1.0 km/h** elevated | **K3V63** · **3.0 km/h** stowed / **1.0 km/h** elevated | **K3V63** · **3.0 km/h** stowed / **1.0 km/h** elevated |
+| **Ramp Gradeability & Controls** | **30%** grade · Opt. **5 t crane** | **30%** grade · Opt. **5 t crane** | **30%** grade · **4 outriggers**, tilt alarm, opt. **5 t crane** | **30%** grade · **42CrMo** outriggers, PLC & remote |
+| **Doorway / Stowed Envelope** | Confirmed on GA drawing | Confirmed on GA drawing | Confirmed on GA drawing | Confirmed on GA drawing |
 
-### Local corrective work and exceptional points
+## Material Handling Boundaries, Slab Bearing & Utilities Data
 
-Describe an end bay, corner, service crossing or local corrective task separately from the main band. Mark the face or edge that needs access and the tools or replacement item involved. Do not require procurement to infer a workable position from the label snagging or finishing.
+Beyond height and deck square footage, structural engineers and site safety managers sign off only when four operational interfaces appear clearly inside your project data package:
 
-The requested response is specific: does the proposed arrangement address the named point, does it need additional configuration information, or does that task remain outside the offer? This keeps a difficult exception visible without assuming that it determines the whole equipment purchase. It also allows a separately defined access scope to be considered when appropriate.
+1. **How Heavy Wall or Ceiling Panels Reach the Deck (`Optional 5 t Auxiliary Crane`):** If crews install 6–12 m long insulated panels, heavy HVAC plenums, or pipe manifolds, specify material bundle dimensions and unit weight. On [ARC-F20](/products/arc-f20-crawler-ceiling-platform/), [ARC-F25](/products/arc-f25-crawler-ceiling-platform/), and [ARC-F31](/products/arc-f31-crawler-ceiling-platform/), an optional **5 t auxiliary lifting crane** hoists ceiling/wall stock straight onto the **12.0 × 3.0 m** main deck (`2.2–4.0 t` SWL depending on model), whereas [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) relies on site crane/ground feed compatible with its height-segmented **1.2–3.0 t** deck chart.
+2. **Ground Slab Thickness, Sub-Slab Tunnels & Protective Mats:** Give your structural consultant the full **25.5–53 t** deadweight plus track/outrigger pad positions early, along with any utility trenches, basement parking decks, or epoxy finishes—cross-referencing our [indoor aerial platform ground pressure guide](/blog/indoor-aerial-platform-ground-pressure-guide/).
+3. **Doorway Entry, Internal Aisles & Overhead Obstacles:** Include minimum roller-shutter door dimensions, approach ramp grades (`≤ 30%` max), EOT bridge-crane rail heights, and suspended ducts—following our [ceiling platform overhead clearance survey](/blog/ceiling-platform-overhead-clearance-survey/).
+4. **Power Supply & Destination Voltage Matching (`380 V / 18 kW`):** Because the electric lift system runs emission-free indoors at **18 kW**, specify exact destination grid voltage and frequency (`50 Hz vs. 60 Hz`) plus cable-reel routing from column distribution boards, and confirm diesel ventilation windows for **110–120 kW** stowed crawler relocation (**3.0 km/h**).
 
-### Wall installation and later opposite-face access
+![Expanded 12x8m crawler ceiling platform reaching full roof-framing height inside an industrial hall](/images/equipment/buyer-20261029-deck-hall.webp)
 
-For wall tasks, show worker and tool positions relative to the wall face, not only the top of the panel. Identify the panel presentation method supplied by the installer or another provider. Personnel access does not automatically include lifting, supporting or positioning the panel.
+*Multi-crew overhead work zone positioned beneath structural roof framing inside a wide-span steel building.*
 
-A later task on the reverse face needs its own approach description, particularly if adjacent construction has closed space that was open during installation. Ask the equipment proposal which faces and positions it addresses. The [wall-panel access guide](/blog/large-deck-platform-wall-panel-access-planning/) develops the section and face comparison; the application brief only needs enough detail to separate the requested work packages.
+Review sector-specific layout workflows across our [Warehouse](/applications/warehouse/), [Airport](/applications/airport/), and [Stadium](/applications/stadium/) hubs, and detail deck loading splits in our [12×8m platform work-zone layout guide](/blog/large-deck-crawler-platform-work-zone-layout/).
 
-![Yellow broad platform with people visible beneath the beams of a steel building](/images/equipment/entry-real-interior.webp)
+## Engineering RFQ Project Data Checklist
 
-*Reference photograph of a yellow broad platform and people beneath building beams. It does not establish permitted occupancy, platform load, work method or a configuration for the buyer's project.*
+Attach these six concrete datasets when requesting a technical quotation and general arrangement drawing from ARCLIFT:
 
-<!-- audit-section: conditions -->
-## Describe the material and building conditions
+- [ ] **Building Grid & Elevation Section:** Share lowest truss/purlin soffit height, parapet/ridge peak, and low EOT crane or HVAC duct elevations (`21.7 m / 26.7 m / 32.7 m / 36.7 m` working target).
+- [ ] **Workface Orientation (`Ceiling Deck` vs. `Wall Cladding` vs. `Combined`):** Specify whether crews require the **12.0 × 8.0 m** overhead horizontal work deck, a vertical wall-facing frame, or multi-trade sequencing.
+- [ ] **Simultaneous Payload & Crew Schedule (`6–10 Workers`):** List worker count plus exact weights and lengths of liner sheets, ducts, tools, and welders separated between the **12.0 × 3.0 m** main deck (`1.2–4.0 t`) and extension zones (`0.3–0.5 t`).
+- [ ] **Doorway Dimensions & Floor Slab Design Capacity:** Provide jumbo door opening width/height, ramp slopes (`≤ 30%`), slab thickness/rebar rating for **25.5–53 t** deadweight, and surface finish protection needs.
+- [ ] **Material Hoisting Requirement (`Optional 5 t Crane`):** State whether site tower/mobile cranes feed materials or if your package needs the optional **5 t auxiliary crane** (`ARC-F20 / F25 / F31`).
+- [ ] **Destination Voltage, Port & Schedule Window:** Confirm **380 V** or custom destination voltage/frequency for the **18 kW** indoor lift pump plus target delivery port and commissioning dates.
 
-### Follow the item to the workface
+Ready to convert your building drawings into a verified platform specification? Test model fit in our [30-second Lift Selector](/tools/lift-selector/), compare [ARC-F20](/products/arc-f20-crawler-ceiling-platform/), [ARC-F25](/products/arc-f25-crawler-ceiling-platform/), [ARC-F31](/products/arc-f31-crawler-ceiling-platform/), and [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) side by side on the [Compare Matrix](/compare/), download full specs in our [PDF Catalog](/catalog/), or send your project data via [our RFQ quote page](/contact/?request=quote) and WhatsApp **+86 15515922444**.
 
-Identify the delivery point, staging area, transfer location and intended presentation to the worker. Include the route for packaging and unused items where it affects the work area. The panel route may differ from the platform route, and admission of one does not establish admission of the other.
+## Frequently Asked Questions
 
-Use the actual dimensions, mass information, packaging and handling restrictions supplied by the responsible material provider. The equipment proposal should say which transfer or handling functions are included and which are assumed to come from elsewhere. A drawing showing material beside a deck does not establish that the deck carries, suspends or supports it.
+### What single missing input delays ARCLIFT crawler ceiling platform quotes the most?
 
-### Describe what is present at the same time
+Missing **floor slab capacity and doorway dimensions** relative to machine deadweight (**25.5–30 t** on `F20`, **30–32.6 t** on `F25`, **32–41.6 t** on `F31`, **48–53 t** on `F35`) and **working height vs. lowest crane/duct obstruction**, which forces engineers to pause drawing sign-off until site records arrive.
 
-List the people, tools, material and accessories expected during each task stage. Separate items in use from stock stored elsewhere and from material already installed in the building. This makes the requested arrangement clearer than a total list of everything used across the project.
+### Can one crawler platform work both underneath ceiling trusses and along high-bay walls?
 
-The [worker, tool and material load guide](/blog/aerial-platform-worker-tool-material-load-planning/) provides the detailed load-planning questions. Keep any proposed deck regions or extensions identifiable; their applicable conditions need configuration-specific evidence. Visible deck area and the number of people in a photograph cannot supply those values.
+Yes—depending on the ordered deck and frame configuration. State clearly in your RFQ brief whether you need horizontal **12.0 × 8.0 m (96 m²)** overhead truss access, a wall-facing cladding configuration, or both across phased construction bays so the general arrangement drawing matches your workfaces.
 
-### Show the building stage that controls access
+### How much load can be placed on the hydraulic side wings vs. the main steel deck?
 
-Mark nearby beams, services, wall returns, openings and other obstructions as they will exist when each task occurs. Identify the required height reference and horizontal relationship to the workface. Use the [overhead clearance survey](/blog/ceiling-platform-overhead-clearance-survey/) for the detailed spatial inputs instead of treating room height as a complete access description.
+Always place heavy material bundles, tools, and welders onto the **12.0 × 3.0 m** structural main deck (**3.0–4.0 t** on `ARC-F20`, **2.8–4.0 t** on `ARC-F25`, **2.2–3.0 t** on `ARC-F31`, **1.2–3.0 t** height-segmented on `ARC-F35`), and limit perimeter extension wings strictly to **0.3–0.5 t** per the approved load chart.
 
-Provide route and floor information for the intended delivery and work periods, including temporary storage and shared access that can change the available area. Britain's <a href="https://www.hse.gov.uk/pubns/geis6.htm" target="_blank" rel="noopener noreferrer">HSE guidance on selecting and managing MEWPs</a> addresses selection for work at height and the risks to assess and manage. It supplies planning context, not evidence that a particular broad-deck configuration suits this project or satisfies another jurisdiction's requirements.
+### Can ARCLIFT configure the 18 kW electric lifting motor for countries that do not use 380 V 50 Hz?
 
-![Red crawler-supported broad empty platform raised outside an industrial building](/images/equipment/entry-real-approach.webp)
-
-*Reference photograph of a red broad platform raised outside a building. It cannot confirm entry dimensions, operating height, travel permissions or suitability for a specific ceiling-work package.*
-
-<!-- audit-section: evidence-tradeoffs -->
-## Ask for a proposal against the task list
-
-### Request an application-specific response
-
-Use one row for each genuinely different task, and group positions only where the worker relationship, material presentation and building conditions repeat. Give every supplier the same task revision. The following comparison illustrates the response to request; it is not a finding about a particular configuration.
-
-| Application | Task information to supply | Response to request |
-| --- | --- | --- |
-| Repeating ceiling installation | Work band, adjacent worker positions and material presentation side | Proposed working arrangement, repeating positions addressed and assumed material functions |
-| Inspection of completed work | Viewing or tool approach with nearby elements complete | Coverage of the later position and any different configuration needed for assessment |
-| Corner or local corrective task | Exact face or edge, tool space and local obstruction | Position addressed, missing input or explicitly separate access scope |
-| Wall installation | Wall face, fixing positions, panel data and separate handling boundary | Proposed access arrangement and panel-presentation assumptions |
-| Later opposite-face task | Required side and available space at the later stage | Whether that face is covered or remains outside the offer |
-
-This format lets procurement distinguish a proposal that explains the main installation band from one that also addresses later access. It avoids assigning a whole-project label to an offer that answers only the easiest repeating task.
-
-### Identify the actual configuration route
-
-Ask whether the response proposes a complete crawler platform or a deck associated with a specified host. The equipment identities and connection evidence must be stated for the offered arrangement. The [ARC-F20 reference](/products/arc-f20-crawler-ceiling-platform/) can orient that discussion, but an archived code cannot establish the current dimensions or compatibility of a proposed system.
-
-Where the project calls for an integrated vehicle and work deck, the [truck-mounted work-platform route](/products/#truck-mounted-work-platforms) is another configuration enquiry. Request its vehicle, deck, stabiliser and control arrangement against the same task information. It has no assumed model rating or universal interchangeability with a roof-former lift. The task brief should remain useful whichever configuration is investigated.
-
-### Compare covered work with the remaining scope
-
-Ask each response to identify three things: the repeating positions considered, the exceptional positions requiring another answer, and the material functions excluded or provided separately. Then compare the equipment and services offered for those tasks. A quotation for a deck alone differs from an offer including specified integration or site support; neither should inherit undocumented handling functions from a broad description of the project.
-
-If the supplier requests another input, connect it to the task it affects. Missing floor information may prevent assessment of a particular position. An undefined panel-transfer method may leave the installation task unresolved even when inspection access is well described. This distinction helps the buyer progress parts of the enquiry without claiming the whole project is settled.
-
-### Tie requested features to a specific application
-
-If a buyer asks for remote control, an energy option or a movement feature, explain which task creates that request. A feature name alone can produce very different supplier responses. Ask for the proposed behavior, configuration and supporting information, including what remains outside the offer.
-
-The [ceiling-work technology evidence guide](/blog/ceiling-work-technology-trends/) provides a separate path for those questions. A requested feature should help answer the work package; it cannot replace a missing worker position, floor assessment or material interface. Keep requested behavior distinct from confirmed availability in the proposed order.
-
-![A different folded red crawler lifting apparatus standing on supports outdoors](/images/equipment/transport-real-stowed.webp)
-
-*Reference photograph of a different crawler lifting apparatus in a folded support state. It does not depict the broad-platform configurations above or prove their transport arrangement, support design or permission to travel.*
-
-<!-- audit-section: project-checklist -->
-## Prepare the application brief
-
-### Collect the inputs that distinguish the tasks
-
-A concise brief can combine marked drawings with a task schedule. Include the following information where it affects the proposed work:
-
-- Activity and workface: installation, inspection, corrective work or wall access.
-- Required worker and tool positions, height references and horizontal offsets.
-- Repeating bands, exceptional points, wall faces and the relevant building stage.
-- Panel or material dimensions, mass information, presentation side and transfer boundary.
-- People, tools, accessories and material present simultaneously in each task stage.
-- Ground or floor records and support-space constraints for the proposed positions.
-- Machine and material entry routes, turning space, clearance and withdrawal constraints.
-- Wind exposure and other environmental conditions, including partly open building areas.
-- Destination, transport, unloading, assembly and any proposed container boundary.
-- Power, voltage, controls and documentation requirements for the actual configuration.
-- Site coordination and the competent parties responsible for work methods, emergency access and rescue planning.
-
-The brief organizes procurement inputs; it does not supply an operating or rescue procedure. Use the specialist load, clearance and floor reviews for their technical questions rather than expanding every task row into a full engineering document.
-
-### Ask for a usable equipment-and-scope proposal
-
-The response should describe the proposed arrangement in enough detail to connect it to the task map. Ask for the equipment and options included, the material functions assumed from other providers, the requested supporting records and any local services required. Identify delivery and support boundaries before comparing prices.
-
-For repeating installation, the useful answer explains the working area considered. For later inspection, it answers the completed building condition. For wall work, it identifies the covered face and the separate panel presentation. These are concrete differences in purchased scope; a general statement that a platform is suitable for ceiling work does not answer all three.
-
-<!-- audit-section: limitations-not-fit -->
-### Recognize when the application remains undefined
-
-A broad-platform proposal may not fit a task described only by room height and a photograph when the worker approach, material-transfer method or required wall face is unknown. Likewise, a proposed configuration cannot be assessed against an undocumented route or floor. Name the missing task or site information and ask the relevant party to provide it before relying on the corresponding coverage claim.
-
-## FAQ
-
-#### Should the brief start with a platform size or person count?
-
-Start with the task, worker positions and required interaction. Then list the simultaneous people, tools, materials and accessories. Those are inputs for the configuration review, not allowable values inferred from visible deck area.
-
-#### Why separate installation from later inspection at the same height?
-
-The viewing side, tool approach and surrounding building elements can differ after installation. The supplier needs the later condition to explain whether the proposed arrangement covers that task as well as initial access.
-
-#### Can one enquiry include ceiling and wall work?
-
-Yes, with distinct task rows where positions or material interfaces differ. Ask the response to identify which ceiling bands, wall faces and exceptions it addresses, and which need another configuration or separate access scope.
-
-#### What should procurement receive beyond a model suggestion?
-
-A proposed arrangement tied to the task map, the repeating and exceptional work considered, the material functions included or excluded, and the information still required. That is the basis for comparing actual supply proposals.
-
-<!-- audit-section: cta-editorial-note -->
-### Turn the task map into a configuration enquiry
-
-[Request a crawler work-platform proposal from ARCLIFT](/contact/?product=crawler-ceiling-platforms&request=advice) using your marked ceiling or wall drawings and task schedule. Ask for the proposed arrangement, repeating work covered, exceptional positions and material-presentation functions that must be supplied separately.
-
-Include worker height, site access and destination delivery requirements. This editorial brief supports the supply enquiry; final configuration and site decisions require the actual equipment records and project-specific review.
+Yes. While **380 V / 18 kW** electric hydraulic lifting paired with the **110–120 kW** diesel crawler undercarriage and **K3V63** pump is standard factory configuration, [ARC-F25](/products/arc-f25-crawler-ceiling-platform/) and companion models support customizable destination voltage matched to your project electrical specification.

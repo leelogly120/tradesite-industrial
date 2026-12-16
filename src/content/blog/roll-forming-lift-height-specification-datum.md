@@ -1,168 +1,96 @@
 ---
-title: "Roll-Forming Lift Height: Read the Datum Before Shortlisting"
-description: "Read roll-forming lift height labels by measurement points, support reference and stated configuration before comparing the offer with your roof requirement."
+title: "Roll Forming Lift Datum Height Explained: Sizing 12–32m Lifts"
+description: "Understand ARCLIFT cutter-outlet datum height vs parapet elevation & ARC-F working height so you size 12–32m crawler or truck roll forming lifts accurately."
 date: 2026-10-24
-author: "ARCLIFT Technical Editorial"
-tags: ["roll-forming lift height","outlet height","equipment specification","buyer comparison"]
+updated: 2026-12-16
+author: "ARCLIFT Engineering Team"
+tags: ["Datum Height", "Cutter Outlet", "ARC-C25", "ARC-T25", "ARC-C32", "Lift Selection"]
 coverImage: "/images/equipment/coil-real-handling.webp"
-coverAlt: "Elevated red forming apparatus beside steel building framing with coils visible at ground level"
-coverCaption: "Reference photograph of elevated forming apparatus beside building steelwork. It does not verify height, lifting capacity, an approved feed route or active production."
+coverAlt: "Elevated ARCLIFT roll forming lift stabilized beside steel building frame with ground coils"
+coverCaption: "Matching ground pad datum to elevated roll-former cutter outlet height beside industrial roof framing."
 draft: false
+noindex: false
 ---
 
-A roll-forming lift height is useful only when the offer explains what is being measured. The panel outlet, the deck supporting the former and a personnel working-height description are different references. Two quotations can display the same height label while leaving different parts of the purchase unresolved. Ask the supplier to identify the measurement points and configuration before shortlisting on a number.
+**Direct answer:** Every ARCLIFT roof-panel roll forming lift (`ARC-C17`–`C32` and `ARC-T12`–`T31`, **12 m to 32 m**) measures its rated **max lifting height at the roll former's cutter-outlet datum** (blade-to-ground reference), **not** at the bare steel lift deck and **not** using personnel working-height rules (`+1.7 m` reach) used on `ARC-F` ceiling platforms. Always add parapet curb clearance, outrigger pad slope compensation, and run-out roller thickness above the building eave when matching your roof height to a catalog model.
 
-The equipment raises a compatible roof-panel roll former toward the roof receiving level. This guide reads the equipment offer; the [roof-zone survey guide](/blog/roof-zone-survey-roll-forming-lift-selection/) establishes the project's measured geometry. Bring those two answers together without treating a model name, photograph or familiar height convention as a substitute for a labelled configuration drawing.
+One of the costliest mistakes overseas PEB buyers make when comparing competing lift quotes is treating `"25 m"` as a universal yardstick. On Vendor A's brochure, "25 m working height" might mean a personnel guardrail deck sitting at 23 m; on Vendor B's sheet, "25 m" might measure the hydraulic scissor pivot before mounting a former whose rollers sit 1.1 m higher or whose rear discharge drops lower. When forming **50–200 m** standing-seam sheets onto a **23.5 m** parapet warehouse, a two-meter datum mismatch forces roof crews to hand-lift heavy sheets up over masonry coping—damaging panel ribs and ruining eave productivity.
 
-**Contents**
+## Three Height Definitions Buyers Must Never Mix Up
 
-- Identify what the offered height measures
-- Read the conditions attached to the label
-- Compare height statements without false equivalence
-- Request a drawing that answers the purchase question
-- FAQ
+When checking architectural sections alongside an ARCLIFT quotation, separate these three completely distinct vertical references:
 
-<!-- audit-section: buyer-intent -->
-## Identify what the offered height measures
+1. **Cutter-Outlet Datum (`ARC-C17–C32` & `ARC-T12–T31`):** ARCLIFT specifies all roll forming lifts by **cutter outlet datum** (specifically noted on [ARC-C28](/products/arc-c28-crawler-roll-forming-lift/) as **cutter blade to ground**). That is the exact elevation above the supporting outrigger ground pad where the finished metal roof sheet clears the hydraulic post-cut shear and starts advancing onto the roof. For example, [ARC-C25](/products/arc-c25-crawler-roll-forming-lift/) delivers a **5–25 m** vertical output range up to **25 m** cutter datum, and [ARC-T18](/products/arc-t18-truck-mounted-roll-forming-lift/) delivers **4–18.5 m** up to **18.5 m** cutter datum.
+2. **Supporting Outrigger Ground Reference (`0.00 m` Machine Datum):** The machine's rated vertical height begins at the level of its **4 hydraulic outrigger pads** (`OD 160–180 mm 42CrMo` cylinders). If an exterior perimeter gravel road sits **0.8 m below** finished warehouse floor elevation—or slopes down toward a perimeter drainage swale—subtract that grade drop directly from usable building reach above finished floor level!
+3. **Platform Floor Height vs. Working Height (`ARC-F20–F35` Ceiling Platforms Only):** Never cross-apply personnel ceiling platform terminology onto roll forming lifts! ARCLIFT's reverse ceiling decks ([ARC-F20](/products/arc-f20-crawler-ceiling-platform/) through [ARC-F35](/products/arc-f35-crawler-ceiling-platform/)) state both **platform floor height (`20.0 / 25.0 / 31.0 / 35.0 m`)** and **working height (`21.7 / 26.7 / 32.7 / 36.7 m`)** because standing technicians gain roughly **+1.7 m** overhead reach—a human reach bonus that obviously does *not* lift a steel roll former's exit rollers higher.
 
-### Locate the upper measurement point
+![ARCLIFT crawler roll forming lift elevated to structural steel eave roofline with coil supply below](/images/equipment/buyer-20261027-crawler-roof.webp)
 
-Ask whether the stated point is the former's cutter, panel outlet, equipment platform or another explicitly identified location. The former sits on a supporting arrangement; its outlet is not automatically at the deck surface. A drawing should identify the actual point used by the quotation.
+*Cutter-outlet datum aligned just above the steel eave flange so freshly profiled roof sheets glide smoothly over purlin support rollers.*
 
-A verbal answer such as “maximum height” still leaves the important question open. Maximum height of what? Request the point on the supplied configuration rather than suggesting a convenient definition. The buyer needs to compare the offer's stated measurement with the particular point required by the roof-forming task.
+For perimeter outrigger ground preparation that keeps machine datum dead-level, see our [hydraulic outrigger ground-bearing checklist](/blog/hydraulic-outrigger-ground-bearing-checklist-roll-forming-lifts/), and compare inclined ground ramp alternatives in [roof forming lift vs. inclined ground-to-eave systems](/blog/roof-forming-lift-vs-inclined-ground-forming-system/).
 
-### Locate the lower reference
+## Verified ARCLIFT Height & Datum Reference Matrix (12m to 36.7m)
 
-Ask where the measurement begins: the equipment's specified ground/support reference or another stated datum. The answer should belong to the same drawing and configuration as the upper point. A height quoted from one reference cannot be compared with a building elevation from another without connecting them.
+Keep this single verified table handy whenever you cross-check site surveyor building elevations against ARCLIFT model quotations. All values reflect factory-reference specs from the product selection schedule; exact mounted former outlet tolerances are confirmed in signed arrangement drawings.
 
-This does not require the buyer to calculate a conversion. Ask the equipment party to label its reference and the project survey party to identify the corresponding site information. Where that connection is missing, retain it as the next question rather than silently subtracting unrelated levels.
+| Equipment Family & Model | Primary Datum Reference | Catalog Max Height | Continuous Vertical Operating Range | Rated Payload / Deck SWL | Horizontal Output Reach / Deck Size |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[ARC-T12](/products/arc-t12-truck-mounted-roll-forming-lift/)** (Truck) | Cutter outlet datum | **12 m class** | Low-eave urban PEB range | **8 t** typical (project-confirmed) | **360° slewing** |
+| **[ARC-C17](/products/arc-c17-crawler-roll-forming-lift/)** (Crawler) | Cutter outlet datum | **17–18 m** | **5–18 m** vertical output | **8 t** full-stroke | **≤ 6,000 mm** (360° slewing) |
+| **[ARC-T18](/products/arc-t18-truck-mounted-roll-forming-lift/)** (Truck) | Cutter outlet datum | **18.5 m** | **4–18.5 m** vertical output | **8 t** std (**15 t** option) | **≤ 5,000 mm** (360° slewing) |
+| **[ARC-C21](/products/arc-c21-crawler-roll-forming-lift/)** (Crawler) | Cutter outlet datum | **20–23 m** | **5–23 m** vertical output | **8 t** full-stroke | **≤ 6,000–8,000 mm** |
+| **[ARC-C25](/products/arc-c25-crawler-roll-forming-lift/)** (Crawler) | Cutter outlet datum | **25 m** | **5–25 m** vertical output | **8 t** std (**9–15 t** HD option) | **≤ 8,000 mm** (360° slewing) |
+| **[ARC-T25](/products/arc-t25-truck-mounted-roll-forming-lift/) / [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/)** (Truck) | Cutter outlet datum | **25 m** / **25 m class** | **4–25 m** vertical output | **15 t** (`T25`) / **8–15 t** (`T25HQ`) | **≤ 5,000 mm** (360° slewing) |
+| **[ARC-C28](/products/arc-c28-crawler-roll-forming-lift/)** (Crawler) | Cutter blade to ground | **28 m** | High-bay industrial / stadium | **15 t** heavy-duty | **≤ 6,000–8,000 mm** |
+| **[ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/)** (Truck) | Cutter outlet datum | **31 m** | **5–31 m** vertical output | **9 t** full-stroke (**15 t < 28 m**) | **≤ 5,000 mm** (360° slewing) |
+| **[ARC-C32](/products/arc-c32-crawler-roll-forming-lift/)** (Crawler) | Cutter outlet datum | **31–32 m** | **5–32 m** vertical output | **8 t** full-stroke | **≤ 6,000–8,000 mm** |
+| **[ARC-F20 / F25 / F31 / F35](/products/arc-f25-crawler-ceiling-platform/)** (Ceiling Deck) | **Platform floor / Working height** | **20 / 25 / 31 / 35 m** platform | N/A (**21.7–36.7 m** working height) | **1.2–4.0 t** main + **0.3–0.5 t** wings | **12.0 × 8.0 m (96 m²)** deck |
 
-### Keep personnel terminology outside the forming duty
+Notice one subtle capacity rule right inside `ARC-T31` and `ARC-F35`: **elevation changes rated capacity on ultra-high booms**. On [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/), rated lifting load is **15 t below 28 m** and steps to **9 t at full 31 m stroke**. Similarly, [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) specifies a height-segmented **1.2–3.0 t** main-deck safe working load across **35 m** elevation. Never cite max capacity at half-height together with max height at light load—verify both at the exact working datum!
 
-A personnel working-height description concerns a different equipment use from positioning a roof-panel former. Do not apply an assumed person-reach allowance to obtain a forming outlet height. Equally, a forming-lift figure cannot establish where people may work or what a separate deck configuration permits.
+## Calculating True Required Cutter Height Over Parapets, Gutters & Aprons
 
-The [forming-lift architecture comparison](/blog/crawler-vs-truck-mounted-roll-forming-system/) explains crawler and truck bases for the main equipment duty. Choosing a base does not settle the measurement point. Ask the same datum questions of each candidate and use its own configuration information.
+To convert architectural roof drawings into an unmistakable ARCLIFT model selection, walk through this four-part height budget before sending an RFQ:
 
-![Blue machine module suspended beside a red crawler lifting structure in an outdoor yard](/images/equipment/coil-real-module.webp)
+1. **Start at Architectural Eave / Parapet Top Above Finished Floor (FFL):** Record the highest barrier the newly formed roof sheet must clear—often **+0.6 m to +1.5 m above the structural steel eave purlin** where concrete parapet walls, fascia flashing, or high valley gutters sit at the roof perimeter.
+2. **Add Ground-to-FFL Grade Difference (`± Δh`):** Measure finished exterior road or backfill elevation along every building face where the **4 hydraulic outriggers** park. Depressed loading aprons, unpaved earth grades, and perimeter drainage shoulders commonly sit **0.5 m to 1.5 m lower** than FFL, forcing the boom to climb that extra distance before even reaching `FFL 0.00`.
+3. **Allow Temporary Receiving Roller & Roof Slope Clearance (`+0.3 m to +0.6 m`):** To prevent panel underside scratching over parapet coping and feed naturally along the roof slope angle toward the ridge, the **ARC-RF8** cutter blade should sit comfortably above temporary eave feed rollers rather than scraping flush against the masonry lip.
+4. **Match Mounted Former Roller Height & Chassis Deck (`Truck Frame vs. Crawler Height`):** If mounting your *own existing former* instead of a factory-matched [ARC-RF8](/products/arc-rf8-roll-forming-machine/) (`9.0 × 2.3 m` bed envelope), share the vertical distance from your former's base-frame mounting flange up to its panel pass-line—and if buying an [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/) modular upper for a local **8×4 truck** or **flatbed semi-trailer**, include your destination truck chassis frame height (`~1.0–1.2 m`) in the signed arrangement drawing!
 
-*Reference photograph of a suspended blue machine module, not a steel coil. It does not verify the module mass, attachment, supply inclusion or an approved handling method.*
+![ARCLIFT crawler hydraulic lifting platform carrying a blue roll-forming line with four outriggers deployed](/images/equipment/buyer-20261101-crawler-former-yard.webp)
 
-<!-- audit-section: conditions -->
-## Read the conditions attached to the label
+*Blue roll-forming line bolted onto an ARCLIFT crawler lifting bed, establishing fixed bed-to-cutter pass-line geometry prior to elevation.*
 
-### Identify the assembly represented
+When checking high-reach buildings in the **24–32 m** range, compare exact payloads and transport envelopes in our [ARC-T31 vs. ARC-C32 31–32 m guide](/blog/high-reach-31m-32m-roll-forming-lift-arc-t31-vs-arc-c32/) and verify horizontal trench clearance in [crawler vs. truck-mounted lifts](/blog/crawler-vs-truck-mounted-roll-forming-system/).
 
-A quoted height may be associated with a particular former, mounting arrangement or other installed equipment. Request those identities beside the drawing. If the buyer supplies its own former, the relationship between that machine's outlet and the proposed lifting arrangement still needs an equipment-specific answer.
+## Datum & Elevation Verification Checklist Before Ordering
 
-Do not carry a label from one machine illustration onto another former merely because both produce roof panels. The [mounting-interface guide](/blog/lifted-roll-forming-line-mounting-interface-review/) develops the separate physical connection. Here the question is whether the offer identifies the assembly whose measurement is being quoted.
+Lock in these six survey checks with your site engineer before approving quotation drawings:
 
-### Read height and load conditions together
+- [ ] **Survey Every Building Elevation Around the Perimeter:** Measure vertical height from the *actual exterior machine parking pad*—not internal warehouse FFL—to the highest parapet or fascia coping on all four walls.
+- [ ] **Check Local Truck Frame Height for `ARC-T18 / T25HQ` Upper Modules:** Provide exact chassis rail-top height above ground on your **9.6 m 8×4** truck (`ARC-T18`) or local **8×4 / flatbed semi-trailer** (`ARC-T25HQ`) so combined cutter-outlet datum is verified cleanly.
+- [ ] **Verify Former Weight vs. Height-Segmented Stroke Rating (`8–15 t`):** Confirm whether a heavy twin-deck former pushes you into **15 t** class (`ARC-C25 HD`, `ARC-C28`, `ARC-T25`, or `ARC-T31 < 28 m`).
+- [ ] **Measure Horizontal Setback Between Parking Pad & Gutter (`≤ 5,000–8,000 mm`):** Ensure parapet coping sits well inside **360° slewing** outreach when boom reaches full working elevation.
+- [ ] **Check Stepped Canopies & Minimum Output Height (`4–5 m` Lower Bound):** Confirm lower-bay roof canopies fall inside the lift's **4–18.5 m / 5–25 m / 5–32 m** continuous vertical output range.
+- [ ] **Request Signed General Arrangement Drawing With Labelled Cutter Datum:** Confirm pass-line height, bed footprint (`9.0 × 2.3 m`), outrigger stroke, and safety clearances on formal drawing sign-off.
 
-A height statement without the applicable lifted-load scope can be incomplete for shortlisting. Ask which load and arrangement the supplier's statement covers and whether any stage-specific conditions need separate explanation. Do not turn a headline height into a claim that every load is covered throughout that range.
+Test your eave height, ground-level offset, and former tonnage immediately using our [30-second Lift Selector](/tools/lift-selector/), compare all 15 ARCLIFT models side by side on the [Compare Matrix](/compare/), browse the [PDF Catalog](/catalog/), or upload your building section drawings via [our RFQ quote page](/contact/?request=quote) and WhatsApp **+86 15515922444**.
 
-The [capacity-statement guide](/blog/roll-forming-lift-capacity-load-scope-questions/) explains how to request that scope. It provides no load curve or rating. Keep the quoted height and load references connected to the same proposed assembly so one attractive label cannot be borrowed from a different configuration.
+## Frequently Asked Questions
 
-### Distinguish a highest point from a useful arrangement
+### What does "cutter outlet datum" mean on ARCLIFT roll forming lift specifications?
 
-An upper measurement does not describe every position between the equipment and the roof receiver. Orientation, horizontal relationship, the surrounding building and the proposed stand position still matter. A height label answers only the particular measurement it defines.
+**Cutter outlet datum** (also stated on [ARC-C28](/products/arc-c28-crawler-roll-forming-lift/) as **cutter blade to ground**) is the vertical height from the supporting ground pad beneath the hydraulic outriggers up to the exit shear blade of the mounted roll-forming machine—telling you directly what roof parapet height the finished sheet can clear.
 
-This is why an equipment drawing should accompany the statement. Ask which depicted arrangement is represented and what project geometry is still needed. A candidate can remain under discussion while an outlet relationship is unresolved; it should not be described as selected solely because its headline number looks sufficient.
+### Can a 25 m lift (ARC-C25 or ARC-T25) still form panels onto a 10 m or 14 m annex roof?
 
-![Steel coil suspended beside red vehicle-mounted lifting apparatus in an outdoor setting](/images/equipment/coil-real-cover.webp)
+Yes. Factory specs verify continuous vertical panel output across **5–25 m** on [ARC-C25](/products/arc-c25-crawler-roll-forming-lift/) and **4–25 m** on [ARC-T25](/products/arc-t25-truck-mounted-roll-forming-lift/) (`5–18 m` on `C17`, `4–18.5 m` on `T18`, `5–23 m` on `C21`, `5–31 m` on `T31`, `5–32 m` on `C32`), allowing one machine to clad stepped multi-level buildings.
 
-*Reference photograph of a suspended coil beside vehicle-mounted apparatus. It does not verify coil mass, option availability, permissible lifting conditions or an approved transfer method.*
+### Why shouldn't I pick ARC-T31 if my roll former weighs 14 t and my eave is 30 m high?
 
-<!-- audit-section: evidence-tradeoffs -->
-## Compare height statements without false equivalence
+Because [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/) carries a segmented load chart: **15 t below 28 m**, stepping down to **9 t at full 31 m stroke**. If a heavy **14 t** former must reach **28–30 m**, shortlist the heavy-duty [ARC-C28](/products/arc-c28-crawler-roll-forming-lift/) (**28 m / 15 t**) or verify an exact engineering load chart for your exact elevation and machine weight.
 
-### Test a same-label comparison
+### How does ARC-F ceiling platform height differ from roll forming lift height?
 
-Consider two explicitly hypothetical offers showing the same numerical height label. Offer A identifies a cutter/outlet point relative to its stated support reference. Offer B identifies an equipment-platform point but does not show the former's outlet. No numeric product rating is asserted by this example.
-
-The two labels cannot yet answer the same roof question. Ask B for its outlet relationship, and ask A whether the depicted assembly is the one proposed. The trade-off is between a familiar headline comparison and a comparison that actually addresses the required physical point. The appropriate response is a clarified drawing, not an assumed correction factor.
-
-| Offer wording | Meaning still to establish | Buyer question |
-| --- | --- | --- |
-| Lift height | Upper and lower measurement points | Which labelled dimension does this phrase refer to? |
-| Platform height | The identified supporting deck and applicable assembly | Where is the former outlet relative to that deck? |
-| Cutter or outlet height | Exact output reference and stated support condition | Does this describe the former and arrangement being quoted? |
-| Working height | Equipment duty and the source's definition | Is this a personnel descriptor rather than a forming-outlet measurement? |
-| Maximum height | Applicable arrangement and associated conditions | Which configuration and load statement accompany this value? |
-| Model-name suffix | Whether any measurement is actually established | Can the supplier provide an order-specific labelled drawing instead? |
-
-### Read a photograph as context rather than a scale
-
-A photograph can show a former near building steelwork or a panel beside a façade. Perspective does not identify the equipment's measurement datum. The visible roof cannot supply a reliable machine height, and a long panel cannot establish the elevation or reach available in another arrangement.
-
-Use the image to explain the object whose location matters: the former outlet and roof receiving relationship. Then request the relevant drawing. A useful image can clarify a question while remaining insufficient to answer it. Repeating a height guess in an enquiry would only make that uncertainty less visible.
-
-### Ask for consistent wording across the offer
-
-The quotation, drawing and supporting description should use compatible terms for the same point. If one says platform and another says outlet, ask the issuing party to explain whether they refer to different measurements or an inconsistent label. Do not choose whichever wording appears more favourable.
-
-Great Britain's <a href="https://www.hse.gov.uk/work-equipment-machinery/are-you.htm" target="_blank" rel="noopener noreferrer">HSE supply-chain information</a> distinguishes equipment roles and accompanying product information. It provides context for asking the appropriate supplier for attributable configuration information. It does not define ARCLIFT height terminology, certify a drawing or establish destination requirements outside its jurisdiction.
-
-![Long light-coloured panel beside forming apparatus and the face of a building](/images/equipment/coil-real-panel.webp)
-
-*Reference photograph of a panel beside a building. It does not verify panel length, output height, active production or a permitted receiving arrangement.*
-
-<!-- audit-section: project-checklist -->
-## Request a drawing that answers the purchase question
-
-### State the required point in ordinary language
-
-Describe where the panel needs to emerge relative to the roof's first receiving point. Attach the available project reference without translating it into a preferred model rating. Ask the provider to identify the corresponding outlet and support references on its proposed equipment arrangement.
-
-If the project has only a general building height, state that limitation. The next step is to obtain the relevant receiving and ground relationship through the survey process. A supplier cannot resolve an unknown project point simply by supplying a larger quoted height.
-
-### Separate an information gap from an unsuitable candidate
-
-An offer with an unexplained height label is unresolved, rather than automatically unsuitable. A clarified drawing may answer the project relationship or reveal a mismatch needing another proposal. Those are different outcomes and should remain distinguishable in the shortlist.
-
-For a hypothetical buyer, the preferred candidate initially appears to have a lower headline label. After clarification, it describes the required outlet point, while another candidate's apparently greater label remains a personnel description. The useful finding is that the original labels were incomparable. This example does not show that either machine is adequate or that lower labels imply better fit.
-
-### Prepare a focused datum request
-
-- Identify the former, proposed base and lifting arrangement in the quotation.
-- State which outlet-height point the roof task requires and attach its project reference.
-- Link roof receiving geometry to the proposed ground location through the survey record.
-- Identify material/panel requirements whose position must be shown, without deriving capacity.
-- Provide destination and transport context so carriage and work states remain separate.
-- Mark known access and floor or ground constraints relevant to the proposed stand area.
-- Ask for the support or outrigger reference represented in the quoted measurement.
-- Request power/control and documentation identities where they distinguish the proposed assembly.
-- Name the associated load statement and ask which configuration its conditions cover.
-
-### Use clarification to request the next decision
-
-Ask the response to identify the upper point, lower reference, applicable assembly and any remaining project geometry needed. This is a compact request the buyer can compare across offers. It avoids demanding a complete technical dossier when the immediate obstacle is an undefined measurement.
-
-For a [crawler forming-lift proposal](/products/#crawler-roll-forming-lifts), use the same request you would use for a truck configuration. The base architecture changes the equipment discussion, while the need to understand what a quoted dimension means remains. Keep unresolved height interpretation separate from ground acceptance, installation or operation.
-
-<!-- audit-section: limitations-not-fit -->
-### Recognise a label that cannot support shortlisting
-
-The stated offer may not fit a defensible shortlist when no one can identify its measurement points, the proposed former differs from the reference assembly, or the required outlet relationship remains undefined. A current labelled response is needed. This guide supplies no height conversion, human-reach allowance, model rating or permission to use an arrangement.
-
-<!-- audit-section: cta-editorial-note -->
-### Request an explicit height reference
-
-[Ask ARCLIFT to clarify a forming-lift height statement](/contact/?product=crawler-roll-forming-lifts&request=advice). Send the offer wording, proposed former, required roof receiving point, site ground reference, destination and transport context. Highlight whether the missing answer concerns outlet height, equipment platform or another datum. ARCLIFT can coordinate the equipment-side question as a technical selection partner. Final project-specific configuration and site decisions require the appointed reviewers. Editorial photographs cannot establish the dimension or prove a candidate's suitability.
-
-## FAQ
-
-#### Can I use the model suffix as the lifting height?
-
-A suffix is a reference name unless an attributable current specification defines its meaning. Request the proposed configuration and labelled measurement. Do not derive a present outlet height or capacity from an archive filename or familiar model format.
-
-#### Is equipment-platform height the same as outlet height?
-
-They identify different points. Their relationship depends on the former and its supporting arrangement. Ask the provider to show both where relevant; do not assume an offset or apply one from another machine.
-
-#### Does enough height establish roof-level forming suitability?
-
-No. The label concerns a defined measurement. The actual arrangement must address the receiver relationship, surrounding geometry, equipment scope, load conditions and site inputs. Height interpretation is an early comparison step.
-
-#### What should I do when the quotation and drawing use different terms?
-
-Ask the issuing party to reconcile the points and identify which statement applies to the proposed assembly. Preserve the unresolved wording in the comparison until clarified. Choosing the more attractive term would create an unsupported equipment claim.
+[ARC-F20–F35](/products/arc-f25-crawler-ceiling-platform/) reverse ceiling platforms report **platform floor height (`20.0–35.0 m`)** and **working height (`21.7–36.7 m`)** for standing crews (`+1.7 m` reach), whereas roll forming lifts measure mechanical cutter blade elevation and do not carry a `1.7 m` standing-worker allowance.

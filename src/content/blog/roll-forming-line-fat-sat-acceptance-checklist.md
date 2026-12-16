@@ -1,178 +1,93 @@
 ---
-title: "Contract-Defined FAT and SAT Evidence for Roll Forming"
-description: "Define FAT and SAT scope for a roll-forming lift by matching factory and site evidence to the actual machine, material, integration and receiving interfaces."
+title: "FAT & SAT Commissioning Checklist for Roll Forming Lifts & ARC-RF8"
+description: "Verify Factory Acceptance Tests (FAT) and Site Acceptance Tests (SAT) for 12–32m ARCLIFT lifts & ARC-RF8 lines: load charts, hydraulic shear, 40HQ & voltage."
 date: 2026-07-27
-updated: 2026-10-22
-author: "ARCLIFT Technical Editorial"
-tags: ["roll forming", "FAT", "SAT", "test protocol", "handover evidence"]
-coverImage: "/images/equipment/coil-real-module.webp"
-coverAlt: "Blue machine module suspended beside a red lifting structure in a yard"
-coverCaption: "Reference photograph showing a blue machine module beside a red lifting structure. It does not show a completed acceptance test, an agreed configuration or a verified integration result."
+updated: 2026-12-16
+author: "ARCLIFT Engineering Team"
+tags: ["FAT Inspection", "SAT Commissioning", "ARC-RF8", "ARC-C25", "ARC-T25HQ", "Quality Control"]
+coverImage: "/images/equipment/buyer-20261027-forming-line.webp"
+coverAlt: "ARCLIFT roof panel standing-seam roll forming machine assembled with safety guards in workshop"
+coverCaption: "Factory workshop assembly of an ARC-RF8 roof-panel roll forming line ahead of Factory Acceptance Testing."
 draft: false
+noindex: false
 ---
 
-Factory acceptance testing (FAT) and site acceptance testing (SAT) need different scope discussions when the supplier provides a new forming line and lift, and when the buyer already owns the former. The important difference is the actual equipment available for the agreed observations. An offer can use the same milestone names while covering very different physical combinations.
+**Direct answer:** A complete Factory Acceptance Test (FAT) and Site Acceptance Test (SAT) plan must separate **Bundled Factory Packages** ([ARC-RF8](/products/arc-rf8-roll-forming-machine/) mounted and tested together on an ARCLIFT lift at the plant) from **Lift-Only Orders** (where [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/) or [ARC-C25](/products/arc-c25-crawler-roll-forming-lift/) passes factory hydraulic/load/electrical tests and mates to your existing former during destination SAT). Always match witnessed test evidence directly to the physical machines on the purchase order.
 
-The system raises a compatible roof-panel roll former. Buyers therefore need evidence tied to the identified former, lift and their integration, alongside a clear statement of later site-dependent work included in the price. This guide helps define that purchase; it supplies no test method or acceptance values. The [commissioning guide](/blog/lift-roll-forming-system-commissioning-plan/) covers preparation for activity, and the [technical-document guide](/blog/roll-forming-lift-technical-document-package/) explains returned records. Here the question is what the contracted factory and site observations can actually cover.
+International steel-building contractors importing **8–15 t** high-altitude roll forming platforms from overseas often write vague PO terms like *"Supplier to perform full FAT and SAT prior to payment."* That single phrase creates endless disputes if the buyer owns an existing roll former sitting in Sydney, Houston, or Riyadh while the ARCLIFT factory is testing the lifting chassis in China—or if the factory runs sample sheets on the ground without witnessing synchronized PLC shear cut-off and **360° slewing** boom positioning. Defining exact witnessed milestones for both FAT and SAT eliminates surprise rework after vessel arrival.
 
-**Contents**
+## Separating Factory Acceptance Scope (FAT) vs. Site Commissioning (SAT)
 
-- Define the object and question being accepted
-- Keep observations tied to their conditions
-- Compare factory coverage with site dependencies
-- Agree an acceptance scope before delivery
-- FAQ
-- Request evidence for the actual former and lift combination
+Before scheduling video inspection or third-party surveyors at the factory floor, define which of the two contract architectures matches your order:
 
-<!-- audit-section: buyer-intent -->
-## Define the object and question being accepted
+1. **Package A — Complete Factory System (`ARCLIFT Lift + ARC-RF8 Roll Former`):** Both the lifting carrier ([ARC-C17–C32](/products/arc-c25-crawler-roll-forming-lift/) or [ARC-T12–T31](/products/arc-t25-truck-mounted-roll-forming-lift/)) and the [ARC-RF8](/products/arc-rf8-roll-forming-machine/) (**0.3–1.0 mm** PPGI / GI / Al-Mn, **760 / 820 / 470 / 840 / 900** profiles) sit in the factory together. FAT covers full profile sample run-off video and measurement reports, hydraulic post-cut shear cleanliness, PLC length encoder repeatability, wireless remote control interlocking, and elevated **8–15 t** structural boom verification prior to disassembly for container or flat-rack dispatch.
+2. **Package B — Lift Platform Only (`ARCLIFT Lift + Buyer's Existing Roll Former`):** The factory tests the hydraulic lifting boom, **4 hydraulic outriggers** (`OD 160–180 mm 42CrMo` cylinders with imported Huntsman seals on specified builds), **SUNNY** or **K3V63** hydraulic pump station (**15 kW** or dual **2 × 7.5–15 kW** electric drive configured to buyer voltage), **360° slewing ring**, and onboard electrical cabinet using calibrated factory test weights matching your stated **8–15 t** load envelope. Final physical bolting onto the **9.0 × 2.3 m** mounting bed, former-to-cabinet plug matching, and initial roof-panel trials happen during **SAT** at your local yard.
 
-### Case one: a new forming line and lift
+![Dual roof-panel roll forming lines and machined roller shafts under assembly inspection in factory workshop](/images/equipment/buyer-20261103-forming-lines-workshop.webp)
 
-Identify which forming, feed and cutting components are in the proposed supply, then ask which actual items will be available together for the factory work. A single purchase order does not establish that the complete line and lift will be assembled or connected in one place. The proposal should name the equipment configuration for each group of observations and any component expected to arrive later or be supplied locally.
+*Machined roller shafts and welded former frames prepared for factory profile run-off inspection prior to lift mounting.*
 
-This allows the buyer to distinguish panel observations on the identified line from observations involving the line installed on its proposed lift. Both may have value, but their scope is different. Ask which integration questions remain for the real combined arrangement and what later activities the quotation includes to address them.
+For buyers pairing local truck installation in Package B, align your SAT workflow with our [truck chassis integration guide](/blog/truck-mounted-roll-forming-chassis-interface-review/) and [40HQ container shipping & workshop setup guide](/blog/40hq-shipping-truck-mounted-roll-forming-lift/).
 
-### Case two: a buyer-owned forming machine
+## Contract-Verified FAT vs. SAT Acceptance Matrix
 
-Name the current former, its relevant assemblies and available records separately from the lift purchase. Ask which factory observations concern the offered lift and supplied components, and which questions concern the eventual combination with the owned machine. Do not let a factory milestone imply that an absent former was present or that its interface was observed.
+Use the matrix below to tie every test deliverable strictly to what is physically present in China during FAT versus at your destination port/jobsite during SAT. Final acceptance tolerances, coil sample gauges, and drawing lists are locked in your signed technical schedule.
 
-The useful commercial response identifies the remaining combined-machine scope, where the parties propose to address it and which services and deliverables are included. This does not prescribe moving the owned machine to the factory or substituting another machine for it. The authorized parties must agree an evidence plan suited to the actual equipment available.
+| Inspection Subsystem | Verified Factory Reference / Requirement | Bundled Package (`Lift + ARC-RF8`) FAT | Lift-Only Order (`Existing Former`) FAT & SAT Split |
+| :--- | :--- | :--- | :--- |
+| **Roll Former Profile & Cut Quality** | **0.3–1.0 mm** (`760/820/470/840/900`), **hydraulic post-cut shear** | **FAT:** Coil sample run-off video, rib height/cover width & burr-free cut check | **FAT:** Base frame & bed bolt pattern check · **SAT:** Full run-off with buyer former |
+| **PLC Length Counter & Wireless Remote** | **PLC encoder + wireless remote** synchronized to cutter | **FAT:** Multi-length cut test + e-stop stop response on ground & elevated | **FAT:** Lift cabinet & remote signal check · **SAT:** Former encoder handshake test |
+| **Boom Elevation & Cutter Datum** | **4–18.5 m / 5–25 m / 5–32 m** continuous vertical range | **FAT:** Full-stroke elevation cycle + cutter-to-ground datum tape check | **FAT:** Full-stroke lift boom datum check · **SAT:** Recheck over local **8×4** chassis height |
+| **Rated Load Capacity & Slew Reach** | **8 t / 15 t** stroke rating; **≤ 5,000–8,000 mm** 360° slewing | **FAT:** Elevated static/function check under former mass + test ballast | **FAT:** Factory test-weight validation (`8–15 t`) · **SAT:** Re-verify mounted former CG |
+| **Hydraulics, Outriggers & Seals** | **42CrMo** cylinders (`OD 160/180 mm`), Huntsman seals (per spec), **SUNNY / K3V63** | **FAT:** Hydraulic pressure holding, leak-free seal check & outrigger leveling | **FAT:** Full hydraulic station bench/boom run · **SAT:** Re-torque & bleed after container build |
+| **Electrical Power & Destination Voltage** | **380 V / 415 V / 440 V**, **50/60 Hz** (15 kW or dual 2 × 7.5–15 kW) | **FAT:** Voltage nameplate, phase protection & motor amp draw check | **FAT:** Destination voltage cabinet check · **SAT:** Verify against site mains / portable genset |
+| **Undercarriage / 40HQ Modular Export** | 500/600 mm tracks (110–160 HP), or sub-2.35 m **40HQ** (`ARC-T25HQ`) | **FAT:** Crawler travel / container trial-fit & steel-chock bracing photos | **SAT:** Destination crane devanning, local **8×4 truck** or trailer subframe torque check |
+| **Long-Span Roof Handover Run** | **1–200 m** sheet output (wind & run-out layout dependent) | **SAT:** First **50–100+ m** site roof feed with staggered crew & wind hold check | **SAT:** Full elevated forming run-out trial onto jobsite eave purlins |
 
-### Define the observation before the milestone
+Notice one critical boundary in row 8: **1–200 m continuous sheet forming cannot be fully simulated indoors on a short workshop floor.** Factory FAT validates short test cuts (`3–10 m`) cleanly to verify roller alignment, coating protection, and hydraulic post-cut shearing, whereas true long-span **50–200 m** eave run-out belongs in your **SAT** checklist on site once ground decoilers, outrigger mats, and roof catch crews are staged!
 
-Cross-section, cut length, surface observations, component identity and machine integration are different subjects. Each included subject needs an agreed basis and a link to the actual equipment and sample. Describe that subject before assigning it to FAT or SAT; otherwise a broad milestone name can hide a narrow demonstration. Criteria, methods and witness responsibilities belong in the actual agreement.
+## High-Value Mechanical, Hydraulic & Electrical Checks Never to Skip
 
-### Identify the lift and mounting scope
+When inspecting video evidence or attending pre-shipment FAT in person, pay closest attention to four physical subsystems that prevent 90% of destination commissioning headaches:
 
-The equipment elevates a compatible roll former toward the roof receiving level. The contract should therefore identify the lift configuration and the machine installation to which any integration evidence refers. A statement about a lift component does not automatically cover the installed forming machine, accessories or the resulting system.
+1. **Outrigger Cylinder Seal Hold & 360° Slewing Smoothness:** Under full elevated stroke, hold boom pressure stationary and inspect **42CrMo** outrigger cylinders (OD 160–180 mm), rods, and main lift rams for any weeping or creep, then slew **360°** gently under test load to confirm smooth gear engagement and zero binding in hydraulic swivel hoses.
+2. **Destination Voltage & Pump Rotation Direction (50 Hz vs. 60 Hz):** Before container sealing, verify electrical panel nameplates match your exact project order (**380 V / 415 V / 440 V**, 50 Hz vs. 60 Hz), as reviewed in our [industrial voltage & power guide](/blog/industrial-voltage-380v-415v-440v-480v-roll-forming-lift-power/). During SAT, always test three-phase phase rotation briefly so the **SUNNY** or **K3V63** pump spins in the marked arrow direction before building full pressure!
+3. **40HQ Container Trial-Packing & Numbered Hydraulic Tagging:** For [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/) and narrow **2.28 m** container builds ([ARC-C17](/products/arc-c17-crawler-roll-forming-lift/) / [ARC-C21](/products/arc-c21-crawler-roll-forming-lift/)), demand stamped photos of protective end caps on open hydraulic hoses, numbered wiring harnesses, and steel loading brackets before container doors lock.
+4. **Pre-Test Ground Bearing & Local Chassis Torque Sign-Off:** Never run first SAT elevation over soft backfill without timber/steel spreader pads sized per our [hydraulic outrigger ground-bearing checklist](/blog/hydraulic-outrigger-ground-bearing-checklist-roll-forming-lifts/), and verify all **9.6 m 8×4** or semi-trailer subframe bolts on `ARC-T18 / T25HQ` builds.
 
-Link that identity to the [mounting-interface review](/blog/lifted-roll-forming-line-mounting-interface-review/) and the current arrangement documents. If the forming machine changes after an earlier review, ask which observations still apply and which questions must be reopened. Do not assume that using the same panel profile means the physical installation is unchanged.
+![ARCLIFT crawler hydraulic lifting platform with blue roof-panel roll former mounted and four outriggers deployed in factory yard](/images/equipment/buyer-20261101-crawler-former-yard.webp)
 
-### Separate the roof-side work package
+*Combined crawler platform and blue roof-panel roll former stabilized on four hydraulic outriggers during yard functional testing.*
 
-Panel receipt near the roof involves site geometry, the receiving arrangement and the responsible project team. Those conditions may not exist at the factory. The contract should identify the boundaries between supplier acceptance evidence and the site decisions required for the actual work package.
+For buyers still deciding whether to bundle a new [ARC-RF8](/products/arc-rf8-roll-forming-machine/) or mount an existing line, review our [bundled ARC-RF8 vs. existing former mounting guide](/blog/bundled-arc-rf8-roll-forming-line-vs-existing-former-mounting/) and [PLC & hydraulic shear electrical control guide](/blog/roll-forming-line-electrical-control-interfaces/).
 
-A successful factory observation can remain valuable without being stretched into proof of roof performance or site readiness. State what it establishes and what it leaves open. This allows the buyer to plan destination reviews and resources before shipment rather than discovering that a broad acceptance label omitted the receiving interface.
+## Combined FAT & SAT Execution Checklist
 
-![Suspended steel coil near the rear of vehicle-carried red lifting equipment](/images/equipment/coil-real-cover.webp)
+Complete these six verification steps before releasing final shipment balances or starting roof production on site:
 
-*Reference photograph showing a suspended coil near vehicle-carried red equipment. It does not establish a test load, a permitted handling method or completed FAT evidence.*
+- [ ] **Lock Bundled (`Lift + ARC-RF8`) vs. Lift-Only Scope in Writing:** State clearly in the purchase agreement whether a former sits at the factory for joint run-off or integrates locally at SAT.
+- [ ] **Demand Uncut FAT Functional Video + Dimension Verification:** Watch full vertical elevation (`4–32 m`), **360°** slew, **4-outrigger** leveling, PLC length test cuts, and wireless remote e-stop activation.
+- [ ] **Verify Voltage, Pump Power & Hydraulic Drawings:** Match electrical cabinet BOM (380 / 415 / 440 V, 15 kW or 2 × 7.5 / 2 × 11 / 2 × 15 kW) and hydraulic schematic seals/cylinders to the signed technical schedule.
+- [ ] **Audit Packing Lists, Bolting Kits & Hose Caps Prior to Dispatch:** Cross-check **40HQ** container manifest weights, crane lifting points, and protective plugs on every disconnected line.
+- [ ] **Perform Staged Cold/Low-Height SAT After Local Reassembly:** Confirm three-phase pump rotation, bleed hydraulic air, verify subframe bolt torque (`ARC-T18/T25HQ`), and test emergency lowering valves at low stroke before reaching full height.
+- [ ] **Sign Off Site Ground Bearing & Elevated Eave Handover Trial:** Check outrigger spreader mats along building aprons before elevating to **17–32 m** for the first **50–200 m** continuous sheet run.
 
-<!-- audit-section: conditions -->
-## Keep observations tied to their conditions
+Want our engineering team's standard technical schedule and FAT verification sheet for your shortlist model? Screen models in our [30-second Lift Selector](/tools/lift-selector/), compare capacity and power specs on the [Compare Matrix](/compare/), browse completed factory deliveries in [Case Studies](/cases/) and our [PDF Catalog](/catalog/), or request sample inspection checklists via [our RFQ quote page](/contact/?request=quote) and WhatsApp **+86 15515922444**.
 
-### Identify the material used for the observation
+## Frequently Asked Questions
 
-Connect any panel evidence to the material and profile revision used. If a factory uses reference material while the project will use another supply, identify that difference explicitly. The responsible parties must decide what the earlier evidence can support; a visually similar sample is not a universal statement about all materials sharing a trade description.
+### What documents and videos should I receive after Factory Acceptance Testing (FAT)?
 
-The [profile and tooling guide](/blog/roof-panel-profile-material-tooling-data/) develops those input questions. In the acceptance record, the important relationship is between the observed result and its actual basis. Preserve the sample identity, agreed criterion and observation record so the buyer can understand the result without reconstructing the event from photographs.
+Expect a signed general arrangement & electrical/hydraulic schematic confirmation, profile sample run-off video and measurement report (when ordering [ARC-RF8](/products/arc-rf8-roll-forming-machine/)), full-stroke boom lifting/slewing functional video under test load, voltage nameplate photo, and **40HQ** or flat-rack export packing records.
 
-### Match the sample to the observation being claimed
+### Can ARCLIFT perform full profile FAT if I already own my standing-seam roll former in my country?
 
-Describe the physical sample used for each agreed panel observation, including its length reference, condition and the support arrangement recorded for that observation. A short section retained to show mating geometry and a cut panel used for an agreed end or longitudinal observation are different evidence objects. Ask which question each is intended to answer rather than treating both as an undifferentiated approved sample.
+The factory performs full FAT on the lift boom, **4 hydraulic outriggers**, hydraulic pump station, **360° slewing**, PLC cabinet, and wireless remote using calibrated test weights inside the **8–15 t** rating—while final mechanical bolting onto the **9.0 × 2.3 m** bed and profile run-off occur during local SAT with remote engineering support.
 
-Consider a hypothetical offer supported by a short display section while the contract also requests observations concerning the ordered panels along their length. The buyer should ask which of those observations have actually been made, on what identified samples and under which agreed conditions. The display section may remain useful for its limited purpose. Its existence does not establish a result for a different length or observation that was never covered.
+### Does FAT check both diesel crawler travel and 380 V / 415 V electric hydraulic lifting?
 
-This distinction helps define a proportionate acceptance discussion. If the gap concerns a profile detail, clarify that detail and its agreed evidence. If it concerns another observation on a different sample, identify that separate question before assigning a milestone. Do not prescribe a full-length trial merely because a short sample exists. The authorized parties determine the required sample, method, criteria and stage. Record whether the response supplies existing evidence, proposes later work or leaves the question open, so the purchaser knows what the quotation actually includes.
+Yes. On crawler units ([ARC-C17–C32](/products/arc-c25-crawler-roll-forming-lift/)), factory testing checks both the **110–160 HP** diesel undercarriage traction drive across `500/600 mm` tracks and the **380 V / destination-voltage** dual electric pumps (**2 × 7.5 / 2 × 11 / 2 × 15 kW**) driving lift cylinders and shear circuits.
 
-### Identify the assembled and connected equipment
+### What is the biggest SAT mistake overseas workshops make after unloading a 40HQ lift?
 
-The observation record should identify the components, accessories and relevant configuration present. In the new-line case, this reveals whether the actual former, cutter, feed equipment and lift were covered together or in separate arrangements. In the owned-former case, it makes clear which supplied components were observed before the buyer's machine became part of the combination.
-
-The same distinction applies to electrical services and locally supplied equipment. Factory services may differ from those at the destination. Ask which integration question is left for the real combined arrangement and which later scope is included in the offer. The [electrical-interface guide](/blog/roll-forming-line-electrical-control-interfaces/) defines the purchase boundary; the acceptance agreement defines the observations used to address it.
-
-### Distinguish an agreed activity from a completed record
-
-A protocol describes intended observations, conditions and decision responsibilities. A completed record identifies what occurred, with its relevant criterion, method reference, witness role and any deviation. Keep that distinction clear when payment or shipment depends on a milestone. A booking or blank checklist is not the record of a completed event.
-
-If a component or agreed condition was unavailable, the parties should identify which question remains unanswered under the agreement. That is more useful than describing the entire equipment package as either accepted or unaccepted without identifying the affected scope.
-
-![Elevated red equipment beside a building with ground supports and nearby coils](/images/equipment/entry-real-clearance.webp)
-
-*Reference photograph showing elevated equipment and supports beside a building. It does not establish site prerequisites, completed SAT or acceptance of a roof receiving arrangement.*
-
-<!-- audit-section: evidence-tradeoffs -->
-## Compare factory coverage with site dependencies
-
-### Use the same production objective in both discussions
-
-For a hypothetical comparison, a buyer considers a new line-and-lift package and a lift proposal around an owned former for the same roof-panel requirement. Use the same profile, material basis and intended roof receiving relationship in both discussions. Then ask which actual components and conditions each offer covers at the factory, which questions remain for the combined installation and what the price includes for that later work.
-
-The new package may have more equipment available within the supplier's scope, but that availability must be stated. The owned-former route may involve more interface work at another location, but its scope should also be described specifically. Neither label settles the acceptance programme. The comparison exposes the evidence and service differences that the buyer must resolve before ordering.
-
-### Compare actual coverage and the later purchase question
-
-| Subject | Factory coverage to identify | Remaining combined or site scope to ask about |
-| :-- | :-- | :-- |
-| New line with lift | Actual supplied line components and lift configuration available | Any integration or local item absent from that arrangement |
-| Lift for an owned former | Lift and supplied components actually present | Interface with the identified owned former and the activities included later |
-| Panel observations | Profile, material, sample and conditions actually used | Treatment of project requirements outside those observations |
-| Mounting and accessories | Exact assembly represented by the relevant evidence | Differences in the eventual mounted equipment package |
-| Power and controls | Connected components and factory services present | Destination supply and separately supplied interface coverage |
-| Roof receiving relationship | Any explicitly agreed factory scope concerning the outlet | Actual site geometry, external support and receiving-party dependencies |
-
-The final column is a buying question, not a prescribed test list. Ask which later attendance, coordination, records or other activities the bidder includes where applicable, and which the buyer must arrange separately. This helps compare a supply price that includes defined later support with one that leaves it outside the contract.
-
-### Distinguish contractual acceptance from local duties
-
-Contract milestones and locally required inspection or authorization may address different questions. The parties should identify both without assuming that a commercial signature replaces all destination obligations. For Great Britain context, <a href="https://www.hse.gov.uk/work-equipment-machinery/inspection.htm" target="_blank" rel="noopener noreferrer">HSE inspection guidance</a> relates inspection needs to equipment, use and installation conditions. It does not define the project's contractual FAT or SAT.
-
-Where a contract allows a limited acceptance with open items, name the affected scope, decision authority and unresolved conditions. The article does not decide whether such acceptance is appropriate. Its purchasing purpose is to stop an open interface from disappearing behind a milestone word that different parties interpret differently.
-
-![Red elevated equipment beside a building with a long light-coloured panel-shaped object](/images/equipment/coil-real-panel.webp)
-
-*Reference photograph showing red equipment and a long panel-shaped object beside a building. It does not identify an acceptance sample, measured result or approved roof performance.*
-
-<!-- audit-section: project-checklist -->
-## Agree an acceptance scope before delivery
-
-### List the inputs that determine the scope
-
-Prepare the evidence request around the actual supply case:
-
-- State whether the former is newly supplied or buyer owned; identify the machine, lift, cutter, feed equipment and accessories.
-- Link the panel profile and material to the observations requested, with distinct sample identities and purposes.
-- Ask which actual components, connected arrangement and services will be available at the factory.
-- Identify the combined-machine questions that remain when components are available in different places.
-- Show the intended outlet height reference, roof geometry and receiving zone for site-dependent questions.
-- Name ground or floor support reviews, access and delivery constraints affecting the intended arrangement.
-- Identify wind and weather responsibilities for outdoor activity and the relevant power/control boundaries.
-- Split transport, destination assembly, local integration and documentation requirements from the contractual milestones.
-- Ask which later activities and evidence are included, together with criteria, witness roles and decision authority agreed by the responsible parties.
-
-### Tie an open item to the affected physical scope
-
-Suppose a new-line contract names one cutting assembly while the proposed delivered arrangement includes another. Ask which observation or integration question that change affects. In an owned-former project, a newly identified alteration can create a similar question at the machine-to-lift boundary. An earlier record remains bounded by what it actually describes.
-
-The contract should explain the treatment of those open items, including the decision authority and commercial effect where relevant. It should also distinguish a missing site prerequisite from an equipment difference. A roof receiver that is unavailable raises a different question from an undocumented local electrical interface; the next agreed action should address the particular gap.
-
-<!-- audit-section: limitations-not-fit -->
-### Recognize evidence that cannot support the claimed scope
-
-The record may not fit an acceptance decision when the equipment identity, material basis, criteria or authorized decision owner is missing. This guide supplies no test sequence, load, tolerance or approval signature. A factory demonstration, reference photograph or completed-looking folder cannot establish acceptance of conditions that were never defined or observed under the project agreement.
-
-## FAQ
-
-#### Does FAT establish that the site can produce the required panels?
-
-Not by itself. Factory evidence is bounded by its actual equipment, material and conditions. Site assembly, services and receiving interfaces require the treatment defined by the project and agreement.
-
-#### Who defines the acceptance criteria?
-
-The parties authorized under the contract and applicable project responsibilities define the criteria, methods, witness roles and decision effects. A public article cannot supply those choices.
-
-#### Can a reference sample be used as evidence?
-
-It may support the observations agreed for its identified material and conditions. The record must preserve those limits and explain any difference from the intended project input.
-
-#### When can a record use the word accepted?
-
-When the agreement defines that status and the authorized party records it against the identified scope and evidence, with any open conditions made explicit. Silence or a photograph does not establish acceptance.
-
-<!-- audit-section: cta-editorial-note -->
-## Request evidence for the actual former and lift combination
-
-Review the [crawler forming-lift family](/products/#crawler-roll-forming-lifts), then [request a quotation with defined factory and site scope](/contact/?product=crawler-roll-forming-lifts&request=quote). State whether the former is owned or newly required, identify the components expected to be available together, and ask which observations and later integration activities the offer covers. Include the panel/material basis and roof relationship. ARCLIFT can coordinate the supply response around that specific combination; the agreement must define the final acceptance authority and evidence.
-
-Name the destination, transport split and site arrangements on which the later scope depends. This editorial checklist is an evidence request, not a completed acceptance record.
+Connecting site power or a portable diesel generator **without checking three-phase rotation direction** before running the **SUNNY** or **K3V63** hydraulic pump, or failing to bleed hydraulic lines and level **4 outriggers** on engineered ground pads before raising the boom to **25 m**.
