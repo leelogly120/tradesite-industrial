@@ -1,157 +1,88 @@
 ---
-title: "Adding a Lift to an Existing Roof-Panel Roll Former"
-description: "Assess adding a lift to an owned roof-panel roll former by comparing retained equipment, missing records, integration scope and a replacement-line purchase."
+title: "Mounting Your Existing Roll Former on an 8–15t ARCLIFT Lift"
+description: "Check weight (8–15 t), 9.0x2.3m bed footprint, 380/415V power & pass-line height before mounting your owned roof roll former on an ARCLIFT lift vs buying ARC-RF8."
 date: 2026-10-24
-author: "ARCLIFT Technical Editorial"
-tags: ["existing roll former lift", "retrofit purchase", "forming machine integration"]
-coverImage: "/images/equipment/coil-real-handling.webp"
-coverAlt: "Elevated red forming apparatus beside steel framing with coils at ground level"
-coverCaption: "Reference photograph of elevated apparatus, building steelwork and ground-level coils. It does not verify active production, current performance or the complete equipment arrangement being offered."
+updated: 2026-12-16
+author: "ARCLIFT Engineering Team"
+tags: ["Existing Roll Former", "Lift Retrofit", "ARC-C25", "ARC-T25HQ", "ARC-RF8", "Mounting Bed"]
+coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
+coverAlt: "Blue roof-panel roll forming machine mounted onto an ARCLIFT crawler lifting platform in factory yard"
+coverCaption: "Roof-panel roll forming machine secured on an ARCLIFT platform bed with outriggers extended for interface verification."
 draft: false
-noindex: true
+noindex: false
 ---
 
-Adding a lift to an existing roof-panel roll former is a purchase decision about which assets can be retained and what still needs to be supplied. The former's ability to make the desired panel is one starting fact. It does not establish that the machine can be raised on a proposed lift, that its records describe the current arrangement or that integration services are included.
+**Direct answer:** You can mount an existing standing-seam or trapezoidal roof-panel roll former directly onto an ARCLIFT lift platform provided **four verified limits hold**: **(1) total machine mass** stays safely inside **8 t** ([ARC-C17](/products/arc-c17-crawler-roll-forming-lift/) / [ARC-C21](/products/arc-c21-crawler-roll-forming-lift/) / [ARC-T18](/products/arc-t18-truck-mounted-roll-forming-lift/) / [ARC-C32](/products/arc-c32-crawler-roll-forming-lift/)) or **15 t** ([ARC-C25](/products/arc-c25-crawler-roll-forming-lift/) HD / [ARC-C28](/products/arc-c28-crawler-roll-forming-lift/) / [ARC-T25](/products/arc-t25-truck-mounted-roll-forming-lift/) / [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/)), **(2) base frame** fits the **9.0 × 2.3 m** mounting envelope, **(3) power** matches **380 V / 415 V / 440 V**, and **(4) hydraulic shear & pass-line height** align cleanly.
 
-Begin with a retain, replace or unknown inventory, then ask for a bounded retrofit enquiry and a separately described new-line alternative if wanted. The [mounting-interface guide](/blog/lifted-roll-forming-line-mounting-interface-review/) develops the physical attachment question. This page helps decide what purchase route deserves that detailed work.
+Many established metal-roofing contractors in Australia, North America, Europe, Southeast Asia, and the Middle East already own a reliable **760 / 820 / 470** standing-seam or **840 / 900** trapezoidal roll forming machine sitting in their yard. Their core question is simple: *"Must we buy a brand-new former just to form panels 20–30 m up at eave level, or can we buy only the ARCLIFT lifting carrier and bolt our own machine onto it?"* The answer depends strictly on five measurable engineering interfaces—not on machine age or paint color.
 
-**Contents**
+## Retain Your Owned Former vs. Bundle a New ARC-RF8: Engineering Trade-Off
 
-- Establish what you actually want to retain
-- Retrieve the records that shape the purchase
-- Compare retrofit with a new-package alternative
-- Request a response around the actual owned equipment
-- FAQ
+Before issuing a lift-only purchase order, audit both technical readiness and hidden retrofit downtime across your yard asset:
 
-<!-- audit-section: buyer-intent -->
-## Establish what you actually want to retain
+* **When Retaining Your Owned Former Makes Strong Commercial Sense:** Your existing machine already holds approved architectural profile tooling for upcoming contracts (**0.3–1.0 mm** PPGI / GI / Al-Mn), runs smoothly with reliable **motor + reducer** stations and crisp hydraulic shearing, has accurate dimension and weight drawings, and fits comfortably inside **8 t** or **15 t** stroke load limits across the **9.0 × 2.3 m** working bed.
+* **When Bundling a New [ARC-RF8](/products/arc-rf8-roll-forming-machine/) Wins Instead:** Older former frames built with bulky external power packs, mismatched voltage motors, ultra-long 12+ meter beds overhanging the lifting cradle, worn shear blades requiring ground maintenance, or unknown center-of-gravity weights often cost more local welding, rewiring, and commissioning weeks than ordering a pre-integrated, **FAT-tested** `ARC-RF8 + ARCLIFT` turnkey package! Read our full cost-comparison breakdown in [bundled ARC-RF8 vs. mounting an existing former](/blog/bundled-arc-rf8-roll-forming-line-vs-existing-former-mounting/).
 
-### Distinguish ownership from suitability
+![Blue standing-seam roll-forming line bolted onto lowered red ARCLIFT crawler lift in yard](/images/equipment/buyer-20261031-crawler-line-low.webp)
 
-A machine already in the workshop is an identifiable asset, not an automatically suitable lift input. State why retaining it matters: an agreed panel task, established material records or continuity with an existing production arrangement. Then identify which facts require confirmation for elevated use. This makes the enquiry more useful than a photograph followed by a request for a lift of matching weight.
+*Owned or factory roll-forming frame bolted cleanly onto the ARCLIFT crawler mounting cradle with outriggers extended for leveling checks.*
 
-The lift's role is to position a compatible forming machine near the roof receiver. The installation must account for its frame, relevant mass and position, attachments, material entry, outlet and services. The purchase review should find the parties and information needed to investigate those interfaces. It does not design a conversion.
+## Five Compatibility Interfaces Every Retrofit Order Must Verify
 
-### Inventory assemblies separately
+To avoid bolting a machine onto a **25 m** boom only to discover a hydraulic leak, overloaded slew ring, or pinched decoiler feed, verify these five engineering records before fabrication:
 
-The former may have a cutter, cabinet, feed equipment, guiding attachments and other items supplied at different times. Distinguish what the buyer owns from what it intends to retain in the proposed combination. A nearby uncoiler in a workshop photograph is not necessarily part of the elevated assembly or part of the lift purchase.
+| Compatibility Interface | Verified ARCLIFT Platform Baseline | What Buyer Must Measure on Owned Former | Red Flag Requiring Custom Adapter or 15 t Upgrade |
+| :--- | :--- | :--- | :--- |
+| **Total Operating Weight (`SWL`)** | **8 t** full (`C17/C21/C32/T12/T18 std`) · **15 t** (`C25 HD/C28/T25/T31 < 28 m`) · **8–15 t** (`T25HQ`) | Exact dry machine weight + oil + full coil strip weight inside rollers | Heavy twin-deck former > 8 t trying to fit onto an 8 t lift chart |
+| **Mounting Bed & Base Envelope** | Standard **9.0 × 2.3 m** structural lift bed match | Overall length, width, anchor bolt hole pitch & center of gravity (CG) | Former length > 9.5 m overhanging rear slew counterweight badly |
+| **Cutter-Outlet Pass-Line Height** | **4–18.5 m / 5–25 m / 5–32 m** cutter-outlet datum (frame height confirmed on GA) | Vertical height from former base-frame flange up to roof-sheet shear blade | Extra-tall pedestal base shifting finished cutter datum or CG up |
+| **Electrical Power & Shear Control** | **380 V / 415 V / 440 V, 50/60 Hz** (`15 kW` truck or dual `2×7.5–15 kW` crawler) | Former drive motor kW, voltage/phase, PLC shear signal voltage & e-stop loop | Hydraulic-only standalone former needing matched hydraulic PTO or inverter |
+| **Decoiler Feed Side & Guarding** | Ground coil strip up into elevated entry guide (**≤ 5,000–8,000 mm** 360° slew) | Whether coil feeds straight in rear or skewed side relative to eave wall | Entry guide rubbing boom guardrail or colliding with 360° slewing rotation |
 
-Use the inventory below as a commercial starting point. A retain entry means the buyer wants the item assessed for retention; it is not a technical acceptance. An unknown entry calls for identification or a scope decision. Do not choose replace simply because records are incomplete: first understand what information can be recovered and whether a competent review can proceed.
+Notice Row 1 closely if your building approaches **28–31 m**: [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/) carries **15 t below 28 m** and **9 t at full 31 m stroke**—meaning a heavy **11 t** owned former cannot run safely at 30.5 m on `ARC-T31` and must move either to [ARC-C28](/products/arc-c28-crawler-roll-forming-lift/) (**28 m / 15 t**) or review an exact custom load-chart build!
 
-| Asset or function | Retain for review | Replace or newly request | Unknown to resolve |
-| --- | --- | --- | --- |
-| Forming frame and installed tooling | Identify actual machine | Define new-line alternative | Current arrangement and panel basis |
-| Cutting and output equipment | Identify included assembly | State requested output scope | Changes since original supply |
-| Cabinet and machine services | Identify current configuration | Request coordinated new scope | Applicable drawings and interfaces |
-| Coil support and feed equipment | State proposed retained role | Ask for separate equipment scope | Location and support concept |
-| Transport or intermediate supports | Identify intended function | Request required supplied items | Whether items serve permanent integration |
-| Vehicle or carrier | Identify actual asset | Request base or logistics alternative | Candidate-specific suitability |
+## Mechanical Bolting, Power Hookup & Commissioning Workflow
 
-### Decide what may change in the enquiry
+When overseas contractors import a lift-only unit—such as modular [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/) packed inside **40HQ containers** or narrow **2.28 m** container crawlers ([ARC-C17](/products/arc-c17-crawler-roll-forming-lift/) / [ARC-C21](/products/arc-c21-crawler-roll-forming-lift/))—mechanical integration happens at their own workshop in four controlled stages:
 
-Say whether the supplier may investigate a different former or whether retaining the existing machine is a fixed requirement. If both routes are allowed, request separate replies. Otherwise a new-line proposal can appear to answer the question while quietly replacing the asset the buyer expected to keep.
+1. **Pre-Shipment Subframe & Bolt-Pattern Engineering:** Send ARCLIFT your existing machine's base-channel width, longitudinal I-beam gauge, mounting lug pattern, and CG distance from the outlet shear. ARCLIFT engineers generate matched mounting-rail interface drawings before steel fabrication so your crew bolts down cleanly without burning holes through structural lifting girders.
+2. **Pass-Line Height & Exit Support Roller Check:** Verify that your owned former's outlet height clears the lift deck handrail cleanly at roof eave height so finished panels glide horizontally across the parapet without rubbing—cross-checking measurements with our [cutter-outlet datum height guide](/blog/roll-forming-lift-height-specification-datum/).
+3. **Control & Emergency Stop Synchronization:** Separate lift-platform controls from standalone former start/stop panels invites operator confusion 25 m up. Tie your former's emergency-stop relay and PLC shear command cleanly into the lift's safety interlock and **wireless remote**, following best practices in our [electrical & PLC control interface guide](/blog/roll-forming-line-electrical-control-interfaces/).
+4. **Calibrated Low-Level Test Before Full Height (`SAT`):** After bolting your owned former onto the lifting cradle and filling **SUNNY / K3V63** hydraulic circuits, run a **Site Acceptance Test (SAT)** at **2–4 m** elevation first—checking pressure stability across **OD 160–180 mm 42CrMo** outriggers, coil tracking stability, and smooth **360°** slew balance using our [FAT & SAT commissioning checklist](/blog/roll-forming-line-fat-sat-acceptance-checklist/).
 
-![Blue machine module suspended beside a red lifting structure](/images/equipment/coil-real-module.webp)
+![Two roof-panel roll-forming lines loaded onto a flatbed trailer by indoor workshop overhead bridge cranes](/images/equipment/buyer-20261028-truck-loading.webp)
 
-*Reference photograph showing a suspended blue machine module. It does not verify its identity, compatibility, attachment points or an approved lifting method.*
+*Multi-line roll-forming equipment transferred by workshop overhead cranes onto transport—highlighting why exact dry weight and base-frame dimensions are mandatory before lift pairing.*
 
-<!-- audit-section: conditions -->
-## Retrieve the records that shape the purchase
+If your yard also runs local highway trucks, pair lift-only container freight directly with local chassis preparation in our [40HQ truck-mounted container logistics guide](/blog/40hq-shipping-truck-mounted-roll-forming-lift/) and [truck chassis integration guide](/blog/truck-mounted-roll-forming-chassis-interface-review/).
 
-### Ask the owner for current machine information
+## Existing Roll Former Lift-Mounting Checklist
 
-Retrieve the machine identifier, applicable instructions, arrangement drawings, machine-side support and attachment information, mass scope and available service documentation. Ask about known alterations and their records. A document from the original purchase may remain relevant, but the review needs to establish what it describes today.
+Compile these six verified records from your workshop floor before requesting an ARCLIFT lift-only quotation:
 
-Where the record is missing, state the gap precisely. Missing overall geometry, unavailable support information and an unidentified cabinet are different problems. Ask which gap prevents early screening and which later information would be needed. Do not manufacture missing values from photographs, an old sales model or another machine's data.
+- [ ] **Weigh or Obtain Stamped Spec Sheet for Dry Mass (`kg / t`):** Verify total weight of your owned former (plus subframe adapter) falls comfortably below **8 t** or **15 t** full-stroke rating.
+- [ ] **Measure Base Length, Width & Anchor Footprint (`≤ 9.0 × 2.3 m`):** Sketch outer base-channel dimensions, overhang distance at the shear end, and approximate longitudinal Center of Gravity (CG).
+- [ ] **Record Electrical Motor kW, Phase & Control Voltage:** Photograph motor nameplates and main control panel diagrams to match ARCLIFT **380 V / 415 V / 440 V** (**50/60 Hz**) platform cabinets.
+- [ ] **Check Owned Former Shear Drive (`Hydraulic vs. Electric`):** Confirm whether the former needs its own onboard hydraulic pump or taps a shared power/control box cleanly.
+- [ ] **Measure Pass-Line Height & Ground Decoiler Entry Geometry:** Confirm coil strip feeding angle avoids platform railings across **4–32 m** boom elevation angles.
+- [ ] **Compare Lift-Only Retrofit Lead Time vs. New Bundled `ARC-RF8` Cost:** Price workshop welding, crane hours, and electrical rework alongside turnkey [ARC-RF8](/products/arc-rf8-roll-forming-machine/) factory integration before deciding.
 
-### Connect production evidence to the intended panel
+Not sure whether your owned former clears **8 t** or needs a **15 t** chassis? Enter its weight and your tallest building eave into our [30-second Lift Selector](/tools/lift-selector/), compare lift load charts on the [Compare Matrix](/compare/), browse proven export builds in [Case Studies](/cases/) and our [PDF Catalog](/catalog/), or message photos and dimensions of your machine directly via [our RFQ quote page](/contact/?request=quote) and WhatsApp **+86 15515922444**.
 
-State the panel profile and actual material requirement for the new roof task. The former may be familiar to the buyer on another material or product. Identify the basis of that experience and whether the intended requirement differs. The purchase decision should not treat familiarity as evidence for every future panel combination.
+## Frequently Asked Questions
 
-Keep sample information and machine information distinct. A satisfactory panel sample does not describe the frame mounting, and a complete outline drawing does not establish the required panel quality. The [line-specification guide](/blog/roll-forming-line-specification-long-span-roof-panels/) develops the production side when it remains unresolved.
+### Can any standing-seam or trapezoidal roll former bolt onto an ARCLIFT lift platform?
 
-### Identify the integration supply gap
+Most rigid-frame roof roll formers fit cleanly as long as total mounted mass stays inside the lift's **8 t** or **15 t** capacity, base-frame footprint matches the **9.0 × 2.3 m** working bed without severe overhanging imbalance, and motor/shear power integrates safely with the **380 V / 415 V / 440 V** platform cabinet.
 
-Ask who would provide the connecting scope between the retained former and the lift. That may involve an explicitly proposed intermediate item, machine-side information and a coordinated technical response. It must not disappear between a complete former offer and a complete lift offer, each of which excludes the other's boundary.
+### What if my existing roll former weighs 10 tonnes?
 
-The <a href="https://www.hse.gov.uk/work-equipment-machinery/are-you.htm" target="_blank" rel="noopener noreferrer">HSE supply-role guidance</a> provides Great Britain context for distinct equipment responsibilities and information. It does not classify this proposed retrofit or determine destination duties. The buyer needs named technical and commercial responsibility for the actual combination, not a generic promise that integration will be easy.
+Eliminate standard **8 t** lifts (`ARC-C17`, `ARC-C21`, `ARC-C32`, `ARC-T18 std`) and select a **15 t** build: [ARC-C25](/products/arc-c25-crawler-roll-forming-lift/) HD (**25 m / 9–15 t**), [ARC-C28](/products/arc-c28-crawler-roll-forming-lift/) (**28 m / 15 t**), [ARC-T25](/products/arc-t25-truck-mounted-roll-forming-lift/) (**25 m / 15 t**), [ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/) (**25 m / 8–15 t** configured), or [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/) (`15 t < 28 m`).
 
-<!-- audit-section: evidence-tradeoffs -->
-## Compare retrofit with a new-package alternative
+### How does ARCLIFT verify fit if my existing machine stays in my home country during factory build?
 
-### A hypothetical retained former with incomplete records
+ARCLIFT performs full **FAT** on the hydraulic boom, **4 outriggers**, **360° slewing ring**, hydraulic pump station, and electrical cabinet using calibrated factory ballast matching your former's stated weight, while supplying bolted adapter interface drawings so your crew completes physical bolting during local **SAT**.
 
-Imagine a contractor owns a former used for its current roof-panel task. Its present cabinet differs from the original sales drawing, and the owner cannot yet locate the machine-side support information. The contractor asks for a lift around that machine and permits a new-line alternative. These are explicitly hypothetical circumstances, not an ARCLIFT retrofit project.
+### Can ARCLIFT supply a new ARC-RF8 former already mounted and tested if my old line is outdated?
 
-The retained route first needs a response about the current machine records and remaining integration scope. The new-line route needs a proposed production and installed arrangement addressing the same panel task. An early price for either route cannot settle the missing interface. The useful comparison exposes what information must be obtained and what equipment each route would supply.
-
-### Compare retention benefits with actual dependencies
-
-Retaining an asset can preserve a known production resource, but the actual proposal may still depend on its availability, documentation and integration review. A new-line route can define a different equipment scope, but it must still answer material, mounting and destination questions. Neither route should be described as automatically simpler, cheaper or more reliable.
-
-The trade-off belongs to the buyer's situation: which existing resources are worth retaining, which questions can be answered, and which completion scope the providers will actually undertake. Use the [quotation-scope guide](/blog/roll-forming-lift-price-quotation-cost-scope/) once those alternatives can be described commercially. Do not add a guessed adaptation cost to one route or assume a warranty continues unchanged.
-
-![Suspended steel coil beside red vehicle-mounted lifting apparatus](/images/equipment/coil-real-cover.webp)
-
-*Reference photograph showing a suspended coil beside vehicle-mounted apparatus. It does not verify an approved handling method, included coil equipment or the scope of this purchase.*
-
-### Preserve availability as a separate input
-
-An existing former may be committed to another production job. State when it can be made available for the activities the responsible providers propose. This does not instruct the buyer to move it, dismantle it or suspend another contract. It identifies an asset dependency that an offer for a new line may address differently.
-
-Also distinguish records available now from records promised later. A potential provider can explain what information supports an initial review without claiming compatibility. If the machine's identity or current arrangement remains unresolved, the next purchase step may be an information request rather than a retrofit quotation. That is a concrete result, not a reason to fill the gap with a similar machine's specification.
-
-## Request a response around the actual owned equipment
-
-### Use a retrofit-versus-new reply template
-
-Ask each route to answer four connected questions: what actual machine arrangement is being considered; what equipment or services are included; what buyer inputs remain necessary; and what conclusion the present information can support. Keep the comparison tied to the same roof-panel task and completion boundary.
-
-A useful request reads: “Please assess a supply proposal around our identified former and list missing machine records before any compatibility commitment. Separately, if a new-line alternative is proposed, describe the panel basis, supplied assemblies and integration scope. State differences in buyer-supplied equipment and destination work.” This is an enquiry template, not a promise that either service is available.
-
-### Describe the destination relationship
-
-The machine is not being lifted in isolation. Provide the outlet-to-roof relationship, available standing area, material-side concept and intended base route. The [crawler forming-lift family](/products/#crawler-roll-forming-lifts) is a relevant orientation point, while a vehicle-based project should identify the truck-mounted alternative explicitly. An equipment-family reference is not a retained-machine compatibility statement.
-
-<!-- audit-section: project-checklist -->
-### Assemble the owned-machine enquiry
-
-- Identify the former and each assembly proposed for retention or replacement.
-- Supply the current profile and material basis, with known changes described.
-- Attach available geometry, mass and machine-side mounting documentation.
-- Show outlet height and roof receiving references for the intended zone.
-- Describe site access and available ground or floor records.
-- State the destination, transport plan and proposed chassis or crawler route.
-- Identify machine power and control records and any separately supplied integration work.
-
-<!-- audit-section: limitations-not-fit -->
-### Recognize when retention is still only a preference
-
-The retrofit route may not fit when the actual machine cannot be identified, necessary machine-side information cannot be established or the proposed integration has no responsible provider. This guide does not authorize alteration, prove compatibility or retain a warranty. An alternative former or connecting structure requires its own defined proposal and review.
-
-![Long light-coloured panel beside elevated apparatus and a building frame](/images/equipment/coil-real-panel.webp)
-
-*Reference photograph showing a panel beside elevated apparatus and building steelwork. It does not verify panel length, quality, production status or an approved receiving method.*
-
-<!-- audit-section: cta-editorial-note -->
-### Ask for an equipment-specific purchase discussion
-
-[Send the existing-former enquiry to ARCLIFT](/contact/?product=crawler-roll-forming-lifts&request=advice), naming the retained assets and whether a new-line alternative is permitted. Include the actual records, height reference, roof zone, site access, destination and transport dependencies. Ask which missing input controls the next response. ARCLIFT supports technical selection and supply coordination; final compatibility and scope require project-specific information. The editorial photographs show reference equipment scenes and do not demonstrate a retrofit service or approved conversion.
-
-## FAQ
-
-#### Does an existing machine's weight establish compatibility?
-
-No. The identified arrangement, mass position, support information, attachments, services and material path also need review. A mass figure with unclear inclusions may itself need clarification.
-
-#### Must the whole forming line be replaced if one record is missing?
-
-That conclusion does not follow. Identify the missing record and ask the responsible parties what information can be established. Compare replacement separately if the buyer wants that alternative.
-
-#### Can photographs begin the enquiry?
-
-They can help identify the machine and describe the question. They cannot establish mounting details, concealed alterations or the machine data needed for a compatibility conclusion.
-
-#### Is a retrofit quotation a conversion instruction?
-
-No. Commercial scope, engineering responsibility and the applicable equipment information must be established separately. This article provides no procedure for physically altering or installing the machine.
+Yes. Ordering [ARC-RF8](/products/arc-rf8-roll-forming-machine/) (**0.3–1.0 mm** PPGI / GI / Al-Mn, **760 / 820 / 470 / 840 / 900**, **1–200 m**) directly with the lift guarantees matched **9.0 × 2.3 m** bed mounting, unified PLC wireless remote controls, and witnessed factory profile run-off video prior to container or flat-rack dispatch.

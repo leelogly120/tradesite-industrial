@@ -1,172 +1,94 @@
 ---
-title: "Electrical Interface List for a Roll-Forming Project"
-description: "Review power and control interfaces for an elevated roll-forming machine, including ground supply, changing service routes, separate suppliers and design scope."
+title: "Electrical, PLC & Shear Control Interfaces on Roll Forming Lifts"
+description: "Configure 380/415/440V power, PLC length encoders, hydraulic post-cut shear interlocks & wireless remotes across 12–32m ARCLIFT lifts and ARC-RF8."
 date: 2026-07-27
-updated: 2026-10-22
-author: "ARCLIFT Technical Editorial"
-tags: ["roll forming", "electrical interfaces", "control handover", "project documentation"]
-coverImage: "/images/equipment/coil-real-module.webp"
-coverAlt: "Blue machine module suspended beside a red lifting structure in a yard"
-coverCaption: "Reference photograph showing a blue machine module beside a red lifting structure. It does not show wiring, connection requirements, control functions or an integrated electrical design."
+updated: 2026-12-16
+author: "ARCLIFT Engineering Team"
+tags: ["PLC Controls", "Hydraulic Shear", "Electrical Interface", "ARC-RF8", "ARC-C25", "ARC-T25HQ"]
+coverImage: "/images/equipment/buyer-20261101-crawler-former-yard.webp"
+coverAlt: "ARCLIFT crawler hydraulic roll forming lift with blue roll former mounted and outriggers stabilized"
+coverCaption: "Integrated lift-and-former assembly combining onboard hydraulic pump cabinet, PLC controls, and roof-edge wireless remote."
 draft: false
+noindex: false
 ---
 
-An electrical quotation for an elevated roll-forming project should show both sides of each connection: what the equipment provider delivers and what the site must supply. That boundary is the basis for comparing a coordinated package with separately purchased machines. A voltage entry or a list of individual nameplates does not describe the integration work included in either price.
+**Direct answer:** A trouble-free elevated roll forming setup requires **one unified power-and-control architecture**: wire your destination **380 V / 415 V / 440 V** (`50/60 Hz`) supply cleanly into the lift's onboard electrical cabinet (**15 kW** on truck models `ARC-T12–T31`; dual **2 × 7.5 / 11 / 15 kW** pumps on crawlers `ARC-C17–C32`), plug [ARC-RF8](/products/arc-rf8-roll-forming-machine/) into the platform hydraulic/control box, and tie the **PLC length encoder**, **hydraulic post-cut shear**, and **wireless remote** together under one emergency-stop circuit.
 
-The system raises a compatible roof-panel roll former near the receiving level. Its forming machine, lift and any separate feed equipment may have different electrical and control requirements. This guide turns that arrangement into a purchase-scope request. Use the [commissioning guide](/blog/lift-roll-forming-system-commissioning-plan/) for preparation before a particular verification visit, and the [mounting review](/blog/lifted-roll-forming-line-mounting-interface-review/) for physical installation. The [crawler forming-lift catalog](/products/#crawler-roll-forming-lifts) and [truck-mounted catalog](/products/#truck-mounted-roll-forming-lifts) identify architectures to discuss; neither family name defines a universal site power arrangement.
+Ordering a lifting boom from one workshop and dropping an isolated standing-seam machine onto its **9.0 × 2.3 m** deck without matching voltage, hydraulic pump flow, or e-stop interlocks turns **25–32 m** elevated sheet production into chaos. Crews end up dangling fragile temporary extension leads off handrails, shouting down noisy radios for shear cuts, or tripping thermal overload relays because **50 Hz vs. 60 Hz** grid motors spin hydraulic pumps backward or overheat under continuous **1–200 m** runs. Defining every electrical and PLC control interface before fabrication turns four subsystems into one coordinated machine.
 
-**Contents**
+## Four Subsystems Sharing One Elevated Control Architecture
 
-- Draw the physical boundaries before the signal list
-- Describe power and controls by equipment state
-- Compare integrated and separate supply offers
-- Prepare the electrical review inputs
-- FAQ
-- Request the equipment and site boundary in the offer
+When a roof-panel roll former rides up **12 m to 32 m** inside an ARCLIFT lifting cradle, four electrical and hydraulic circuits interact continuously throughout every panel cycle:
 
-<!-- audit-section: buyer-intent -->
-## Draw the physical boundaries before the signal list
+1. **Undercarriage vs. Elevated Hydraulic Pump Power:** On crawler platforms ([ARC-C17](/products/arc-c17-crawler-roll-forming-lift/) through [ARC-C32](/products/arc-c32-crawler-roll-forming-lift/)), tracked relocation runs off the **110–160 HP** turbocharged diesel engine (`Quanchai / Yuchai`), while boom elevation, hydraulic outriggers, and former cutting run off **dual electric hydraulic pumps** (`2 × 7.5 kW`, `2 × 11 kW`, or `2 × 15 kW`). On truck-mounted platforms ([ARC-T12](/products/arc-t12-truck-mounted-roll-forming-lift/) through [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/)), an independent **15 kW** electric motor drives the onboard hydraulic pump station (with high-pressure **SUNNY** internal gear pumps specified on `ARC-T18`, `ARC-T25`, and `ARC-T31`), letting crews turn off the truck diesel engine on site during forming shifts.
+2. **Roll-Former Main Drive (`Motor + Reducer`) & Coil Decoiler Boundary:** Mounted on top, [ARC-RF8](/products/arc-rf8-roll-forming-machine/) uses a heavy **motor + reducer drive** (`380 V / 415 V, 50/60 Hz`) to pull flat **0.3–1.0 mm** PPGI, GI, or Al-Mn strip smoothly up from the ground decoiler. Always confirm whether the ground decoiler runs powered motor-jogging or passive mechanical brake tension—if powered, keep decoiler jog controls synchronized safely with upper forming start/stop!
+3. **PLC Length Counter & Hydraulic Post-Cut Shear:** Instead of measuring 65 m or 140 m standing-seam strips by tape overhead, the roll former's **PLC length encoder** counts exact roller travel, automatically slows or pauses drive rotation at preset sheet length, and commands the **hydraulic post-cut shear** cleanly to leave burr-free edges for roof seaming.
+4. **Dual-Point Wireless Remote & Boom Umbilical Routing:** Every ARCLIFT lift ships with an onboard electrical control cabinet plus **PLC and wireless remote control**. Operators standing cleanly behind roof-edge handrails or beside the lift chassis trigger emergency stops without climbing down ladders.
 
-### Identify each subsystem being purchased
+![ARCLIFT standing-seam roof panel roll forming machine with safety guards and electrical cabinet in workshop](/images/equipment/buyer-20261027-forming-line.webp)
 
-List the former, lift, proposed feed equipment and other powered components actually included in the concept. Beside each item, identify the equipment provider and the electrical information included in its offer. Then name the party responsible for the interaction between items. A buyer supplying the incoming installation needs that distinction before estimating local work.
+*Factory assembly of an ARC-RF8 roll-forming line prior to electrical cabinet wiring and PLC encoder calibration.*
 
-A shared frame does not establish shared controls. Separate contracts also leave interactions that need a defined integration scope. Ask whether the offer includes only individual connection requirements, development of the combined interface, or a more limited set of identified deliverables. This gives a practical meaning to integrated instead of treating it as a product adjective.
+For country-specific grid compatibility across North America, Europe, UK, Australia, India, and the Middle East, align your motor spec with our [380V / 415V / 440V industrial voltage & power guide](/blog/industrial-voltage-380v-415v-440v-480v-roll-forming-lift-power/).
 
-### Locate incoming power and the moving boundary
+## Verified Electrical, Pump & Control Matrix Across ARCLIFT Models
 
-Identify where the site supply meets the proposed equipment and which parts of the arrangement change position between storage, setup and elevated work. Ask who develops the service route across each boundary. Record site obstructions, access restrictions and the destination conditions requested by the responsible electrical designer. Cable sizing, protection and routing design remain that designer's work.
+Use this factory-reference schedule to match your destination site mains or portable diesel generator to the exact lift and roll-former cabinet before ordering. Voltage customization per country is confirmed in the signed technical specification.
 
-The official <a href="https://webstore.iec.ch/en/publication/71256" target="_blank" rel="noopener noreferrer">IEC 60204-1 consolidated record</a> describes machine electrical equipment beginning at its supply connection and includes coordinated machine groups within its scope. That helps frame a boundary question; it does not determine the applicable design or demonstrate that this project complies with the standard.
+| Model | Electric Lift / Pump Power | Hydraulic Pump & Cylinders | Standard Voltage & Custom Option | Integrated Controls & Former Interface |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ARC-C17](/products/arc-c17-crawler-roll-forming-lift/)** (17–18 m) | **2 × 7.5 kW** dual electric pumps | **42CrMo** outrigger cylinders | **380 V, 50 Hz** (voltage customizable) | PLC & wireless remote; **8 t** full stroke |
+| **[ARC-C21](/products/arc-c21-crawler-roll-forming-lift/)** (20–23 m) | **2 × 11 kW** (`2 × 7.5 kW` container spec) | **K3V63** pump; **OD 160 mm 42CrMo** | **380 V, 50 Hz** (voltage customizable) | PLC & wireless remote; **8 t** full stroke |
+| **[ARC-C25](/products/arc-c25-crawler-roll-forming-lift/)** (25 m) | **2 × 11 kW** dual pumps (lifting + shear) | **OD 180 mm 42CrMo** outriggers | **380 V, 50 Hz** (destination optional) | PLC & remote; optional **5 t crane** & ceiling deck |
+| **[ARC-C28](/products/arc-c28-crawler-roll-forming-lift/)** (28 m) | **2 × 11 kW** dual hydraulic pumps | **OD 180 mm 42CrMo** outriggers | **380 V, 50 Hz** · wide-voltage motor | PLC & wireless remote; **15 t** twin-deck ready |
+| **[ARC-C32](/products/arc-c32-crawler-roll-forming-lift/)** (31–32 m) | **2 × 15 kW** dual hydraulic pumps | Hydraulic outriggers under opt. crane | **380 V, 50 Hz** · wide-voltage option | PLC & remote; optional **5 t crane** & ceiling deck |
+| **[ARC-T12](/products/arc-t12-truck-mounted-roll-forming-lift/)** (12 m) | **15 kW** onboard hydraulic station | 4 outriggers + **360° slewing** | **380 V, 50 Hz** (customizable) | Onboard electrical control cabinet & wireless remote |
+| **[ARC-T18](/products/arc-t18-truck-mounted-roll-forming-lift/)** (18.5 m) | **15 kW** hydraulic pump station | **SUNNY** gear pump; **OD 160 / 115 mm 42CrMo**, Huntsman | **380 V, 50 Hz** (customizable) | Onboard cabinet + PLC & wireless remote |
+| **[ARC-T25](/products/arc-t25-truck-mounted-roll-forming-lift/)** (25 m) | **15 kW** hydraulic pump station | **SUNNY** gear pump; **OD 180 mm 42CrMo**, Huntsman | **380 V / 415 V, 50/60 Hz** | Integrated electrical control box & wireless remote |
+| **[ARC-T25HQ](/products/arc-t25hq-truck-mounted-roll-forming-lift-40hq/)** (25 m 40HQ) | **15 kW** pre-tested pump station | 4 hydraulic outriggers | **380 V / 415 V / 440 V** (destination grid) | PLC + wireless remote; modular export harnesses |
+| **[ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/)** (31 m) | **15 kW** hydraulic pump station | **SUNNY** pump; **OD 180 mm 42CrMo**, Huntsman | **380 V, 50 Hz** (destination optional) | Onboard electrical box & wireless remote |
+| **[ARC-RF8](/products/arc-rf8-roll-forming-machine/)** (Former) | Driven via lift electrical/hydraulic box | Hydraulic post-cut shear | **380 V / 415 V, 50/60 Hz** | **PLC length counter + wireless remote**, plugs into lift box |
 
-### Distinguish material communication from machine control
+## Bundled Package vs. Buyer-Owned Former Interface Boundaries
 
-The roof receiving team may communicate that its work area is available. A feeder may provide a machine status. A lift may have configuration-specific conditions associated with a permitted state. These statements have different meanings and different owners. Document their intended purpose before using a single word such as ready across the whole project.
+Whether you buy a factory-wired `ARC-RF8 + Lift` bundle or integrate your existing forming line onto an ARCLIFT chassis, document **four clear responsibility boundaries** in the purchase contract:
 
-A verbal handover, an ordinary status signal and a safety-related function are not interchangeable. Ask which messages are merely information and which functions require a defined engineering response. The project integrator and responsible designers must settle that distinction. An editorial interface list cannot assign a safety function, performance level or control architecture.
+* **Bundled Order (`ARC-RF8 + ARCLIFT Lift`):** The lift's electrical cabinet feeds three-phase power and hydraulic shear pressure directly into the `ARC-RF8` manifold through factory-loomed umbilical leads rated for **360° slewing** and **4–32 m** full extension. Both PLC cut-off triggers and emergency-stop loops are factory-tested during **FAT** before shipping. See our [ARC-RF8 long-span line specification guide](/blog/roll-forming-line-specification-long-span-roof-panels/).
+* **Separate Buyer-Owned Former (`Lift-Only Order`):** Your quotation must specify which side builds the adapter harness—does ARCLIFT terminate a switched **380 V / 415 V / 440 V** auxiliary outlet and hydraulic tap on the upper deck, while your local electrician wires your existing former's drive contactor and shared e-stop relay during **SAT**? Never assume an older former's PLC plugs into a modern lift box without sharing schematics first! Review our [existing roll-former mounting guide](/blog/existing-roof-panel-former-lift-retrofit-purchase/) and [FAT & SAT commissioning checklist](/blog/roll-forming-line-fat-sat-acceptance-checklist/).
 
-![Elevated red equipment beside a building with ground supports and nearby coils](/images/equipment/entry-real-clearance.webp)
+![Orange ARCLIFT crawler lift raised to building eave height feeding flat coil strip upward into enclosed top former](/images/equipment/buyer-20261031-crawler-roof-side.webp)
 
-*Reference photograph showing elevated equipment beside a building with ground supports visible. It does not establish cable routing, supply conditions or an approved moving service interface.*
+*Elevated crawler lift holding an enclosed roll former at roof eave height—showing why protected boom cable routing and ground-to-eave wireless remote synchronization matter on site.*
 
-<!-- audit-section: conditions -->
-## Describe power and controls by equipment state
+Also protect every field connection against harsh environments: request IP-rated cabinet seals, moisture-resistant conduit glands on **360° slew** rotary passes, and numbered waterproof plug tags on modular **40HQ** shipments (`ARC-T25HQ` / `ARC-C17` / `ARC-C21`) so destination truck workshops reassemble harnesses error-free!
 
-### Identify the destination assembly boundary
+## Electrical & Control Interface Commissioning Checklist
 
-Describe which modules arrive together and which interfaces are completed at destination. Request the equipment-side documents needed by the appointed local party and ask whether the quoted integration scope covers the resulting combination. A manual for each separate machine can leave a connection between them outside both contracts.
+Complete these six electrical and PLC verification steps during quotation review and site commissioning (**SAT**):
 
-The [destination receipt guide](/blog/roll-forming-lift-destination-receipt-plan/) addresses physical arrival. For this purchase, the question is narrower: which supplier delivers the information for the assembled electrical arrangement, and which local activities remain to be arranged? Name that boundary before comparing transport and installation prices.
+- [ ] **Confirm Exact Destination Voltage & Frequency (`380 V / 415 V / 440 V`, `50/60 Hz`):** Specify local utility mains or portable diesel generator output voltage before motor and transformer assembly begins.
+- [ ] **Verify Three-Phase Rotation Direction Before Building Pressure:** Bump **15 kW** (`SUNNY` on T18/T25/T31) or dual **2 × 7.5–15 kW** (`K3V63` on `ARC-C21`) pump motors momentarily on first site hookup so hydraulic pumps rotate strictly per housing arrows.
+- [ ] **Unify Emergency-Stop Loop Between Lift & Former:** Confirm pressing either the ground cabinet e-stop, elevated deck e-stop, or wireless remote cuts roll-former feed and shear actuation cleanly without trapping boom pressure.
+- [ ] **Check Boom Articulation & 360° Slew Cable Slack:** Run a full empty vertical stroke (`4–32 m`) and **360°** slew sweep while inspecting power/hydraulic umbilical hoses for pinching or over-tension.
+- [ ] **Calibrate PLC Encoder Length Against Steel Tape (`SAT`):** Run three short calibration test sheets (`2 m`, `5 m`, `10 m`) off the mounted former at working temperature before starting **50–200 m** roof runs.
+- [ ] **Verify Grounding Earthing Rod & Lightning Hold Rules:** Bond the crawler or outrigger chassis properly when running on high-moisture sites and lock down all forming power ahead of approaching electrical storms.
 
-### Describe the proposed elevated arrangement
+Ready to confirm electrical drawings, pump ratings, and PLC integration options for your country? Run voltage and lift height parameters through our [30-second Lift Selector](/tools/lift-selector/), compare lift electrical packages side by side on the [Compare Matrix](/compare/), browse full project records in [Case Studies](/cases/) and our [PDF Catalog](/catalog/), or request schematic packages via [our RFQ quote page](/contact/?request=quote) and WhatsApp **+86 15515922444**.
 
-Show the relationship between the supply point, lifting structure, roll former and ground-side equipment at the proposed working positions. The purpose is to reveal which services cross moving or changing boundaries. Do not assume a service arrangement remains suitable merely because it reached the first position on a sketch.
+## Frequently Asked Questions
 
-Consider a hypothetical change from one roof receiving zone to another. The forming machine may remain unchanged, while the available supply point, cable route and communication position differ. The electrical review needs those changed site inputs. It cannot rely on a model name or an earlier connection record that describes another layout.
+### How does power reach the roof-panel roll former when lifted 25 m or 32 m in the air?
 
-### Describe which functions are proposed together
+Every ARCLIFT platform integrates an onboard electrical cabinet and hydraulic pump station (**15 kW** on truck mounts `ARC-T12–T31`; **2 × 7.5–15 kW** on crawlers `ARC-C17–C32`), routing factory-protected leads safely up the boom so [ARC-RF8](/products/arc-rf8-roll-forming-machine/) (**380 V / 415 V, 50/60 Hz**) plugs directly into the elevated work deck box.
 
-Give the responsible designer the intended activity states as well as the equipment list. Identify which forming, feed and lifting functions the project proposes to use together, which are expected in separate states and which relationships remain unknown. These are questions for review, not permission to perform concurrent functions. The applicable equipment and integration information determines the permitted arrangement.
+### Can ARCLIFT build lifts and roll formers for 60 Hz or 415 V / 440 V countries?
 
-For a hypothetical comparison, one offer describes a former and separately powered feed unit; another includes a coordinated package. Ask which configuration and activity assumptions their electrical information represents. A list of nameplates does not say whether the proposal assumes simultaneous use, separate use or an interaction awaiting design. Hold the intended duty constant while asking each bidder to identify its equipment-side deliverables and the site information still needed. Supply capacity, protective devices and control behavior remain design decisions for the actual installation.
+Yes. While **380 V, 50 Hz** is standard on crawler specs, `ARC-T25` specifies **380 V / 415 V, 50/60 Hz**, `ARC-T25HQ` specifies **380 V / 415 V / 440 V**, `ARC-C28/C32` note wide-voltage motor options, and every ARCLIFT model supports destination-voltage customization confirmed in your order schedule.
 
-### Ask for a defined arrangement at each known site
+### Do I need to climb down to ground level to adjust panel cut lengths or pause production?
 
-Consider a hypothetical buyer expecting the same equipment package to serve two known sites. Site A has documented supply information and a proposed connection location. Site B has a different documented supply arrangement and a different relationship between that point and the roof zone. Send those records separately, keeping the former, feed scope and proposed activity states common where they genuinely are common.
+No. [ARC-RF8](/products/arc-rf8-roll-forming-machine/) pairs a **PLC length counter** with a synchronized **wireless remote control**—and every ARCLIFT lift includes PLC & wireless remote controls—allowing roof-edge installers to start, pause, and trigger clean **hydraulic post-cut shear** cycles right at eave datum.
 
-Ask which documented equipment input arrangement or configuration the provider proposes for each site, what the quote includes to address those requirements and which site inputs remain missing. If Site B's information is incomplete, request a bounded follow-up rather than assuming the Site A proposal covers it. This enquiry makes no assumption that a converter, generator, alternative source or automatic adaptation is available. It asks the supplier to describe the arrangement actually offered.
+### What should I verify first if connecting my own existing roll former to an ARCLIFT lift?
 
-### Ask about interruption and recovery without designing them
-
-For each actual subsystem, ask what documentation defines normal stopping, loss of supply, loss of a required signal, emergency stopping and subsequent recovery. Identify which equipment and material states are relevant to the answer. The buyer's task is to expose gaps between suppliers, not to write the sequence or test the behaviour from a generic article.
-
-Avoid the claim that a common emergency-stop label settles isolation or coordinated response. The actual risk assessment, control design and instructions must establish those matters. If a supplier can explain only its own machine, record the remaining system question and who is responsible for resolving it before integrated work is considered ready.
-
-![Raised red equipment beside building steelwork with coils visible at ground level](/images/equipment/coil-real-handling.webp)
-
-*Reference photograph showing equipment and coils at different positions around building steelwork. It does not identify electrical ownership, control signals or the behaviour of connected equipment.*
-
-<!-- audit-section: evidence-tradeoffs -->
-## Compare integrated and separate supply offers
-
-### Hold the intended duty constant
-
-Give both bidders the same former, lift and feed scope, site power records, roof relationship and proposed activity states. Then compare their deliverables. One price may cover standalone equipment connection information while another includes coordination of the combined arrangement. Those are different purchases even when the individual machines appear similar.
-
-An integrated offer still has a boundary with the site's incoming installation and local work. A separate-machine offer still needs someone to develop the interfaces it excludes. Ask each bidder to state the actual design or coordination work included, the documents it will provide and the site information on which that work depends. The comparison should let the buyer identify the remaining local scope and price it separately.
-
-### Use an interface comparison that names both sides
-
-| Boundary or subsystem | Equipment-side deliverable to request | Site-side input or purchase decision |
-| :-- | :-- | :-- |
-| Incoming supply to equipment | Connection requirements for the offered configuration and stated design boundary | Site supply records, proposed connection point and local installation responsibility |
-| Ground services to elevated assembly | Defined scope and documents for the changing service interface | Working positions, route constraints, access and relevant layout information |
-| Feed equipment to former | Equipment identities and the functions covered by the integration scope | Buyer-supplied feed details and the agreed material-flow concept |
-| Former to lift | Description of included electrical/control interaction work | Current former records and the proposed combined arrangement |
-| Equipment to receiving activity | Clear distinction between supplied machine functions and external communication | The receiving party's communication concept and its intended meaning |
-| Delivered modules to assembled equipment | Documents and coordination scope for the destination combination | Assembly split, appointed local parties and destination requirements |
-
-Read each row across. If the supplier cannot yet identify a deliverable, request the specific missing input. If an item is outside the offer, the buyer has a concrete integration task to arrange. A total price is more useful once these boundaries describe the same work.
-
-### Examine an ambiguous ready signal
-
-Suppose an offer includes a ready signal between a feeder and former. Ask what state that word describes, which item provides it and which receives it. If the buyer reads ready as roof-receiving availability while the provider means material status at the feeder, the offer has not answered the same question.
-
-The reply should define the intended information and the remaining design responsibility. An ordinary status message, site communication and a safety-related function are different matters. This enquiry does not assign a protective function or prescribe wiring; the responsible designers determine implementation and verification for the actual arrangement.
-
-![Folded red crawler equipment in a yard with lateral supports extended](/images/equipment/transport-real-stowed.webp)
-
-*Reference photograph showing folded crawler equipment with supports extended. It does not show a final travel state or establish electrical disconnection, isolation or assembly requirements.*
-
-<!-- audit-section: project-checklist -->
-## Prepare the electrical review inputs
-
-### Collect information that changes the interface
-
-Prepare a short scope request organized around actual electrical boundaries:
-
-- Name the former, lift and each included or buyer-supplied powered subsystem.
-- Attach available supply records for each known site, with the proposed connection point and unresolved inputs.
-- Describe intended activity states, including proposed simultaneous functions, for equipment-party review.
-- Mark the actual outlet height, roof receiver and the positions affecting service interfaces.
-- Show access restrictions and the ground or floor support layout where they constrain equipment or service placement.
-- State the feed and panel-handover responsibilities that affect communication or control questions.
-- Identify wind and weather dependencies for exposed equipment and temporary services without choosing limits.
-- Split transport modules, destination assembly and local electrical work; specify required documentation and language.
-- Ask which connection, coordination and interface deliverables are included and which remain outside the offer.
-
-### Request deliverables for the offered arrangement
-
-The response should name the equipment configuration, supplied interface documents, included integration work and remaining site inputs. It should also identify what information will be provided later as the arrangement is finalized. This is more useful than asking for all electrical documents without saying which boundary they must explain.
-
-If the former, supply location or assembly split changes, ask which specific deliverable or design input is affected. The [configuration-change guide](/blog/roll-forming-lift-configuration-change-control/) covers that broader review. For this purchase, keep the electrical scope connected to the actual configuration being priced.
-
-<!-- audit-section: limitations-not-fit -->
-### Keep unresolved integration outside a ready claim
-
-The proposal may not fit a final configuration decision if the supply boundary, equipment identities, moving service interfaces or integration owner are missing. This guide cannot supply wiring, protective-device choices, diagnostic actions or control logic. A collection of individually described machines should not be presented as an electrically completed system until the actual interfaces have been resolved by the responsible parties.
-
-## FAQ
-
-#### Is voltage enough for an electrical quotation?
-
-No. It is one input alongside the equipment scope, supply boundary, proposed states, service-route constraints and integration responsibilities. Detailed design outputs cannot be inferred from a nominal voltage.
-
-#### Do separate machines automatically share a stop function?
-
-No. Their interactions require explicit design and documentation. A shared layout, control label or status message does not establish coordinated stopping or a safety-related function.
-
-#### Who defines the service route to elevated equipment?
-
-The project must identify the responsible designer and the parties providing equipment and site inputs. The route depends on the actual arrangement and states; this article does not design it.
-
-#### Does this list replace commissioning documents?
-
-No. It identifies inputs and responsibilities before design and integration are complete. Commissioning preparation and approved verification records address the actual assembled system at a later stage.
-
-<!-- audit-section: cta-editorial-note -->
-## Request the equipment and site boundary in the offer
-
-[Request advice on a crawler forming-lift electrical scope](/contact/?product=crawler-roll-forming-lifts&request=advice) with the subsystem list, available site power records and proposed layout. Identify any truck-mounted alternative, owned former or additional site. Ask ARCLIFT to coordinate a response stating the offered input arrangement, included electrical/control integration work and site information still required. The result should help you define the remaining local scope before comparing prices.
-
-Mark the outlet height, destination assembly and transport split on the supplied information. This editorial scope request does not define connections; final electrical design and verification belong to the responsible project parties.
+Provide your existing former's drive motor kW, exact supply voltage/frequency, shear actuation type (`hydraulic vs. electric`), and control diagram during RFQ so ARCLIFT can supply matched power/e-stop interface terminals on the **9.0 × 2.3 m** lifting deck.

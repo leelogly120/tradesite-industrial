@@ -1,172 +1,93 @@
 ---
-title: "Ground Pressure Guide for Indoor Aerial Work Platforms"
-description: "Compare indoor platform floor inputs by route, contact points, structure and work state before accepting a crawler platform configuration for a project."
+title: "Indoor Ground Pressure Guide: 25.5–53t Crawler Ceiling Platforms"
+description: "Check concrete slab capacity, outrigger pad sizing, track mats & suspended deck limits for 25.5–53 t ARC-F20/F25/F31/F35 12x8m crawler ceiling platforms."
 date: 2026-07-27
-updated: 2026-10-22
-author: "ARCLIFT Technical Editorial"
-tags: ["Ground Pressure", "Indoor Platforms", "Floor Planning"]
-coverImage: "/images/equipment/entry-real-cover.webp"
-coverAlt: "Red broad platform beneath beams inside a steel building"
-coverCaption: "Reference photograph: a broad platform and its lifting structure beneath steel beams. The scene does not establish floor strength, support reactions or an accepted work position."
+updated: 2026-12-16
+author: "ARCLIFT Engineering Team"
+tags: ["Ground Pressure", "Slab Bearing", "ARC-F20", "ARC-F25", "ARC-F31", "ARC-F35"]
+coverImage: "/images/equipment/buyer-20261029-deck-hall.webp"
+coverAlt: "Expanded 12x8m ARCLIFT crawler ceiling platform raised beneath steel framing over a rough hall floor"
+coverCaption: "Expanded 12 × 8 m crawler ceiling platform working overhead inside a steel-frame hall over unfinished floor subbase conditions."
 draft: false
+noindex: false
 ---
 
-An indoor platform needs two sets of information to meet at the same location: the proposed equipment's loading/contact conditions and the building floor's construction and available structural records. A ground-pressure label cannot join them by itself. Ask for the actual platform arrangement along the entrance corridor, at its waiting area and at the intended ceiling-work position. This guide helps identify which equipment input or building record is missing before comparing configurations. It covers personnel work platforms, separately from systems that raise compatible roof-panel roll-forming machines.
+**Direct answer:** Before mobilizing a **25.5–53 t** ARCLIFT crawler ceiling platform ([ARC-F20](/products/arc-f20-crawler-ceiling-platform/) at **25.5–30 t**, [ARC-F25](/products/arc-f25-crawler-ceiling-platform/) at **30–32.6 t**, [ARC-F31](/products/arc-f31-crawler-ceiling-platform/) at **32–41.6 t**, or [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) at **48–53 t**) inside a hall, submit **both** stowed track travel routes (`3.0 km/h`) and stationary **4-outrigger** reaction points (including **1.2–4.0 t** deck payload) to the building structural engineer. Never drive steel tracks over unverified suspended basement slabs, drainage trenches, or unpadded super-flat warehouse joints.
 
-**Contents**
+Project teams planning interior ceiling liner, ESFR sprinkler, or high-bay MEP work frequently fall into a dangerous trap: they hear `"tracked crawler = low ground pressure"` and assume any warehouse concrete floor can carry a **30–53 t** self-propelled ceiling platform without structural review. While steel crawler tracks distribute travel deadweight far better than narrow high-pressure solid tires, **static machine deadweight plus boom overturning reactions when stabilizing on 4 hydraulic outriggers at 25–35 m height** creates real punching-shear and slab-bending checks—especially above underground baggage tunnels, cold-storage insulation layers, or thin utility trenches.
 
-- Identify the floor decision and location
-- Match equipment inputs to the proposed state
-- Compare support cases without assuming equivalence
-- Recognize proposals that do not fit
-- Prepare a useful request for floor review
-- Resolve buyer questions before configuration selection
+## Separating Travel Ground Contact From Outrigger Support Reactions
 
-<!-- audit-section: buyer-intent -->
-## Identify the floor decision and location
+A single "ground pressure" number printed on a generic brochure does not satisfy a building's Engineer of Record because an ARCLIFT `ARC-F` platform interacts with the floor in **three distinct mechanical phases**:
 
-### Start with the building beneath the finish
+1. **Phase 1 — Stowed Crawler Travel (`3.0 km/h`, `30% Gradeability`):** All **25.5–53 t** of retracted equipment weight rolls evenly across both wide steel crawler chains along doors, ramps, and main aisles. Peak stress often occurs where one track bridges an abrupt floor-slope break, loading-bay threshold, or buried trench cover—not on continuous flat grade slabs.
+2. **Phase 2 — Stationary Outrigger Leveling & Full Elevation (`20–35 m Platform`):** Once parked under the target roof bay, the machine deploys its **4 hydraulic outriggers** (with **42CrMo** heavy-duty cylinders on `ARC-F35`; tilt alarm and emergency lowering options on `ARC-F31`) to lift and stabilize the chassis dead-level. Now the entire machine deadweight plus **1.2–4.0 t** main-deck payload and **0.3–0.5 t** wing load focuses onto **four discrete outrigger pads**—demanding properly sized steel or hardwood spreader cribbing!
+3. **Phase 3 — Repositioning While Elevated (`1.0 km/h` Floor-Rated Option):** Factory specs list **1.0 km/h elevated positioning** strictly **subject to floor structural rating** and approved site safety procedures. Across expansion joints, floor drains, or patched slab repairs, always retract extensions and lower before driving.
 
-A polished surface may cover different underlying constructions along the same route. Identify slab-on-ground and suspended areas where known, together with trenches, loading interfaces, repairs and changes of support. Link the available building drawings and condition information to those places. A general floor description is useful background, but it cannot identify an undocumented cover or establish what supports a particular work position.
+![Unpaved rocky dirt floor corridor with standing water and rebar stubs inside an unroofed steel hall being assessed for crawler platform entry](/images/equipment/buyer-20261102-hall-ground-route.webp)
 
-This is a procurement question because a proposed platform can be a reasonable match for the ceiling task while lacking the information needed to enter the building. Obtain an early view of the floor-review requirements before treating a quotation as a usable solution. Otherwise the buyer may compare machine prices while excluding the work needed to establish access.
+*Unpaved, wet subbase with rock rubble and protruding rebar stubs inside an unfinished hall—illustrating why pre-entry route clearance, slab verification, and steel bridging plates are essential before tracking a 25.5–53 t crawler.*
 
-### Separate passage, waiting and work positions
+Review external site pad design alongside our [hydraulic outrigger ground-bearing checklist](/blog/hydraulic-outrigger-ground-bearing-checklist-roll-forming-lifts/), and align doorway/bay measurements with our [ceiling platform overhead clearance survey](/blog/ceiling-platform-overhead-clearance-survey/).
 
-In a hypothetical building, the candidate enters through a corridor, waits beside a column and works beneath a ceiling bay. The corridor includes a service cover, the waiting area lies near a joint, and the work position uses the candidate's specified supporting arrangement. These are different locations and potentially different equipment cases. The example is a request for review, not a report of an ARCLIFT project or an assessment of those floor features.
+## Verified ARC-F20 / F25 / F31 / F35 Mass & Floor Input Matrix
 
-Mark all three places on one route drawing. Ask for the applicable passage data, the arrangement expected while waiting, and the support/contact data for work. Then ask the appointed reviewer which building information each case requires. A conclusion for the ceiling bay cannot silently answer the corridor-cover question. This keeps the buying discussion attached to the complete route instead of a single favourable location.
+Deliver this exact factory-reference table directly to your structural slab engineer alongside your building's foundation/floor thickness drawings. Final outrigger reaction forces and travel footprint diagrams are provided in the signed ARCLIFT general-arrangement drawing package.
 
-### Give each party an answerable question
+| Floor Engineering Input | ARC-F20 | ARC-F25 | ARC-F31 | ARC-F35 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Machine Deadweight (Baseline Load)** | **Approx. 25.5–30 t** | **Approx. 30–32.6 t** | **Approx. 32–41.6 t** | **Approx. 48–53 t** |
+| **Main Deck Max Live Payload (SWL)** | **3.0–4.0 t** (`12.0 × 3.0 m`) | **2.8–4.0 t** (`12.0 × 3.0 m`) | **2.2–3.0 t** (`12.0 × 3.0 m`) | **1.2–3.0 t** (height-segmented) |
+| **Extension Wing SWL + Crew** | **0.3–0.5 t** · **6–10 workers** | **0.3–0.5 t** · **6–10 workers** | **0.3–0.5 t** · **6–10 workers** | **0.3–0.5 t** · **6–10 workers** |
+| **Optional Auxiliary Material Hoist** | Optional **5 t crane** | Optional **5 t crane** | Optional **5 t crane** (`41.6 t` build) | Site crane / ground feed per chart |
+| **Max Working / Platform Height** | **21.7 m** / **20.0 m** | **26.7 m** / **25.0 m** | **32.7 m** / **31.0 m** | **36.7 m** / **35.0 m** |
+| **Expanded Deck Area Overhead** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** | **12.0 × 8.0 m (96 m²)** |
+| **Travel Speeds & Ramp Gradeability** | **3.0 km/h** stowed · **1.0 km/h** elevated · **30%** | **3.0 km/h** stowed · **1.0 km/h** elevated · **30%** | **3.0 km/h** stowed · **1.0 km/h** elevated · **30%** | **3.0 km/h** stowed · **1.0 km/h** elevated · **30%** |
+| **Power System (Indoor Electric)** | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **120 kW** diesel |
+| **Stabilization & Safety Hardware** | **4 hydraulic outriggers** | **4 hydraulic outriggers** | **4 outriggers** + tilt alarm + opt. overload | Heavy-duty **42CrMo** outriggers, PLC & remote |
 
-The equipment provider supplies configuration information. The building team provides available structural records and condition information. The responsible project reviewer determines which loading cases need assessment. Ask for these contributions separately, then connect them. A supplier cannot infer a suspended slab's condition from an equipment photograph, and a structural reviewer should not have to guess which accessories the quotation includes.
+## Slab-on-Grade vs. Suspended Podium Slabs, Insulation Floors & Surface Protection
 
-For the wider selection context, use the [ceiling-platform project-data guide](/blog/crawler-ceiling-wall-panel-platform-project-data/). Keep this page focused on the equipment-to-floor interface.
+Not every industrial concrete floor behaves the same underneath **25.5–53 t** equipment—check these four hidden structural failure zones before driving inside:
 
-<!-- audit-section: conditions -->
-## Match equipment inputs to the proposed state
+* **Slab-on-Grade Industrial Warehouses:** Thick steel-fiber or rebar slabs poured over well-compacted subbase normally tolerate tracked travel readily once concrete reaches full cure strength—except across **armored expansion joints**, **shallow drainage trench grates**, and **newly backfilled utility cuts** (fire-main or electrical conduit trenches cut after slab pour). Lay steel bridge plates over every trench line!
+* **Cold-Storage Under-Slab Insulation (`Rigid Foam / Thermal Breaks`):** On freezer and chilled warehouses, concrete wearing slabs often float over 100–200 mm rigid extruded polystyrene insulation! High concentrated outrigger point loads can crack an unreinforced wearing topping into the insulation bed unless wide engineered **steel-and-timber crane mats** spread every outrigger reaction well below wearing-slab shear limits. See our [cold-storage warehouse roof & ceiling package guide](/blog/cold-storage-warehouse-roof-and-ceiling-platform-package/).
+* **Airport Concourse & Arena Suspended Decks Over Basements:** Whenever baggage tunnels, basement parking garages, or MEP plant rooms sit underneath an airport concourse or stadium bowl—detailed in our [airport terminal access guide](/blog/airport-terminal-maintenance-access-planning/) and [stadium ceiling planning guide](/blog/stadium-ceiling-access-platform-planning/)—only a structural engineer's stamped shoring or steel beam-bridging grillage makes heavy platform access safe over voids.
+* **Protecting Terrazzo, Epoxy & Super-Flat Finishes:** Bare steel grouser tracks chip epoxy seals and polished FM1/FM2 warehouse joint edges immediately when counter-rotating tracks turn in place. Always lay heavy rubber conveyor belting, thick UHMWPE composite track pads, or steel/plywood turning sheets along every indoor turn radius.
 
-### Request the quoted configuration, including its additions
+![Red crawler ceiling platform raised inside an enclosed steel hall with outriggers positioned on a concrete slab strip next to unpaved soil](/images/equipment/buyer-20261103-raised-deck-hall.webp)
 
-Ask what is included in the mass information: main platform, extensions, removable accessories, power equipment and other installed items. Describe the task's people, tools and materials separately. Their proposed locations matter as well as their presence. A family-level figure can conceal differences between the equipment being compared.
+*Crawler platform raised inside an industrial steel hall with outriggers resting on a concrete floor strip near an unpaved edge—highlighting where structural engineers verify slab thickness and specify spreader cribbing before elevated shifts.*
 
-Request the applicable track or wheel arrangement and, where relevant, the support-point reactions and their stated conditions. The answer should identify the machine state it represents. A drawing of a folded structure cannot establish whether the supports, load or operating state match the number supplied alongside it.
+When floor slabs genuinely prohibit **25.5–53 t** deadweight across every shift, compare lightweight alternatives and suspended deck load trade-offs in our [12×8m crawler vs. suspended under-deck guide](/blog/ceiling-platform-vs-suspended-access-deck/) and [warehouse ceiling access planning guide](/blog/warehouse-ceiling-access-platform-planning/).
 
-### Distinguish an average from the required loading cases
+## Indoor Slab & Floor-Protection Pre-Entry Checklist
 
-A nominal average ground-pressure value may describe an assumed mass and contact area. Ask which equipment state and objects that figure covers. Then distinguish the track or wheel contact case from any deployed support-point case. Their locations and applicable loading data must relate to the actual floor being reviewed; an average over an outline cannot describe every local feature beneath it.
+Obtain sign-off across all six ground-engineering items before tracking any `ARC-F` platform through the hall door:
 
-In the corridor example, an average figure does not explain the service cover's construction or settle the reviewer’s required passage case. At the work position, support data may be a different input again. Ask the equipment provider for the missing basis and the structural reviewer for the required cases. This article supplies no pressure calculation, allowable load, separation, protection design or support dimensions.
+- [ ] **Deliver Exact Deadweight & GA Footprint (`25.5–53 t`) to Slab Engineer:** Submit ARCLIFT general-arrangement track footprint and **4-outrigger** pad layout against as-built floor slab and subbase drawings.
+- [ ] **Map Every Sub-Slab Void, Pipe Trench, Manhole & Cold-Room Insulation Zone:** Mark zero-go pit covers and design steel load-bridging plates over utility trenches and cable ducts.
+- [ ] **Verify Pre-Rack vs. Post-Pour Concrete Cure Window:** Never drive a **25.5–53 t** tracked unit onto green, partially cured concrete slabs—confirm cylinder-break strength with the site concrete team first.
+- [ ] **Stage Engineered Outrigger Spreader Mats & Turning Pads:** Size rigid steel or hardwood mats under all four outriggers plus continuous rubber/HDPE runners where tracks steer on finished concrete, terrazzo, or epoxy.
+- [ ] **Confirm Doorway Entry Approach & Never Use Dock Levelers:** Route through grade-level jumbo roller doors cleanly within **30% gradeability** limits—never across truck dock plates.
+- [ ] **Prohibit Elevated Travel Over Expansion Joints (`1.0 km/h` Rule):** Keep **1.0 km/h** elevated repositioning limited strictly to engineer-cleared continuous bays; retract and lower cleanly for aisle turns and joint crossings.
 
-### Include local features and current condition
+Need formal track footprint diagrams and outrigger pad reaction inputs for your building's structural engineer? Select height and payload classes via our [30-second Lift Selector](/tools/lift-selector/), compare all four ceiling models (`ARC-F20`–`F35`) on the [Compare Matrix](/compare/), download the [ARCLIFT Catalog](/catalog/), or request stamped GA drawings via [our RFQ quote page](/contact/?request=quote) and WhatsApp **+86 15515922444**.
 
-Mark joints, covers, openings, edges, drains, thresholds, changes of level and known repairs. Add the condition information available to the building team. A route that avoids a weak feature on a plan may still depend on a turning area or waiting location whose construction has not been identified.
+## Frequently Asked Questions
 
-<a href="https://www.hse.gov.uk/construction/safetytopics/mewp.htm" target="_blank" rel="noopener noreferrer">HSE's MEWP guidance</a> identifies temporary covers and localized ground features as concerns. This is Great Britain guidance used for general context; it does not approve this platform, floor or destination project.
+### How heavy are ARCLIFT 12x8m indoor ceiling platforms for slab structural checks?
 
-![Yellow broad platform and lifting structure inside steel framing](/images/equipment/entry-real-interior.webp)
+Factory-reference deadweights (excluding deck payload) are **25.5–30 t** for [ARC-F20](/products/arc-f20-crawler-ceiling-platform/) (**21.7 m** working), **30–32.6 t** for [ARC-F25](/products/arc-f25-crawler-ceiling-platform/) (**26.7 m** working), **32–41.6 t** for [ARC-F31](/products/arc-f31-crawler-ceiling-platform/) (**32.7 m** working), and **48–53 t** for [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) (**36.7 m** working)—plus **1.2–4.0 t** main-deck and **0.3–0.5 t** extension live payloads.
 
-*Reference photograph: a yellow platform, people and lifting structure inside a steel building. The image cannot establish equipment mass, permitted occupancy, support reactions or the construction of the floor below.*
+### Why do 4 hydraulic outriggers need spreader pads even if a concrete floor holds the crawler tracks?
 
-<!-- audit-section: evidence-tradeoffs -->
-## Compare support cases without assuming equivalence
+While **3.0 km/h** travel spreads machine weight along two continuous crawler tracks, stabilizing for overhead elevation transfers deadweight plus boom overturning moment onto **4 discrete hydraulic outrigger points**—making timber or steel spreader cribbing essential to avoid punching shear over slab joints or under-slab insulation.
 
-### Keep surface protection separate from structural acceptance
+### Can an ARC-F crawler platform travel across finished epoxy or polished warehouse concrete?
 
-A floor owner may require protection against marking, abrasion or contamination. Identify that finish requirement alongside the structural question. A quoted protection product needs a stated purpose and applicable review; inclusion in the price does not establish that it spreads loads or makes a cover acceptable. Ask what the proposal addresses and what remains with the building reviewer.
+Yes, provided crews lay heavy conveyor-rubber belting, UHMWPE composite protection mats, or plywood/steel turning plates beneath the tracks along travel lanes and turning points so steel track grousers never chip surface coatings or armored expansion joints.
 
-The trade-off is between the whole task arrangement and the site work needed to assess it. One candidate may provide clearer applicable support data; another may use a different route but leave its waiting location unresolved. Compare those practical dependencies with the same task and floor records. A smaller machine or broader contact area alone cannot rank the proposals.
+### What if our building has suspended basement slabs that cannot carry 30–53 t?
 
-### Treat deployed support points as their own case
-
-Where a configuration uses supports or outriggers, their location and the applicable reaction information belong in the review. The crawler footprint and the deployed support footprint are different descriptions. A photograph showing both should prompt a question about which arrangement applies, not a conclusion that either is acceptable.
-
-Similarly, a floor review for passage does not automatically cover a work position. The platform, materials and supporting arrangement may differ between those states. Ask for the scope of each conclusion in plain language so that a project coordinator can see which part remains unresolved.
-
-| Proposed situation | Information to request | What the comparison must not assume |
-| --- | --- | --- |
-| Travel through a corridor | Applicable equipment state and route geometry | That a work-position review covers passage |
-| Waiting beside an opening | Machine state, location and supporting construction | That an unused area has unrestricted capacity |
-| Work with deployed supports | Applicable support locations and reactions | That track-average pressure describes the supports |
-| Crossing a floor transition | Construction and condition on both sides | That a continuous finish means continuous structure |
-| Use of temporary protection | Intended purpose and reviewed arrangement | That surface protection establishes load spreading |
-
-### Show other equipment in the proposed review area
-
-If another platform, material vehicle or staged package is expected near the corridor, waiting area or work position, show its proposed location and presence period on the same drawing. Ask the structural reviewer whether the requested assessment includes that combination and what additional inputs it needs. Visible separation does not determine whether objects affect the same structural area. This focused question leaves combined loading and acceptable separation to the reviewer, while the [work-zone guide](/blog/large-deck-crawler-platform-work-zone-layout/) handles competing physical space.
-
-### Compare quotations against the same route
-
-If one proposal includes a removable platform section and another assumes the platform remains assembled, the indoor route may be different. Ask each provider to identify the arrangement used in its access information. A smaller transport description is not enough if the buyer has not established where assembly or storage would occur.
-
-If the corridor cover remains undocumented, the buyer can ask the site team about another route while requesting the missing cover information. Compare both routes from the same delivery point through waiting to the same task. A longer route with available records is a candidate for assessment, not an accepted alternative; it may introduce another turn, transition or support question. The appointed reviewer decides what information closes each case.
-
-![Red empty broad platform outside industrial building openings](/images/equipment/entry-real-approach.webp)
-
-*Reference photograph: an empty broad platform outside building openings. The scene does not establish its entry dimensions, indoor travel state or floor compatibility.*
-
-<!-- audit-section: limitations-not-fit -->
-## Recognize proposals that do not fit
-
-### Missing load information can prevent a useful comparison
-
-A proposal may not fit the project when the provider cannot identify the equipment state behind its mass or support figures, when the route crosses an unknown suspended area, or when the building team cannot connect a proposed position to structural information. The next useful action is to resolve that specific gap, rather than accept a category label such as low ground pressure.
-
-A different platform arrangement or access method may deserve consideration, but lower total mass alone does not complete the comparison. The alternative still needs to reach the task, accommodate its materials and fit the route and working area.
-
-### A changed route can invalidate the earlier question
-
-If storage, temporary works or another contractor moves the route, compare the changed locations with the scope of the earlier review. The same machine is not sufficient reason to assume continuity. Changes to platform equipment, task materials or support arrangements also need to be visible to the relevant reviewer.
-
-For entry geometry, refer to the [building-entry survey guide](/blog/large-crawler-work-platform-building-entry-survey/). For shared space around the position, use the [work-zone layout guide](/blog/large-deck-crawler-platform-work-zone-layout/).
-
-<!-- audit-section: project-checklist -->
-## Prepare a useful request for floor review
-
-### Collect information that changes the decision
-
-- Working height and the separate platform-height basis required for the task.
-- Ceiling geometry, columns and the proposed work-position locations.
-- People, tools and material quantities, dimensions and proposed placement.
-- Floor construction records, current condition and areas of uncertainty.
-- Access route, turns, thresholds, covers and changes of structure.
-- Track or wheel geometry and the configuration behind the supplied data.
-- Outrigger or support locations and applicable reaction information where relevant.
-- Transport and assembled states, including removable components and storage needs.
-- Power equipment and accessories included in the proposed configuration.
-- Destination requirements and the appointed floor or structural reviewer.
-- Documentation showing the basis and limitations of each equipment input.
-- Surface protection requirements and their separation from structural review.
-
-### Make unresolved locations easy to find
-
-A useful package connects a location on the drawing with a question and the information needed to answer it. For example, a cover may lack construction information while a work position lacks an applicable support case. Keep those as two visible gaps. A general statement that floor checks are pending gives the purchaser much less help when comparing proposals.
-
-![Folded red crawler apparatus with supports deployed in a yard](/images/equipment/transport-real-stowed.webp)
-
-*Reference photograph: folded crawler equipment with supports deployed in a yard. This forming-equipment reference shows different track and support footprints; it does not show the assessed ceiling-platform configuration or an approved indoor state.*
-
-<!-- audit-section: cta-editorial-note -->
-## Resolve buyer questions before configuration selection
-
-### Ask ARCLIFT for the missing equipment inputs
-
-[Ask ARCLIFT for the candidate's floor-review inputs](/contact/?product=crawler-ceiling-platforms&request=advice), naming the passage, waiting and working locations. Send the site route, floor-record gap, task height/geometry, material schedule, destination and transport arrangement. Ask which exact configuration the equipment data describes and which input the appointed reviewer still needs. ARCLIFT supports technical selection and supply coordination; final structural and equipment suitability decisions require project-specific review. This editorial guide and its reference photographs provide neither a floor calculation nor permission to use the route.
-
-### Frequently asked questions
-
-#### Can a brochure ground-pressure value approve the route?
-
-No. First establish its equipment state and calculation basis, then ask the project reviewer what additional machine and building information is needed for the actual locations.
-
-#### Are non-marking tracks a structural solution?
-
-A description concerning surface marking does not establish the capacity of a slab, cover or supporting structure. Surface requirements and structural questions need separate answers.
-
-#### Is a work-position review enough for delivery access?
-
-The scope may be different. Delivery, passage, waiting and work positions can involve different locations and machine arrangements. Identify each required case explicitly.
-
-#### Should floor protection be included in the quotation?
-
-Clarify who specifies and supplies it, what purpose it serves and who reviews its use. Inclusion in a price does not establish that it solves the building's structural or finish requirements.
+First check with the structural engineer whether bridging steel crane mats across main structural column beams brings bending/shear within limits (or whether `ARC-F20` at **25.5–30 t** qualifies); if suspended deck capacity remains strictly blocked, evaluate a specialist [suspended under-deck system](/blog/ceiling-platform-vs-suspended-access-deck/) where roof trusses allow.

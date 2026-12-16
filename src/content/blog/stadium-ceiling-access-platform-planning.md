@@ -1,164 +1,91 @@
 ---
-title: "Stadium Ceiling Access Planning Before Equipment Review"
-description: "Plan stadium ceiling access by separating venue zones, floor conditions, task positions and event windows before comparing large-deck platform configurations."
+title: "Stadium Roof & Ceiling Access: 32.7–36.7m ARC-F31 / F35 Guide"
+description: "Plan stadium rafters, arena catwalks & roof access using 12x8m (96 m²) ARC-F31/F35 crawler platforms (32.7–36.7m, up to 3 t SWL) and 28–32m roof lifts."
 date: 2026-07-27
-updated: 2026-10-22
-author: "ARCLIFT Technical Editorial"
-tags: ["Stadium Access", "Ceiling Work", "Project Planning"]
-coverImage: "/images/equipment/entry-real-approach.webp"
-coverAlt: "Empty red broad platform outside an industrial building"
-coverCaption: "Reference photograph: a broad platform outside an industrial building. It does not show a stadium, demonstrate access across seating or establish venue suitability."
+updated: 2026-12-16
+author: "ARCLIFT Engineering Team"
+tags: ["Stadium Access", "Stadium Rafters", "ARC-F31", "ARC-F35", "12x8m Ceiling Deck", "ARC-C32"]
+coverImage: "/images/equipment/buyer-20261103-raised-deck-hall.webp"
+coverAlt: "ARCLIFT 12x8m crawler large-deck ceiling platform raised beneath steel hall roof framing"
+coverCaption: "Expanded 96 m² ARCLIFT crawler ceiling platform providing multi-crew access beneath high-bay steel roof framing."
 draft: false
+noindex: false
 ---
 
-A stadium ceiling task needs two locations described together: the installation above and the possible equipment position below. An open event floor, a concourse and stepped seating do not offer the same access relationship. A large-deck proposal can only be compared meaningfully after the buyer identifies those zones, the structure between the machine and task, and the event arrangement expected during the work.
+**Direct answer:** For long-span stadiums, indoor sports arenas, and convention halls with **25–36.7 m** roof rafters, deploy [ARC-F31](/products/arc-f31-crawler-ceiling-platform/) (**32.7 m** working height / **2.2–3.0 t** main SWL) or [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) (**36.7 m** working height / **1.2–3.0 t** height-segmented SWL) across event floors or concourses—putting **6–10 installers** onto a **12.0 × 8.0 m (96 m²)** deck with zero truss hanging loads. Pair outer stadium roof cladding with [ARC-C28](/products/arc-c28-crawler-roll-forming-lift/), [ARC-C32](/products/arc-c32-crawler-roll-forming-lift/), or [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/).
 
-This guide considers the separate ceiling and wall-work platform route, including [crawler ceiling-platform proposals](/products/#crawler-ceiling-platforms). It does not describe a roof-former lifting task or establish that a platform can cross seating. The purpose is a venue-specific enquiry showing which task positions and work periods an equipment proposal must address.
+Stadium roofs and indoor multi-purpose arenas present two headaches that cripple schedule margins when contractors treat them like ordinary warehouses: **(1) soaring structural rafters and scoreboards (`25–36.7 m`)** positioned directly above pitched seating tiers, retractable turf floors, or subterranean concourse tunnels, and **(2) simultaneous multi-trade congestion**, where acoustic ceiling baffles, rigging catwalks, floodlight arrays, fire-suppression mains, and long-span roof-deck sheets overlap on one critical path. Mapping every venue floor zone against verified crawler platform reach, deadweight limits, and **12.0 × 8.0 m** deck productivity saves months compared with building monumental birdcage scaffold towers from arena floor slabs.
 
-**Contents**
+## Dividing Stadium Access Into Three Distinct Venue Floor Zones
 
-- Connect each overhead task to a venue zone
-- Trace a usable route and candidate position
-- Compare task coverage with venue occupation
-- Ask for a proposal tied to the named task zones
-- FAQ
+Never describe a stadium simply by its peak ridge elevation. Divide your construction or retrofit plan into three separate floor-support zones and verify machine access to each:
 
-<!-- audit-section: buyer-intent -->
-## Connect each overhead task to a venue zone
+1. **Main Arena Floor / Central Pitch Slab (Before Seating or Turf Finish):** During primary steel erection and acoustic roof fit-out—before synthetic turf or hardwood sports flooring goes down—the flat central pitch gives wide unobstructed access for **32–53 t** self-propelled platforms (`ARC-F31` and `ARC-F35`). Crews raise an entire **96 m²** elevated workshop directly beneath central scoreboard grids, speaker clusters, and deep primary roof trusses.
+2. **Tiered Bowl Seating Risers & Narrow Vomitories:** Crawlers **cannot** simply walk up concrete stadium seating tiers! Overhead rafters directly above stepped bowl seating must be engineered early in the structural sequence *or* reached by timing platform deployment before precast riser treads are craned onto raker beams, or by staging [ARC-F31](/products/arc-f31-crawler-ceiling-platform/) / [ARC-F25](/products/arc-f25-crawler-ceiling-platform/) cleanly along flat lower concourse rings where floor engineering permits.
+3. **Exterior Stadium Perimeter & Long-Span Roof Sheeting (`28–32 m`):** While interior ceiling crews work indoors, outer standing-seam or curved architectural cladding runs directly from perimeter aprons using high-reach roll forming lifts—[ARC-C28](/products/arc-c28-crawler-roll-forming-lift/) (**28 m / 15 t**), [ARC-C32](/products/arc-c32-crawler-roll-forming-lift/) (**31–32 m / 8 t**), or [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/) (**31 m / 9 t full, 15 t < 28 m**).
 
-### Name the installation and the surface beneath it
+![Expanded 12x8m crawler ceiling platform working at full roof-framing height inside a large steel hall](/images/equipment/buyer-20261029-deck-hall.webp)
 
-Identify the specific task location: ceiling finish, lighting, acoustic equipment, signage or another installation defined by the responsible specialist. Then identify the area beneath it. The equipment discussion changes when a task is above open floor, seating, a stair, a concourse or a temporary event structure.
+*Expanded 12 × 8 m (96 m²) ARCLIFT crawler platform elevated to steel roof-framing elevation inside a high-bay hall.*
 
-Do not turn the venue's maximum roof height into a universal platform requirement. The work position may be below, beside or behind a structural feature. Provide separate references for the task height and the proposed platform position, with sections that show intervening geometry. The buyer is comparing a usable access relationship, not only a height label.
+Explore full multi-trade stadium workflows on our [Stadium & Arena Applications Hub](/applications/stadium/) alongside our ROI breakdown in [12×8m reverse ceiling platform vs. scaffolding for stadiums & airports](/blog/reverse-ceiling-platform-vs-scaffolding-stadium-airport-roi/).
 
-### Separate event floor, seating and temporary overlays
+## Stadium & Arena Platform Selection Matrix (`20 m to 36.7 m` Interior + `28–32 m` Roof)
 
-Stepped seating is not an ordinary extension of a flat event floor. Do not assume a crawler platform may travel on it or use it as a support area. Identify potential positions for review and distinguish them from areas that are unavailable or whose suitability is unknown. A platform's appearance in a photograph does not answer this question.
+Match arena ceiling height, stadium rafter span, slab capacity, and roof-forming mass against ARCLIFT's verified factory specifications below. Always verify venue slab point-loads and exact rafter obstacle clearance in signed technical drawings.
 
-The venue may also have temporary floor finishes or event installations that change the available arrangement. Request information for the condition expected during the task. A drawing of the permanent building can miss the very feature that prevents the proposed position from being used.
+| Venue Requirement / Spec | [ARC-F25](/products/arc-f25-crawler-ceiling-platform/) (25 m Platform) | [ARC-F31](/products/arc-f31-crawler-ceiling-platform/) (31 m Platform) | [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) (35 m Platform) | Exterior Roof Pair (`ARC-C28 / C32 / T31`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Primary Stadium Role** | Side concourses, exhibition lobbies, indoor courts | Main sports halls, arena trusses & floodlight bays | Ultra-high mega-stadium rafters, domes & centerhungs | Forming **0.3–1.0 mm** (**1–200 m**) outer roof sheets |
+| **Max Elevation Reach** | **26.7 m** working / **25.0 m** platform | **32.7 m** working / **31.0 m** platform | **36.7 m** working / **35.0 m** platform | **28 m** (`C28`), **31 m** (`T31`), **31–32 m** (`C32`) cutter datum |
+| **Work Deck / Mounting Bed** | **12.0 × 3.0 m** -> **12.0 × 8.0 m (96 m²)** | **12.0 × 3.0 m** -> **12.0 × 8.0 m (96 m²)** | **12.0 × 3.0 m** -> **12.0 × 8.0 m (96 m²)** | **9.0 × 2.3 m** roll former bed (**360° slewing**) |
+| **Main Payload / Rated SWL** | **2.8–4.0 t** main + **0.3–0.5 t** wings | **2.2–3.0 t** main + **0.3–0.5 t** wings | **1.2–3.0 t** (height-segmented) + **0.3–0.5 t** wings | **15 t** (`C28`), **8 t** (`C32`), **9 t / 15 t < 28 m** (`T31`) |
+| **Crew & Material Hoisting** | **6–10 workers** · Opt. **5 t crane** | **6–10 workers** · Opt. **5 t crane** (`41.6 t` build) | **6–10 workers** · Site crane / ground feed per chart | Roof-edge crew receives sheet horizontally at gutter |
+| **Machine Deadweight** | **Approx. 30–32.6 t** | **Approx. 32–41.6 t** | **Approx. 48–53 t** | **33–35 t** (`C28`), **36–43 t** (`C32`), **31 t** upper (`T31`) |
+| **Power & Travel Drive** | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **110 kW** diesel | **380 V / 18 kW** + **120 kW** diesel | **2 × 11–15 kW** (`C28/C32`) / **15 kW** (`T31`) |
+| **Safety, Outriggers & Travel** | **4 outriggers**, **3.0 / 1.0 km/h** · **30%** grade | **4 outriggers**, tilt alarm, **3.0 / 1.0 km/h** · **30%** grade | **42CrMo** outriggers, PLC & remote, **3.0 / 1.0 km/h** · **30%** | **OD 180 mm 42CrMo**, **600 mm** tracks (`C28`) / **8×4** (`T31`) |
 
-### Bring the venue and task information together
+## Eliminating Roof Suspension Loads, Event-Floor Disruption & Scaffold Weeks
 
-The venue operator, building team and task specialist may each hold different information. The operator can identify operational restrictions and available periods; the building team can provide structural and route information; the specialist defines the task. The equipment provider needs those inputs to discuss a configuration within its scope.
+Architectural stadium roofs (cantilever trusses, cable-stayed space frames, and diagrid canopies) carry notoriously tight structural deflection tolerances—making [suspended under-deck platforms](/blog/ceiling-platform-vs-suspended-access-deck/) nearly impossible to permit without expensive structural steel strengthening. Here is how deploying `ARC-F31` and `ARC-F35` changes stadium logistics:
 
-Use the [ceiling-platform project-data guide](/blog/crawler-ceiling-wall-panel-platform-project-data/) to organize the wider enquiry. Keep stadium-specific zone assumptions visible rather than burying them in a generic equipment specification.
+1. **Zero Hanging Load on Long-Span Arena Rafters:** Every kilogram of machine weight (**32–53 t**) plus **1.2–3.0 t** of acoustic baffles, sports broadcast lighting, catwalk steel, and **6–10 technicians** rests solidly down through the crawler undercarriage and **4 hydraulic outriggers** onto engineered arena floor mats—never pulling on overhead rafters.
+2. **Simultaneous Multi-Trade Throughput on One 96 m² Deck:** Instead of isolating roof sheet installers, acoustic crews, fire-sprinkler fitters, and broadcast cabling contractors onto single-person aerial booms, crews divide the **12.0 × 3.0 m** main structural core (tools, light poles, sheet stacks) from the **0.3–0.5 t** side wings—finishing full truss spans at **32.7–36.7 m** before lowering/stowing down and rolling down the arena aisle at up to **3.0 km/h**. See our [12×8m platform work-zone layout guide](/blog/large-deck-crawler-platform-work-zone-layout/).
+3. **Floor Protection & Tunnel/Vomitory Entry Planning:** Arena portals and truck-delivery tunnels often sit over concrete service basements or utility trenches. Always clear machine deadweight and outrigger spreader grillage via our [indoor concrete slab ground pressure guide](/blog/indoor-aerial-platform-ground-pressure-guide/) and verify tunnel door height plus hanging catwalk clearance using our [ceiling platform overhead clearance survey](/blog/ceiling-platform-overhead-clearance-survey/).
 
-![Red broad platform beneath columns and beams inside a steel building](/images/equipment/entry-real-cover.webp)
+![Underside view of expanded 12x8m crawler ceiling platform, articulated telescopic boom, and crew working overhead](/images/equipment/buyer-20261101-deck-underside.webp)
 
-*Reference photograph: a platform beneath an industrial steel frame. It does not depict a stadium or establish roof reach, support conditions, clearance or approval for venue access.*
+*Underside structural view of an expanded 12 × 8 m deck supported on its articulated telescopic lifting boom with workers active above—requiring zero truss hanger anchors.*
 
-<!-- audit-section: conditions -->
-## Trace a usable route and candidate position
+Compare stadium ceiling crawler decks directly against narrow boom lifts and static scaffolding in [12×8m crawler platform vs. spider lift vs. scaffolding](/blog/crawler-platform-vs-spider-lift-vs-scaffolding/), and review exterior crane alternatives on [high-altitude roll forming lift ROI vs. cranes](/blog/high-altitude-roll-forming-lift-cost-and-roi-vs-crane/).
 
-### Follow the service route from delivery to the work area
+## Stadium & Arena Access Engineering Checklist
 
-Describe the route from the delivery boundary to the proposed position, including service doors, tunnels, turns, ramps, waiting areas and changes in floor construction. Identify the relevant machine arrangement for each part of that discussion. Delivery to an external service yard does not establish access to the arena floor.
+Lock in these six venue-specific feasibility checks before finalizing stadium ceiling equipment or exterior roof-forming mobilization:
 
-If a proposal depends on removable sections or assembly at the destination, identify the available space and responsible party. The route also needs to account for withdrawal and storage interfaces defined by the venue. Do not infer that equipment which enters in one arrangement can leave through a later event layout without another review.
+- [ ] **Map True Floor-to-Rafter Clearances (`25–36.7 m`) Above Pitch & Concourses:** Separate flat arena pitch access bays from stepped seating areas where temporary crane/tower reach or pre-riser phasing is required.
+- [ ] **Verify Vomitory Portal Doorways, Ramp Grades (`≤ 30%`) & Basement Voids:** Measure athlete/truck tunnel widths and submit **30–53 t** deadweights plus outrigger point loads over subterranean service rooms to the structural engineer.
+- [ ] **Stage Engineered Spreader Cribbing & Turf/Floor Protection:** Never run bare steel tracks over finished concrete slabs, resilient athletic flooring, or radiant turf heating pipes—specify steel/timber mats and HDPE runners.
+- [ ] **Plan 380 V / 18 kW Three-Phase Drop Cables for Zero-Exhaust Indoor Work:** Route temporary indoor lifting cables cleanly along arena columns so hydraulic lifting cycles silently without diesel fumes.
+- [ ] **Enforce Main-Deck (`1.2–4.0 t`) vs. Extension (`0.3–0.5 t`) Load Charts:** Post height-segmented payload placards (`ARC-F35` 1.2–3.0 t) and coordinate optional **5 t crane** picks (`ARC-F25 / F31`) with clear drop zones below.
+- [ ] **Align Exterior Stadium Roof Forming With Perimeter Apron Windows:** Pair interior ceiling decks with [ARC-C32](/products/arc-c32-crawler-roll-forming-lift/) / [ARC-C28](/products/arc-c28-crawler-roll-forming-lift/) or [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/) when **50–200 m** curved or tapered standing-seam sheets cover stadium canopies.
 
-### Show the roof structure and the expected installations
+Planning a sports arena, Olympic venue, or mega-exhibition roof package? Run your rafter elevation and slab limits through the [30-second Lift Selector](/tools/lift-selector/), compare [ARC-F31](/products/arc-f31-crawler-ceiling-platform/) vs. [ARC-F35](/products/arc-f35-crawler-ceiling-platform/) on the [Compare Matrix](/compare/), visit our [Stadium Applications Hub](/applications/stadium/) and [PDF Catalog](/catalog/), or upload stadium section drawings via [our RFQ quote page](/contact/?request=quote) and WhatsApp **+86 15515922444**.
 
-Include roof trusses, suspended services, screens, lighting rigs and other features relevant to the task position. Some installations may change between events. Ask the responsible owner which state applies during the proposed period, and distinguish fixed building geometry from temporary event content.
+## Frequently Asked Questions
 
-The <a href="https://sgsa.org.uk/physical-factors/structures-and-installations/" target="_blank" rel="noopener noreferrer">Sports Grounds Safety Authority's structures page</a> distinguishes structures, installations and components in sports-ground management. This UK sports-ground context helps organize questions; it does not approve a platform, venue route or maintenance method in any destination.
+### Can a 12x8m ARCLIFT crawler ceiling platform drive over installed stadium bowl seating?
 
-### Describe the supporting floor separately from its finish
+No. Heavy tracked platforms (**30–53 t** on `ARC-F25 / F31 / F35`) require flat structural floors or engineered ramps within **30% gradeability**. On stadium builds, deploy crawler decks either from the central arena pitch and flat concourses—or schedule overhead rafter installation **before** precast seating risers are installed underneath those outer bays.
 
-Identify the floor or supporting structure beneath each proposed position, including temporary coverings and known openings or services. The provider supplies applicable equipment inputs; the relevant project parties establish how those inputs are reviewed against the building. A venue floor's ability to host an event does not itself answer a machine-support question.
+### What is the highest stadium ceiling truss an ARCLIFT crawler platform can reach?
 
-Keep finish protection separate from structural review. A proposal to protect a sports surface may address appearance or contamination while leaving other questions unresolved. Request the purpose and review responsibility of any proposed protection arrangement without inventing a load-spreading design.
+[ARC-F35](/products/arc-f35-crawler-ceiling-platform/) reaches **36.7 m maximum working height** (**35.0 m platform floor height**) with a **12.0 × 8.0 m (96 m²)** deck, height-segmented **1.2–3.0 t** main-deck safe working load, **0.3–0.5 t** extension SWL, and **48–53 t** deadweight supported by heavy-duty **42CrMo** outriggers.
 
-![Yellow platform with people inside a steel-framed industrial building](/images/equipment/entry-real-interior.webp)
+### Why do stadium contractors prefer ARC-F31 / F35 over suspended under-deck scaffolding?
 
-*Reference photograph: a shared platform beneath industrial steelwork. It cannot establish stadium task coverage, permitted occupancy, venue authorization or the handling of any overhead installation.*
+Long-span stadium rafters and cable roofs often lack structural capacity for heavy suspended deck deadweights, and hanging/stripping modular under-decks 30+ m overhead consumes weeks of boom-lift rigging labor. Ground-supported crawler decks place **zero hanging weight** on the roof steel and relocate across flat floor lanes at up to **3.0 km/h**.
 
-<!-- audit-section: evidence-tradeoffs -->
-## Compare task coverage with venue occupation
+### Which ARCLIFT roll forming lifts match 28–32 m exterior stadium roof canopies?
 
-### Distinguish a shared overhead area from scattered installations
-
-A continuous area of ceiling work may justify evaluating a shared large deck. Isolated installations above different parts of the venue may lead to a different comparison. The number of task points is not enough; their relationship to available equipment positions and intervening structures matters.
-
-The trade-off is between the working area a proposal can serve and the space the venue must make available. A broad deck may create significant geometry and floor-position questions. Another concept may have different limitations at the task. Compare each against the same set of locations, rather than asserting that one equipment category is universally better for stadiums.
-
-### Compare the full occupation with the event window
-
-Ask the operator which periods are available for delivery, preparation, the task, reinstatement and removal. A gap between events does not automatically make the entire venue available. Cleaning, rehearsals, broadcast preparations or other contractors may occupy related areas during that period.
-
-A proposal should identify the assumptions it makes about those interfaces. It should not convert a broad event window into a promised task duration. Where the equipment discussion depends on a particular space being clear, show that dependency so the venue can address it before the purchasing decision.
-
-### Test a changed event overlay against the proposed position
-
-Imagine a hypothetical ceiling task planned over an open arena floor. A later event arrangement introduces a temporary structure in the proposed machine area. The roof and machine height remain unchanged, but the available position and route may no longer match the enquiry. The buyer needs a revised comparison based on the new physical arrangement.
-
-This example does not prescribe a substitute location. It shows why event assumptions belong beside the task drawing. A provider can identify which configuration questions need revisiting only when the changed obstruction, route or working position is made clear.
-
-| Venue context | Task/position relationship to describe | Comparison boundary |
-| --- | --- | --- |
-| Open event floor | Candidate position beneath the marked task | Open space does not establish support or overhead fit |
-| Task beyond a seating band | Actual installation and possible reviewed position | No assumed travel or support on seating |
-| Concourse or service tunnel | Connected entry geometry and task destination | External delivery does not establish arena entry |
-| Temporary overhead installation | Its expected position during the work period | Permanent-building plans may not show the controlling object |
-| Temporary floor/event structure | Occupied area against base/support and access needs | An earlier empty-floor proposal may need revision |
-| Limited event gap | Delivery, preparation, task, reinstatement and removal | The entire gap is not automatically useful task time |
-
-![Folded red crawler equipment with support legs extended in a yard](/images/equipment/transport-real-stowed.webp)
-
-*Reference photograph: crawler forming equipment in a supported yard arrangement. It shows separate track and support footprints; it does not establish a stadium-platform configuration, floor suitability or permitted travel state.*
-
-<!-- audit-section: project-checklist -->
-## Ask for a proposal tied to the named task zones
-
-### Identify which positions the offer actually addresses
-
-Request a clear response on which task positions the proposal addresses and what information is missing. If a provider suggests another access concept, ask how its assumptions differ. This is more informative than comparing nominal heights while leaving the equipment position undefined. Keep private venue drawings and operating schedules within the authorized project channel.
-
-### Keep unavailable positions visible when comparing alternatives
-
-For a hypothetical venue task, an offer may address several points above the open floor while leaving a point beyond a seating band unresolved. Record those as different task positions. Do not let a statement about the open-floor work become a claim of access to every installation under the same roof. A revised concept needs to identify the position from which it proposes to serve the remaining task.
-
-Compare that proposal with the actual route, floor and event overlay rather than an assumed extension of reach. The result may be a separate access method or a different task division for the venue team to investigate. It is useful to expose that boundary before the purchasing discussion turns a partial task match into a complete venue solution.
-
-### Send the task positions and expected venue arrangement
-
-- Task locations, required working height and separate platform-height reference.
-- Roof geometry, trusses, services and temporary overhead installations.
-- Event floor, seating, concourse and service-route zones clearly distinguished.
-- People, tools and material dimensions associated with each task.
-- Floor construction and finish information for potential machine positions.
-- Access from the delivery boundary through doors, tunnels and turns.
-- Outrigger or support inputs needed for the proposed configuration.
-- Event layout and the spaces available during each relevant period.
-- Power availability and site environmental restrictions requiring review.
-- Transport, assembly, storage and removal interfaces within the venue.
-- Destination requirements and the venue parties responsible for each interface.
-- Documentation identifying the proposal's assumptions and unresolved geometry.
-
-<!-- audit-section: limitations-not-fit -->
-### When the proposed arrangement may not fit
-
-The large-deck arrangement may not fit when no reviewed floor position has a usable relationship to the task, seating or temporary structures block the required area, or the service route cannot accommodate the proposed state. A venue booking does not resolve those physical questions. Another access concept or task division requires review. This article supplies no seating-travel permission, reach allowance, temporary support design or venue work authorization.
-
-<!-- audit-section: cta-editorial-note -->
-### Ask about the venue zone the proposal must serve
-
-[Share the named venue task zones with ARCLIFT](/contact/?product=crawler-ceiling-platforms&request=advice). Include the site plan and sections, task-height references, possible work positions, floor information, delivery route, expected event overlay, destination and transport constraints. Explain the available periods for the complete occupation. ARCLIFT can coordinate equipment questions as a technical selection and supply partner. Final project-specific venue, structural and work-method decisions belong to the appointed parties. These editorial industrial-equipment photographs do not depict an ARCLIFT stadium project, establish access across seating or verify task coverage.
-
-## FAQ
-
-#### Can a crawler platform move across stadium seating?
-
-Do not infer that from the equipment category. The venue and proposed configuration need a specific access and support review; stepped seating is not an ordinary floor route.
-
-#### Is the roof height enough to identify a machine?
-
-No. The task position, intervening structure, possible equipment positions and floor or route information are essential to a meaningful comparison.
-
-#### Does an event-free date make the venue available?
-
-Other activities may continue. The operator should identify the relevant spaces and periods, including delivery, preparation and removal interfaces.
-
-#### Are the reference photographs stadium applications?
-
-No. They show industrial equipment contexts. They do not prove stadium access, performance, customer relationships or suitability for a venue.
+Choose [ARC-C28](/products/arc-c28-crawler-roll-forming-lift/) (**28 m / 15 t** heavy-duty crawler), [ARC-C32](/products/arc-c32-crawler-roll-forming-lift/) (**31–32 m / 8 t** crawler with optional **5 t 360° crane**), or [ARC-T31](/products/arc-t31-truck-mounted-roll-forming-lift/) (**31 m / 9 t** full stroke; **15 t < 28 m** truck/semi-trailer unit) to form **1–200 m** panels directly at stadium canopy height.
