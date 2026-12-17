@@ -82,11 +82,11 @@
 - [x] **Day 12-AM3 (2026-12-17):** `long-span-100m-metal-roof-sheets-wind-safety-elevated-forming` — Producing 50–150m Continuous Roof Sheets at Eave Height: Wind Speed Hold Points & Roof Crew Handover
 - [x] **Day 12-AM4 (2026-12-17):** `container-roof-panel-roll-forming-line-vs-elevated-lift-system` — Containerized Ground Roll Forming Line vs. Elevated 40HQ Roll Forming Lift (ARC-T25HQ + ARC-RF8) (targets GSC Pos 11 `container roof panel roll forming line`)
 - [x] **Day 12-AM5 (2026-12-17):** `roof-panel-roll-former-hydraulic-post-cut-shear-guide` — Roof Panel Roll Formers with Hydraulic Post-Cut Shearing: Burr-Free Seam Cuts & PLC Accuracy at 12–32m (targets GSC Pos 11 `roof panel roll former with hydraulic cutting`)
-- [ ] **Day 12-PM1:** `how-to-inspect-high-altitude-roll-forming-lift-before-shipment` — Pre-Shipment Factory Inspection Guide: Elevation Video, 42CrMo Cylinders, Load Test & 40HQ Steel Bracing
-- [ ] **Day 12-PM2:** `lifting-beam-spreader-bar-vs-elevated-roll-forming-lift-roi` — Standing-Seam Roof Spreader Beams & Cranes vs. Eave-Height Roll Forming Lifts: Sheet Scrap & Cost Comparison (targets GSC `lifting beam for standing seam roofing sheets`)
-- [ ] **Day 12-PM3:** `arc-t12-compact-12m-truck-roll-forming-lift-urban-peb-guide` — ARC-T12 (12m Class / 8 t): Compact Truck-Mounted Roof Roll Forming Lift for Tight Urban Workshops
-- [ ] **Day 12-PM4:** `semi-trailer-mounted-vs-rigid-8x4-truck-roll-forming-lift-gvw` — Rigid 8×4 Truck vs. Multi-Axle Flatbed Semi-Trailer Mounting for 25–31m Roll Forming Lifts (GVW & Axle Math)
-- [ ] **Day 12-PM5:** `destination-workshop-assembly-guide-arc-t25hq-40hq-modules` — Assembling ARC-T25HQ From 40HQ Containers in Your Local Truck-Body Workshop: Crane, Bolt & Hydraulic Guide
+- [x] **Day 12-PM1 (2026-12-17):** `how-to-inspect-high-altitude-roll-forming-lift-before-shipment` — Pre-Shipment Factory Inspection Guide: Elevation Video, 42CrMo Cylinders, Load Test & 40HQ Steel Bracing
+- [x] **Day 12-PM2 (2026-12-17):** `lifting-beam-spreader-bar-vs-elevated-roll-forming-lift-roi` — Standing-Seam Roof Spreader Beams & Cranes vs. Eave-Height Roll Forming Lifts: Sheet Scrap & Cost Comparison (targets GSC `lifting beam for standing seam roofing sheets`)
+- [x] **Day 12-PM3 (2026-12-17):** `arc-t12-compact-12m-truck-roll-forming-lift-urban-peb-guide` — ARC-T12 (12m Class / 8 t): Compact Truck-Mounted Roof Roll Forming Lift for Tight Urban Workshops
+- [x] **Day 12-PM4 (2026-12-17):** `semi-trailer-mounted-vs-rigid-8x4-truck-roll-forming-lift-gvw` — Rigid 8×4 Truck vs. Multi-Axle Flatbed Semi-Trailer Mounting for 25–31m Roll Forming Lifts (GVW & Axle Math)
+- [x] **Day 12-PM5 (2026-12-17):** `destination-workshop-assembly-guide-arc-t25hq-40hq-modules` — Assembling ARC-T25HQ From 40HQ Containers in Your Local Truck-Body Workshop: Crane, Bolt & Hydraulic Guide
 
 ### Day 13 (10 Articles = AM 5 + PM 5) — Cluster 2 & 3 Deep Expansion: Airport, Stadium, Suspended Deck & Spider/Mast Comparisons
 - [ ] **Day 13-AM1:** `airport-concourse-curved-ceiling-and-long-span-roof-equipment` — Airport Concourse Roof & Interior Ceiling Package: Pairing 25–32m Roll Forming Lifts with 96 m² ARC-F Decks (amplifies `/applications/airport/` [292 imps])
