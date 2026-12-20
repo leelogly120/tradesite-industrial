@@ -7,7 +7,10 @@ const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclif
 const pageSize = 20;
 const allPosts = (await getCollection('blog'))
   .filter(post => !post.data.draft && !post.data.noindex)
-  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+  .sort((a, b) =>
+    (b.data.updated ?? b.data.date).getTime() - (a.data.updated ?? a.data.date).getTime() ||
+    b.data.date.getTime() - a.data.date.getTime()
+  );
 const posts = allPosts.slice(0, pageSize);
 const totalPages = Math.max(1, Math.ceil(allPosts.length / pageSize));
 const next = totalPages > 1 ? '/blog/page/2/' : undefined;

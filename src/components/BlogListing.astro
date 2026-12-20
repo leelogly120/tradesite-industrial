@@ -16,12 +16,29 @@ interface Props {
 const { posts, pageNum, totalPages, totalPosts, prev, next } = Astro.props;
 const allGuides = pageNum === 1 ? (await getCollection('blog')).filter(post => !post.data.draft && !post.data.noindex) : [];
 const starterGuides = pageNum === 1 ? getGuideLinks(STARTER_GUIDES, allGuides) : [];
-const guideDirectory = pageNum === 1
+const topicSlugSet = new Set(GUIDE_TOPICS.flatMap(topic => topic.slugs));
+const flagshipExtraLinks = pageNum === 1
+  ? [...allGuides]
+      .filter(post => !topicSlugSet.has(post.id.replace(/\.md$/, '')))
+      .sort((a, b) =>
+        (b.data.updated ?? b.data.date).getTime() - (a.data.updated ?? a.data.date).getTime() ||
+        b.data.date.getTime() - a.data.date.getTime()
+      )
+      .map(post => ({
+        href: `/blog/${post.id.replace(/\.md$/, '')}/`,
+        title: post.data.title,
+        description: post.data.description,
+      }))
+  : [];
+const baseDirectory = pageNum === 1
   ? GUIDE_TOPICS.map(topic => ({
       name: topic.name,
       links: getGuideLinks(topic.slugs, allGuides),
-    }))
+    })).filter(topic => topic.links.length > 0)
   : [];
+const guideDirectory = pageNum === 1 && flagshipExtraLinks.length > 0
+  ? [{ name: 'Flagship model, export & application buyer guides', links: flagshipExtraLinks }, ...baseDirectory]
+  : baseDirectory;
 const guideCount = guideDirectory.reduce((count, topic) => count + topic.links.length, 0);
 
 function readingMinutes(body: string) {
@@ -75,7 +92,9 @@ function readingMinutes(body: string) {
           <img src={post.data.coverImage || '/images/home/roof-panel-output.webp'} alt={post.data.coverAlt} loading="lazy" />
           {post.data.tags?.[0] && <span class="blog-card__tag">{post.data.tags[0]}</span>}
           <span class="blog-card__date">
-            {post.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })}
+            {post.data.updated && post.data.updated.getTime() > post.data.date.getTime()
+              ? `Updated ${post.data.updated.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })}`
+              : (post.data.updated ?? post.data.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })}
           </span>
         </div>
         <div class="blog-card__body">
