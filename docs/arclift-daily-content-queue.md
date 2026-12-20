@@ -101,11 +101,11 @@
 - [x] **Day 13-PM5 (2026-12-20):** `multi-trade-hvac-sprinkler-liner-sequencing-96m2-ceiling-deck` — Coordinating Roof Liner, Fire Sprinkler, HVAC & LED Crews Simultaneously on One 12×8m Crawler Deck
 
 ### Day 14 (10 Articles = AM 5 + PM 5) — Cluster 5 & Model Head-to-Head Comparisons: Crawlers, Remote Sites, Coil Cranes & Controls
-- [ ] **Day 14-AM1:** `arc-c21-vs-arc-c25-mid-rise-peb-crawler-roll-forming-lift` — ARC-C21 (20–23m) vs. ARC-C25 (25m): Choosing the Right Mid-Rise Self-Propelled Crawler Roll Forming Lift
-- [ ] **Day 14-AM2:** `arc-t25-complete-truck-vs-arc-t25hq-40hq-modular-export` — ARC-T25 Complete Truck vs. ARC-T25HQ 40HQ Modular Upper Lift: Landed Freight, GVW & Homologation Guide
-- [ ] **Day 14-AM3:** `arc-c25-hd-15t-vs-arc-c28-15t-heavy-crawler-lift-comparison` — ARC-C25 Heavy-Duty (25m / 15 t) vs. ARC-C28 (28m / 15 t): Sizing Heavy Crawler Lifts for Twin-Deck Formers
-- [ ] **Day 14-AM4:** `remote-greenfield-site-access-crawler-roll-forming-lifts` — Remote & Greenfield Industrial Sites: Why Self-Propelled 500/600mm Steel-Track Roll Forming Lifts Beat Trucks (targets GSC Pos 11.6 `remote site access lifts`, `crawler lift`)
-- [ ] **Day 14-AM5:** `ground-decoiler-and-5t-coil-handling-crane-workflow-guide` — Jobsite Steel Coil Handling for Elevated Roll Forming: Ground Decoilers vs. Onboard 5 t 360° Auxiliary Cranes (targets GSC `coil handling lift`, `coil handling`)
+- [x] **Day 14-AM1 (2026-12-20):** `arc-c21-vs-arc-c25-mid-rise-peb-crawler-roll-forming-lift` — ARC-C21 (20–23m) vs. ARC-C25 (25m): Choosing the Right Mid-Rise Self-Propelled Crawler Roll Forming Lift
+- [x] **Day 14-AM2 (2026-12-20):** `arc-t25-complete-truck-vs-arc-t25hq-40hq-modular-export` — ARC-T25 Complete Truck vs. ARC-T25HQ 40HQ Modular Upper Lift: Landed Freight, GVW & Homologation Guide
+- [x] **Day 14-AM3 (2026-12-20):** `arc-c25-hd-15t-vs-arc-c28-15t-heavy-crawler-lift-comparison` — ARC-C25 Heavy-Duty (25m / 15 t) vs. ARC-C28 (28m / 15 t): Sizing Heavy Crawler Lifts for Twin-Deck Formers
+- [x] **Day 14-AM4 (2026-12-20):** `remote-greenfield-site-access-crawler-roll-forming-lifts` — Remote & Greenfield Industrial Sites: Why Self-Propelled 500/600mm Steel-Track Roll Forming Lifts Beat Trucks (targets GSC Pos 11.6 `remote site access lifts`, `crawler lift`)
+- [x] **Day 14-AM5 (2026-12-20):** `ground-decoiler-and-5t-coil-handling-crane-workflow-guide` — Jobsite Steel Coil Handling for Elevated Roll Forming: Ground Decoilers vs. Onboard 5 t 360° Auxiliary Cranes (targets GSC `coil handling lift`, `coil handling`)
 - [ ] **Day 14-PM1:** `wireless-remote-plc-controls-hydraulic-safety-roll-forming-lifts` — PLC Controls, Wireless Remotes & Hydraulic Holding Valves on High-Altitude Roll Forming Lifts
 - [ ] **Day 14-PM2:** `preventive-maintenance-42crmo-cylinders-huntsman-seals-guide` — Preventive Maintenance & Spare Parts Kit Guide for 42CrMo Outrigger Cylinders & Huntsman Hydraulic Seals
 - [ ] **Day 14-PM3:** `360-degree-slewing-radius-5000mm-vs-8000mm-trench-clearance` — 5,000mm vs. 8,000mm Slewing Output Radius: Clearing Perimeter Trenches, Canopies & Scaffolds at Eave Height
