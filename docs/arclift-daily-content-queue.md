@@ -106,11 +106,11 @@
 - [x] **Day 14-AM3 (2026-12-20):** `arc-c25-hd-15t-vs-arc-c28-15t-heavy-crawler-lift-comparison` — ARC-C25 Heavy-Duty (25m / 15 t) vs. ARC-C28 (28m / 15 t): Sizing Heavy Crawler Lifts for Twin-Deck Formers
 - [x] **Day 14-AM4 (2026-12-20):** `remote-greenfield-site-access-crawler-roll-forming-lifts` — Remote & Greenfield Industrial Sites: Why Self-Propelled 500/600mm Steel-Track Roll Forming Lifts Beat Trucks (targets GSC Pos 11.6 `remote site access lifts`, `crawler lift`)
 - [x] **Day 14-AM5 (2026-12-20):** `ground-decoiler-and-5t-coil-handling-crane-workflow-guide` — Jobsite Steel Coil Handling for Elevated Roll Forming: Ground Decoilers vs. Onboard 5 t 360° Auxiliary Cranes (targets GSC `coil handling lift`, `coil handling`)
-- [ ] **Day 14-PM1:** `wireless-remote-plc-controls-hydraulic-safety-roll-forming-lifts` — PLC Controls, Wireless Remotes & Hydraulic Holding Valves on High-Altitude Roll Forming Lifts
-- [ ] **Day 14-PM2:** `preventive-maintenance-42crmo-cylinders-huntsman-seals-guide` — Preventive Maintenance & Spare Parts Kit Guide for 42CrMo Outrigger Cylinders & Huntsman Hydraulic Seals
-- [ ] **Day 14-PM3:** `360-degree-slewing-radius-5000mm-vs-8000mm-trench-clearance` — 5,000mm vs. 8,000mm Slewing Output Radius: Clearing Perimeter Trenches, Canopies & Scaffolds at Eave Height
-- [ ] **Day 14-PM4:** `detachable-8x12m-ceiling-deck-on-arc-c25-c32-vs-dedicated-arc-f` — Detachable 8×12m Ceiling Deck on ARC-C25 / ARC-C32 vs. Dedicated ARC-F Platforms: Capital Budget & ROI
-- [ ] **Day 14-PM5:** `complete-2026-buyers-checklist-high-altitude-roll-forming-lifts` — The Complete 2026 Buyer's Checklist for High-Altitude Roof-Panel Roll Forming Lifts (12–35m)
+- [x] **Day 14-PM1 (2026-12-21):** `wireless-remote-plc-controls-hydraulic-safety-roll-forming-lifts` — PLC Controls, Wireless Remotes & Hydraulic Holding Valves on High-Altitude Roll Forming Lifts
+- [x] **Day 14-PM2 (2026-12-21):** `preventive-maintenance-42crmo-cylinders-huntsman-seals-guide` — Preventive Maintenance & Spare Parts Kit Guide for 42CrMo Outrigger Cylinders & Huntsman Hydraulic Seals
+- [x] **Day 14-PM3 (2026-12-21):** `360-degree-slewing-radius-5000mm-vs-8000mm-trench-clearance` — 5,000mm vs. 8,000mm Slewing Output Radius: Clearing Perimeter Trenches, Canopies & Scaffolds at Eave Height
+- [x] **Day 14-PM4 (2026-12-21):** `detachable-8x12m-ceiling-deck-on-arc-c25-c32-vs-dedicated-arc-f` — Detachable 8×12m Ceiling Deck on ARC-C25 / ARC-C32 vs. Dedicated ARC-F Platforms: Capital Budget & ROI
+- [x] **Day 14-PM5 (2026-12-21):** `complete-2026-buyers-checklist-high-altitude-roll-forming-lifts` — The Complete 2026 Buyer's Checklist for High-Altitude Roof-Panel Roll Forming Lifts (12–35m)
 
 ### Day 15 (10 Articles = AM 5 + PM 5) — Cluster 6 Global Export Markets (Aligned to Top GSC Impression Countries: USA, Canada, UK, India, Brazil, Mexico)
 - [ ] **Day 15-AM1:** `usa-canada-480v-60hz-semi-trailer-roll-forming-lift-import-guide` — Importing High-Altitude Roll Forming Lifts to the USA & Canada: 480V 60Hz Power, Semi-Trailer Axles & 40HQ Freight (GSC #1 USA 1,259 imps + Canada 174 imps)
