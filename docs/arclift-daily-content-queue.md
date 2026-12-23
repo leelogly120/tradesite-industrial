@@ -137,11 +137,11 @@
 - [x] **Day 16-PM5 (2026-12-23):** `preventing-coating-scratch-ppgi-pvdf-sheets-elevated-forming` — Protecting Pre-Painted PPGI & PVDF Coil Finishes During High-Altitude Roll Forming and Roof Handover
 
 ### Day 17 (10 Articles = AM 5 + PM 5) — Mega-Project Industry Verticals & Commercial Fleet / Rental Models
-- [ ] **Day 17-AM1:** `asrs-automated-high-bay-warehouse-31m-roof-forming-lift-guide` — 28–32m AS/RS Automated High-Bay Warehouses: Roof-Level Roll Forming with ARC-T31 & ARC-C32
-- [ ] **Day 17-AM2:** `ev-battery-gigafactory-clean-industrial-hall-roof-ceiling-lifts` — EV, Battery & Semiconductor Megafactories: Fast-Track Roof Forming & Low-Emission 380V Ceiling Platforms
-- [ ] **Day 17-AM3:** `port-bulk-grain-fertilizer-shed-corrosion-roof-forming-lifts` — Port Bulk Storage & Fertilizer Sheds: Forming Continuous Corrosion-Free Metal Roofs Without End Laps
-- [ ] **Day 17-AM4:** `power-plant-turbine-hall-steel-mill-high-reach-roof-lifts` — Power Plant & Steel Mill High-Eave Cladding: Heavy-Duty 28–32m Crawler Roll Forming Lift Planning
-- [ ] **Day 17-AM5:** `shipyard-assembly-hall-high-bay-roof-and-35m-ceiling-platforms` — Shipyard & Heavy Fabrication Halls (28–36.7m): Matching ARC-C32 Roof Lifts with ARC-F35 96 m² Ceiling Decks
+- [x] **Day 17-AM1 (2026-12-23):** `asrs-automated-high-bay-warehouse-31m-roof-forming-lift-guide` — 28–32m AS/RS Automated High-Bay Warehouses: Roof-Level Roll Forming with ARC-T31 & ARC-C32
+- [x] **Day 17-AM2 (2026-12-23):** `ev-battery-gigafactory-clean-industrial-hall-roof-ceiling-lifts` — EV, Battery & Semiconductor Megafactories: Fast-Track Roof Forming & Low-Emission 380V Ceiling Platforms
+- [x] **Day 17-AM3 (2026-12-23):** `port-bulk-grain-fertilizer-shed-corrosion-roof-forming-lifts` — Port Bulk Storage & Fertilizer Sheds: Forming Continuous Corrosion-Free Metal Roofs Without End Laps
+- [x] **Day 17-AM4 (2026-12-23):** `power-plant-turbine-hall-steel-mill-high-reach-roof-lifts` — Power Plant & Steel Mill High-Eave Cladding: Heavy-Duty 28–32m Crawler Roll Forming Lift Planning
+- [x] **Day 17-AM5 (2026-12-23):** `shipyard-assembly-hall-high-bay-roof-and-35m-ceiling-platforms` — Shipyard & Heavy Fabrication Halls (28–36.7m): Matching ARC-C32 Roof Lifts with ARC-F35 96 m² Ceiling Decks
 - [ ] **Day 17-PM1:** `distributor-dealer-guide-importing-arclift-roll-forming-lifts` — Equipment Distributor & Rental Fleet Guide: Stocking Modular High-Altitude Roll Forming Lifts (targets GSC `where can i rent one`, `cross hire`)
 - [ ] **Day 17-PM2:** `rental-fleet-cross-hire-roi-12x8m-crawler-ceiling-platforms` — Rental Fleet & Cross-Hire Economics for 12×8m Crawler Ceiling Platforms (ARC-F20–F35) in High-Bay Construction
 - [ ] **Day 17-PM3:** `peb-contractor-roi-calculator-crane-rental-vs-owned-arclift` — PEB Roofing Contractor Payback Analysis: How Many m² of Long-Span Roof Pays Back an Elevated Forming Lift?
