@@ -130,11 +130,11 @@
 - [x] **Day 16-AM3 (2026-12-22):** `exposed-fastener-840-900-trapezoidal-vs-standing-seam-lifts` — Exposed-Fastener Trapezoidal (840/900) vs. Concealed-Clip Standing-Seam (760/820/470) Elevated Roll Forming (targets GSC `exposed fastener metal roofing panels`)
 - [x] **Day 16-AM4 (2026-12-22):** `al-mn-aluminum-standing-seam-roof-elevated-roll-forming-guide` — Elevated Roll Forming of 0.7–1.0mm Al-Mn Alloy Standing-Seam Roofs: Thermal Expansion, Clips & Roller Setup
 - [x] **Day 16-AM5 (2026-12-22):** `cut-to-length-200m-metal-roof-panels-plc-encoder-calibration` — Producing Cut-to-Length 1–200m Metal Roof Panels at Eave Height: PLC Encoder Calibration & Thermal Allowance (targets GSC Pos 14 `metal roofing panels cut to length`)
-- [ ] **Day 16-PM1:** `quick-change-subframe-swapping-two-roll-formers-one-arclift` — Running Two Roof Profiles on One ARCLIFT Platform: Quick-Change Sub-Frame, Bolt Layout & CG Alignment
-- [ ] **Day 16-PM2:** `roll-forming-entry-guide-decoiler-alignment-ground-to-eave` — Roll Forming Entry Guides & Ground-to-Eave Strip Feeding Geometry for 18–32m Lifting Platforms (targets GSC `roll forming entry lines`)
-- [ ] **Day 16-PM3:** `variable-width-vs-fixed-profile-standing-seam-formers-on-lifts` — Mounting Variable-Width vs. Fixed-Width Standing-Seam Roll Formers on 8 t & 15 t ARCLIFT Platforms (targets GSC `variable width standing seam roll former`)
-- [ ] **Day 16-PM4:** `solar-pv-ready-standing-seam-industrial-roofs-elevated-forming` — Forming Continuous Clamp-Ready Solar PV Standing-Seam Roofs at Eave Height Without Mid-Slope Lap Joints
-- [ ] **Day 16-PM5:** `preventing-coating-scratch-ppgi-pvdf-sheets-elevated-forming` — Protecting Pre-Painted PPGI & PVDF Coil Finishes During High-Altitude Roll Forming and Roof Handover
+- [x] **Day 16-PM1 (2026-12-23):** `quick-change-subframe-swapping-two-roll-formers-one-arclift` — Running Two Roof Profiles on One ARCLIFT Platform: Quick-Change Sub-Frame, Bolt Layout & CG Alignment
+- [x] **Day 16-PM2 (2026-12-23):** `roll-forming-entry-guide-decoiler-alignment-ground-to-eave` — Roll Forming Entry Guides & Ground-to-Eave Strip Feeding Geometry for 18–32m Lifting Platforms (targets GSC `roll forming entry lines`)
+- [x] **Day 16-PM3 (2026-12-23):** `variable-width-vs-fixed-profile-standing-seam-formers-on-lifts` — Mounting Variable-Width vs. Fixed-Width Standing-Seam Roll Formers on 8 t & 15 t ARCLIFT Platforms (targets GSC `variable width standing seam roll former`)
+- [x] **Day 16-PM4 (2026-12-23):** `solar-pv-ready-standing-seam-industrial-roofs-elevated-forming` — Forming Continuous Clamp-Ready Solar PV Standing-Seam Roofs at Eave Height Without Mid-Slope Lap Joints
+- [x] **Day 16-PM5 (2026-12-23):** `preventing-coating-scratch-ppgi-pvdf-sheets-elevated-forming` — Protecting Pre-Painted PPGI & PVDF Coil Finishes During High-Altitude Roll Forming and Roof Handover
 
 ### Day 17 (10 Articles = AM 5 + PM 5) — Mega-Project Industry Verticals & Commercial Fleet / Rental Models
 - [ ] **Day 17-AM1:** `asrs-automated-high-bay-warehouse-31m-roof-forming-lift-guide` — 28–32m AS/RS Automated High-Bay Warehouses: Roof-Level Roll Forming with ARC-T31 & ARC-C32
