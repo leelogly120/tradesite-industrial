@@ -142,11 +142,11 @@
 - [x] **Day 17-AM3 (2026-12-23):** `port-bulk-grain-fertilizer-shed-corrosion-roof-forming-lifts` — Port Bulk Storage & Fertilizer Sheds: Forming Continuous Corrosion-Free Metal Roofs Without End Laps
 - [x] **Day 17-AM4 (2026-12-23):** `power-plant-turbine-hall-steel-mill-high-reach-roof-lifts` — Power Plant & Steel Mill High-Eave Cladding: Heavy-Duty 28–32m Crawler Roll Forming Lift Planning
 - [x] **Day 17-AM5 (2026-12-23):** `shipyard-assembly-hall-high-bay-roof-and-35m-ceiling-platforms` — Shipyard & Heavy Fabrication Halls (28–36.7m): Matching ARC-C32 Roof Lifts with ARC-F35 96 m² Ceiling Decks
-- [ ] **Day 17-PM1:** `distributor-dealer-guide-importing-arclift-roll-forming-lifts` — Equipment Distributor & Rental Fleet Guide: Stocking Modular High-Altitude Roll Forming Lifts (targets GSC `where can i rent one`, `cross hire`)
-- [ ] **Day 17-PM2:** `rental-fleet-cross-hire-roi-12x8m-crawler-ceiling-platforms` — Rental Fleet & Cross-Hire Economics for 12×8m Crawler Ceiling Platforms (ARC-F20–F35) in High-Bay Construction
-- [ ] **Day 17-PM3:** `peb-contractor-roi-calculator-crane-rental-vs-owned-arclift` — PEB Roofing Contractor Payback Analysis: How Many m² of Long-Span Roof Pays Back an Elevated Forming Lift?
-- [ ] **Day 17-PM4:** `40hq-container-vs-flat-rack-vs-roro-roll-forming-lift-freight` — 40HQ Container vs. Flat-Rack vs. Ro-Ro: Complete Ocean Freight Comparison for 17–32m Roll Forming Lifts
-- [ ] **Day 17-PM5:** `how-to-write-technical-rfq-high-altitude-roll-forming-lift` — How to Write an Engineering-Grade RFQ for a High-Altitude Roll Forming Lift (Avoid Vague Quotes)
+- [x] **Day 17-PM1 (2026-12-24):** `distributor-dealer-guide-importing-arclift-roll-forming-lifts` — Equipment Distributor & Rental Fleet Guide: Stocking Modular High-Altitude Roll Forming Lifts (targets GSC `where can i rent one`, `cross hire`)
+- [x] **Day 17-PM2 (2026-12-24):** `rental-fleet-cross-hire-roi-12x8m-crawler-ceiling-platforms` — Rental Fleet & Cross-Hire Economics for 12×8m Crawler Ceiling Platforms (ARC-F20–F35) in High-Bay Construction
+- [x] **Day 17-PM3 (2026-12-24):** `peb-contractor-roi-calculator-crane-rental-vs-owned-arclift` — PEB Roofing Contractor Payback Analysis: How Many m² of Long-Span Roof Pays Back an Elevated Forming Lift?
+- [x] **Day 17-PM4 (2026-12-24):** `40hq-container-vs-flat-rack-vs-roro-roll-forming-lift-freight` — 40HQ Container vs. Flat-Rack vs. Ro-Ro: Complete Ocean Freight Comparison for 17–32m Roll Forming Lifts
+- [x] **Day 17-PM5 (2026-12-24):** `how-to-write-technical-rfq-high-altitude-roll-forming-lift` — How to Write an Engineering-Grade RFQ for a High-Altitude Roll Forming Lift (Avoid Vague Quotes)
 
 ### Day 18 (10 Articles = AM 5 + PM 5) — Heavy Mechanical, Hydraulic, Transport & EPC Site Safety Playbooks
 - [ ] **Day 18-AM1:** `low-bed-trailer-ramp-loading-30-percent-gradeability-crawlers` — Mobilizing 20–53 t Crawler Roll Forming & Ceiling Lifts: Low-Bed Ramps, 30% Gradeability & Tie-Downs
