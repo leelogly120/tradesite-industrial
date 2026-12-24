@@ -149,11 +149,11 @@
 - [x] **Day 17-PM5 (2026-12-24):** `how-to-write-technical-rfq-high-altitude-roll-forming-lift` — How to Write an Engineering-Grade RFQ for a High-Altitude Roll Forming Lift (Avoid Vague Quotes)
 
 ### Day 18 (10 Articles = AM 5 + PM 5) — Heavy Mechanical, Hydraulic, Transport & EPC Site Safety Playbooks
-- [ ] **Day 18-AM1:** `low-bed-trailer-ramp-loading-30-percent-gradeability-crawlers` — Mobilizing 20–53 t Crawler Roll Forming & Ceiling Lifts: Low-Bed Ramps, 30% Gradeability & Tie-Downs
-- [ ] **Day 18-AM2:** `port-customs-packing-list-cg-drawings-roll-forming-lifts` — Importing Roll Forming Lifts & ARC-RF8 Lines: Packing Lists, CG Drawings & Port Unloading Preparation
-- [ ] **Day 18-AM3:** `hydraulic-oil-selection-thermal-management-dual-pump-lifts` — Hydraulic Oil Viscosity, Tank Cooling & Dual-Pump Duty Cycles (2×11 kW / 2×15 kW) on Long Roofing Shifts
-- [ ] **Day 18-AM4:** `komatsu-pc200-class-60t-crawler-undercarriage-care-jobsite-mud` — Maintaining 500/600mm Steel Tracks & 60 t Crawler Undercarriages on Abrasive Gravel and Monsoon Clay Sites
-- [ ] **Day 18-AM5:** `epc-tender-submittal-drawings-load-charts-roll-forming-lifts` — EPC & Industrial Park Method Statements: Required Load Charts, Outrigger Drawings & Rescue Plans for Elevated Lifts
+- [x] **Day 18-AM1 (2026-12-24):** `low-bed-trailer-ramp-loading-30-percent-gradeability-crawlers` — Mobilizing 20–53 t Crawler Roll Forming & Ceiling Lifts: Low-Bed Ramps, 30% Gradeability & Tie-Downs
+- [x] **Day 18-AM2 (2026-12-24):** `port-customs-packing-list-cg-drawings-roll-forming-lifts` — Importing Roll Forming Lifts & ARC-RF8 Lines: Packing Lists, CG Drawings & Port Unloading Preparation
+- [x] **Day 18-AM3 (2026-12-24):** `hydraulic-oil-selection-thermal-management-dual-pump-lifts` — Hydraulic Oil Viscosity, Tank Cooling & Dual-Pump Duty Cycles (2×11 kW / 2×15 kW) on Long Roofing Shifts
+- [x] **Day 18-AM4 (2026-12-24):** `komatsu-pc200-class-60t-crawler-undercarriage-care-jobsite-mud` — Maintaining 500/600mm Steel Tracks & 60 t Crawler Undercarriages on Abrasive Gravel and Monsoon Clay Sites
+- [x] **Day 18-AM5 (2026-12-24):** `epc-tender-submittal-drawings-load-charts-roll-forming-lifts` — EPC & Industrial Park Method Statements: Required Load Charts, Outrigger Drawings & Rescue Plans for Elevated Lifts
 - [ ] **Day 18-PM1:** `emergency-lowering-tilt-alarm-overload-safety-arc-f-platforms` — Emergency Lowering, Tilt Alarms & Outrigger Interlocks on 20–35m ARC-F Large-Deck Ceiling Platforms
 - [ ] **Day 18-PM2:** `stepped-multi-level-peb-roofs-repositioning-roll-forming-lifts` — Forming Multi-Level & Stepped-Eave Industrial Roofs (5–32m Output Range): Slew & Repositioning Strategy
 - [ ] **Day 18-PM3:** `occupied-factory-re-roofing-overcladding-elevated-roll-forming` — Re-Roofing & Over-Cladding Occupied Factories Without Halting Production: Eave-Height Roll Forming Plan
