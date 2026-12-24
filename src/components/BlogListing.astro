@@ -66,8 +66,8 @@ function readingMinutes(body: string) {
           <p>Open a topic to find focused guidance for equipment architecture, site access, interfaces, transport, documentation and project handover decisions.</p>
         </div>
         <div class="guide-directory__topics">
-          {guideDirectory.map(topic => (
-            <details class="guide-topic">
+          {guideDirectory.map((topic, index) => (
+            <details class="guide-topic" open={index === 0}>
               <summary>
                 <span>{topic.name}</span>
                 <span aria-label={`${topic.links.length} guides`}>{topic.links.length}</span>

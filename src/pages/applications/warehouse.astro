@@ -2,9 +2,9 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import GuideLinks from '../../components/GuideLinks.astro';
-import { getGuideLinks } from '../../lib/guide-navigation';
+import { getApplicationGuides } from '../../lib/guide-navigation';
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
-const warehouseGuides = getGuideLinks(['warehouse-ceiling-access-platform-planning', 'roof-level-roll-forming-long-panels', 'crawler-vs-truck-mounted-roll-forming-system'], await getCollection('blog'));
+const warehouseGuides = getApplicationGuides('warehouse', await getCollection('blog'));
 ---
 
 <BaseLayout

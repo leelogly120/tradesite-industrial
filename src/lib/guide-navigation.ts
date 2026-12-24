@@ -4,6 +4,7 @@ type GuidePost = {
     title: string;
     description: string;
     draft?: boolean;
+    noindex?: boolean;
     tags?: string[];
     author?: string;
     date?: Date;
@@ -674,9 +675,17 @@ function cleanId(id: string): string {
 
 const KEY_TOKENS = [
   '40hq', 'crawler', 'truck', '8x4', 'ceiling', '12x8m', '96m2', 'standing-seam',
-  '760', '820', '470', '840', '900', 'rf8', '25m', '31m', '32m', '18m', '15t', '8t',
-  'crane', 'outrigger', 'voltage', '415v', '440v', '480v', 'airport', 'hangar',
+  '760', '820', '470', '840', '900', 'rf8', '25m', '31m', '32m', '18m', '12m', '35m', '15t', '8t',
+  'c17', 'c21', 'c25', 'c28', 'c32', 't12', 't18', 't25', 't25hq', 't31', 'f20', 'f25', 'f31', 'f35',
+  'crane', 'outrigger', 'voltage', '380v', '400v', '415v', '440v', '480v', 'airport', 'hangar',
   'stadium', 'warehouse', 'cold-storage', 'container', 'spider', 'mast', 'suspended',
+  'usa', 'canada', 'uk', 'ireland', 'europe', 'euro6', 'india', 'brazil', 'argentina', 'mexico',
+  'australia', 'philippines', 'indonesia', 'vietnam', 'singapore', 'malaysia', 'africa', 'cis',
+  'middle-east', 'gcc', 'south-africa', 'ghana', 'nigeria', 'mining', 'plc', 'wireless', 'encoder', 'cut-to-length',
+  'slewing', 'spreader', 'huntsman', '42crmo', 'k3v63', 'sunny', 'low-bed', 'gradeability',
+  'flat-rack', 'roro', 'packing-list', 'rfq', 'epc', 'load-chart', 'rental', 'cross-hire',
+  'distributor', 'dealer', 'roi', 'payback', 'solar', 'al-mn', 'ppgi', 'pvdf', 'asrs',
+  'gigafactory', 'shipyard', 'turbine', 'fertilizer', 'undercarriage', 'decoiler', 'export', 'import', 'freight',
 ];
 
 export function getGuideLinks(slugs: readonly string[], posts: readonly GuidePost[]): GuideLink[] {
@@ -741,4 +750,106 @@ export function getRelatedGuides(slug: string, posts: readonly GuidePost[], limi
 
 export function getProductGuides(familyId: string, posts: readonly GuidePost[]): GuideLink[] {
   return getGuideLinks(PRODUCT_GUIDES[familyId] ?? [], posts);
+}
+
+export function getModelAndFamilyGuides(
+  model: string,
+  familyId: string,
+  posts: readonly GuidePost[],
+  limit = 8,
+): GuideLink[] {
+  const indexable = posts.filter(p => !p.data.draft && !p.data.noindex);
+  const modelLower = model.toLowerCase();
+  const shortCode = modelLower.replace(/^arc-/, '');
+  const shortRe = new RegExp(`(?:^|[^a-z0-9])${shortCode}(?:$|[^a-z0-9])`, 'i');
+
+  const modelMatches = indexable
+    .map(p => {
+      const pid = cleanId(p.id);
+      const tagsLower = (p.data.tags ?? []).map(t => t.toLowerCase());
+      const hay = `${pid} ${p.data.title} ${p.data.description}`.toLowerCase();
+      let score = 0;
+      if (tagsLower.includes(modelLower)) score += 10;
+      if (pid.includes(modelLower) || shortRe.test(pid)) score += 8;
+      if (hay.includes(modelLower)) score += 6;
+      const ts = p.data.updated?.getTime() ?? p.data.date?.getTime() ?? 0;
+      return { post: p, pid, score, ts };
+    })
+    .filter(item => item.score > 0)
+    .sort((a, b) => b.score - a.score || b.ts - a.ts);
+
+  const seen = new Set<string>();
+  const combined: GuideLink[] = [];
+
+  for (const item of modelMatches.slice(0, 5)) {
+    const href = `/blog/${item.pid}/`;
+    if (seen.has(href)) continue;
+    seen.add(href);
+    combined.push({ href, title: item.post.data.title, description: item.post.data.description });
+  }
+
+  for (const link of getGuideLinks(PRODUCT_GUIDES[familyId] ?? [], indexable)) {
+    if (combined.length >= limit) break;
+    if (seen.has(link.href)) continue;
+    seen.add(link.href);
+    combined.push(link);
+  }
+
+  return combined.slice(0, limit);
+}
+
+const APPLICATION_BASE_SLUGS: Record<'warehouse' | 'airport' | 'stadium', readonly string[]> = {
+  warehouse: [
+    'warehouse-ceiling-access-platform-planning',
+    'roof-level-roll-forming-long-panels',
+    'crawler-vs-truck-mounted-roll-forming-system',
+  ],
+  airport: [
+    'airport-terminal-maintenance-access-planning',
+    'airport-terminal-ceiling-access-route-survey-guide',
+    'crawler-under-ceiling-platform-buyers-guide',
+  ],
+  stadium: [
+    'stadium-ceiling-access-platform-planning',
+    'ceiling-platform-overhead-clearance-survey',
+    'large-deck-crawler-platform-work-zone-layout',
+  ],
+};
+
+const APPLICATION_MATCH_RE: Record<'warehouse' | 'airport' | 'stadium', RegExp> = {
+  warehouse: /\b(warehouse|asrs|peb|cold-storage|logistics|gigafactory|industrial-park|40hq|roi|dealer|distributor|freight|rfq)\b/i,
+  airport: /\b(airport|hangar|mro|aviation|concourse|al-mn|arc-f31|arc-f35|arc-c32|35m)\b/i,
+  stadium: /\b(stadium|arena|convention|exhibition|shipyard|turbine|truss|96m2|12x8m|arc-f31|arc-f35)\b/i,
+};
+
+export function getApplicationGuides(
+  appSlug: 'warehouse' | 'airport' | 'stadium',
+  posts: readonly GuidePost[],
+  limit = 8,
+): GuideLink[] {
+  const indexable = posts.filter(p => !p.data.draft && !p.data.noindex);
+  const baseLinks = getGuideLinks(APPLICATION_BASE_SLUGS[appSlug] ?? [], indexable);
+  const seen = new Set(baseLinks.map(l => l.href));
+  const combined: GuideLink[] = [...baseLinks];
+  const matcher = APPLICATION_MATCH_RE[appSlug];
+
+  const dynamic = indexable
+    .filter(p => {
+      const pid = cleanId(p.id);
+      if (seen.has(`/blog/${pid}/`)) return false;
+      const hay = `${pid} ${p.data.title} ${(p.data.tags ?? []).join(' ')}`;
+      return matcher.test(hay);
+    })
+    .sort((a, b) =>
+      ((b.data.updated ?? b.data.date)?.getTime() ?? 0) - ((a.data.updated ?? a.data.date)?.getTime() ?? 0),
+    );
+
+  for (const p of dynamic) {
+    if (combined.length >= limit) break;
+    const href = `/blog/${cleanId(p.id)}/`;
+    seen.add(href);
+    combined.push({ href, title: p.data.title, description: p.data.description });
+  }
+
+  return combined.slice(0, limit);
 }

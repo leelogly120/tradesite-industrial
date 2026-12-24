@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection, render } from 'astro:content';
 import { buildProductView, getRelatedProductSlugs } from '../../lib/product-selection';
 import { EQUIPMENT_CATALOG, RELATED_FORMING_EQUIPMENT } from '../../lib/equipment-catalog';
-import { getProductGuides } from '../../lib/guide-navigation';
+import { getModelAndFamilyGuides } from '../../lib/guide-navigation';
 import { catalogProductJsonLd } from '../../lib/catalog-product-jsonld';
 import GuideLinks from '../../components/GuideLinks.astro';
 import InquiryForm from '../../components/InquiryForm.astro';
@@ -25,7 +25,7 @@ if (!productView) throw new Error(`Unknown product reference: ${product.id}`);
 const model = productView.model;
 const category = productView.family.name;
 const metaTitle = data.title;
-const productGuides = getProductGuides(productView.family.id, await getCollection('blog'));
+const productGuides = getModelAndFamilyGuides(model, productView.family.id, await getCollection('blog'));
 const datasheetUrl = `/contact/?model=${encodeURIComponent(model)}&product=${encodeURIComponent(model)}&request=datasheet`;
 const catalogSchema = catalogProductJsonLd(product.id);
 const primaryPhoto = productView.gallery[0];
@@ -248,7 +248,7 @@ const galleryJson = JSON.stringify(
     </section>
 
     <div class="decision-section">
-      <GuideLinks id="product-guides" title="Technical guides for this equipment family" introduction="Practical engineering guidance on roof-level roll forming, site setup, and export shipping." links={productGuides} />
+      <GuideLinks id="product-guides" title={`Technical & procurement guides for ${model}`} introduction="Model-specific sizing comparisons, site setup checklists, and export shipping playbooks." links={productGuides} />
     </div>
   </div>
 

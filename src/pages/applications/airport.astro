@@ -2,9 +2,9 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import GuideLinks from '../../components/GuideLinks.astro';
-import { getGuideLinks } from '../../lib/guide-navigation';
+import { getApplicationGuides } from '../../lib/guide-navigation';
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
-const airportGuides = getGuideLinks(['airport-terminal-maintenance-access-planning', 'airport-terminal-ceiling-access-route-survey-guide', 'crawler-under-ceiling-platform-buyers-guide'], await getCollection('blog'));
+const airportGuides = getApplicationGuides('airport', await getCollection('blog'));
 ---
 
 <BaseLayout

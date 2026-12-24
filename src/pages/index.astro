@@ -1,8 +1,17 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
 import { EQUIPMENT_CATALOG } from '../lib/equipment-catalog';
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.arclifteq.com';
 const waHome = `https://wa.me/8615515922444?text=${encodeURIComponent("Hi ARCLIFT, I'm interested in your high-altitude roof-panel roll forming lifts and ceiling platforms. Please share specs and FOB/CIF pricing.")}`;
+
+const latestGuides = (await getCollection('blog'))
+  .filter(post => !post.data.draft && !post.data.noindex)
+  .sort((a, b) =>
+    (b.data.updated ?? b.data.date).getTime() - (a.data.updated ?? a.data.date).getTime() ||
+    b.data.date.getTime() - a.data.date.getTime()
+  )
+  .slice(0, 6);
 
 const familyBadges: Record<string, string> = {
   'crawler-roll-forming-lifts': '17–32 m · 8–15 t',
@@ -117,7 +126,7 @@ const familyBadges: Record<string, string> = {
       </div>
       <div class="catalog-banner__actions">
         <a class="a2-button a2-button--orange" href="/tools/lift-selector/">Launch Lift Selector →</a>
-        <a class="a2-button quote-outline" href="/compare/">Side-by-Side Compare</a>
+        <a class="a2-button quote-outline" href="/compare/" rel="nofollow">Side-by-Side Compare</a>
       </div>
     </div>
   </section>
@@ -193,6 +202,32 @@ const familyBadges: Record<string, string> = {
       <a href="/cases/arc-t25hq-40hq-container-export-local-chassis-setup/"><span>40HQ Case Study</span><h3>25 m Lift in 40HQ Containers</h3><p>How overseas contractors ship ARC-T25HQ in standard 40HQ containers for local 8×4 truck mounting.</p><span>View deployment case →</span></a>
       <a href="/catalog/"><span>8-Page Brochure</span><h3>2026 Technical Product Catalog</h3><p>Download complete factory specifications for all 15 ARC-C, ARC-T, ARC-F, and ARC-RF8 models in one PDF.</p><span>Download 2026 PDF ↓</span></a>
     </div>
+
+    {latestGuides.length > 0 && (
+      <div class="latest-guides-block" aria-labelledby="latest-guides-heading">
+        <div class="latest-guides-head">
+          <h3 id="latest-guides-heading">Latest Engineering &amp; Export Buyer Guides</h3>
+          <a class="a2-text-link" href="/blog/">Browse all engineering guides →</a>
+        </div>
+        <div class="latest-guides-grid">
+          {latestGuides.map(post => {
+            const slug = post.id.replace(/\.md$/, '');
+            const displayDate = (post.data.updated ?? post.data.date).toLocaleDateString('en-US', {
+              year: 'numeric',
+              month: 'short',
+              day: 'numeric',
+            });
+            return (
+              <a class="latest-guide-card" href={`/blog/${slug}/`}>
+                <span class="latest-guide-meta">{post.data.tags?.[0] || 'Engineering Guide'} · {displayDate}</span>
+                <strong>{post.data.title}</strong>
+                <p>{post.data.description}</p>
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    )}
   </section>
 
   <section class="a2-inquiry" aria-labelledby="inquiry-title">
@@ -303,12 +338,22 @@ const familyBadges: Record<string, string> = {
 
     .a2-reading{padding-top:16px}
     .a2-reading h2{max-width:22ch}
+    .latest-guides-block{margin-top:28px;padding-top:26px;border-top:1px solid #d9e3e9}
+    .latest-guides-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+    .latest-guides-head h3{margin:0;font-size:20px;color:#0b2533}
+    .latest-guides-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .latest-guide-card{display:flex;flex-direction:column;gap:8px;padding:16px 18px;background:#f8fafb;border:1px solid #d4dfe6;border-radius:7px;text-decoration:none;transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+    .latest-guide-card:hover{border-color:#d95d16;background:#fff;box-shadow:0 8px 22px rgba(11,37,51,.08);transform:translateY(-2px)}
+    .latest-guide-meta{font-size:12px;font-weight:600;color:#d95d16;text-transform:uppercase;letter-spacing:.04em}
+    .latest-guide-card strong{font-size:15.5px;line-height:1.35;color:#0b2533}
+    .latest-guide-card p{margin:0;font-size:13.5px;line-height:1.52;color:#516470}
     .inquiry-eyebrow{margin:0 0 10px;font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#f59e62}
     .a2-inquiry h2{font-size:clamp(28px,3.2vw,38px)}
 
     @media(max-width:1100px){
       .home-hero{gap:0 28px}
       .series-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+      .latest-guides-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
       .proof-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
       .application-grid,.company-grid{gap:34px}
     }
@@ -332,6 +377,7 @@ const familyBadges: Record<string, string> = {
     }
     @media(max-width:520px){
       .series-grid{grid-template-columns:1fr;gap:20px}
+      .latest-guides-grid{grid-template-columns:1fr}
       .hero-actions .a2-actions{display:grid;grid-template-columns:1fr;gap:10px}
       .home-hero h1{font-size:31px}
     }

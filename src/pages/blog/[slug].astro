@@ -61,7 +61,7 @@ const wordCount = (post.body.match(/[A-Za-z0-9]+(?:[-'][A-Za-z0-9]+)*/g) ?? []).
 const readTime = Math.max(1, Math.ceil(wordCount / 200));
 const allPosts = (await getCollection('blog')).filter(p => !p.data.draft && !p.data.noindex);
 const slug = post.id.replace(/\.md$/, '');
-const relatedGuides = getRelatedGuides(slug, allPosts);
+const relatedGuides = getRelatedGuides(slug, allPosts, 8);
 const guideTopic = getGuideTopic(slug)?.name;
 const isBuyerGuide =
   Boolean(buyerCohortForSlug(slug)) ||
