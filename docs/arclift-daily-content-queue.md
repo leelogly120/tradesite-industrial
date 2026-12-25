@@ -154,8 +154,8 @@
 - [x] **Day 18-AM3 (2026-12-24):** `hydraulic-oil-selection-thermal-management-dual-pump-lifts` — Hydraulic Oil Viscosity, Tank Cooling & Dual-Pump Duty Cycles (2×11 kW / 2×15 kW) on Long Roofing Shifts
 - [x] **Day 18-AM4 (2026-12-24):** `komatsu-pc200-class-60t-crawler-undercarriage-care-jobsite-mud` — Maintaining 500/600mm Steel Tracks & 60 t Crawler Undercarriages on Abrasive Gravel and Monsoon Clay Sites
 - [x] **Day 18-AM5 (2026-12-24):** `epc-tender-submittal-drawings-load-charts-roll-forming-lifts` — EPC & Industrial Park Method Statements: Required Load Charts, Outrigger Drawings & Rescue Plans for Elevated Lifts
-- [ ] **Day 18-PM1:** `emergency-lowering-tilt-alarm-overload-safety-arc-f-platforms` — Emergency Lowering, Tilt Alarms & Outrigger Interlocks on 20–35m ARC-F Large-Deck Ceiling Platforms
-- [ ] **Day 18-PM2:** `stepped-multi-level-peb-roofs-repositioning-roll-forming-lifts` — Forming Multi-Level & Stepped-Eave Industrial Roofs (5–32m Output Range): Slew & Repositioning Strategy
-- [ ] **Day 18-PM3:** `occupied-factory-re-roofing-overcladding-elevated-roll-forming` — Re-Roofing & Over-Cladding Occupied Factories Without Halting Production: Eave-Height Roll Forming Plan
-- [ ] **Day 18-PM4:** `convention-center-exhibition-hall-long-span-truss-arc-f31-f35` — Convention Center & Exhibition Hall Mega-Trusses: Replacing Full-Hall Birdcage Scaffolds with ARC-F31 / F35
-- [ ] **Day 18-PM5:** `data-center-hyperscale-hall-fast-track-roof-and-mep-platforms` — Hyperscale Data Center Shell & Overhead MEP Fit-Out: Pairing Roof-Level Roll Forming with 380V Ceiling Decks
+- [x] **Day 18-PM1 (2026-12-25):** `emergency-lowering-tilt-alarm-overload-safety-arc-f-platforms` — Emergency Lowering, Tilt Alarms & Outrigger Interlocks on 20–35m ARC-F Large-Deck Ceiling Platforms
+- [x] **Day 18-PM2 (2026-12-25):** `stepped-multi-level-peb-roofs-repositioning-roll-forming-lifts` — Forming Multi-Level & Stepped-Eave Industrial Roofs (5–32m Output Range): Slew & Repositioning Strategy
+- [x] **Day 18-PM3 (2026-12-25):** `occupied-factory-re-roofing-overcladding-elevated-roll-forming` — Re-Roofing & Over-Cladding Occupied Factories Without Halting Production: Eave-Height Roll Forming Plan
+- [x] **Day 18-PM4 (2026-12-25):** `convention-center-exhibition-hall-long-span-truss-arc-f31-f35` — Convention Center & Exhibition Hall Mega-Trusses: Replacing Full-Hall Birdcage Scaffolds with ARC-F31 / F35
+- [x] **Day 18-PM5 (2026-12-25):** `data-center-hyperscale-hall-fast-track-roof-and-mep-platforms` — Hyperscale Data Center Shell & Overhead MEP Fit-Out: Pairing Roof-Level Roll Forming with 380V Ceiling Decks
