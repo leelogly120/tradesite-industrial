@@ -159,3 +159,27 @@
 - [x] **Day 18-PM3 (2026-12-25):** `occupied-factory-re-roofing-overcladding-elevated-roll-forming` — Re-Roofing & Over-Cladding Occupied Factories Without Halting Production: Eave-Height Roll Forming Plan
 - [x] **Day 18-PM4 (2026-12-25):** `convention-center-exhibition-hall-long-span-truss-arc-f31-f35` — Convention Center & Exhibition Hall Mega-Trusses: Replacing Full-Hall Birdcage Scaffolds with ARC-F31 / F35
 - [x] **Day 18-PM5 (2026-12-25):** `data-center-hyperscale-hall-fast-track-roof-and-mep-platforms` — Hyperscale Data Center Shell & Overhead MEP Fit-Out: Pairing Roof-Level Roll Forming with 380V Ceiling Decks
+
+### Day 19 (10 Articles = AM 5 + PM 5) — Advanced 40HQ Export, Regional Power/Climate, Airport/Stadium & Dual-Power Workflows
+- [x] **Day 19-AM1 (2026-12-28):** `arc-t25hq-vs-arc-c17-arc-c21-40hq-container-export-comparison` — ARC-T25HQ vs. Narrow 2.28m Crawlers (ARC-C17 / ARC-C21): Choosing the Best 40HQ Container-Shipped Lift
+- [x] **Day 19-AM2 (2026-12-28):** `airport-hangar-bay-door-clearance-12x8m-crawler-ceiling-lifts` — Airport Hangar Doorways & Apron Slopes: Mobilizing 25.5–53 t ARC-F Ceiling Platforms Inside Aircraft Bays
+- [x] **Day 19-AM3 (2026-12-28):** `stadium-bowl-radial-roof-sheeting-360-slewing-crawler-lifts` — Stadium Radial Roof Truss Sheeting: Using 360° Slewing (6,000–8,000 mm) on ARC-C25 / ARC-C32 Around Curved Perimeters
+- [x] **Day 19-AM4 (2026-12-28):** `custom-440v-480v-60hz-electric-motor-conversion-roll-forming-lifts` — Ordering 415V, 440V & 480V 60Hz Roll Forming Lifts: Factory Transformer, Motor & PLC Configuration Guide
+- [x] **Day 19-PM1 (2026-12-28):** `double-layer-insulated-standing-seam-roof-workflow-96m2-and-arc-c25` — Double-Layer Insulated PEB Roof Sequence: Pairing Under-Purlin 12×8m ARC-F Decks with Elevated ARC-RF8 Sheeting
+- [ ] **Day 19-PM2:** `mining-cement-processing-plant-roof-forming-and-ceiling-lifts` — Mining & Cement Processing Sheds: Elevated Roll Forming & Heavy Ceiling Maintenance Access
+- [ ] **Day 19-PM3:** `high-wind-coastal-port-warehouse-standing-seam-uplift-and-arc-rf8` — Coastal Cyclone & Port Warehouses: Forming High-Uplift 470 / 760 / 820 Standing-Seam Panels at Eave Height
+- [ ] **Day 19-PM4:** `electric-380v-indoor-mode-vs-110kw-diesel-mode-arc-f-duty-cycle` — Dual-Power Workflow on ARC-F20–F35: Switching Between 110–120 kW Crawler Transit and 380V / 18 kW Electric Lift Mode
+- [ ] **Day 19-PM5:** `steel-coil-cradle-decoiler-matching-3t-5t-10t-elevated-forming` — Sizing Ground Decoilers & Coil Cars for 0.3–1.0 mm Roof Forming at 18–32 m Eave Height Without Strip Twist
+
+### Day 20 (10 Articles = AM 5 + PM 5) — Vertical Applications, 15 t Heavy Lifts, Spares & Commissioning Verification
+- [ ] **Day 20-AM1:** `peb-ridge-vent-monitor-skylight-cutout-workflow-on-arc-rf8-lifts` — Coordinating Ridge Vents, Skylight Bays & Short 1–15 m Cut-to-Length Panels on Elevated ARC-RF8 Runs
+- [ ] **Day 20-AM2:** `automotive-assembly-hall-conveyor-and-sprinkler-access-arc-f25-f31` — Automotive Stamping & Assembly Halls: Spanning Conveyor Lines with ARC-F25 / ARC-F31 12×8 m Mobile Work Decks
+- [ ] **Day 20-AM3:** `logistics-cross-dock-canopy-overhang-forming-arc-t18-arc-t25` — Logistics Cross-Dock Overhangs & 6–12 m Truck Aprons: Fast Perimeter Repositioning with ARC-T18 & ARC-T25
+- [ ] **Day 20-AM4:** `arc-c28-15t-vs-arc-t31-9t-15t-heavy-roll-former-selection` — Heavy Standing-Seam Formers (9–15 t) Above 25 m: Comparing Tracked ARC-C28 (28 m) vs. Truck-Mounted ARC-T31 (31 m)
+- [ ] **Day 20-AM5:** `pre-delivery-operator-training-handover-plc-wireless-remote` — Operator Familiarization & Commissioning Handover: Training Crew on ARC-RF8 PLC Encoders and Wireless Lift Remotes
+- [ ] **Day 20-PM1:** `cold-chain-clean-room-vapour-barrier-ceiling-fitout-arc-f20-f25` — Clean Cold-Chain & Pharma Warehouses: Zero-Exhaust 380V Ceiling Deck Access for Insulated Panel Fit-Out
+- [ ] **Day 20-PM2:** `crane-assisted-ground-feeding-vs-5t-boom-crane-coil-swaps` — Mid-Roof Coil Swaps at 25–32 m: Comparing Onboard 5 t 360° Auxiliary Cranes vs. Ground Site Cranes
+- [ ] **Day 20-PM3:** `long-span-peb-gable-wall-cladding-platforms-arc-f20-to-arc-f31` — Tall PEB Gable Wall & Acoustic Cladding Access: Setting 12×8 m Crawler Decks Tight Against Exterior Frames
+- [ ] **Day 20-PM4:** `overseas-warranty-spares-package-k3v63-sunny-pumps-huntsman-seals` — Recommended 2-Year Export Spares Kit: K3V63 / SUNNY Pumps, Huntsman Seals, Limit Switches & PLC Modules
+- [ ] **Day 20-PM5:** `rail-depot-and-bus-terminal-canopy-roof-forming-lifts` — Rail Maintenance Depots & Transit Terminals: Narrow-Lane Roof Forming with 12–23 m ARCLIFT Systems
+- [ ] **Day 20-EXTRA1:** `comparing-8t-single-former-vs-15t-dual-former-peb-fleet-scaling` — Fleet Scaling for Growing PEB Contractors: When to Step Up from 8 t Single-Former Lifts to 15 t Heavy-Duty Platforms
