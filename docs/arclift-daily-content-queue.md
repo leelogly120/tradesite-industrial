@@ -166,13 +166,13 @@
 - [x] **Day 19-AM3 (2026-12-28):** `stadium-bowl-radial-roof-sheeting-360-slewing-crawler-lifts` — Stadium Radial Roof Truss Sheeting: Using 360° Slewing (6,000–8,000 mm) on ARC-C25 / ARC-C32 Around Curved Perimeters
 - [x] **Day 19-AM4 (2026-12-28):** `custom-440v-480v-60hz-electric-motor-conversion-roll-forming-lifts` — Ordering 415V, 440V & 480V 60Hz Roll Forming Lifts: Factory Transformer, Motor & PLC Configuration Guide
 - [x] **Day 19-PM1 (2026-12-28):** `double-layer-insulated-standing-seam-roof-workflow-96m2-and-arc-c25` — Double-Layer Insulated PEB Roof Sequence: Pairing Under-Purlin 12×8m ARC-F Decks with Elevated ARC-RF8 Sheeting
-- [ ] **Day 19-PM2:** `mining-cement-processing-plant-roof-forming-and-ceiling-lifts` — Mining & Cement Processing Sheds: Elevated Roll Forming & Heavy Ceiling Maintenance Access
-- [ ] **Day 19-PM3:** `high-wind-coastal-port-warehouse-standing-seam-uplift-and-arc-rf8` — Coastal Cyclone & Port Warehouses: Forming High-Uplift 470 / 760 / 820 Standing-Seam Panels at Eave Height
-- [ ] **Day 19-PM4:** `electric-380v-indoor-mode-vs-110kw-diesel-mode-arc-f-duty-cycle` — Dual-Power Workflow on ARC-F20–F35: Switching Between 110–120 kW Crawler Transit and 380V / 18 kW Electric Lift Mode
-- [ ] **Day 19-PM5:** `steel-coil-cradle-decoiler-matching-3t-5t-10t-elevated-forming` — Sizing Ground Decoilers & Coil Cars for 0.3–1.0 mm Roof Forming at 18–32 m Eave Height Without Strip Twist
+- [x] **Day 19-PM2 (2026-12-29):** `mining-cement-processing-plant-roof-forming-and-ceiling-lifts` — Mining & Cement Processing Sheds: Elevated Roll Forming & Heavy Ceiling Maintenance Access
+- [x] **Day 19-PM3 (2026-12-29):** `high-wind-coastal-port-warehouse-standing-seam-uplift-and-arc-rf8` — Coastal Cyclone & Port Warehouses: Forming High-Uplift 470 / 760 / 820 Standing-Seam Panels at Eave Height
+- [x] **Day 19-PM4 (2026-12-29):** `electric-380v-indoor-mode-vs-110kw-diesel-mode-arc-f-duty-cycle` — Dual-Power Workflow on ARC-F20–F35: Switching Between 110–120 kW Crawler Transit and 380V / 18 kW Electric Lift Mode
+- [x] **Day 19-PM5 (2026-12-29):** `steel-coil-cradle-decoiler-matching-3t-5t-10t-elevated-forming` — Sizing Ground Decoilers & Coil Cars for 0.3–1.0 mm Roof Forming at 18–32 m Eave Height Without Strip Twist
 
 ### Day 20 (10 Articles = AM 5 + PM 5) — Vertical Applications, 15 t Heavy Lifts, Spares & Commissioning Verification
-- [ ] **Day 20-AM1:** `peb-ridge-vent-monitor-skylight-cutout-workflow-on-arc-rf8-lifts` — Coordinating Ridge Vents, Skylight Bays & Short 1–15 m Cut-to-Length Panels on Elevated ARC-RF8 Runs
+- [x] **Day 20-AM1 (2026-12-29):** `peb-ridge-vent-monitor-skylight-cutout-workflow-on-arc-rf8-lifts` — Coordinating Ridge Vents, Skylight Bays & Short 1–15 m Cut-to-Length Panels on Elevated ARC-RF8 Runs
 - [ ] **Day 20-AM2:** `automotive-assembly-hall-conveyor-and-sprinkler-access-arc-f25-f31` — Automotive Stamping & Assembly Halls: Spanning Conveyor Lines with ARC-F25 / ARC-F31 12×8 m Mobile Work Decks
 - [ ] **Day 20-AM3:** `logistics-cross-dock-canopy-overhang-forming-arc-t18-arc-t25` — Logistics Cross-Dock Overhangs & 6–12 m Truck Aprons: Fast Perimeter Repositioning with ARC-T18 & ARC-T25
 - [ ] **Day 20-AM4:** `arc-c28-15t-vs-arc-t31-9t-15t-heavy-roll-former-selection` — Heavy Standing-Seam Formers (9–15 t) Above 25 m: Comparing Tracked ARC-C28 (28 m) vs. Truck-Mounted ARC-T31 (31 m)
