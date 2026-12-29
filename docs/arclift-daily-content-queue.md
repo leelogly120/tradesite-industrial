@@ -173,11 +173,11 @@
 
 ### Day 20 (10 Articles = AM 5 + PM 5) — Vertical Applications, 15 t Heavy Lifts, Spares & Commissioning Verification
 - [x] **Day 20-AM1 (2026-12-29):** `peb-ridge-vent-monitor-skylight-cutout-workflow-on-arc-rf8-lifts` — Coordinating Ridge Vents, Skylight Bays & Short 1–15 m Cut-to-Length Panels on Elevated ARC-RF8 Runs
-- [ ] **Day 20-AM2:** `automotive-assembly-hall-conveyor-and-sprinkler-access-arc-f25-f31` — Automotive Stamping & Assembly Halls: Spanning Conveyor Lines with ARC-F25 / ARC-F31 12×8 m Mobile Work Decks
-- [ ] **Day 20-AM3:** `logistics-cross-dock-canopy-overhang-forming-arc-t18-arc-t25` — Logistics Cross-Dock Overhangs & 6–12 m Truck Aprons: Fast Perimeter Repositioning with ARC-T18 & ARC-T25
-- [ ] **Day 20-AM4:** `arc-c28-15t-vs-arc-t31-9t-15t-heavy-roll-former-selection` — Heavy Standing-Seam Formers (9–15 t) Above 25 m: Comparing Tracked ARC-C28 (28 m) vs. Truck-Mounted ARC-T31 (31 m)
-- [ ] **Day 20-AM5:** `pre-delivery-operator-training-handover-plc-wireless-remote` — Operator Familiarization & Commissioning Handover: Training Crew on ARC-RF8 PLC Encoders and Wireless Lift Remotes
-- [ ] **Day 20-PM1:** `cold-chain-clean-room-vapour-barrier-ceiling-fitout-arc-f20-f25` — Clean Cold-Chain & Pharma Warehouses: Zero-Exhaust 380V Ceiling Deck Access for Insulated Panel Fit-Out
+- [x] **Day 20-AM2 (2026-12-29):** `automotive-assembly-hall-conveyor-and-sprinkler-access-arc-f25-f31` — Automotive Stamping & Assembly Halls: Spanning Conveyor Lines with ARC-F25 / ARC-F31 12×8 m Mobile Work Decks
+- [x] **Day 20-AM3 (2026-12-29):** `logistics-cross-dock-canopy-overhang-forming-arc-t18-arc-t25` — Logistics Cross-Dock Overhangs & 6–12 m Truck Aprons: Fast Perimeter Repositioning with ARC-T18 & ARC-T25
+- [x] **Day 20-AM4 (2026-12-29):** `arc-c28-15t-vs-arc-t31-9t-15t-heavy-roll-former-selection` — Heavy Standing-Seam Formers (9–15 t) Above 25 m: Comparing Tracked ARC-C28 (28 m) vs. Truck-Mounted ARC-T31 (31 m)
+- [x] **Day 20-AM5 (2026-12-29):** `pre-delivery-operator-training-handover-plc-wireless-remote` — Operator Familiarization & Commissioning Handover: Training Crew on ARC-RF8 PLC Encoders and Wireless Lift Remotes
+- [x] **Day 20-PM1 (2026-12-29):** `cold-chain-clean-room-vapour-barrier-ceiling-fitout-arc-f20-f25` — Clean Cold-Chain & Pharma Warehouses: Zero-Exhaust 380V Ceiling Deck Access for Insulated Panel Fit-Out
 - [ ] **Day 20-PM2:** `crane-assisted-ground-feeding-vs-5t-boom-crane-coil-swaps` — Mid-Roof Coil Swaps at 25–32 m: Comparing Onboard 5 t 360° Auxiliary Cranes vs. Ground Site Cranes
 - [ ] **Day 20-PM3:** `long-span-peb-gable-wall-cladding-platforms-arc-f20-to-arc-f31` — Tall PEB Gable Wall & Acoustic Cladding Access: Setting 12×8 m Crawler Decks Tight Against Exterior Frames
 - [ ] **Day 20-PM4:** `overseas-warranty-spares-package-k3v63-sunny-pumps-huntsman-seals` — Recommended 2-Year Export Spares Kit: K3V63 / SUNNY Pumps, Huntsman Seals, Limit Switches & PLC Modules
