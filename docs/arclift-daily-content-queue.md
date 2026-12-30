@@ -178,8 +178,8 @@
 - [x] **Day 20-AM4 (2026-12-29):** `arc-c28-15t-vs-arc-t31-9t-15t-heavy-roll-former-selection` — Heavy Standing-Seam Formers (9–15 t) Above 25 m: Comparing Tracked ARC-C28 (28 m) vs. Truck-Mounted ARC-T31 (31 m)
 - [x] **Day 20-AM5 (2026-12-29):** `pre-delivery-operator-training-handover-plc-wireless-remote` — Operator Familiarization & Commissioning Handover: Training Crew on ARC-RF8 PLC Encoders and Wireless Lift Remotes
 - [x] **Day 20-PM1 (2026-12-29):** `cold-chain-clean-room-vapour-barrier-ceiling-fitout-arc-f20-f25` — Clean Cold-Chain & Pharma Warehouses: Zero-Exhaust 380V Ceiling Deck Access for Insulated Panel Fit-Out
-- [ ] **Day 20-PM2:** `crane-assisted-ground-feeding-vs-5t-boom-crane-coil-swaps` — Mid-Roof Coil Swaps at 25–32 m: Comparing Onboard 5 t 360° Auxiliary Cranes vs. Ground Site Cranes
-- [ ] **Day 20-PM3:** `long-span-peb-gable-wall-cladding-platforms-arc-f20-to-arc-f31` — Tall PEB Gable Wall & Acoustic Cladding Access: Setting 12×8 m Crawler Decks Tight Against Exterior Frames
-- [ ] **Day 20-PM4:** `overseas-warranty-spares-package-k3v63-sunny-pumps-huntsman-seals` — Recommended 2-Year Export Spares Kit: K3V63 / SUNNY Pumps, Huntsman Seals, Limit Switches & PLC Modules
-- [ ] **Day 20-PM5:** `rail-depot-and-bus-terminal-canopy-roof-forming-lifts` — Rail Maintenance Depots & Transit Terminals: Narrow-Lane Roof Forming with 12–23 m ARCLIFT Systems
-- [ ] **Day 20-EXTRA1:** `comparing-8t-single-former-vs-15t-dual-former-peb-fleet-scaling` — Fleet Scaling for Growing PEB Contractors: When to Step Up from 8 t Single-Former Lifts to 15 t Heavy-Duty Platforms
+- [x] **Day 20-PM2 (2026-12-30):** `crane-assisted-ground-feeding-vs-5t-boom-crane-coil-swaps` — Mid-Roof Coil Swaps at 25–32 m: Comparing Onboard 5 t 360° Auxiliary Cranes vs. Ground Site Cranes
+- [x] **Day 20-PM3 (2026-12-30):** `long-span-peb-gable-wall-cladding-platforms-arc-f20-to-arc-f31` — Tall PEB Gable Wall & Acoustic Cladding Access: Setting 12×8 m Crawler Decks Tight Against Exterior Frames
+- [x] **Day 20-PM4 (2026-12-30):** `overseas-warranty-spares-package-k3v63-sunny-pumps-huntsman-seals` — Recommended 2-Year Export Spares Kit: K3V63 / SUNNY Pumps, Huntsman Seals, Limit Switches & PLC Modules
+- [x] **Day 20-PM5 (2026-12-30):** `rail-depot-and-bus-terminal-canopy-roof-forming-lifts` — Rail Maintenance Depots & Transit Terminals: Narrow-Lane Roof Forming with 12–23 m ARCLIFT Systems
+- [x] **Day 20-EXTRA1 (2026-12-30):** `comparing-8t-single-former-vs-15t-dual-former-peb-fleet-scaling` — Fleet Scaling for Growing PEB Contractors: When to Step Up from 8 t Single-Former Lifts to 15 t Heavy-Duty Platforms
