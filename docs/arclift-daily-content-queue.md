@@ -183,3 +183,27 @@
 - [x] **Day 20-PM4 (2026-12-30):** `overseas-warranty-spares-package-k3v63-sunny-pumps-huntsman-seals` — Recommended 2-Year Export Spares Kit: K3V63 / SUNNY Pumps, Huntsman Seals, Limit Switches & PLC Modules
 - [x] **Day 20-PM5 (2026-12-30):** `rail-depot-and-bus-terminal-canopy-roof-forming-lifts` — Rail Maintenance Depots & Transit Terminals: Narrow-Lane Roof Forming with 12–23 m ARCLIFT Systems
 - [x] **Day 20-EXTRA1 (2026-12-30):** `comparing-8t-single-former-vs-15t-dual-former-peb-fleet-scaling` — Fleet Scaling for Growing PEB Contractors: When to Step Up from 8 t Single-Former Lifts to 15 t Heavy-Duty Platforms
+
+### Day 21 (10 Articles = AM 5 + PM 5) — GSC Model-Keyword Flagship Buyer Guides (ARC-C17 Pos 7.2, ARC-C21 Pos 8.5, ARC-F35 Pos 8.5, ARC-F25 Pos 9.2, ARC-RF8 Pos 9.6)
+- [x] **Day 21-AM1 (2026-12-30):** `arc-c17-17m-crawler-roll-forming-lift-complete-buyer-guide` — ARC-C17 Complete Buyer Guide: 17–18 m / 8 t Crawler Roll Forming Lift, 2.28 m Container Build & Site Fit
+- [x] **Day 21-AM2 (2026-12-30):** `arc-c21-23m-crawler-roll-forming-lift-complete-buyer-guide` — ARC-C21 Complete Buyer Guide: 20–23 m / 8 t Crawler Lift, Dual 11 kW Pumps, K3V63 Travel & 60 t Chain
+- [x] **Day 21-AM3 (2026-12-30):** `arc-f35-36-7m-crawler-ceiling-platform-complete-buyer-guide` — ARC-F35 Complete Buyer Guide: 36.7 m Working Height, 12×8 m Deck, Height-Segmented 1.2–3.0 t SWL & 48–53 t Slab Planning
+- [x] **Day 21-AM4 (2026-12-30):** `arc-f25-26-7m-crawler-ceiling-platform-complete-buyer-guide` — ARC-F25 Complete Buyer Guide: 26.7 m Working Height, 96 m² Deck, 2.8–4.0 t SWL for Terminals & High-Bay Warehouses
+- [x] **Day 21-AM5 (2026-12-30):** `arc-rf8-roof-panel-roll-forming-machine-complete-buyer-guide` — ARC-RF8 Complete Buyer Guide: 0.3–1.0 mm Standing-Seam & Ribbed Roll Former with Hydraulic Post-Cut Shear for Lift Mounting
+- [ ] **Day 21-PM1:** `arc-c32-32m-crawler-roll-forming-lift-complete-buyer-guide` — ARC-C32 Complete Buyer Guide: 31–32 m / 8 t Full-Stroke Crawler, 2 × 15 kW Pumps & Optional 5 t 360° Crane
+- [ ] **Day 21-PM2:** `arc-t31-31m-truck-mounted-roll-forming-lift-complete-buyer-guide` — ARC-T31 Complete Buyer Guide: 31 m Truck-Mounted Lift, 9 t Full-Stroke / 15 t Below 28 m & 31 t Upper Module
+- [ ] **Day 21-PM3:** `arc-t18-18-5m-truck-mounted-roll-forming-lift-complete-buyer-guide` — ARC-T18 Complete Buyer Guide: 18.5 m / 8 t (15 t Option) Truck Lift, 9.5 × 2.3 × 1.7 m Upper & 9.6 m 8×4 Chassis
+- [ ] **Day 21-PM4:** `arc-f20-21-7m-crawler-ceiling-platform-complete-buyer-guide` — ARC-F20 Complete Buyer Guide: 21.7 m Working Height, 12×8 m Deck, 3.0–4.0 t SWL & Optional 5 t Crane
+- [ ] **Day 21-PM5:** `arc-f31-32-7m-crawler-ceiling-platform-complete-buyer-guide` — ARC-F31 Complete Buyer Guide: 32.7 m Working Height, Tilt Alarm, 4 Outriggers & 32–41.6 t Deadweight Planning
+
+### Day 22 (10 Articles = AM 5 + PM 5) — Airport/Stadium Verticals, Agricultural Sheds, Multi-Span Roofs & Field Operations
+- [ ] **Day 22-AM1:** `airport-baggage-hall-ceiling-and-mep-access-arc-f20-f25` — Airport Baggage Halls: Ceiling, Sprinkler & Conveyor-Overhead MEP Access with 12×8 m ARC-F20 / F25 Decks
+- [ ] **Day 22-AM2:** `indoor-arena-acoustic-ceiling-and-catwalk-access-arc-f31-f35` — Indoor Arenas & Sports Halls: Acoustic Ceiling and Catwalk-Level Access at 32.7–36.7 m with ARC-F31 / F35
+- [ ] **Day 22-AM3:** `poultry-dairy-agricultural-shed-roofing-arc-t12-t18` — Poultry, Dairy & Agricultural Sheds: Low-Eave Long-Run Roofing with ARC-T12 / ARC-T18 Truck Lifts
+- [ ] **Day 22-AM4:** `multi-span-peb-valley-gutter-roof-forming-sequence` — Multi-Span PEB Roofs With Valley Gutters: Sequencing Elevated Roll Forming Bay by Bay
+- [ ] **Day 22-AM5:** `0-3mm-to-1-0mm-roof-sheet-thickness-selection-arc-rf8` — Choosing 0.3–1.0 mm Roof Sheet Thickness for ARC-RF8: PPGI, GI & Al-Mn Trade-Offs by Span and Exposure
+- [ ] **Day 22-PM1:** `night-shift-roof-forming-lighting-and-wireless-remote-safety` — Night-Shift Elevated Roof Forming: Lighting, Wireless Remote Discipline & Wind Checks on 12–32 m Lifts
+- [ ] **Day 22-PM2:** `standing-seam-clip-line-alignment-with-elevated-forming-outlet` — Aligning Standing-Seam Clip Lines With the Elevated Former Outlet: Setting-Out for 760 / 820 / 470 Panels
+- [ ] **Day 22-PM3:** `arc-t18-15t-option-vs-arc-t25-15t-truck-lift-selection` — ARC-T18 15 t Option vs. ARC-T25 15 t: Choosing an 18.5 m or 25 m Heavy Truck-Mounted Forming Lift
+- [ ] **Day 22-PM4:** `stadium-vip-box-and-roof-soffit-fitout-12x8m-platforms` — Stadium Hospitality Boxes & Roof Soffits: Multi-Trade Fit-Out Sequencing on 12×8 m Crawler Decks
+- [ ] **Day 22-PM5:** `airport-terminal-expansion-phased-roof-forming-beside-live-operations` — Airport Terminal Expansions: Phased Elevated Roof Forming Beside Live Airside & Landside Operations
