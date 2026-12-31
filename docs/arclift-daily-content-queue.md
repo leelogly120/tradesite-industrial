@@ -197,11 +197,11 @@
 - [x] **Day 21-PM5 (2026-12-31):** `arc-f31-32-7m-crawler-ceiling-platform-complete-buyer-guide` — ARC-F31 Complete Buyer Guide: 32.7 m Working Height, Tilt Alarm, 4 Outriggers & 32–41.6 t Deadweight Planning
 
 ### Day 22 (10 Articles = AM 5 + PM 5) — Airport/Stadium Verticals, Agricultural Sheds, Multi-Span Roofs & Field Operations
-- [ ] **Day 22-AM1:** `airport-baggage-hall-ceiling-and-mep-access-arc-f20-f25` — Airport Baggage Halls: Ceiling, Sprinkler & Conveyor-Overhead MEP Access with 12×8 m ARC-F20 / F25 Decks
-- [ ] **Day 22-AM2:** `indoor-arena-acoustic-ceiling-and-catwalk-access-arc-f31-f35` — Indoor Arenas & Sports Halls: Acoustic Ceiling and Catwalk-Level Access at 32.7–36.7 m with ARC-F31 / F35
-- [ ] **Day 22-AM3:** `poultry-dairy-agricultural-shed-roofing-arc-t12-t18` — Poultry, Dairy & Agricultural Sheds: Low-Eave Long-Run Roofing with ARC-T12 / ARC-T18 Truck Lifts
-- [ ] **Day 22-AM4:** `multi-span-peb-valley-gutter-roof-forming-sequence` — Multi-Span PEB Roofs With Valley Gutters: Sequencing Elevated Roll Forming Bay by Bay
-- [ ] **Day 22-AM5:** `0-3mm-to-1-0mm-roof-sheet-thickness-selection-arc-rf8` — Choosing 0.3–1.0 mm Roof Sheet Thickness for ARC-RF8: PPGI, GI & Al-Mn Trade-Offs by Span and Exposure
+- [x] **Day 22-AM1 (2026-12-31):** `airport-baggage-hall-ceiling-and-mep-access-arc-f20-f25` — Airport Baggage Halls: Ceiling, Sprinkler & Conveyor-Overhead MEP Access with 12×8 m ARC-F20 / F25 Decks
+- [x] **Day 22-AM2 (2026-12-31):** `indoor-arena-acoustic-ceiling-and-catwalk-access-arc-f31-f35` — Indoor Arenas & Sports Halls: Acoustic Ceiling and Catwalk-Level Access at 32.7–36.7 m with ARC-F31 / F35
+- [x] **Day 22-AM3 (2026-12-31):** `poultry-dairy-agricultural-shed-roofing-arc-t12-t18` — Poultry, Dairy & Agricultural Sheds: Low-Eave Long-Run Roofing with ARC-T12 / ARC-T18 Truck Lifts
+- [x] **Day 22-AM4 (2026-12-31):** `multi-span-peb-valley-gutter-roof-forming-sequence` — Multi-Span PEB Roofs With Valley Gutters: Sequencing Elevated Roll Forming Bay by Bay
+- [x] **Day 22-AM5 (2026-12-31):** `0-3mm-to-1-0mm-roof-sheet-thickness-selection-arc-rf8` — Choosing 0.3–1.0 mm Roof Sheet Thickness for ARC-RF8: PPGI, GI & Al-Mn Trade-Offs by Span and Exposure
 - [ ] **Day 22-PM1:** `night-shift-roof-forming-lighting-and-wireless-remote-safety` — Night-Shift Elevated Roof Forming: Lighting, Wireless Remote Discipline & Wind Checks on 12–32 m Lifts
 - [ ] **Day 22-PM2:** `standing-seam-clip-line-alignment-with-elevated-forming-outlet` — Aligning Standing-Seam Clip Lines With the Elevated Former Outlet: Setting-Out for 760 / 820 / 470 Panels
 - [ ] **Day 22-PM3:** `arc-t18-15t-option-vs-arc-t25-15t-truck-lift-selection` — ARC-T18 15 t Option vs. ARC-T25 15 t: Choosing an 18.5 m or 25 m Heavy Truck-Mounted Forming Lift
