@@ -190,11 +190,11 @@
 - [x] **Day 21-AM3 (2026-12-30):** `arc-f35-36-7m-crawler-ceiling-platform-complete-buyer-guide` — ARC-F35 Complete Buyer Guide: 36.7 m Working Height, 12×8 m Deck, Height-Segmented 1.2–3.0 t SWL & 48–53 t Slab Planning
 - [x] **Day 21-AM4 (2026-12-30):** `arc-f25-26-7m-crawler-ceiling-platform-complete-buyer-guide` — ARC-F25 Complete Buyer Guide: 26.7 m Working Height, 96 m² Deck, 2.8–4.0 t SWL for Terminals & High-Bay Warehouses
 - [x] **Day 21-AM5 (2026-12-30):** `arc-rf8-roof-panel-roll-forming-machine-complete-buyer-guide` — ARC-RF8 Complete Buyer Guide: 0.3–1.0 mm Standing-Seam & Ribbed Roll Former with Hydraulic Post-Cut Shear for Lift Mounting
-- [ ] **Day 21-PM1:** `arc-c32-32m-crawler-roll-forming-lift-complete-buyer-guide` — ARC-C32 Complete Buyer Guide: 31–32 m / 8 t Full-Stroke Crawler, 2 × 15 kW Pumps & Optional 5 t 360° Crane
-- [ ] **Day 21-PM2:** `arc-t31-31m-truck-mounted-roll-forming-lift-complete-buyer-guide` — ARC-T31 Complete Buyer Guide: 31 m Truck-Mounted Lift, 9 t Full-Stroke / 15 t Below 28 m & 31 t Upper Module
-- [ ] **Day 21-PM3:** `arc-t18-18-5m-truck-mounted-roll-forming-lift-complete-buyer-guide` — ARC-T18 Complete Buyer Guide: 18.5 m / 8 t (15 t Option) Truck Lift, 9.5 × 2.3 × 1.7 m Upper & 9.6 m 8×4 Chassis
-- [ ] **Day 21-PM4:** `arc-f20-21-7m-crawler-ceiling-platform-complete-buyer-guide` — ARC-F20 Complete Buyer Guide: 21.7 m Working Height, 12×8 m Deck, 3.0–4.0 t SWL & Optional 5 t Crane
-- [ ] **Day 21-PM5:** `arc-f31-32-7m-crawler-ceiling-platform-complete-buyer-guide` — ARC-F31 Complete Buyer Guide: 32.7 m Working Height, Tilt Alarm, 4 Outriggers & 32–41.6 t Deadweight Planning
+- [x] **Day 21-PM1 (2026-12-31):** `arc-c32-32m-crawler-roll-forming-lift-complete-buyer-guide` — ARC-C32 Complete Buyer Guide: 31–32 m / 8 t Full-Stroke Crawler, 2 × 15 kW Pumps & Optional 5 t 360° Crane
+- [x] **Day 21-PM2 (2026-12-31):** `arc-t31-31m-truck-mounted-roll-forming-lift-complete-buyer-guide` — ARC-T31 Complete Buyer Guide: 31 m Truck-Mounted Lift, 9 t Full-Stroke / 15 t Below 28 m & 31 t Upper Module
+- [x] **Day 21-PM3 (2026-12-31):** `arc-t18-18-5m-truck-mounted-roll-forming-lift-complete-buyer-guide` — ARC-T18 Complete Buyer Guide: 18.5 m / 8 t (15 t Option) Truck Lift, 9.5 × 2.3 × 1.7 m Upper & 9.6 m 8×4 Chassis
+- [x] **Day 21-PM4 (2026-12-31):** `arc-f20-21-7m-crawler-ceiling-platform-complete-buyer-guide` — ARC-F20 Complete Buyer Guide: 21.7 m Working Height, 12×8 m Deck, 3.0–4.0 t SWL & Optional 5 t Crane
+- [x] **Day 21-PM5 (2026-12-31):** `arc-f31-32-7m-crawler-ceiling-platform-complete-buyer-guide` — ARC-F31 Complete Buyer Guide: 32.7 m Working Height, Tilt Alarm, 4 Outriggers & 32–41.6 t Deadweight Planning
 
 ### Day 22 (10 Articles = AM 5 + PM 5) — Airport/Stadium Verticals, Agricultural Sheds, Multi-Span Roofs & Field Operations
 - [ ] **Day 22-AM1:** `airport-baggage-hall-ceiling-and-mep-access-arc-f20-f25` — Airport Baggage Halls: Ceiling, Sprinkler & Conveyor-Overhead MEP Access with 12×8 m ARC-F20 / F25 Decks
