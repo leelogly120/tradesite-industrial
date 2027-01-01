@@ -202,8 +202,8 @@
 - [x] **Day 22-AM3 (2026-12-31):** `poultry-dairy-agricultural-shed-roofing-arc-t12-t18` — Poultry, Dairy & Agricultural Sheds: Low-Eave Long-Run Roofing with ARC-T12 / ARC-T18 Truck Lifts
 - [x] **Day 22-AM4 (2026-12-31):** `multi-span-peb-valley-gutter-roof-forming-sequence` — Multi-Span PEB Roofs With Valley Gutters: Sequencing Elevated Roll Forming Bay by Bay
 - [x] **Day 22-AM5 (2026-12-31):** `0-3mm-to-1-0mm-roof-sheet-thickness-selection-arc-rf8` — Choosing 0.3–1.0 mm Roof Sheet Thickness for ARC-RF8: PPGI, GI & Al-Mn Trade-Offs by Span and Exposure
-- [ ] **Day 22-PM1:** `night-shift-roof-forming-lighting-and-wireless-remote-safety` — Night-Shift Elevated Roof Forming: Lighting, Wireless Remote Discipline & Wind Checks on 12–32 m Lifts
-- [ ] **Day 22-PM2:** `standing-seam-clip-line-alignment-with-elevated-forming-outlet` — Aligning Standing-Seam Clip Lines With the Elevated Former Outlet: Setting-Out for 760 / 820 / 470 Panels
-- [ ] **Day 22-PM3:** `arc-t18-15t-option-vs-arc-t25-15t-truck-lift-selection` — ARC-T18 15 t Option vs. ARC-T25 15 t: Choosing an 18.5 m or 25 m Heavy Truck-Mounted Forming Lift
-- [ ] **Day 22-PM4:** `stadium-vip-box-and-roof-soffit-fitout-12x8m-platforms` — Stadium Hospitality Boxes & Roof Soffits: Multi-Trade Fit-Out Sequencing on 12×8 m Crawler Decks
-- [ ] **Day 22-PM5:** `airport-terminal-expansion-phased-roof-forming-beside-live-operations` — Airport Terminal Expansions: Phased Elevated Roof Forming Beside Live Airside & Landside Operations
+- [x] **Day 22-PM1 (2027-01-01):** `night-shift-roof-forming-lighting-and-wireless-remote-safety` — Night-Shift Elevated Roof Forming: Lighting, Wireless Remote Discipline & Wind Checks on 12–32 m Lifts
+- [x] **Day 22-PM2 (2027-01-01):** `standing-seam-clip-line-alignment-with-elevated-forming-outlet` — Aligning Standing-Seam Clip Lines With the Elevated Former Outlet: Setting-Out for 760 / 820 / 470 Panels
+- [x] **Day 22-PM3 (2027-01-01):** `arc-t18-15t-option-vs-arc-t25-15t-truck-lift-selection` — ARC-T18 15 t Option vs. ARC-T25 15 t: Choosing an 18.5 m or 25 m Heavy Truck-Mounted Forming Lift
+- [x] **Day 22-PM4 (2027-01-01):** `stadium-vip-box-and-roof-soffit-fitout-12x8m-platforms` — Stadium Hospitality Boxes & Roof Soffits: Multi-Trade Fit-Out Sequencing on 12×8 m Crawler Decks
+- [x] **Day 22-PM5 (2027-01-01):** `airport-terminal-expansion-phased-roof-forming-beside-live-operations` — Airport Terminal Expansions: Phased Elevated Roof Forming Beside Live Airside & Landside Operations
