@@ -214,11 +214,11 @@
 - [x] **Day 23-AM3 (2027-01-01):** `arc-c25-25m-crawler-roll-forming-lift-complete-buyer-guide` — ARC-C25 Complete Buyer Guide: 25 m / 8–15 t Crawler Lift, 150 HP Yuchai, 600 mm Tracks & Optional 5 t Crane / 8×12 m Deck
 - [x] **Day 23-AM4 (2027-01-01):** `arc-c28-28m-15t-crawler-roll-forming-lift-complete-buyer-guide` — ARC-C28 Complete Buyer Guide: 28 m / 15 t Heavy-Duty Crawler Lift, 600 mm Tracks, Wide-Voltage Dual 11 kW & Twin-Deck Roll Formers
 - [x] **Day 23-AM5 (2027-01-01):** `arc-t12-12m-truck-mounted-roll-forming-lift-complete-buyer-guide` — ARC-T12 Complete Buyer Guide: 12 m Class / 8 t Typical Truck-Mounted Lift, 1–120 m+ Output & Urban Shed Mobility
-- [ ] **Day 23-PM1:** `high-reach-31m-32m-eave-forming-vs-ground-crane-hoisting` — High-Reach 31–32 m Warehouses & Hangars: Elevated Roll Forming (ARC-C32 / T31) vs. Mobile Crane Sheet Hoisting
-- [ ] **Day 23-PM2:** `8x4-truck-chassis-suspension-pto-reinforcement-roll-forming-lifts` — Local 8×4 Truck Integration for ARCLIFT Lifts: Frame Section Modulus, Leaf-Spring Suspension & Bolt Layout Checks
-- [ ] **Day 23-PM3:** `40hq-container-door-clearance-unpacking-guide-c17-c21-t25hq` — 40HQ Container Door Clearance & Port Devannings: Unloading Narrow 2.28 m Crawlers & ARC-T25HQ Modules Safely
-- [ ] **Day 23-PM4:** `q345b-700-high-strength-steel-boom-structure-roll-forming-lifts` — Heavy Structural Booms & 42CrMo Outrigger Metallurgy: Comparing 8 t vs. 15 t Lifting Structures Across ARCLIFT Models
-- [ ] **Day 23-PM5:** `custom-760-820-470-standing-seam-profile-tooling-acceptance-test` — Custom Profile Roller Tooling & Shear Die FAT: Qualifying 760 / 820 / 470 & 840 / 900 Toolsets on ARC-RF8 Before Shipment
+- [x] **Day 23-PM1 (2027-01-02):** `high-reach-31m-32m-eave-forming-vs-ground-crane-hoisting` — High-Reach 31–32 m Warehouses & Hangars: Elevated Roll Forming (ARC-C32 / T31) vs. Mobile Crane Sheet Hoisting
+- [x] **Day 23-PM2 (2027-01-02):** `8x4-truck-chassis-suspension-pto-reinforcement-roll-forming-lifts` — Local 8×4 Truck Integration for ARCLIFT Lifts: Frame Section Modulus, Leaf-Spring Suspension & Bolt Layout Checks
+- [x] **Day 23-PM3 (2027-01-02):** `40hq-container-door-clearance-unpacking-guide-c17-c21-t25hq` — 40HQ Container Door Clearance & Port Devannings: Unloading Narrow 2.28 m Crawlers & ARC-T25HQ Modules Safely
+- [x] **Day 23-PM4 (2027-01-02):** `q345b-700-high-strength-steel-boom-structure-roll-forming-lifts` — Heavy Structural Booms & 42CrMo Outrigger Metallurgy: Comparing 8 t vs. 15 t Lifting Structures Across ARCLIFT Models
+- [x] **Day 23-PM5 (2027-01-02):** `custom-760-820-470-standing-seam-profile-tooling-acceptance-test` — Custom Profile Roller Tooling & Shear Die FAT: Qualifying 760 / 820 / 470 & 840 / 900 Toolsets on ARC-RF8 Before Shipment
 
 ### Day 24 (10 Articles = AM 5 + PM 5) — Industrial Sectors, Extreme Climates, Power Sizing & Fleet Standardization
 - [ ] **Day 24-AM1:** `airfield-hangar-cantilever-truss-cladding-arc-c32-vs-arc-f31` — Airfield Hangar Cantilever Roofs & Interior Ceilings: Pairing Exterior ARC-C32 Forming With Interior ARC-F31 Decks
