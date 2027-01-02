@@ -221,11 +221,11 @@
 - [x] **Day 23-PM5 (2027-01-02):** `custom-760-820-470-standing-seam-profile-tooling-acceptance-test` — Custom Profile Roller Tooling & Shear Die FAT: Qualifying 760 / 820 / 470 & 840 / 900 Toolsets on ARC-RF8 Before Shipment
 
 ### Day 24 (10 Articles = AM 5 + PM 5) — Industrial Sectors, Extreme Climates, Power Sizing & Fleet Standardization
-- [ ] **Day 24-AM1:** `airfield-hangar-cantilever-truss-cladding-arc-c32-vs-arc-f31` — Airfield Hangar Cantilever Roofs & Interior Ceilings: Pairing Exterior ARC-C32 Forming With Interior ARC-F31 Decks
-- [ ] **Day 24-AM2:** `ev-battery-gigafactory-clean-hall-380v-ceiling-platforms` — EV Battery & Dry-Room Gigafactories: Low-Noise 380 V Electric Ceiling Fit-Out on 12×8 m ARC-F20 / F25 Platforms
-- [ ] **Day 24-AM3:** `textile-mill-and-food-processing-plant-roof-forming-lifts` — Textile Mills & Food Processing Plants: Vapor-Tight Standing Seam Forming & Under-Roof Ceiling Sequencing
-- [ ] **Day 24-AM4:** `e-commerce-sorting-hub-25m-clear-height-roof-and-mep-fleet` — E-Commerce Sortation Hubs (25 m Eaves): Dual-Machine Scheduling With ARC-C25 / T25HQ & ARC-F25 Platforms
-- [ ] **Day 24-AM5:** `tropical-monsoon-drainage-trench-outrigger-bridging-peb-sites` — Tropical Monsoon PEB Sites: Bridging Perimeter Drainage Trenches With 5,000–8,000 mm Slew & Spreader Mats
+- [x] **Day 24-AM1 (2027-01-02):** `airfield-hangar-cantilever-truss-cladding-arc-c32-vs-arc-f31` — Airfield Hangar Cantilever Roofs & Interior Ceilings: Pairing Exterior ARC-C32 Forming With Interior ARC-F31 Decks
+- [x] **Day 24-AM2 (2027-01-02):** `ev-battery-gigafactory-clean-hall-380v-ceiling-platforms` — EV Battery & Dry-Room Gigafactories: Low-Noise 380 V Electric Ceiling Fit-Out on 12×8 m ARC-F20 / F25 Platforms
+- [x] **Day 24-AM3 (2027-01-02):** `textile-mill-and-food-processing-plant-roof-forming-lifts` — Textile Mills & Food Processing Plants: Vapor-Tight Standing Seam Forming & Under-Roof Ceiling Sequencing
+- [x] **Day 24-AM4 (2027-01-02):** `e-commerce-sorting-hub-25m-clear-height-roof-and-mep-fleet` — E-Commerce Sortation Hubs (25 m Eaves): Dual-Machine Scheduling With ARC-C25 / T25HQ & ARC-F25 Platforms
+- [x] **Day 24-AM5 (2027-01-02):** `tropical-monsoon-drainage-trench-outrigger-bridging-peb-sites` — Tropical Monsoon PEB Sites: Bridging Perimeter Drainage Trenches With 5,000–8,000 mm Slew & Spreader Mats
 - [ ] **Day 24-PM1:** `cold-climate-winter-hydraulic-startup-roll-forming-lifts` — Sub-Zero & Cold-Climate Roof Forming: Hydraulic Oil Warm-Up, Huntsman Seal Care & Outrigger Pad Ice Checks
 - [ ] **Day 24-PM2:** `three-phase-generator-cable-sizing-380v-415v-440v-forming-lifts` — Jobsite Three-Phase Power Drops for 15 kW–2×15 kW Pump Stations: Cable Sizing, Voltage Drop & Grounding Discipline
 - [ ] **Day 24-PM3:** `suspended-mezzanine-slab-point-load-checks-12x8m-crawler-decks` — Multi-Level Mezzanine & Elevated Podium Slabs: Calculating Outrigger & Track Point Loads Before Deploying 25.5–53 t Decks
